@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Dunedin.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C12D01 | Dunedin City Council | B | Other | False | False | low |\n| C12D02 | Council Supplementary Agenda | A | Plan | False | True | low |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"The initiative combines a diagnostic stock-take with emerging metrics and strategic alignment. Formal adoption of the City Portrait remains unresolved in this window, and the scope of “Planetary Footprints” is not specified.\", \"city\": \"Dunedin\", \"institutional_depth\": {\"confidence\": 0.92, \"evidence\": [{\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"The Dunedin City Council (DCC) is exploring the Thriving Cities Portrait which applies the theory of Doughnut Economics to the city level.\"}, {\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Whether or not the DCC formally adopt the City Portrait, the work to date and ongoing activities will have lasting benefits for the DCC and for greater Dunedin.\"}], \"primary\": \"Project/pilot\", \"rationale\": \"An exploratory portrait initiative, workshops, and preliminary assessments are underway. Work connects to existing council strategies, but this window does not establish formal adoption or an accountable, recurring governance mechanism.\", \"secondary\": null}, \"researcher_review_reason\": \"These classifications apply only to this window. Further evidence is needed to distinguish emerging metrics from established monitoring, establish any formal institutional embedding, and determine whether Planetary Footprints address impacts beyond Dunedin. The registry entry for the supplementary agenda supplies no substantive evidence for these questions.\", \"rq1_framework_use\": {\"confidence\": 0.86, \"evidence\": [{\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"As such, our support began with an in-depth stock-take of the DCCs existing strategies against the Planetary Boundaries.\"}, {\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Ongoing work includes the refinement of environmental metrics, a preliminary assessment of Dunedin’s “Planetary Footprints”, and preliminary advice regarding evidence-based targets each.\"}, {\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"The updated metrics create better alignment of the DCC strategies with one another and with what is scientifically necessary for the health of the planet.\"}], \"primary\": \"Diagnostic\", \"rationale\": \"The clearest operational use is assessing existing strategies against planetary boundaries and developing preliminary footprint assessments and recommendations. Cross-strategy alignment through updated metrics supports a secondary strategic tendency. Metrics development does not yet establish recurring progress monitoring, and internal workshops primarily support the assessment.\", \"secondary\": \"Strategic\"}, \"rq2_governance_entry\": {\"confidence\": 0.85, \"evidence\": [{\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"PAN have been engaged to support the environmental focus of this initiative.\"}, {\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"In parallel we facilitated a series of workshops with each of the strategy teams to educate them about the Planetary Boundaries, promote engagement, and to gain insights to feed into the stock-take and subsequent recommendations.\"}], \"primary\": \"Collaborative\", \"rationale\": \"The documented work combines council strategy teams with external expert support through workshops, assessment, and recommendations. Council exploration and engagement of PAN indicate a meaningful top-down tendency. The text does not establish that PAN originally introduced Doughnut Economics to the council.\", \"secondary\": \"Top-down\"}, \"rq3_normative_orientation\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Doughnut Economics aims to meet social need whilst respecting the Planetary Boundaries.\"}, {\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"PAN have been engaged to support the environmental focus of this initiative.\"}, {\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"The updated metrics create better alignment of the DCC strategies with one another and with what is scientifically necessary for the health of the planet.\"}], \"primary\": \"Ecological-ceiling oriented\", \"rationale\": \"The activities described consistently concern planetary boundaries, environmental metrics, footprints, and ecological targets. The introductory definition acknowledges social needs, but this window does not document substantive integration of social foundations into the operational work.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.62, \"evidence\": [{\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Ongoing work includes the refinement of environmental metrics, a preliminary assessment of Dunedin’s “Planetary Footprints”, and preliminary advice regarding evidence-based targets each.\"}, {\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"They also provide a strong foundation for wider stakeholder engagement as they provide a consistent and easy to understand basis for decision-making, community engagement, and alignment of local business strategies with local council goals, and they can be contrasted and compared with other cities and regions within New Zealand and internationally.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"The specified applications concern council strategies, local businesses, community engagement, and Dunedin's environmental performance. Planetary Footprints could encompass external impacts, but their scope is undefined here. Planetary framing and international comparison alone do not establish supply-chain extension or global responsibility. This is a provisional window-level classification.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.88, \"evidence\": [{\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"The updated metrics create better alignment of the DCC strategies with one another and with what is scientifically necessary for the health of the planet.\"}, {\"document_title\": \"[C12D01] Dunedin City Council\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"They also provide a strong foundation for wider stakeholder engagement as they provide a consistent and easy to understand basis for decision-making, community engagement, and alignment of local business strategies with local council goals, and they can be contrasted and compared with other cities and regions within New Zealand and internationally.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"The initiative principally advances council strategy assessment, coordination, metrics, and a basis for decision-making. Wider community engagement is presented as a prospective application rather than an established programme of civic experimentation. This prototype describes the direction of the work without implying formal institutionalisation.\", \"secondary\": null}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"This window documents a council-approved City Portrait under development, with intended links to reporting and long-term planning. It supports a project/pilot classification with a strategic governance trajectory, but does not establish that the proposed reporting and planning arrangements were operational. Research on global dimensions is present, but an explicit commitment to outward responsibility is not established.\", \"city\": \"Dunedin\", \"institutional_depth\": {\"confidence\": 0.88, \"evidence\": [{\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"In 2020, Council approved the development of a City Portrait for Dunedin.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Measures will need to be developed to give effect to the City Portrait over time, while mitigating against raising unachievable expectations in the community.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"As noted, the City Portrait will directly feed into the LoS work programme which will then inform \\nthe 10 Year Plan 2024-34.\"}], \"primary\": \"Project/pilot\", \"rationale\": \"Council approval establishes formal sponsorship of an ongoing development project. The portrait, measures, engagement and links to future planning remain under development. Intended integration into LoS and the 10 Year Plan indicates a pathway toward institutional embedding, but does not establish completed integration within this window.\", \"secondary\": null}, \"researcher_review_reason\": \"Review the distinction between approved portrait development and operational institutional embedding. Outward responsibility also requires caution: the window mentions planetary impacts, local/global dimensions and Pacific climate challenges, but does not clearly articulate supply-chain responsibility or a global justice obligation. These limitations apply only to this window.\", \"rq1_framework_use\": {\"confidence\": 0.87, \"evidence\": [{\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Once developed, the City Portrait will enable the DCC to apply the principle of sustainability to all its work activities and report on it through its LoS.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"In developing a draft City Portrait (see below), staff conducted a stocktake of the DCC’s current strategies and reviewed the DCC’s strategic objectives, community outcomes and LoS.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Draft definitions related to each of the four wellbeings are being developed along with specific measures and as mentioned, these will be workshopped with Councillors in the new year.\"}], \"primary\": \"Strategic\", \"rationale\": \"The dominant purpose is to connect the City Portrait to council strategies, work activities and planning. Monitoring is a meaningful additional tendency because indicator development and future LoS reporting are central, although an operational monitoring system is not demonstrated.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.9, \"evidence\": [{\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The work that the DCC has undertaken in partnership with mana whenua and Māori to ensure a collaborative approach to developing a City Portrait that embeds mana whenua values and aspirations as part of the model is unique and leading the way in this field.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"In 2020, Council approved the development of a City Portrait for Dunedin.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Planetary Accounting Network (PAN) has been engaged to support the development of the City Portrait.\"}], \"primary\": \"Collaborative\", \"rationale\": \"The text explicitly describes substantive partnership with mana whenua and Māori to shape the model and embed their values and aspirations. Council approval, staff-led development and administrative coordination establish a strong top-down component. PAN provides external support, but the window does not establish externally initiated uptake.\", \"secondary\": \"Top-down\"}, \"rq3_normative_orientation\": {\"confidence\": 0.93, \"evidence\": [{\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Applying the four wellbeings ties the City Portrait strongly with Council’s statutory purpose - to prioritise the economic, environmental, cultural and social wellbeings of its residents.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Understanding the planetary boundaries and how these can be reflected at the city level by examining ways to quantify Dunedin’s impact on the ecological ceiling.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"PAN will help determine high level measures for the City Portrait, focussing on the Ecological Ceiling categories. PAN will also support engagement with stakeholders and community groups in helping determine measures specific to Dunedin’s social foundation focussing on wellbeings.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"The proposed portrait explicitly combines local wellbeing measures with ecological-ceiling measures. The social foundation receives more detailed development in this account, supporting a secondary social-foundation emphasis without displacing the explicit integrative purpose.\", \"secondary\": \"Social-foundation oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.7, \"evidence\": [{\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Applying the four wellbeings ties the City Portrait strongly with Council’s statutory purpose - to prioritise the economic, environmental, cultural and social wellbeings of its residents.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"General research has also been undertaken, such as completing a literature review and developing key understandings about the ‘local’ and ‘global’ aspects of the model.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The team has also undertaken research in understanding climate challenges in the ‘globalsouth’ focussing on the Pacific region. This will help develop a more localised view of the model and help Council better understand the challenges and opportunities specific to Dunedin.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"The substantive emphasis is on residents’ wellbeing and measures relevant to Dunedin. Research into global dimensions and Pacific climate challenges qualifies this local emphasis, but is framed as informing a localised model. It does not clearly establish responsibility for supply chains, global inequality or transboundary harms, so no outward-responsibility secondary code is assigned.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.85, \"evidence\": [{\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"As noted, the City Portrait will directly feed into the LoS work programme which will then inform \\nthe 10 Year Plan 2024-34.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Creating a City Portrait is an iterative process and is informed by ongoing engagement with partners, stakeholders and with Dunedin’s wider community.\"}, {\"document_title\": \"[C12D02] Council Supplementary Agenda\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"During the engagement period, the community will have the opportunity to comment on and identify key indicators, measures and data that they believe are useful and/or necessary in the City Portrait.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"The portrait primarily advances council planning, coordination and prospective performance reporting. Iterative development with partners and planned community participation in selecting measures supports a secondary community experimental tendency, although the broader community engagement programme is still prospective.\", \"secondary\": \"Community experimental\"}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

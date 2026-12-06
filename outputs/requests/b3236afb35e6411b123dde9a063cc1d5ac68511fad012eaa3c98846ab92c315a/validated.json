@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window demonstrates indicator-based assessment in a municipal Doughnut report, but does not establish whether the Doughnut itself is embedded in an adopted monitoring framework or recurring reporting mandate. References to established sectoral policies show the report's policy connections without proving formal institutionalisation of the framework.",
+  "city": "Copenhagen",
+  "institutional_depth": {
+    "confidence": 0.66,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Copenhagen's Doughnut 2023"
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In the new Safe City Strategy 2022-2025, there are new targets focusing on safety. One new target is that in districts with fewer than 85% feeling safe, the proportion of those feeling safe must increase during the strategy period. Data for \"safety\" has not been published yet, which is why previous indicators and targets for \"unsafety\" are used."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The window establishes a substantive city assessment that assembles indicators and relates them to existing policy targets. Project/pilot is the provisional depth supported by this report. The use of established sectoral strategies does not establish formal adoption, recurring reporting requirements, or accountable implementation of the Doughnut itself.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Coding is limited to window 1/7. Review is needed to establish the governance entry process and whether this indicator report forms part of formally adopted, recurring Doughnut governance. The window strongly supports monitoring and diagnosis, but provides only indirect evidence of entry and institutional depth. Missing evidence is not treated as absence in the complete corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In 2021, 47% of Copenhageners are satisfied with the opportunities for bicycle parking in Copenhagen, which is an increase of three percentage points since 2020. The City of Copenhagen has a goal that 70% of Copenhageners should be satisfied with the opportunities for bicycle parking in the city by 2025. Despite the positive development, Copenhagen does not currently meet this goal."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Despite this local decrease, the number of homeless people per 1,000 citizens fell more sharply in the 6-cities average from 2019 to 2022. Consequently, the gap between the number of homeless citizens in Copenhagen and the 6-cities average has increased over this period."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "The report repeatedly tracks indicators over time and assesses performance against targets. Diagnosis is also substantial: comparative analysis identifies persistent shortfalls and widening gaps despite some improving local trends.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.69,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Provided by: Københavns Kommune"
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Figures from the City of Copenhagen show that in local plans where a public housing requirement is set, 29% of the planned public housing is built or under construction, while for private housing it is 40%."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal provision of the report and its substantive use of administrative data and municipal targets support a provisional government-led classification. The window does not describe the actual introduction or adoption process. Collaboration with civil society in individual services is not sufficient evidence of collaborative entry of the Doughnut framework.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The sustainable development of a city or a society, which does not overload nature and the Earth's resources, must happen simultaneously with catering to citizens' needs and welfare."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "If citizens do not have access to necessities such as food, clean drinking water, energy, education, housing, work, equality, and political influence, a sustainable transition of society cannot be fully achieved."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Compared to the whole country, inequality is greater in Copenhagen throughout the period, as measured by the Gini coefficient."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The foreword explicitly makes ecological limits and social welfare simultaneous requirements. Social-foundation orientation is a meaningful additional emphasis in this window, where the detailed assessment concentrates on housing, health, access to services, safety, and inequality. This distribution may reflect the document segment rather than the balance of the complete report.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Cities therefore have a massive responsibility to create the framework for a life where citizens can thrive without overloading the Earth's natural resources."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "According to the Climate Plan 2025, Copenhagen must secure an electricity production based on renewable energy that overall exceeds the city's total energy consumption."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In 2019, air pollution caused 440 premature deaths, corresponding to about 12% of all deaths in the City of Copenhagen."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Operational evidence concerns residents' welfare, local environmental health, and the city's energy balance. The foreword acknowledges planetary resources, but does not specify external footprints, supply-chain impacts, global inequality, or transboundary accountability. The classification applies only to the evidence in this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The City of Copenhagen's Bicycle Strategy 2011 to 2025 has a goal that 90% should feel safe as cyclists in the city, which has not yet been achieved."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2023 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "On average, this goal has been met, but in 2022, four districts (Brønshøj/Husum, Bispebjerg, Ydre and Indre Nørrebro) had over 10% unsafe residents, which is why the goal has not yet been met for all districts."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The demonstrated governance function is monitoring policy performance across municipal domains and identifying gaps against existing targets. This supports the strategic governance prototype without establishing formal institutional embedding. Extensive social indicators alone do not demonstrate that the Doughnut advances a distinct equity reform programme.",
+    "secondary": null
+  }
+}

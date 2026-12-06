@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 12/16; document character range [86927, 94756).\nDocument ID: C13D10. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Épalinges\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C13D01 | Réponse à la motion « Pour un plan climat à Épalinges » — Demande d’un crédit d’études pour l’élaboration d’un plan de transition écologique et sociale | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D02 | Plan de transition écologique et sociale — Consultation des sociétés locales — Synthèse | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D03 | Plan de transition écologique et sociale — Sondage à la population — Synthèse publique | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D04 | Rapport de gestion 2024 de la Municipalité d’Épalinges | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D05 | Le Palinzard — N° 225 — Juin 2025 | C | Type: Journal communal | False |  | Doughnut-related source in revised SI |\n| C13D06 | Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D07 | Budget 2026 | A | Type: Budget report | False |  | Doughnut-related source in revised SI |\n| C13D08 | Plan de transition écologique et sociale — Acteurs économiques | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D09 | Plan de transition écologique et sociale — Synthèse du rapport technique — Épalinges, agissons ensemble pour demain ! | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D10 | Plan de transition écologique et sociale d’Épalinges — Rapport technique | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D11 | Portrait Donut de la commune — Méthodologie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D12 | Plan de transition écologique et sociale — Cohérence avec Cité de l’Énergie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D13 | Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs | B | Type: Indicator definitions, methods, sources and threshold explanations (Bio-Éco and Municipality of Épalinges); original-language text extracts; PDF pp. 3–21 | False |  | Doughnut-related source in revised SI |\n| C13D14 | Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges | B | not specified | False |  | Doughnut-related source in revised SI |\n\nPolicy-text evidence:\n pour des produits régionaux\n· ·\nCourt terme\nPopulation\nMode-2.2\nMettre à jour la carte sur les commerces et producteurs locaux\n·\nLong terme\nPopulation\nMode-2.3\nMener une campagne de communication auprès de la population sur le gaspillage alimentaire\n·\nCourt terme\nPopulation\nMode-2.4\nSoutenir et encourager des initiatives de jardinage, de potagers et vergers selon la Charte des jardins\n· ·\nLong terme\nPopulation\nMode-2.5\nPromouvoir la seconde main en organisant des événements ou en informant sur les alternatives existantes (bourse à vélos, matériel de ski, vêtements, …)\n· ·\nLong terme\nPopulation\nMode-2.6\nPérenniser les Répare Cafés et proposer un ou plusieurs espaces de réparation\n·\nLong terme\nPopulation\nMode-2.7\nLancer une campagne de sensibilisation pour inciter à la démarche Zéro déchet, améliorer le tri et limiter le littering (abandon sauvage des déchets dans l’espace public)\n· · ·\nLong terme\nPopulation\nMode-2.8\nMettre en place une bibliothèque d'objets\n· ·\nCourt terme\nPopulation\n\n15. Santé, sport et culture\n15.1. Contexte et état de la mise en œuvre\nÉpalinges bénéficie d’un cadre de vie agréable permettant aux différentes générations de profiter d’une pluralité d’activités culturelles et sportives. La Commune souhaite pérenniser cette offre et la développer davantage au fil des ans, en partie grâce à l’engagement d’un nouveau délégué au sport. En outre, elle entend assurer la qualité des infrastructures sportives et promouvoir les loisirs de proximité afin de favoriser les déplacements sur de courtes distances.\nLa Commune a déjà mis en place un certain nombre de mesures en lien avec ces thématiques. La liste ci-dessous présente de manière non-exhaustive quelques-uns de ces projets :\n• Soutien de démarches visant à informer ou à sensibiliser sur diverses thématiques en lien avec la santé,\n• Organisation de « Sport pour Tous » par le CAP et de cours de théâtre pour enfants,\n• Soutien aux sociétés locales sportives et culturelles par la mise à disposition gratuite de locaux,\n• Organisation de la saison culturelle annuelle,\n• Collaboration avec un prestataire de restauration collective labellisé Fourchette verte,\n• Programme Free Fit qui donne accès au fitness pour des jeunes Palinzards de 16 à 25 ans,\n• Projet Vivre la nature avec les enfants de l’Association d’accueil de l’enfance d’Épalinges, offrant aux enfants des espaces et des activités favorisant leur bien-être, leur santé et leur participation.\nCette thématique s’articule autour de deux axes spécifiques :\n Encourager et soutenir les offres liées à l'activité physique auprès de la population,\n Préserver la santé de la population.\n15.2. Cibles\nIndicateur Valeur de réf. 2030 2040 2050 Part de la population qui participe Á créer à des activités culturelles Part de la population qui participe Á créer à des activités sportives Niveau de satisfaction de l'offre À créer d'activité sportives et culturelles\n15.3. Axes spécifiques de travail et mesures à mettre en œuvre\nN°\nAxes et mesures spécifiques\nNiveau d’effort\nHorizon temporel\nPublic-cible\nSSC-1.1\nEtudier les besoins de rénovation des infrastructures sportives et planifier les travaux nécessaires\n· · ·\nMoyen terme\nPopulation\nSSC-1.2\nProposer davantage de lieux pour la pratique du sport et des loisirs pour toutes et tous\n· ·\nCourt terme\nPopulation\nSSC-1.3\nOrganiser un défi sportif au niveau communal\n· ·\nCourt terme\nPopulation\nSSC-1.4\nCollaborer avec les associations et les sociétés sportives palinzardes pour l'organisation d'événements sportifs durant l'année\n· ·\nLong terme\nPopulation\nSSC-1.5\nÉlaborer une politique sportive communale fixant un cadre stratégique\n· · ·\nCourt terme\nAdmin. communale\nSSC-1.6\nInstaller des Box-up (matériel sport en libre accès)\n· ·\nCourt terme\nPopulation\nSSC-1.7\nMettre en place Midnight sport (ouverture des salles de sport pour les jeunes le soir)\n· · ·\nCourt terme\nJeunes\nSSC-1.8\nEncourager le personnel communal à faire de l’exercice physique\n· ·\nCourt terme\nPersonnel communal\nSSC-1.9\nEncourager et accompagner les seniors à bouger\n· ·\nLong terme\nSeniors\nSSC-2.1\nAméliorer l'information et les gestes de prévention et de protection pour la population pour les événements climatiques extrêmes\n· ·\nLong terme\nPopulation\nSSC-2.2\nOrganiser des conférences et ateliers sur la prévention et la promotion de la santé mentale\n· ·\nLong terme\nPopulation\n\n16. Gouvernance et mise en œuvre\nLe PTES est un document stratégique, transversal et opérationnel. Il vise à mettre en cohérence les politiques publiques sectorielles existantes et futures en tenant compte des enjeux environnementaux et sociaux, tant à l’échelle globale que locale. Il marque de manière forte l’engagement et la reconnaissance du rôle que la Commune a à jouer dans la transition écologique et sociale. Elle s’engage à réduire son empreinte carbone et à orienter ses actions publiques afin d’accompagner la population à en faire de même. Enfin, elle œuvre pour le maintien d’une qualité de vie élevée pour toute la population de son territoire.\nLa transition écologique et sociale concernant toutes et tous, au niveau du territoire comme de l’administration communale, une gouvernance doit être établie afin de mettre en œuvre ce Plan de transition écologique et sociale (PTES) et de suivre ses effets.\n16.1. Suivi du PTES\nPleinement engagée dans ce processus, la Municipalité constitue l’autorité politique de suivi du PTES. Au sein de l’administration communale, la personne responsable de sa mise en œuvre est la déléguée à la durabilité. Elle a, d’une part, pour mission de concrétiser les mesures qui lui sont directement attribuées. D’autre part, elle doit s’assurer auprès des différents services de l’administration communale que la mise en œuvre des mesures figurant dans ce document se réalise. Outre la déléguée à la durabilité, le comité de pilotage interservices créé lors de l’élaboration du PTES, est lui aussi le garant du respect des objectifs fixés. Une délégation de la Municipalité ainsi que les chef-fe-s de service, d’office et de secteurs concernés par les mesures du plan sont membres de ce comité. Celui-ci se réunit deux fois par année. Il collabore étroitement avec la déléguée à la durabilité pour rendre compte de l’avancée des actions dans chaque service et pour discuter d’éventuelles nouvelles mesures. Les membres ont également pour mission de communiquer les informations utiles et de favoriser une culture de la durabilité auprès de leurs équipes.\nLes sociétés locales, la jeunesse via le CAP et la population ayant été consultées lors de la phase de diagnostic et du plan d’action, il est important qu’elles soient informées de l’avancement du plan et qu’elles puissent exprimer des suggestions. Enfin, le Conseil communal sera lui-aussi régulièrement informé de la mise en œuvre du PTES par des communications officielles de la Municipalité.\nUne fois par an, un document synthétique rédigé par la déléguée à la durabilité et validé par la COPIL et la Municipalité sera réalisé. Ce document public permettra de rendre compte de la mise en œuvre du PTES. Enfin, tous les quatre ans, à l’occasion du processus de renouvellement du label Cité de l’Énergie, un bilan complet sera établi.\n16.2. Financement\nCertaines mesures déjà réalisées, en cours de réalisation ou en projet ne nécessiteront pas de budget particulier. C’est notamment le cas des mesures visant à sensibiliser la population à travers une information ciblée dans le journal communal Le Palinzard. En revanche, d’autres mesures devront faire l’objet d’une demande de crédit. Suivant les montants, cette demande pourra être intégrée dans le budget de fonctionnement de l’administration communale. Si le besoin financier est élevé, un préavis municipal sera adressé au Conseil communal. Enfin, une partie des mesures du PTES seront financées par le fonds FEED.\n\n\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

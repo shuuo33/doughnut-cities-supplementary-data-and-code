@@ -1,0 +1,104 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains detailed regional transition measures but no explicit reference to Doughnut Economics. It supports coding the strategy's governance characteristics, while the connection between these measures and Doughnut use remains unverified within this window.",
+  "city": "Brussels Capital Region",
+  "institutional_depth": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A first edition of this program was launched and the first projects were funded during the second half of 2021."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To ensure support for circular economy projects during their commercialization phase, the Be Circular call for projects led by BE, BEE, and hub.brussels will need to be perpetuated."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The transition strategy connects named regional bodies, financing instruments, existing funded programmes, and commitments to continued implementation. This supports institutional depth for the transition agenda. Several measures remain prospective, and the window does not establish institutionalisation of Doughnut itself.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "The window supports substantive classifications of the regional transition strategy but does not explicitly identify Doughnut as its framework. Review is required before treating the governance-entry, institutional-depth, and prototype codes as evidence of Doughnut uptake. RQ1 cannot be established from this window.",
+  "rq1_framework_use": {
+    "confidence": 0.2,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "No excerpt in this window explicitly identifies how Doughnut is used. Strategic planning, participation, and evaluation appear in the transition agenda, but attributing these activities to Doughnut would require evidence outside this window.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To address these challenges, the Region proposes developing innovation journeys on priority regional themes."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Social Entrepreneurship Advisory Council and its members will be systematically associated with the co-construction work of the measures listed below."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Regional authorities set priorities and organise implementation through public agencies and funding instruments. Systematic co-construction with the Social Entrepreneurship Advisory Council establishes a meaningful collaborative tendency. These findings concern the transition strategy; the specific entry route of Doughnut remains unverified.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Direct innovation efforts towards the strategic challenges of the economic transition and priority themes for the Region, namely circular economy and new sustainable business models, social and solidarity transition, social innovation, and digitalization."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "However, in order to achieve the transition objectives pursued by this journey and to propose an offer of tools designed to structure innovative projects around their life cycle, Innoviris will partially redesign these tools, notably by repositioning the Proof of business and Innovative Starters Awards programs in the commonly accepted business life cycle and by strengthening the impact criteria (social, environmental, and ecosystemic)."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The window explicitly combines social innovation, inclusion, circularity, and environmental objectives within a common transition agenda, including integrated impact criteria for financing tools.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Indeed, operating a green and inclusive transition for the Region requires thinking and acting differently, experimenting and exploring new solutions and production logics, and bringing out new economic models; all in a local approach, to better meet the fundamental needs of the Region and its inhabitants."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The objective of this journey is to stimulate and favor the development of innovative activities aiming to put goods and services on the market with low resource consumption at all stages of their life cycle, which promote the development of an urban production logic as well as collaboration and the creation or consolidation of local value chains."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The dominant emphasis is meeting regional needs, supporting Brussels residents, and building local economic capacity. Attention to resource use throughout product life cycles adds a supply-chain tendency. General references to global challenges do not establish explicit responsibility for external labour conditions, global inequality, or outsourced impacts.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Setting up a dynamic of common exchange, consultation, and reflection among all the providers of the Innovation Journey is necessary not only to ensure the coherence of the regional offer, but also to ensure its relevance and continuous improvement."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The challenge is to respond to the social needs of vulnerable populations and Brussels citizen groups by giving them a central place in the construction of solutions and the constitution of social-purpose structures."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant approach coordinates regional agencies, financing instruments, support services, and implementation pathways. Support for vulnerable populations and social-purpose enterprises adds a substantive equity-reform tendency. The prototype describes this window's transition agenda provisionally, because its relationship to Doughnut is not explicit.",
+    "secondary": "Equity reform"
+  }
+}

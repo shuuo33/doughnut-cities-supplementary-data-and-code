@@ -1,0 +1,87 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains substantive development-plan, pandemic-response, and fiscal-policy evidence, but no explicit reference to Doughnut Economics or an identifiable application of its framework. General policy characteristics can be described provisionally; framework use, institutional depth, and governance prototype cannot be established from this window.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "The window documents formal planning, budget allocations, and administrative responsibilities, but does not connect these mechanisms to Doughnut Economics. Formal institutionalisation of the development plan does not establish institutionalisation of the framework.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review other corpus windows for an explicit connection between Doughnut Economics and the policies described here. RQ2, RQ3, and RQ4 are provisional descriptions of the policy text in this window, not confirmed characteristics of Doughnut uptake. Missing framework evidence in this window does not establish absence from the complete city corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "No excerpt identifies Doughnut Economics as a vision, diagnostic, participatory approach, strategic tool, or monitoring framework. Generic diagnoses, strategies, and fiscal indicators cannot establish a mode of Doughnut use.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.62,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The District Administration proposes the following Economic Reactivation Plan for Santiago de Cali, to be executed during the four-year period whose resource mobilization is carried out through the Territorial Development Plan."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Joint work between the Academy, the private sector, the community, and the public sector will be fundamental to carry out specific actions in the search for solutions to this crisis, and to find in it the opportunity to enhance our comparative and competitive advantages as a City-Region."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The policy process presented here is led by the District Administration and implemented through governmental planning and financing. The text also anticipates cooperation with academic, private, and community actors, but does not demonstrate their substantive role in introducing or jointly applying Doughnut Economics. Top-down is therefore a contextual, provisional classification; a Collaborative secondary code is not sufficiently established.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Focus investment in economic relief on the most vulnerable populations and sectors with greater exposure to labor informality."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Actions: a) Generate social services such as: senior centers, protection for early childhood, boys, girls, youth, and adolescents, food security, and care for street dwellers. b) Strengthen actions conducive to environmental sustainability. c) Foster conditions for improving the quality of life for vulnerable people. d) Generate strategies that tend towards the effective enjoyment of the right to health. e) Promote peaceful coexistence."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Understanding the importance of mitigating the effects of territorial occupation on the environment, public action is oriented towards sustainable development, which implies the recovery of the environmental structure and strategies for consolidating a green economy."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "The substantive policy emphasis is on preserving life, health, food security, essential services, employment, and relief for vulnerable populations. Environmental recovery and sustainability form a meaningful additional tendency. These commitments support an ecological secondary code, but do not demonstrate an explicit balance between social foundations and ecological ceilings. This describes the window's policy orientation without establishing a Doughnut-specific normative commitment.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In the same way, the Development Plan seeks to generate solutions for access to public services for the urban and rural population that do not yet have them."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "On the other hand, it intends to strengthen territorial ordering instruments to generate strategies for the appropriation and protection of ecological heritage in order to guarantee the environmental supply for future generations."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibility is framed primarily around city and regional populations, services, economic recovery, and ecological heritage. References to exports, trading partners, logistics, and productive chains concern economic development rather than accountability for external social or ecological impacts. This window does not support Supply-chain extension or Global responsibility; neither is ruled out elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "The text contains governmental strategy and substantial social assistance commitments, but provides no evidence that Doughnut Economics advances either strategic governance or equity reform. Assigning a Doughnut governance prototype would require a framework connection absent from this window.",
+    "secondary": null
+  }
+}

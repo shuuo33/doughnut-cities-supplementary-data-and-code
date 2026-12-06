@@ -1,0 +1,100 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window describes a qualitative assessment of a municipal climate strategy presented by Donut Wien. It supports diagnostic project activity, but does not establish municipal adoption or implementation. The event listing describes an intended programme rather than verified deliberative outcomes.",
+  "city": "Vienna",
+  "institutional_depth": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Bringing Vienna’s Climate Strategy into the Doughnut",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Donut Wien announced an interactive presentation of Vienna's qualitative portrait for Global Donut Days 2026."
+      },
+      {
+        "document_title": "Bringing Vienna’s Climate Strategy into the Doughnut",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It remains an announcement describing the intended programme, rather than a transcript or independent evaluation of what participants concluded."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The qualitative portrait is an identifiable assessment project. Its presentation and discussion do not establish embedding in formal municipal strategy, implementation, or accountability mechanisms.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The evidence is an event announcement. Civic leadership is suggested, but the extent of public-authority involvement and the dominant governance prototype remain uncertain. These findings apply only to this window; other registered documents have not been treated as substantive evidence.",
+  "rq1_framework_use": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Bringing Vienna’s Climate Strategy into the Doughnut",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The project compared the city's new climate strategy with the Doughnut's social and ecological dimensions and seven economic principles, identifying alignment and opportunities for further development."
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The dominant documented use is qualitative comparison to identify alignment and opportunities for development. A planned interactive presentation alone provides limited evidence of sustained participatory use, while assessment of a strategy does not establish incorporation into government decision-making.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.66,
+    "evidence": [
+      {
+        "document_title": "Bringing Vienna’s Climate Strategy into the Doughnut",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Provided by: Donut Wien; published on DEAL"
+      },
+      {
+        "document_title": "Bringing Vienna’s Climate Strategy into the Doughnut",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The planned discussion covered the project's origins, research methods, dialogue with decision-makers, scientific support including DEAL, findings and possible next steps."
+      }
+    ],
+    "primary": "Bottom-up",
+    "rationale": "Donut Wien's presentation of the portrait suggests civic-led entry. Dialogue with decision-makers and scientific support indicate connections beyond the initiating group, but do not establish meaningful joint governance with public authorities or external initiation.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Bringing Vienna’s Climate Strategy into the Doughnut",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The project compared the city's new climate strategy with the Doughnut's social and ecological dimensions and seven economic principles, identifying alignment and opportunities for further development."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The assessment explicitly brings social and ecological dimensions together. The climate-strategy subject provides an ecological context, but this window does not demonstrate a separate dominant ecological emphasis within the portrait.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "document_title": "Bringing Vienna’s Climate Strategy into the Doughnut",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The project compared the city's new climate strategy with the Doughnut's social and ecological dimensions and seven economic principles, identifying alignment and opportunities for further development."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The stated assessment concerns Vienna's climate strategy and city portrait, supporting a provisional local focus. The window does not specify supply-chain impacts or global justice responsibilities. Participation in Global Donut Days and support from DEAL do not themselves establish outward responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.56,
+    "evidence": [
+      {
+        "document_title": "Bringing Vienna’s Climate Strategy into the Doughnut",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Donut Wien announced an interactive presentation of Vienna's qualitative portrait for Global Donut Days 2026."
+      },
+      {
+        "document_title": "Bringing Vienna’s Climate Strategy into the Doughnut",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The planned discussion covered the project's origins, research methods, dialogue with decision-makers, scientific support including DEAL, findings and possible next steps."
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "A civic-led qualitative portrait, interactive presentation, and exploratory dialogue most closely fit community experimentation. The classification is provisional because participation and coalition-building outcomes are not documented. Engagement with a municipal strategy suggests policy relevance but does not establish strategic governance.",
+    "secondary": null
+  }
+}

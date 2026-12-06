@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal planning integration is established, but proposed training and outcome-based budgeting do not demonstrate completed operational integration. Consumption accounting extends responsibility beyond predominantly local implementation.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Explicit framework commitments sit within formal integrated planning, Council priorities, budget alignment and recurring reporting. Institutional inclusion is established; completed budgeting integration remains unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify completion of actions 173–175, implementation of consumption accounting, and whether City Plan indicators operationalize Doughnut monitoring. The metadata-only report adds no substantive evidence.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future in a balanced and integrated way."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Integrated planning, departmental coordination and proposed budgeting dominate. Explicit City Plan indicator tracking supports secondary Monitoring, without establishing operational Doughnut performance reporting.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The priority list is a collection of actions Council has identified from the \"library of actions\" as priorities over the next 4 years."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council and municipal departments lead documented uptake. Joint implementation with Indigenous and public partners supports secondary collaboration; historical introduction remains unestablished.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future in a balanced and integrated way."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration of ecosystem regeneration, wellbeing and equity outweighs the ecological emphasis of narrower sections, retained as a secondary tendency.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a consumption-based emissions inventory for the City"
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Consumption-based accounting and building life-cycle assessment explicitly extend responsibility beyond territorial impacts. Local services and ecosystems remain substantial; global justice responsibility is not established.",
+    "secondary": "Local inward focus"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal strategy, coordination and proposed budgeting dominate. Housing protections, inclusive allocation and accessibility support secondary Equity reform within the explicitly Doughnut-organized implementation agenda.",
+    "secondary": "Equity reform"
+  }
+}

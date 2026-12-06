@@ -1,0 +1,134 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Cornwall",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Used for all cabinet level decisions, broadening to all decision-making forums"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Replacing existing Comprehensive Impact Assessment System"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Responsibility of Project Managers\nTo be done at start of project or policy design – business case phase"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Not adopted early enough in project and policy planning"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Reported use for all cabinet decisions, replacement of an existing assessment system, and assigned project-manager responsibility support embedding in governance. The stated failure to apply the tool early enough qualifies implementation depth: an established decision process does not establish consistent application throughout policy design.",
+    "secondary": null
+  },
+  "researcher_review_reason": "This window supports the governance and framework-use classifications but does not establish outward responsibility. RQ4 requires evidence from other windows; its absence here does not establish a local inward focus.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Doughnut Economics - underlying theory behind decision wheel\nAdapted to a local authority decision making context and the Council’s policy priorities"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Tool to help shape project and policy design"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Broad brush – allows us to identify and drill into key issues"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Identify where more evidence or mitigation needed"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant use is a council decision tool shaping projects and policy. Diagnostic use is a meaningful additional tendency because the tool identifies impacts, key issues, and evidence or mitigation needs. Scoring proposed decisions does not by itself demonstrate recurring progress monitoring.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Climate Emergency Declaration and Plan 2019 – need to change how we make decisions"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "App built from Power BI and Web Forms available on our portal to all staff"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A cross department effort breaking from siloed thinking"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The account locates uptake within council priorities, staff systems, and administrative decision processes. Cross-departmental cooperation supports internal governmental uptake; it does not establish joint governance with civic, academic, or external actors. This window does not establish the framework’s full introduction history.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Formal inclusion of climate change and social justice into this process"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Encouraging discussions about how we consider wider social, environmental and economic metrics across the Council rather than just in each service"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly brings climate change and social justice into the same decision process and promotes consideration of social, environmental, and economic metrics together. The climate-emergency origin does not outweigh this explicit integrative orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "This window does not specify the geographical reach of assessed impacts or address supply chains, external footprints, global inequality, or transboundary responsibility. References to wider impacts and council priorities do not establish any of the outward-responsibility codes.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Graphic impact summary for decision makers\nUsed for all cabinet level decisions, broadening to all decision-making forums"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Tool to help shape project and policy design"
+      },
+      {
+        "document_title": "Cornwall Council Development and Decision Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A cross department effort breaking from siloed thinking"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The principal governance contribution is a decision tool for cabinet processes, policy design, and cross-departmental coordination. Social justice is an explicit normative concern, but this window does not demonstrate a distinct programme of equity reform warranting a secondary prototype.",
+    "secondary": null
+  }
+}

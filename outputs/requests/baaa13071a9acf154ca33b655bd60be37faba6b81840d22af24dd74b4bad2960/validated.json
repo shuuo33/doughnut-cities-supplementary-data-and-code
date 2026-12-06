@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Council approved portrait development, but completed adoption and operational planning integration remain unverified. Environmental implementation coexists with an integrative design; global research does not establish outward obligations.",
+  "city": "Dunedin",
+  "institutional_depth": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "[C12D02] Council Supplementary Agenda",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In 2020, Council approved the development of a City Portrait for Dunedin."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Council approval establishes formal project sponsorship, resolving uncertainty about initiation. Both accounts describe development; intended planning and reporting integration does not establish operational institutional embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify completed portrait adoption, operational LoS reporting and planning integration, and footprint boundaries. Determine whether global research translates into explicit responsibility for external impacts.",
+  "rq1_framework_use": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C12D02] Council Supplementary Agenda",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the City Portrait will directly feed into the LoS work programme"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The authoritative agenda establishes strategic purpose; both sources document diagnostic stocktaking. Indicator development and intended LoS reporting add a prospective monitoring tendency without demonstrating operational tracking.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C12D02] Council Supplementary Agenda",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "in partnership with mana whenua and Māori to ensure a collaborative approach to developing a City Portrait"
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "Substantive mana whenua and Māori partnership, alongside PAN expertise, establishes collaboration. Council approval and staff coordination support top-down uptake; external assistance does not establish external initiation.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C12D02] Council Supplementary Agenda",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Applying the four wellbeings ties the City Portrait strongly with Council’s statutory purpose"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The authoritative agenda explicitly combines wellbeing foundations and ecological ceilings, with detailed social development. PAN’s environmentally focused account documents an ecological implementation emphasis within that broader design.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.73,
+    "evidence": [
+      {
+        "document_title": "[C12D02] Council Supplementary Agenda",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This will help develop a more localised view of the model"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Both accounts centre Dunedin’s wellbeing and strategies. Global/Pacific research qualifies this emphasis, but undefined planetary footprints and global framing establish neither supply-chain extension nor global responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C12D02] Council Supplementary Agenda",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Creating a City Portrait is an iterative process and is informed by ongoing engagement with partners, stakeholders and with Dunedin’s wider community."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Both accounts prioritise strategy alignment, decision support and prospective reporting. Iterative partnership and planned community indicator selection support a secondary community experimental tendency, with public participation still developing.",
+    "secondary": "Community experimental"
+  }
+}

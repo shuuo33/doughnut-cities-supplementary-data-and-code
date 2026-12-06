@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window establishes explicit adoption of the Doughnut as a guiding model within a municipal programme and links it to other sustainability programmes. It leaves the boundary between a policy vision and operational strategic governance unresolved; implementation, decision procedures, and monitoring cannot be assessed here.",
+  "city": "Berg",
+  "institutional_depth": {
+    "confidence": 0.73,
+    "evidence": [
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have chosen to work based on the so-called Doughnut model."
+      },
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut's outer circle represents the ecological limits, which is defined in the program for ecological sustainability."
+      },
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Economically sustainable growth is needed to create the financial resources required to create a quality of life for citizens, which is addressed by the Economic Sustainability Programme."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The programme text explicitly adopts the model and connects its components to municipal sustainability programmes, supporting formal programme-level embedding. This classification is limited to that embedding; this window does not establish implementation arrangements, budgets, accountable mechanisms, or recurring reporting.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review subsequent windows to determine whether the explicit programme-level adoption translates into strategic decision tools or implementation mechanisms. The governance prototype is provisional because this excerpt mainly explains the model and its relationship to sustainability programmes.",
+  "rq1_framework_use": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It shows the importance of organizing social systems in a way that maintains an acceptable social foundation without exceeding ecological limits."
+      },
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut's inner circle illustrates the social foundation\nthat guarantees all people sufficient basic resources and a good quality of life, which is what the program for social sustainability is about."
+      },
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut's outer circle represents the ecological limits, which is defined in the program for ecological sustainability."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "The dominant use is an explanatory and normative compass for organising economic, social, and ecological sustainability. Its explicit linkage to municipal programmes supports an additional strategic tendency, although operational planning tools are not described in this window.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Provided by: Berg kommun"
+      },
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have chosen to work based on the so-called Doughnut model."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The municipal programme expresses adoption in the municipality's own voice, supporting government-led uptake in this window. The process through which the model originally entered municipal governance remains unspecified.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut model is based on not consuming more than the planet can handle, but at the same time creating socially sustainable and secure societies."
+      },
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have chosen a model where ecological sustainability is seen as a prerequisite for both social and economic sustainability."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly joins social foundations and ecological limits. It also gives ecological sustainability a prerequisite status, qualifying the integration without displacing the explicit commitment to both dimensions.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Economically sustainable growth is needed to create the financial resources required to create a quality of life for citizens, which is addressed by the Economic Sustainability Programme."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The concrete policy beneficiary identified here is the municipality's citizens. References to planetary limits establish ecological scope but do not specify external footprints, supply chains, or global justice obligations. This is a provisional classification of this window, not a finding that outward responsibility is absent from the complete corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.66,
+    "evidence": [
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have chosen to work based on the so-called Doughnut model."
+      },
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut's inner circle illustrates the social foundation\nthat guarantees all people sufficient basic resources and a good quality of life, which is what the program for social sustainability is about."
+      },
+      {
+        "document_title": "Programme for Economic Sustainability (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut's outer circle represents the ecological limits, which is defined in the program for ecological sustainability."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The strongest available prototype is municipal strategic governance: the model supplies a shared orientation across sustainability programmes. This remains provisional because the excerpt establishes conceptual programme alignment rather than concrete coordination, decision tools, or monitoring.",
+    "secondary": null
+  }
+}

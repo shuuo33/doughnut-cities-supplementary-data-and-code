@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 5/9; document character range [0, 4518).\nDocument ID: C04D04. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Bath & North East Somerset\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C04D01 | Building A Fair, Green, Creative and Connected Bath with North East Somerset An Economic Strategy for Bath and North East Somerset 2024-2034 | A | Strategy | False | True | high |\n| C04D02 | Corporate Strategy 2023-2027 | A | Strategy | False | True | high |\n| C04D03 | Annual Climate and Nature Progress Report 2023-24 | A | Monitoring/Progress | False | True | medium |\n| C04D04 | Bath and North East Somerset Local Plan 2022 to 2042: Launch Document | A | Plan | False | True | high |\n| C04D05 | Bath and North East Somerset Issues, Challenges and Spatial Priorities | B | Other | False | False | low |\n| C04D06 | Bath and North East Somerset Council Local Plan 2022–2042: Options Document | A | Plan | False | True | high |\n| C04D07 | Council Meeting 19th September 2024: Statements & Questions from Public | C | Speech/Event/Workshop | False | False | low |\n| C04D08 | North Somerset Council | B | Other | False | False | low |\n\nPolicy-text evidence:\nBath and North East Somerset Local Plan 2022 to 2042: Launch Document\nTime: March 8, 2024\nProvided by: Collaborative Bath\nAvailable at: https://www.bathnes.gov.uk/bath-and-north-east-somerset-local-plan-2022-2042-launch-document/scope-and-content-local-plan \n\nThe scope and content of the Local Plan\nThe Plan area will be the whole administrative area of B&NES Council. As Local Plans must have at least a 15-year plan period from adoption, the proposed plan period is 2022 - 2042. Once adopted, the Local Plan will be reviewed every 5 years, and updated where necessary.\nThe primary purpose of Local Plan 2022 – 2042 is to address the local authority’s priorities for the development and use of land in the district, and set out an overall strategy for the pattern, scale and design quality of development, in order to create and sustain healthy and vibrant places and communities.\nCentral aims for the Local Plan\nThe central policy aims for our Local Plan are as follows:\nResponding to the challenge of the climate emergency and facilitating the goal of net zero carbon by 2030\nEstablishing a transformational approach to protecting and enhancing nature\nMaximising the delivery of affordable housing to respond to the district’s demographic, social and economic needs\nCreating opportunities for sustainable economic development, the types of jobs that are needed in our communities, and the right type of space available for businesses to grow\nWe will work with our communities and stakeholders to identify the key challenges in B&NES, and the objectives and policies we need in place to address these. Our primary ambitions for the Local Plan seek to deliver our main overriding purpose: to improve people's lives. These ambitions draw from number of core strategies, which guide all of the work we do as a council:\nCorporate Strategy\nOne Shared Vision\nOther key emerging council strategies (such as the Economic Strategy and Joint Health and Wellbeing Strategy)\nOther issues covered by the Local Plan\nWe are also including these issues in the scope of the Local Plan:\nMaintaining a 5-year housing land supply and facilitating delivery of the necessary type and scale of new homes to respond to the District’s social and economic needs, including homes for older people, students, key workers, gypsies, travellers, and boat dwellers, supported accommodation for residents with health and social care needs, and provision of self-build dwellings\nDelivering high quality development that supports vibrant, healthy, successful communities, and addresses inequalities\nEnsuring new development is aligned with the necessary infrastructure, including community facilities and green infrastructure\nProtecting and enhancing the beauty of our environment\nSetting an approach to sustainable transport and movement which facilitates behavioural change and the 15-minute neighbourhood concept\nIncreasing renewable energy generation\nSetting a positive strategy for the conservation and enjoyment of the historic environment\nCreating vibrant town and city centres\nPreparation of the Local Plan will also allow us to incorporate and reflect national planning reforms, such as the introduction of Investment Zones.\nHow we assess our priorities: the Doughnut Economics model\nThe Local Plan will need to address a range of aims which are sometimes conflicting. We are proposing to use The Doughnut Economics model, to assess these conflicts, and establish the most appropriate and sustainable planning framework.\nThis model is a tool to help make economic decisions which combat climate change, but at the same time seek to meet social needs. The model helps to show how policies and proposals will affect the environment and people. If it shows that a policy will have a harmful impact on the environment or on people, there is an opportunity to modify or delete it from the Plan.\nThe diagram below shows an example of what a B&NES-focused Doughnut Economics model might look like.\nThe model has two parts:\nThe inner ring focuses on the 'social foundation' of meeting people's needs, like socio-economics and homes.\nThe outer ring focuses on the 'ecological ceiling', of how we take account of environmental issues, like greenhouse gas emissions and biodiversity.\nOur aim is to seek to develop polices and proposals which balance benefits to both the environment and people. These policies fall within the section of the diagram between the social foundation and the ecological ceiling: the yellow 'doughnut’ between the two rings\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

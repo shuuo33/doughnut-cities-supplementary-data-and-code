@@ -1,0 +1,110 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents municipal funding for the ecological and social transition plan (PTES), but does not explicitly mention Doughnut Economics or establish its relationship to the PTES. Budgetary institutionalisation of the PTES is evidenced; institutionalisation of Doughnut Economics remains unverified in this window.",
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Étude pour l’élaboration d’un plan de transition écologique et sociale — 09/2024 — 5011.189/9141.10.189\nCRÉDITS VOTÉS\n106'000\n42'797.70\n63'202"
+      },
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Mesures Plan de transition écologique et sociale (PTES)\n100'000.00"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "An approved study credit and an explicit CHF 100,000 budget line for PTES measures establish formal financial embedding of the transition plan. This classification applies to the PTES evidenced here; its connection to Doughnut Economics requires verification.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window provides substantive budget evidence for the PTES, but no explicit Doughnut reference. Review is needed to establish whether the funded plan and measures constitute use of the Doughnut framework. Normative orientation and outward responsibility are also only weakly observable from these budget entries.",
+  "rq1_framework_use": {
+    "confidence": 0.43,
+    "evidence": [
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Mesures Plan de transition écologique et sociale (PTES)\n100'000.00"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The budget allocation for transition-plan measures supports a provisional strategic classification through implementation resourcing. The window does not establish that Doughnut Economics itself directs these measures.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Étude pour l’élaboration d’un plan de transition écologique et sociale — 09/2024 — 5011.189/9141.10.189\nCRÉDITS VOTÉS"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The observed entry is through a municipal budget and voted credit for preparing the transition plan. This supports formal institutional uptake of the PTES, while leaving its original development process and Doughnut-specific entry route unresolved.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.54,
+    "evidence": [
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "4000 3816.000 — Attribution au fonds efficacité énergétique FEED"
+      },
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Accompagnement AOG PAC et AOG Solaire\n50'000.00"
+      },
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Mesures Plan de transition écologique et sociale (PTES)\n100'000.00"
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "The surrounding budget entries emphasise energy efficiency and solar energy, giving the visible funding context an ecological orientation. The plan's name includes a social dimension, but the excerpt does not specify social objectives or demonstrate explicit integration of social foundations and ecological ceilings. The PTES allocation's substantive distribution is unknown.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.42,
+    "evidence": [
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Subventions selon règlement du Fonds FEED accordées aux ménages privés"
+      },
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Projet Epalinges Rénove - Accompagnement des privés pour la rénovation 2025-2026"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The visible funding context concerns household support and renovation in Épalinges, supporting a tentative local focus. These entries do not establish the geographic responsibility scope of the PTES or Doughnut framework. No inference about the wider corpus follows from this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.48,
+    "evidence": [
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Mesures Plan de transition écologique et sociale (PTES)\n100'000.00"
+      },
+      {
+        "document_title": "Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Étude pour l’élaboration d’un plan de transition écologique et sociale — 09/2024 — 5011.189/9141.10.189\nCRÉDITS VOTÉS"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal funding for plan preparation and implementation measures most closely fits strategic governance. This remains provisional as a Doughnut governance prototype because the excerpt does not explicitly connect the budgeted activities to that framework.",
+    "secondary": null
+  }
+}

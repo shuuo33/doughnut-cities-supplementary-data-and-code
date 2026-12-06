@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains detailed Nanaimo City Plan policies and targets but no explicit reference to Doughnut Economics. Its content also appears inconsistent with the supplied document title, which concerns Greater Victoria. The codes describe the planning characteristics visible here; their connection to Doughnut uptake requires verification.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D4.8.5 Acquire future parkland in accordance with priorities of the City's Land Acquisition Strategy. The City will update the strategy regularly to identify candidate areas that would support the goals of City Plan."
+      },
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "These targets are maintained in City Plan and will form part of the Monitoring Strategy."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The excerpt contains numbered planning policies, an ongoing strategy-update commitment, and targets assigned to a monitoring strategy. These support institutional depth for the planning material presented. They do not establish that Doughnut Economics itself is institutionally embedded, and the document-title mismatch limits confidence.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the provenance of the excerpt: the supplied C27D02 title refers to Greater Victoria, while the text presents Nanaimo City Plan sections. No explicit Doughnut reference appears in this window, so framework use, governance entry, and governance prototype remain provisional. References to public engagement and possible co-development do not establish collaborative Doughnut uptake. Missing evidence here makes no claim about the remaining corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.43,
+    "evidence": [
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "City Plan integrates and builds on the Transportation Master Plan, with the goal of aligning mobility; land use designations; and parks, recreation, culture, and wellness to support the vision of an integrated city."
+      },
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "These targets are maintained in City Plan and will form part of the Monitoring Strategy."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Integrated planning and policy direction dominate the window, with a meaningful additional emphasis on measurable mobility targets and monitoring. These are provisional framework-use codes because the text does not explicitly connect these activities to Doughnut Economics.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.4,
+    "evidence": [
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In 2014 the City developed a Transportation Master Plan to provide the foundation needed to expand travel choices within Nanaimo over the coming 25 years, while maintaining and improving the quality of life for residents."
+      },
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D4.7.3 Recognize the importance of waterfront lands to Snuneymuxw First Nation and explore opportunities to co-develop plans in areas of mutual priority."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible planning activity is primarily municipal, supporting a tentative top-down classification. The commitment to explore co-development with Snuneymuxw First Nation preserves a collaborative tendency, but does not demonstrate completed joint work or the route by which Doughnut entered governance. A collaborative secondary code is therefore not assigned.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A system of interconnected facilities and services aims to provide affordable mobility, while supporting a shift towards a more sustainable mix of transportation options."
+      },
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "VKT is an important factor in reducing greenhouse gas emissions, traffic congestion, air pollution, fuel consumption, and costs."
+      },
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It provides inclusive transportation choices that are safe, comfortable, and accessible for people of all ages and abilities, as well as the efficient movement of commercial goods and activity."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The mobility strategy explicitly combines affordability, inclusion, accessibility, and quality of life with emissions reduction and more sustainable travel. Industrial and green-space policies additionally address employment and ecological protection. This supports an integrative orientation in the visible policy text, although its Doughnut connection is unconfirmed.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Maintaining viable Industrial Lands is essential to supporting local employment and minimizing vehicle trips outside the community for people accessing jobs."
+      },
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D4.6.7 Encourage synergies between industries in Industrial Lands and support businesses in developing an eco-industrial network to share energy, resources, and waste management."
+      },
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D4.7.2 Support fish and other aquatic life, with particular focus on protection of the sensitive habitat in the Nanaimo River Estuary."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The window focuses on local employment, mobility, industrial resource sharing, and habitat protection. Circular-economy provisions concern local industrial operations rather than explicitly accounting for external footprints or supply-chain impacts. Regional connections and trade facilities do not independently establish outward responsibility. This classification applies only to the supplied window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.49,
+    "evidence": [
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "City Plan aligns Nanaimo's planned Urban Centre and Corridor land use designations (see Section D4 Future Land Use Designations) with our mobility hubs and active transportation, transit, and road networks."
+      },
+      {
+        "document_title": "C27D02 — A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "By considering the needs of these priority modes, future transportation plans, programs, and projects will provide better, safer, and more convenient solutions and encourage more people to walk, roll, cycle, and ride the bus."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Policy coordination, land-use integration, investment priorities, and monitoring targets are the dominant visible governance mechanisms. Equity is an explicit objective within these mechanisms, but the window does not establish a distinct equity-reform prototype. Strategic governance remains provisional as a Doughnut prototype because no explicit framework linkage is provided.",
+    "secondary": null
+  }
+}
