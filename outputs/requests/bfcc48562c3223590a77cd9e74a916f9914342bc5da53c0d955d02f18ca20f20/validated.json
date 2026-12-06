@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window explicitly connects the Bad Nauheim Donut to administrative surveys of ecological sustainability measures. It also contains extensive climate strategy, participation, and implementation provisions, but does not explicitly attribute all of these to the Donut. Coding therefore distinguishes direct evidence of framework use from the surrounding climate-governance context.",
+  "city": "Bad Nauheim",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Since the introduction of the Bad Nauheim Donut, completed, ongoing, and planned measures in the area of ecological sustainability have also been surveyed in discussions with all specialist departments of the administration and the municipal subsidiaries in 2021 and 2023."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Monitoring of key indicators and measures in the climate protection concept"
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Milestones: Decision for software solution made. Financial resources budgeted. Interfaces established. Reports published annually."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The Donut is explicitly associated with repeated surveys across administrative departments and municipal subsidiaries, and these practices are situated within a climate-concept measure specifying monitoring, reporting, responsibilities, and resources. This supports administrative embedding. The automated system and annual reporting are proposed provisions; their completed implementation and formal adoption are not established here.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The direct Donut evidence is concentrated in one retrospective passage about administrative surveys. Review against other windows is needed to establish whether participation, strategic coordination, and outward impacts are explicitly part of Donut implementation, and whether the proposed monitoring and reporting arrangements became operational.",
+  "rq1_framework_use": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Since the introduction of the Bad Nauheim Donut, completed, ongoing, and planned measures in the area of ecological sustainability have also been surveyed in discussions with all specialist departments of the administration and the municipal subsidiaries in 2021 and 2023."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Evaluation of the collected data and, if necessary, readjustment of measures and prioritization"
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "The clearest explicit Donut use is repeated collection of information on completed, ongoing, and planned sustainability measures. Strategic use is a meaningful additional tendency because the surrounding monitoring measure connects evaluation to adjustment and prioritization, although that connection is less directly attributed to the Donut.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Since the introduction of the Bad Nauheim Donut, completed, ongoing, and planned measures in the area of ecological sustainability have also been surveyed in discussions with all specialist departments of the administration and the municipal subsidiaries in 2021 and 2023."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Climate Forum Bad Nauheim (June 2023 - Jan 2024): Public call, approx. 25-30 persons (citizens, economy, science) intensively accompanied the creation of the Integrated Climate Protection Concept."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The explicit Donut passage documents government administrative uptake across departments and subsidiaries. Meaningful collaboration is evidenced in preparation of the encompassing climate concept. The window does not establish the original route by which the Donut entered the city, so this classification concerns the uptake visible here.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Since the introduction of the Bad Nauheim Donut, completed, ongoing, and planned measures in the area of ecological sustainability have also been surveyed in discussions with all specialist departments of the administration and the municipal subsidiaries in 2021 and 2023."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Goal and Strategy: The goal is the drastic reduction of energy consumption and waste in the hospitals, clinics, rehabilitation, and preventive care facilities in Bad Nauheim."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A 100% climate-neutral and location-appropriate heat supply."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "The explicit Donut application concerns ecological sustainability, and the surrounding measures emphasize emissions, energy, waste, and resource efficiency. Health facilities and heat security feature in the text, but this window does not demonstrate an explicit integration of social foundations and ecological ceilings sufficient for a balanced-integrative code.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Indirect saving e.g., through waste reduction and resulting savings in the supply chain (production of a product)."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Value creation: A focus on regional products at events not only saves greenhouse gases during delivery but also increases local regional value creation. By establishing local compensation options, climate protection investments also remain local."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Goal and Strategy: The goal of the measure is to achieve a continuous and significant reduction in waste occurrence in the city despite the growth of Bad Nauheim's population."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The dominant focus is municipal emissions, infrastructure, waste, and local value creation. Explicit recognition of production-related supply-chain savings supports a secondary supply-chain extension. These statements belong to the climate concept and are not explicitly attributed to the Donut. Global inequality, labour conditions, and systematic outsourcing responsibilities are not substantively developed in this window.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Goal and Strategy: The goal of this measure is to build up a (partially) automated climate protection controlling, monitoring, and evaluation system."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Since the introduction of the Bad Nauheim Donut, completed, ongoing, and planned measures in the area of ecological sustainability have also been surveyed in discussions with all specialist departments of the administration and the municipal subsidiaries in 2021 and 2023."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Goal and Strategy: A working group is formed and institutionalized from within the citizenry, which develops project ideas around climate protection and advances and implements them independently on all levels (daycare, school, adult education, possibly also with church institutions) with the support of the City of Bad Nauheim."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Administrative coordination, repeated measure surveys, and planned monitoring and evaluation provide the strongest prototype evidence linked to the Donut. Citizen-led climate education with municipal support supplies a meaningful community-experimental tendency in the surrounding governance programme, although its specific relationship to the Donut remains uncertain.",
+    "secondary": "Community experimental"
+  }
+}

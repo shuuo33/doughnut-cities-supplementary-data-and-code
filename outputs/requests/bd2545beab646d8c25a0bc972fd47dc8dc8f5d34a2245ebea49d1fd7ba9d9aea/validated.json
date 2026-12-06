@@ -1,0 +1,115 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains detailed regional economic-transition measures but no explicit reference to Doughnut Economics. The codes describe the strategy evidenced here; their attribution to Doughnut use remains provisional. Missing framework references in this window do not establish their absence elsewhere in the corpus.",
+  "city": "Brussels Capital Region",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "COMINT 9: Adapt financial aids and premiums for export to integrate transition criteria Financial support and export premiums will be reviewed to ensure they reward and encourage businesses that integrate social and environmental transition criteria into their internationalization strategies."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This call for projects helped support, in late 2021 and for the year 2022, 2 digitalization support projects and 4 innovative digital projects. It will be perpetuated."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The transition agenda has existing funded programmes and proposed changes to public financial instruments, with assigned administrative responsibilities throughout the window. This supports institutional depth for the economic-transition strategy, but does not establish that Doughnut itself is institutionally embedded. Several measures remain prospective.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review is required to establish the connection between these sectoral transition measures and Doughnut Economics. The window supports substantive strategy coding, but cannot independently establish the framework's role or its original route into governance. Outward responsibility is present but limited in operational specificity.",
+  "rq1_framework_use": {
+    "confidence": 0.45,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This chapter therefore aims to formulate proposals to further integrate aspects of the economic transition into the internationalization of the Brussels economy."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "COMINT 7: Integrate economic transition into the \"(neo-)export\" self-diagnostic"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant activity is incorporating transition objectives into policy direction, business support and decision tools. Strategic is provisional as a framework-use code because no excerpt explicitly connects these instruments to Doughnut. Sectoral monitoring tools also appear, but their presence does not demonstrate Doughnut monitoring.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.59,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "BEE, Innoviris, and finance&invest.brussels will collaborate to structure the offer of existing and potential financial solutions for all digital actors, progressively integrating the responsible digital dimension, with a particular role of exemplarity on this subject for large enterprises."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the Brussels European Digital Innovation Hub (EDIH), composed of a partnership between Sirris, Agoria, VUB, ULB, and BeCentral, must be capable of providing a response by offering a 'test before invest' service, advice on financing possibilities, as well as the international expertise related to their membership in a European network."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Regional authorities and public agencies predominantly direct, finance and coordinate the measures. Partnerships with universities and other ecosystem actors provide a meaningful collaborative implementation tendency. These arrangements do not establish the original route through which Doughnut entered regional governance.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "By 2030, the Brussels-Capital Region will be a leading European hub for sustainable and innovative health solutions. The health sector will actively contribute to the economic transition by generating positive social impacts, improving the quality of life of citizens, and adopting eco-responsible practices."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Financial support and export premiums will be reviewed to ensure they reward and encourage businesses that integrate social and environmental transition criteria into their internationalization strategies."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text repeatedly combines social inclusion, health and equity with environmental performance in shared policy objectives and financial criteria. This supports an integrative orientation, although explicit Doughnut foundations and ceilings are not named in this window.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.74,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Furthermore, reducing the environmental footprint of healthcare infrastructures and supply chains is an emerging priority for the Region."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Exchanges with local organizations fighting for human rights (e.g., Child labor, female entrepreneurship, fair trade, ...);"
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "The strategy explicitly recognises supply-chain footprints. International mission activities also engage human rights, child labour and fair trade, supporting a secondary global-responsibility tendency. These commitments are limited: the window provides no systematic assessment of outsourced impacts or binding global accountability mechanism, and much international activity centres on commercial opportunities and regional attractiveness.",
+    "secondary": "Global responsibility"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.68,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "COMINT 1: In addition to classic economic criteria, include transition criteria, and agree on their weighting, in the tool that helps determine where the RBC could locate its economic and commercial offices"
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A follow-up after 6 months or 1 year will allow monitoring the implementation of concrete measures."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant prototype is public strategy implemented through selection criteria, financial incentives, administrative coordination, diagnostic tools and follow-up. Inclusion and international ethics are meaningful components but do not dominate the governance model. Attribution of this prototype to Doughnut remains provisional.",
+    "secondary": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "A municipally connected pilot combines diagnostic work with strategic ambitions. Mandatory strategic reference, permanent advisory arrangements, and operational global responsibility remain unverified.",
+  "city": "Yerevan",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Yerevan City Portrait becomes mandatory reference point for all municipal strategies"
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Portrait development and funded project arrangements support pilot depth. Mandatory strategic reference and permanent advisory structures remain prospective; neither source verifies durable municipal embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify municipal adoption, implementation of advisory arrangements, and operational global responsibilities; distinguish Doughnut-specific integration from broader disaster risk management and service reforms.",
+  "rq1_framework_use": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Identification and selection of the ‘tipping points’ along the City\nPortrait dimensions"
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The portrait diagnoses conditions and intervention points. Strategic decision support is substantial but largely intended; participation supports diagnosis, while indicators do not establish recurring city monitoring.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Project will be implemented by UNDP in Direct Implementation Modality (DIM)"
+      }
+    ],
+    "primary": "Externally introduced",
+    "rationale": "Explicit UNDP implementation and proposed DEAL/C40 methodology clarify external entry. Municipal partnership, board participation, and stakeholder co-design establish a substantial collaborative tendency.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "examining the extent to which the needs of people are met without overshooting Earth’s ecological ceiling."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Both sources explicitly integrate social needs and ecological limits. Gender, inclusion, and service activities support a social secondary tendency; detailed local environmental targets remain significant.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Through combining local aspirations with global responsibility - both social and ecological"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Detailed portrait applications and interventions prioritise local conditions. Explicit global responsibility framing warrants secondary coding, but external footprints, supply chains, and global justice measures remain unspecified.",
+    "secondary": "Global responsibility"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "ensuring that City Portrait is fully embraced and used as a tool for informed policymaking and more networked city development."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The portrait primarily informs municipal policy and recovery planning. Gender-responsive service reform supports equity reform; participatory experimentation contributes without dominating. Institutional realization remains unverified.",
+    "secondary": "Equity reform"
+  }
+}

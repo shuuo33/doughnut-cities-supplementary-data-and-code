@@ -1,0 +1,150 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents a preliminary Doughnut portrait within a formally mandated municipal progress report and the Grenoble 2040 planning framework. Formal reporting and strategic linkage coexist with an explicitly exploratory portrait, limited co-design and planned future development. The boundary between project-level experimentation and established governance use requires review.",
+  "city": "Grenoble",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It is mandated for all French cities with over 50,000 inhabitants by Law No.2010-788 of July 12, 2010, also known as the Grenelle 2 Act."
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The « Grenoble 2040 » approach is a global framework for questioning and evaluating existing public policies, integrating and developing actions carried out in the area, and federating all local stakeholders to anticipate future disruptions and co-construct our future together."
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The first version of the Doughnut Portrait of Grenoble presented here is a simplified version of the observation and evaluation work carried out on the territory over the years."
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This first Doughnut Portrait of Grenoble, produced in December 2022, is therefore neither exhaustive nor definitive."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The portrait is incorporated into statutory municipal reporting and explicitly situated within a city-led framework for policy evaluation and planning. This supports a bounded institutional classification. Its preliminary status supports a secondary project/pilot code; this window does not establish recurring Doughnut reporting, budget integration or accountable implementation mechanisms.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Review the institutional-depth boundary and the relative dominance of diagnostic versus strategic use. This window establishes formal reporting inclusion and strategic intent, while describing the operational portrait as preliminary and not co-designed. Judgements apply only to this window; missing evidence does not establish absence elsewhere in the corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In concrete terms, it involves establishing a cross-cutting 360° diagnosis at the scale of a territory to carry out an initial assessment of where the territory stands in terms of ecological and social issues in relation to target objectives and sustainability and viability thresholds defined at the local and global levels."
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In keeping with the proposed methodology, this first portrait attempts to show, for each indicator chosen, how far Grenoble is currently from the target objectives or ideals to be achieved."
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Plan trajectories towards a common course by 2040 to address major current and future challenges, define target objectives and harmonise sectoral public policies;"
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The dominant demonstrated use is an initial indicator-based portrait of social deprivation and environmental pressures relative to targets. Strategic use is a meaningful additional tendency because the portrait sits within a framework for trajectories, targets and coordination of sectoral policies. Indicators support assessment here, but repeated Doughnut progress tracking is not demonstrated.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To take up this unprecedented challenge and to continue all the actions carried out before and during the European Green Capital year, the City of Grenoble has launched the « Grenoble 2040 » dynamic."
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Encouraged by the dynamics of the European Green Capital, Grenoble has chosen to take part in the exercise, making it the first French city to officially embark on the adventure with a strong and ambitious political commitment."
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It was carried out on the basis of ten or so interviews and was therefore not co-designed. The co-construction of a Doughnut Portrait of Grenoble will be the main focus of the project in 2023."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal initiation and explicit political commitment establish government-led uptake. Interviews and planned co-construction indicate participatory ambitions, but the report explicitly states that the existing portrait was not co-designed. This does not yet warrant a secondary Collaborative entry code.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The aim of the « Grenoble 2040 » approach is to set a lucid course towards a collective future that is both desirable and sustainable, socially just and environmentally safe."
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Visualise the degree of satisfaction of basic needs in the population as well as the environmental impact of the city's activities on planetary boundaries, based on Doughnut Economics (K. Raworth, 2017);"
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This inevitably leads to a bias in the representation which does not reflect any hierarchy or political prioritisation of social and environmental issues."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The city explicitly combines satisfaction of basic needs with respect for planetary boundaries. Both social and environmental indicators operationalise this orientation, and the report cautions against interpreting diagram geometry as political prioritisation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This allows us to know where we are starting from and to define where we want to go in the coming years to preserve and improve the quality of life and the local environment."
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Indicator: Total amount of greenhouse gas emissions in the territory"
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut Portrait of Place methodology proposes a territorialisation of global boundaries at the local scale. With the advantage of linking local impacts and global issues, and vice versa, the global limits are by definition meaningful at the Earth scale."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The operational portrait focuses on territorial emissions, local environmental conditions and residents' needs. It explicitly connects local impacts with global ecological boundaries, but this window does not substantiate supply-chain accounting, outsourced impacts or obligations concerning global inequality and labour conditions. Global ecological framing alone does not establish the stronger outward-responsibility codes.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The « Grenoble 2040 » approach is a global framework for questioning and evaluating existing public policies, integrating and developing actions carried out in the area, and federating all local stakeholders to anticipate future disruptions and co-construct our future together."
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Plan trajectories towards a common course by 2040 to address major current and future challenges, define target objectives and harmonise sectoral public policies;"
+      },
+      {
+        "document_title": "Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Far from offering a complete and absolute representation of Grenoble, it is more intended to propose an initial reading of the territory as a basis for discussion."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant prototype is a municipal diagnostic tool intended to inform policy evaluation, long-term direction and coordination. Its exploratory and discussion-oriented character qualifies the maturity of this prototype. Planned stakeholder co-construction does not yet establish community experimentation as a meaningful additional governance prototype.",
+    "secondary": null
+  }
+}

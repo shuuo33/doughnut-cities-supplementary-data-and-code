@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The formal plan connects ecological ceilings, basic needs, and governance mechanisms, but supplied excerpts never explicitly name Doughnut Economics. Framework attribution remains provisional.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the Development Plan will be evaluated annually by the Administrative Department of Planning."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The authoritative plan establishes budget-linked action plans, annual evaluation, and council reporting. These are mandated arrangements; Doughnut attribution and implementation outcomes remain unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify Doughnut attribution in the original plan. All reports were considered; generic municipal activities and missing references neither independently establish uptake nor negate framework-specific plan evidence.",
+  "rq1_framework_use": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "These aim to measure both progress in quality of life and the impact on or recovery of the Ecological ceiling."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "Explicit ecological-ceiling and quality-of-life measurement supports Monitoring, with Strategic use through departmental plans and investment alignment. Generic indicators elsewhere add context without establishing framework attribution.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.69,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Municipal Planning Council and citizen oversight committees will be guaranteed the provision of necessary information"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Formal uptake rests with municipal authorities; incorporated citizen pacts and oversight support a collaborative tendency. The original introduction route remains undocumented; management reports provide contextual participation evidence.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "a balance between the satisfaction of the basic needs of the inhabitants and the preservation of the ecosystem's carrying capacity"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The authoritative plan explicitly integrates needs and ecological capacity. Social-policy commitments and the lower-weight management report preserve a substantial social-foundation tendency without overriding that integration.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Usable waste incorporated into the recycling chain of Santiago de Cali"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Evidence concerns residents, territorial ecosystems, and regional services. Recycling, food networks, procurement mentions, and international contacts establish no external-impact responsibility; this does not establish city-wide absence.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.74,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Mayor, through the members of his cabinet, will submit an annual report to the District Council"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The plan's linked goals, investments, indicators, and accountability support Strategic governance provisionally. Generic equity and participation programmes do not establish additional Doughnut governance prototypes.",
+    "secondary": null
+  }
+}

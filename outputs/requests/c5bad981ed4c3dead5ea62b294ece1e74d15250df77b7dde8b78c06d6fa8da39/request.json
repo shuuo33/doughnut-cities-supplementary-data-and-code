@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 5/5; document character range [174025, 191281).\nDocument ID: C33D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Riga\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C33D01 | Riga’s Doughnut City Portrait The report 2025 | B | City Portrait/Report | False | False | high |\n\nPolicy-text evidence:\nZooming out\n- Global consumption patterns as a key driver of air pollution: International demand drives air pollution in manufacturing countries such as China. The export of products and services to the rest of the world accounts for approximately 50–60% of air pollution in China¹⁰⁷. In recent years, Beijing has frequently issued red alerts for environmental pollution.\n- Most polluted countries in the world: In 2023, the countries with the highest pollution levels, based on annual average PM2.5 concentration, were Bangladesh, Pakistan, and India, where pollution levels exceeded the World Health Organization guideline by more than ten times¹⁰⁸. Vehicle emissions, industrial pollution, waste burning, and construction dust have contributed to severe air pollution. Poor air quality is often linked to health issues, particularly respiratory diseases.\n\nOzone layer depletion\nTable 48. Riga's impact on ozone layer depletion assessment\nDoes Riga accelerate ozone layer depletion through its chemical consumption?\nIndicators\nLatvian production Class I ozone depleting substances (ODS). ODS are specific substances, such as refrigerants, that are primarily responsible for ozone layer depletion. Class I includes chemicals such as chlorofluorocarbons (CFCs). Production is measured in ozone-depleting potential (ODP) in tonnes.\nLatvian production of Class II ozone depleting substances (ODS). ODS are specific substances, such as refrigerants, that are primarily responsible for ozone layer depletion. Class II includes chemicals such as hydrochlorofluorocarbons (HCFCs). Production is measured in ozone-depleting potential (ODP) in tonnes.\nLatvian production of HFCs. Even though HFCs are not considered ozone-depleting, they can have a minimal environmental impact, measured in CO₂ equivalent tonnes.\nEuropean Union's import of appliances containing refrigerants (tonnes). Refrigerants are the main source of ozone depletion. Here we look at the imports to the EU, and, by extension, Latvia and Riga. NOTE: Members of the European Union do not report their individual consumption; it is reported in aggregated form for all member states\nEcological degradation thresholds\nMost recently, in 2023, the safe threshold agreed upon by UNEP was 0.3 ODP (ozone depleting potential) tonnes.\nSimilarly, in 2023, the safe threshold agreed upon by UNEP was 0.3 ODP (ozone depleting potential) tonnes.\nIn 2023, the safe threshold agreed upon by UNEP was 98,694 CO₂ equivalent tonnes.\nThe European Environment Agency fixed a safe threshold of 0 tonnes ODS.\nRecent data\nIn 2023, 0 tonnes, indicating no degradation. Source: UNEP¹⁰⁹\nIn 2023, 0 tonnes, indicating no degradation. Source: UNEP\nIn 2023, 0 CO₂ equivalent tonnes, indicating no degradation. Source: UNEP\n1,306 metric tonnes in the whole EU, indicating near-zero degradation. Source: EEA\nRiga snapshot\nNear-zero degradation\nLatvia and Riga are not producing any products containing substances that are harmful to the ozone layer; however, some refrigerants (in small amounts) are still being imported into the EU, degrading the environment.\n\nFigure 49. Ozone layer depletion indicators: current situation and ecological degradation threshold (in ODS and tonnes)\nLatvian production Class I of ozone depleting substances (ODS)\nData: 0\nEcological degradation threshold: Degradation over 0,3\n\nLatvian production Class II of ozone depleting substances (ODS)\nData: 0\nEcological degradation threshold: Degradation over 0,3\n\nLatvian production of HFC\nData: 0\nEcological degradation threshold: Degradation over 96494\n\nEuropean Union's import of appliances containing refrigerants\nData: 1306 CO₂ equivalent\nEcological degradation threshold: Degradation over 0\n\nZooming out\n- Depletion risks: The ozone layer absorbs ultraviolet radiation from the sun. Its depletion is a significant environmental concern. Increased ultraviolet radiation can lead to serious health and environmental issues, such as skin cancer, cataracts, a decline in agricultural yields, and a decrease in fish populations.\n+ International agreements: In 1995, Latvia joined the Vienna Convention and the Montreal Protocol to support global efforts in protecting the ozone layer. The Vienna Convention initiated international scientific research and facilitated the exchange of information among countries to protect the ozone layer. The Montreal Protocol began the phase-out of ozone-depleting substances through commitments to reduce and eventually stop using targeted chemicals.\n+ Phasing-out of ozone depleting substances in Latvia: Between 1993 and 2003, Latvia reduced the consumption of ozone-depleting substances by 88% and completely eliminated the import, export, and consumption of substances such as freon-11, freon-12, and freon-13¹¹¹.\n\nConclusions & Recommendations\nThis section provides the main findings of the Riga City Doughnut portrait and guidance on how they can be used, particularly for citizens and in the city planning process, as well as the lessons learned for future Doughnuts.\n4.1. Main findings\nThere is growing recognition that the current global economic system is driving ecological crises and extremes of social deprivation and inequity. Instead of seeking endless GDP growth, Doughnut Economics offers an increasingly recognised compass for a thriving future, focusing on meeting the needs of all people within the means of the living planet. It envisions an economy embedded within society and the living world, rather than a self-contained market. It aims to create economies that are regenerative and distributive by design.\nIn this report, we have assessed where the city of Riga stands in this respect, basically asking four key questions:\nHow can everyone in Riga thrive?\nHow can Riga be as generous as the nearby nature?\nHow can Riga respect the health of the whole planet?\nHow can Riga respect the well-being of people worldwide?\nThis report shows a large gap between local and global lenses. In Riga, there are pockets of social deprivation and ecological degradation, but also areas where the city is doing quite well from a Doughnut perspective (e.g., Water, Culture, Enhancing wellbeing). The main problem lies at the global level: the impact of Riga on planetary boundaries and social conditions in the \"global majority\" is substantial, mainly because of imports of products whose production processes cause social and environmental harm. This report is a call for citizens, companies, and authorities in Riga to feel accountable and be more informed of their impact beyond the city, national, and EU borders. The Doughnut helps to see the link between our local actions and the impact they have on the global environment and communities elsewhere; an impact that is not directly visible in Riga, difficult to measure, and hence easy to ignore. More work is needed to deepen our insights. However, it can be seen that many aspects of Riga's situation either exceed the ecological ceiling or fall below the social floor of the Doughnut, outside the safe and just space where all humanity needs to be.\n4.2. Recommendations for Riga's residents, organisations, and businesses\nWe invite Riga's residents, organisations, and businesses to:\nExplore the Doughnut to gain insights both on the local situation and Riga's global impact. By looking at the Doughnut snapshot, they can quickly identify critical challenges shown by shortfalls and overshoots. The Doughnut is a visualisation tool that makes data easy to understand for everyone. While municipal data was previously available to all, it is fragmented and required interpretation. The Doughnut offers an interpretation of data and links ecological, social, local and global lenses. It also fills in gaps with additional data collected through desk research. This provides residents with understanding and transparency on issues that were previously less accessible. Although there is a margin of error for new data, particularly in global lenses that rely on estimations, the information is now available. This represents the first assessment of many dimensions, which were not evaluated to this extent before. Additionally, the report provides residents with deeper insights into each dimension, explaining the context and expanding on local policies.\nEngage with the Doughnut, participating in the process and reflecting on local and global issues. The Doughnut sparks discussions, providing a new narrative and common language that enables everyone to participate in a dialogue. With a common understanding of current degradations and deprivations we can engage in constructive discussions. Residents, organisations, and businesses can challenge thresholds for deprivation and degradation, debating whether to set more ambitious or realistic ones. The city aims to involve residents in this process through Doughnut workshops, where they can share their thoughts on local aspirations, priorities, and their vision for improving the future of Riga (see Annex 1). Moreover, residents can use the Doughnut as a catalyst for change by reflecting on their daily habits. The Doughnut reveals how much local consumption patterns influence ecological and social conditions globally. By examining the Doughnut, Riga's stakeholders can question their habits and be inspired to make positive changes.\n4.3. Recommendations for Riga's municipality\nThe municipality of Riga can use the Doughnut to:\nAnalyse local and global issues and take accountability. The Doughnut can be applied as a monitoring tool, providing the city with a multi-dimensional diagnostic of the situation. The city can now connect social and environmental lenses on both the local and global scales, which is particularly useful for strategies like fostering a socially just ecological transition. The Doughnut also reinforces accountability by making the city aware of Riga's global impact, an area where awareness has often been limited due to a lack of assessment on the global impact of Riga on planetary boundaries and social conditions elsewhere. Moreover, the Doughnut framework not only provides a snapshot of the current situation but also allows for monitoring progress. Future Doughnuts in Riga could use this report as a benchmark to track changes over time. The data we used in this report are incomplete and come with many caveats. They constitute a first assessment of many dimensions, which were not evaluated to this extent before. Data will be improved over time.\nSet informed priorities and shape new policies. The Doughnut can be used as a decision support tool that helps identify priorities and opportunities. It can serve as a strategic compass by indicating different levels of degradation and deprivation, and guiding municipal action on the most urgent issues (at emergency levels). It could also guide the prioritisation of projects in political and budget discussions. With the Doughnut's holistic vision, the city can adopt a cross-departmental strategy, avoiding working in silos and encouraging more strategic collaboration. This way, the Doughnut could improve municipal staff capacity in systems thinking. Furthermore, it can be seen that many aspects of Riga's situation either exceed the ecological ceiling or fall below the social floor of the Doughnut, outside the safe and just space where all humanity needs to be. For instance, the city of Riga will explore implementing a Low Emission Zone through the Doughnut approach, considering both social and ecological implications. This data portrait of Riga could support the creation of the Riga Development Program 2028-2034 and the Riga Sustainable Development Strategy 2050. In its sustainable strategy, Riga could address its most pressing ecological challenges, such as carbon storage, energy harvesting, and soil regeneration, while also considering its global environmental impact. A just transition approach could ensure that these efforts simultaneously contribute to social dimensions (health, housing, political voice, etc.) and mobility while limiting unethical consumption that exploits people worldwide.\n4.4. Recommendations for future Doughnuts\nFrom this first version of the Doughnut in Riga, the lessons learned are for future Doughnuts to:\nFind a balance between precision and research effort when selecting indicators: Our methodology categorised indicators into three types: the status snapshot, the activity monitoring, and the response indicators. As a result, the Doughnut figure focuses only on overshoots and shortfalls. Positive aspects do not appear. The advantage of this approach is that it provides clarity by looking at essential needs and ecological boundaries, which are well-defined. Including more general indicators in the snapshot, such as activity monitoring indicators, would complicate the decision. Setting thresholds for them would be more difficult, as they are less focused on deprivation or degradation itself. To maintain clarity, we decided to insert such information in the zooming in/out sections for additional context. While this approach ensured precision, it required extensive additional desk research. Many data points from the municipality dataset had to be excluded because they did not precisely focus on deprivation or degradation. Therefore, we conducted additional research to find them.\nAdopt an anticipative and collaborative approach for data collection: For future Doughnuts in Riga and elsewhere, we recommend using a dataset that already includes potential status snapshot indicators. This could be done by anticipating the data needed for the Doughnut when conducting municipal surveys and monitoring. For instance, municipal monitoring could be extended to cover additional dimensions of the Doughnut. In addition, the municipality could create new partnerships for data collection with research institutes, universities, environmental and societal NGOs, and specific groups like youth organisations. This could be beneficial for the quality of the data and reduce uncertainties, while allowing mutual learning. These partnerships could stimulate and drive local change. Key questions here are: how to measure a city's global impact? Is analysing consumption patterns a relevant approach? What other data points (e.g. financial investments, diplomacy, corporate practices) should be also considered to assess our global impact?\nRefine the approach of the Ecosystem tool: This report is the first to apply the EI tool within the Doughnut framework, with no prior or basis for comparison. We set an arbitrary threshold at 50% of the reference level, assuming degradation below this point. Future Doughnut assessments can use this as a benchmark and refine the threshold. While we recommend combining EI tool data with other sources for greater accuracy, it remains valuable in understanding the city's regeneration potential.\n\nAnnex\n5.1. Doughnut workshops\nDuring the development of the Data Portrait, we held three public workshops on Doughnut Economics. These workshops served as a space to test the methodology for introducing the core concepts of Doughnut Economics to citizens of Riga and youth educators from across Latvia.\nThe two first sessions offered an opportunity for youth educators to familiarise themselves with Doughnut Economics as a sustainability concept. These workshops were relatively short, lasting between one and one-and-a-half hours. The participants engaged in a Doughnut Sensing exercise, which involved evaluation of simplified Doughnut categories, constructing a Doughnut Portrait of their own municipalities, and subsequently developing a Portrait for the entire country. These hands-on exercises served as a 'learning by doing' tool, enabling participants to gain an understanding of the Doughnut's structure, its construction, and the main challenges that arise during its creation.\nFurther, a full-day event was organised for the residents of Riga. The aim was to introduce participants to the Doughnut Economics approach and collect their perspectives on the city's development priorities up to 2035. The workshop was attended by 20 carefully selected residents, representing a broad cross-section of Riga's population in terms of neighbourhoods, age groups, and professions—reflecting the profile of an 'average' Riga resident. A variety of participatory methods were employed to capture participants' views and visions for the city's future.\nParticipants worked in groups to explore the Doughnut concept and to analyse both the social and ecological aspects of Riga. Through interactive activities, they:\nCreated individual and collective Doughnut models, identifying key priorities and concerns;\nDeveloped specific proposals on two levels: individual/community and municipal;\nImagined and visualised the future of Riga—through drawings, keywords, and suggested city slogans.\nKey insights from the citizens' workshop\nParticipants found it challenging to assess or suggest actions within the global dimensions of the Doughnut. It proved more difficult to connect their local experience with global patterns of inequality or ecological degradation. The categories that provoked the most engagement closely mirrored the areas of deprivation and degradation later confirmed in the Riga Data Portrait.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

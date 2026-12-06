@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 6/16; document character range [0, 6516).\nDocument ID: C13D06. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Épalinges\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C13D01 | Réponse à la motion « Pour un plan climat à Épalinges » — Demande d’un crédit d’études pour l’élaboration d’un plan de transition écologique et sociale | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D02 | Plan de transition écologique et sociale — Consultation des sociétés locales — Synthèse | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D03 | Plan de transition écologique et sociale — Sondage à la population — Synthèse publique | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D04 | Rapport de gestion 2024 de la Municipalité d’Épalinges | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D05 | Le Palinzard — N° 225 — Juin 2025 | C | Type: Journal communal | False |  | Doughnut-related source in revised SI |\n| C13D06 | Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D07 | Budget 2026 | A | Type: Budget report | False |  | Doughnut-related source in revised SI |\n| C13D08 | Plan de transition écologique et sociale — Acteurs économiques | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D09 | Plan de transition écologique et sociale — Synthèse du rapport technique — Épalinges, agissons ensemble pour demain ! | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D10 | Plan de transition écologique et sociale d’Épalinges — Rapport technique | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D11 | Portrait Donut de la commune — Méthodologie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D12 | Plan de transition écologique et sociale — Cohérence avec Cité de l’Énergie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D13 | Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs | B | Type: Indicator definitions, methods, sources and threshold explanations (Bio-Éco and Municipality of Épalinges); original-language text extracts; PDF pp. 3–21 | False |  | Doughnut-related source in revised SI |\n| C13D14 | Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges | B | not specified | False |  | Doughnut-related source in revised SI |\n\nPolicy-text evidence:\nPlan de transition écologique et sociale — Consultation de la jeunesse — Synthèse\nTime: September 2025 (consultation period stated in the source)\nProvided by: Energy and Sustainability Sector, Municipality of Épalinges; with the Centre d’animation socioculturelle Palinzard (CAP)\nAvailable at: https://www.epalinges.ch/administration/energie-et-durabilite/plan-de-transition-ptes/\nType: Report\n\nInformations\n- Par le Secteur Énergie et durabilité, avec la collaboration du Centre d’animation socioculturelle Palinzard (CAP) - Propositions issues de la plateforme de consultation citoyenne - Durée : Septembre 2025 - 14 participations\nMESURES DE LA COMMUNE\nN°\nMesure\nPour\nContre\nSans avis\n1\nAméliorer la continuité des voies cyclables à Epalinges et avec les autres communes\n10\n1\n1\n2\nInciter l'utilisation de produits naturels pour l'entretien des jardins familiaux et des potagers\n12\n2\n0\n3\nInstaller des Box-up (matériel sport en libre accès)\n10\n2\n2\n4\nLutter contre les îlots de chaleur dans les aménagements autour des bâtiments\n9\n2\n2\n5\nInformer de manière claire et transparente la population sur le changement climatique et ses répercussions\n10\n1\n2\n6\nMettre en place une bibliothèque d'objets (matériels de cuisine, de bricolage, de jardinage...)\n10\n2\n0\n7\nPromouvoir le réemploi et l'économie circulaire dans la construction\n3\n1\n9\n8\nInstaller des parcs sportifs estivaux pour les jeunes (pumptrack, mur de grimpe, etc.)\n14\n0\n0\n9\nRécupérer les eaux de pluie dans toutes les nouvelles constructions ou grandes rénovations\n14\n0\n0\n10\nAméliorer l'accessibilité aux lieux publics pour toutes et tous (aménagements de l'administration, lisibilité du site, signalétique, ...)\n8\n0\n5\n11\nMettre en place une plateforme de bénévolat pour les besoins des associations ou actions communales\n12\n1\n1\n12\nProposer des ateliers de cuisine végétarienne\n8\n1\n4\n13\nAccompagner les propriétaires à la rénovation de leur bâti (Programme Épalinges Rénove ou autres projets)\n7\n2\n5\n14\nIdentifier les endroits propices à l'installation de mobilier urbain et d'aménagements pour les vélos\n10\n1\n3\n15\nMaximiser la production d'énergie solaire sur le territoire communal\n10\n2\n2\n16\nDévelopper des espaces publics intergénérationnels (places extérieures, salles de quartier)\n11\n0\n3\n17\nIntégrer tous les publics dans la proposition d'offre de livres à la bibliothèque (livres en langues étrangères, en braille, etc.)\n12\n2\n0\n18\nRéduire les obstacles aux déplacements de la faune\n8\n1\n4\n19\nMettre en place un budget participatif pour encourager des projets citoyens écologiques et sociaux\n10\n0\n3\n20\nEncourager et accompagner les seniors à bouger\n9\n0\n4\n21\nEncourager et favoriser la création d'espaces partagés (ateliers, espaces de travail, etc.)\n11\n0\n3\n22\nÉlaborer une charte d'événements écoresponsables pour l'administration, les sociétés locales et la population et accompagner sa mise en œuvre\n2\n1\n9\n23\nOrganiser une bourse aux vélos, au matériel de ski, de sport\n13\n1\n0\n\nMESURES DE LA POPULATION\nN°\nMesure\nPour\nContre\nSans avis\n1\nLutter contre le harcèlement scolaire (formation pour le corps enseignant, sensibilisation des élèves, etc.)\n12\n0\n1\n2\nFavoriser la vente directe de légumes et fruits locaux\n14\n0\n0\n3\nPromouvoir les vide-greniers existants et marché de seconde main\n11\n0\n2\n4\nAttirer des offres de restauration de qualité (Auberge, bars, food trucks, ...)\n10\n2\n2\n5\nOrganiser 2 fois par an un vide-greniers, une brocante\n9\n1\n3\n6\nSauvegarder les espaces verts actuels des projets de construction\n13\n0\n0\n7\nRéduire la pollution lumineuse\n10\n2\n1\n8\nMettre à disposition un atelier de bricolage et menuiserie avec le matériel pour réparer et fabriquer\n12\n0\n1\n9\nPlanter des arbres fruitiers pour permettre à la population de profiter de fruits locaux tout en réduisant les déchets\n14\n0\n0\n10\nAugmenter l'offre de véhicules partagés\n4\n2\n7\n11\nInciter les déplacements piétons vers les écoles\n11\n2\n0\n12\nAméliorer le hub d'échange et intermodal des Croisettes (stationnement courte durée, bus, piétons, etc.)\n10\n0\n2\n13\nModifier les pratiques de gestion des talus de route pour une flore et une faune diversifiée\n9\n0\n5\n14\nPrivilégier des espèces vivaces pour les massifs communaux (rond-point, bac, ...)\n9\n1\n4\n15\nAugmenter le nombre et la diversité d'activités sportives pour les écoliers\n12\n2\n0\n16\nFavoriser l'implantation et l'ouverture d'enseignes diverses, utiles et abordables, répondant aux besoins d'une population intergénérationnelle grandissante\n9\n1\n3\n17\nCouvrir la route de Berne pour réunir Epalinges\n7\n3\n3\n18\nDévelopper un itinéraire piéton et cyclable à faible pente entre les Croisettes- Closalet/Biolleyre/Polny\n9\n2\n2\n19\nModifier ou simplifier les zones Mobilis afin d'inciter à l'utilisation des nombreux bus présents à Épalinges\n8\n3\n3\n20\nLutter contre les plantes et espèces invasives (frelon asiatique par exemple)\n13\n0\n0\n21\nDévelopper les terrains \"abandonnés\" à côté du stade pour y créer des espaces sportifs p.ex terrain de beach-volley, skate park, urbafit, etc.\n13\n1\n0\n22\nConstruire une piscine communale\n13\n0\n1\n23\nAjouter des places de parc pour les deux-roues motorisés dans certains quartiers\n8\n4\n2\n24\nRéviser et réintégrer des illuminations de Noël chaleureuses\n13\n0\n0\n25\nSensibiliser et promouvoir la Charte des Jardins\n6\n1\n6\n\nPROPOSITIONS INDIVIDUELLES\nPropositions extraites en vrac, sans ordre particulier\n- Installer des fontaines à eau potable dans tout Épalinges - Plus de lieux sportifs - Mettre des distributeurs de nourriture et de boissons dans les écoles - Un jardin commun - Avoir un endroit calme pour regarder nos natels et pas dehors ! - Planter plus de végétation - Éviter de rajouter toujours tout le temps de nouveaux bâtiments mais plutôt conserver les forêts et les plantes - Augmenter les espaces verts autour des écoles et mettre d'avantages de places de jeux autour de l'école. - Pumptrack - Plus de piscine - Plus d'endroit pour s'amuser - Ne plus beaucoup avoir de voiture pour la population ! - Mettre plus de vélos en libre-service et rendre le prix plus abordable et avoir plus de magasins (choix d'achat) - Mettre des décorations et célébrer davantage de fêtes, exemple : Halloween, Noël, l'arrivée de l'été, mardi gras, et faire de marché et de concerts, ... - Piste de vélo en salle - Sensibiliser les gens à la pollution - Avoir une route que pour les piétons et avoir une route que pour les handicapés et une route pour les voitures - Mettre un autre aquaparc - Pouvoir faire du piano librement - Décorer Épalinges selon les fêtes (Halloween, Pâques, Noël, ...) - Piste de vélo en salle\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

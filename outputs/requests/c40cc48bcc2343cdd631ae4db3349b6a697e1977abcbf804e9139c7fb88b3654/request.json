@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 1/14; document character range [0, 4210).\nDocument ID: C02D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Bad Nauheim\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C02D01 | Online Citizen Participation on Sustainability Launched (Translated) | C | Speech/Event/Workshop | True | False | low |\n| C02D02 | Sustainable Bad Nauheim - Livable and Sustainable (Translated) | B | Other | True | False | medium |\n| C02D03 | The Donut for Bad Nauheim's Future - First International Meeting | C | Speech/Event/Workshop | False | False | high |\n| C02D04 | Climate Protection in Bad Nauheim (Translated) | B | Other | True | False | medium |\n| C02D05 | Integrated Climate Protection Concept of the City of Bad Nauheim (Translated) | B | Other | True | False | medium |\n\nPolicy-text evidence:\nBad Nauheim\nOnline Citizen Participation on Sustainability Launched (Translated)\nTime: November 2, 2022\nOriginal title: Online-Bürger:innenbeteiligung zu Nachhaltigkeit gestartet\nOriginal language: German\nProvided by: Bad Nauheim Die Gesundheitsstadt\nAvailable at: https://www.bad-nauheim.de/de/aktuelles-bad-nauheim/buergernah/2022/2022-11-02-online-buerger-innenbeteiligung \nType: Government post (Bad Nauheim)\n\nBad Nauheim. From now on, the citizens of Bad Nauheim have the opportunity to evaluate 21 measures for more climate protection and sustainability. The measures were jointly developed by around 100 people from Bad Nauheim as part of a future workshop. Until November 20, all Bad Nauheim residents are now called upon to take part in the survey among mein-bad-nauheim.de/beteiligen and contribute their opinion on the topics of climate protection, climate adaptation, air quality, nature conservation, land use and water management.\nThe Future Workshop\nBy decision of the city council, a participation process was initiated with and for the citizens in order to participate in Bad Nauheim's path to a sustainable future. In order to generate new perspectives and win over people who may not have gotten involved before, the principle of \"random citizen\" was applied. Citizens of Bad Nauheim were contacted at random. In the first phase of the Future Workshop, which began in July and lasted until September, these random citizens developed measures together with experts from the city's departments and subsidiaries. \"Now the entire city population is asked for their opinion. Online participation has started and citizens can rate the measures for more climate protection and sustainability for our Bad Nauheim,\" explains Mayor Klaus Kreß. City councillor Oliver von Massow adds: \"I would like to cordially invite all Bad Nauheim residents to participate in the online participation in order to actively participate in shaping Bad Nauheim's future.\"\nA donut for Bad Nauheim\nAfter the kick-off event for the Future Workshop on 2 July, three to four measures were developed for each of the individual dimensions, such as climate protection or land use, which are to be evaluated in the survey. Previously, clubs, associations and institutions were able to contribute to the measures. They have been committed to sustainability issues for years and are therefore important partners for the subsequent implementation of measures. The conceptual foundation of Bad Nauheim's understanding of sustainability is based on the model of the doughnut economy. The aim here is to use the necessary resources for a good life in Bad Nauheim as an urban society in a responsible and climate-friendly way. The six thematic focal points correspond to the ecological dimensions of the Bad Nauheim doughnut.\n\"We hope that the participation will enable us to get to know the needs of the people for a sustainable Bad Nauheim and to create acceptance in society for a possible implementation of measures,\" explains Matthias Wieliki, Head of Central Control and Public Relations. Together with Yuge Lei, municipal consultant for sustainability and climate protection, he is responsible for both the participation process and the strategic conception. \"Next year, the participation process is to be concluded with a final event, at which the working groups will hand over the results to the city council,\" says Lei.\nMy Bad Nauheim\nOn the municipal participation platform www.mein-bad-nauheim.de/beteiligen, the city's population can rate the 21 measures for more climate protection and sustainability in Bad Nauheim. In addition, citizens will have the opportunity to comment on the individual measures and discuss them together. In addition to the analogue and digital information campaign on online participation, there will be an information stand at the Bad Nauheim weekly market in Stresemannstraße on 11 November.\n\nProtect people from the influence of extreme high temperatures.\n\"Free parking lot.\" Create and maintain green and peaceful islands in densely built-up areas.\nEducational program: Experience and care for forests and grasslands.\nGenerate electricity using renewable energy. Local energy cooperative.\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

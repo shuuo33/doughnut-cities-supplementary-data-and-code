@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal strategic embedding and reported decision requirements coexist with continuing tool rollout. Supply-chain activity is documented, but its specific connection to Doughnut Economics remains uncertain.",
+  "city": "Bath & North East Somerset",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C04D03] Annual Climate and Nature Progress Report 2023-24",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This requires all Council decisions to be considered through the lens of doughnut economics"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Corporate and economic strategies establish formal embedding; reported decision requirements strengthen earlier planning proposals. Continuing rollout qualifies implementation completeness, while monitoring commitments remain partly prospective.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Determine whether Scope 3 and supplier initiatives constitute Doughnut-related outward responsibility. Corporate and progress reports resolve earlier uncertainty about decision-wheel provenance and institutional embedding.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C04D01] Building A Fair, Green, Creative and Connected Bath with North East Somerset An Economic Strategy for Bath and North East Somerset 2024-2034",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Economic strategy monitoring and evaluation will be framed around the Council’s decision wheel."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Strategies, planning assessment and decision tools dominate. Monitoring is explicitly planned; community mapping adds participation, and proposed policy-impact assessment adds diagnosis. Operational monitoring remains unverified.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C04D02] Corporate Strategy 2023-2027",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the council will prepare ‘a decision wheel’"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council strategies and decision requirements establish institutional leadership. Partnership-board delivery supports collaboration; Abbey civic activity adds a bottom-up tendency without establishing the original adoption route.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C04D03] Annual Climate and Nature Progress Report 2023-24",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "capturing the impact on our planetary boundaries and our social foundation"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Authoritative strategies explicitly combine social foundations and ecological ceilings. Climate reporting adds ecological emphasis; economic growth ambitions leave practical reconciliation with planetary limits unresolved.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "[C04D03] Annual Climate and Nature Progress Report 2023-24",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Put in place the framework and policies for measuring and reducing the council’s Scope 3 emissions."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Doughnut applications predominantly address district needs and environments. Scope 3 and supplier work establish a qualified outward tendency; Doughnut attribution remains uncertain, and global justice is unsubstantiated.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C04D03] Annual Climate and Nature Progress Report 2023-24",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "further embedded across Council strategic planning and decision making through the use of a bespoke doughnut decision tool"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Formal strategies, decision tools and planned evaluation dominate. Housing, wages and inclusion support equity reform; Abbey mapping adds limited community experimentation without demonstrated institutional reach.",
+    "secondary": "Equity reform"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 7/7; document character range [44000, 62542).\nDocument ID: C09D04. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Copenhagen\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C09D01 | Copenhagen’s Doughnut 2023 (Translated) | B | Other | True | False | high |\n| C09D02 | Copenhagen’s Doughnut 2024 (Translated) | B | Other | True | False | high |\n| C09D03 | The Doughnut Model in the City of Copenhagen (Translated) | B | Other | True | False | high |\n| C09D04 | Process for Implementing the Doughnut Model (Translated) | B | Other | True | False | high |\n\nPolicy-text evidence:\nughnut model, the inclusion and, not least, the exclusion of indicators will have great significance for the direction being managed. Furthermore, concrete goals must be set for each indicator. Indicator selection and benchmarks thus depend on political goals and ambitions.\nGood data is also a prerequisite for useful indicators, which can be a challenge for some indicators. For example, consumption-based CO2 emissions are delayed by several years. Several years of delay in seeing the effect of an implemented policy give rise to challenges and therefore make it difficult to base decisions upon.\nFurthermore, acquiring data can be expensive and very administratively burdensome - e.g., in cases where global or national data must be translated to be used on a project basis.\nFinally, solid assessments require professional knowledge of social, economic, as well as climate and environmental consequences. Not only among the employees who are to make the assessments, but not least among decision-makers who are to make decisions based on the assessments. Since the indicators range widely from overweight children in secondary school to phosphorus emissions, freshwater consumption, and average disposable income, high demands are placed on the level of knowledge among both employees and decision-makers.\n2. Interplay with Existing Management Tools\nThere are already a wide range of management tools in the City of Copenhagen, both in relation to the Doughnut model's inner and outer ring. Many of these management tools are often developed specifically for the purpose, for example DGNB regarding construction, SØM regarding initiatives for socially marginalized youth, or the Climate Plan regarding CO2 emissions.\nIt is essential to ensure an appropriate interplay between the Doughnut model and existing initiatives or management tools that are already implemented in Copenhagen. How the Doughnut model can best be integrated with existing strategies and management tools remains unclear.\n3. Management Competence\nMost parameters in the Doughnut model relate to areas that are managed in an interplay between local, municipal, regional, national, and international initiatives and strategies.\nIn several of the model's areas, the City of Copenhagen will have limited management competence - this applies to both the social parameters and the planetary boundaries. This means that the Doughnut model may end up not being relevant for management.\nSummary\nThe Doughnut model in its current form is more of a way to illustrate a wide range of indicators within both the social, climate, and environmental areas than an actual management model. There is no guide for how it should be implemented, neither in relation to which indicators are most accurate, how they are interconnected, nor how they should be prioritized, for example.\nAs the example illustrates, there are still a large number of outstanding issues that must be clarified before the model can be used to create an informed and comprehensive decision-making basis that can be used in municipal management towards more sustainable development. There is thus a need for more knowledge in the area, as well as practical experience with applying the Doughnut model in practice on concrete projects, before the model can be implemented as a management tool.\nTo provide the necessary experience base, the Finance Administration assesses that it is appropriate to establish a secretariat that can work with the Doughnut model in relation to concrete projects. The secretariat can also coordinate the development across the administrations and ensure the involvement of citizens and other external partners. This will ensure that the model is implemented in an appropriate manner, and that the outstanding issues are comprehensively answered, so the model can find application in the City of Copenhagen in practice.\nFurther Work: Initiatives for Implementation\nTo create an experience base, build the relevant competencies, and ensure synergy with the other strategies and initiatives in the City of Copenhagen, it is proposed that a budget note be prepared for budget 2022 on the establishment of a central secretariat that will work in a focused manner with the Doughnut model, including also with a focus on the UN's Sustainable Development Goals, which lie naturally in extension of the model.\nThe secretariat must drive the work and develop management tools, including considerations about integration into ongoing committee work and budget notes.\nThe secretariat must coordinate the effort with the Doughnut model across the administrations in order to ensure shared ownership and support that the Doughnut model interacts with the administrations' other work.\nAn important task for the secretariat will also be to test the Doughnut model on concrete projects with a view to gathering experience and calibrating the model's parameters and indicators. This will contribute knowledge about how the model can be most appropriately implemented in the long term.\nThe secretariat must also map out the closer interaction with existing political strategies such as circular economy, Sustainable Development Goals strategy, etc., with a view to continuous political calibration of indicators and benchmarks. It is essential that the work with, for example, the Sustainable Development Goals is integrated with the Doughnut model, and that the model has an appropriate interplay with other strategies and initiatives.\nThe secretariat must continue the positive involvement work with civil society and experts. This could possibly be done through an Advisory Board, which, with participation from, for example, research institutions, civil society organizations, and interest organizations, can contribute knowledge, experiences, and input to the work.\nThe work with the Doughnut model can be continuously reported to the City Council (Borgerrepræsentationen), including a model for how the Doughnut model can be continuously integrated into ongoing committee work. Presented as the first report in the further work.\nAppendix 1: The Preliminary Social and Planetary Indicators\nTable 1: Social Indicators, Copenhagen's Doughnut\nDoughnut\nIndicator\nCopenhagen\nBenchmark\nReference Year\nData Source\nWork and income\nUnemployment rate\n5.8 pct.\n5.1 pct.\n2020 (6-city)\nStatBank\nWork and income\nGross value added per capita\n463,000 DKK\n320,000 DKK\n2019 (Denmark)\nStatBank\nWork and income\nShare of education assistance recipients, pct. of population\n0.9 pct.\n1.3 pct.\n2020 (6-city)\nJobindsats\nWork and income\nWage earner employment\n\n\n\n\nWork and income\nAttachment to the labor market for vulnerable, fragile, and disabled citizens\n\n\n\n\nHousing\nNumber of homeless per 100,000 citizens\n219\n118\n2019 (6-city)\nVIVE, homeless count\nHousing\nShare of social housing\n25 pct.\n33 pct.\n2021 (6-city)\nStatBank\nHousing\nAverage rent, social housing\n974 DKK/sqm\n774 DKK/sqm\n2021 (6-city)\nLandsbyggefonden\nHousing\nWaiting time, social housing allocation for cheap housing\n\n\n\n\nEnergy\nHomes with district heating\n97 pct.\n88 pct.\n2021 (6-city)\nStatBank\nEnergy\nEnergy from renewable sources\n21 pct.\n13 pct.\n2018 (6-city)\nDanish Energy Agency\nNutrition\nOverweight, children in secondary school\n15.9 pct.\n18.6 pct.\nYear 2004 (6-city)\nChildren's health database\nNutrition\nShare of severely overweight\n10.5 pct.\n9.6 pct.\n2017 (vs 2010)\nThe regional health profile\nNutrition\nUnderweight among 16-24 year olds\n\n\n\n\nNutrition\nUnderweight among 80+ year olds\n\n\n\n\nPeace and justice\nNumber of notifications, children and young people. Per 100 children and young people.\n13.8\n12.0\n2019 (6-city)\nStatBank\nPeace and justice\nNumber of reported crimes per 100,000 citizens\n12966\n7460\n2020 (6-city)\nStatBank\nPeace and justice\nNumber of inhabitants per association\n545\n360\n2019 (6-city)\n6-city collab., KFF\nPeace and justice\nNumber of charged minors\n\n\n\n\nInfluence\nVoter turnout at municipal elections, pct.\n61.9 pct.\n69.6 pct.\n2017 (6-city)\nKMD Election\nInfluence\nVoter turnout among youth and socially vulnerable\n\n\n\n\nInfluence\nNumber of associations and cultural actors involved in FerieCamp\n\n\n\n\nEquality (Gender)\nDifference in average disposable income\n37,043 DKK\n42,626 DKK\n2019 (6-city)\nStatBank\nEquality (Gender)\nDifference between men's and women's maternity/paternity leave days\n219.5 days\n246.1 days\n2019 (Denmark)\nStatBank\nEquality (Gender)\nGender balance in grant recipients' organizations\n\n\n\n\nEquality\nPersons with a minority background in the labor market, employment rate\n58.6 pct.\n52.3 pct.\n2020 (6-city)\nStatBank\nEquality\nIncome distribution, share of citizens in the low-income group\n15.9 pct.\n8.7 pct.\n2019 (6-city)\nStatBank\nEquality\nGini index\n35.9\n28.6\n2019 (6-city)\nStatBank\nEquality\nPersons with good self-rated health\n87.2\n86.5\n2017 (vs 2010)\nThe regional health profile\nEquality\nShare of persons with long-term illness, injuries, disabilities, or disorders\n30.4 pct.\n28.6 pct.\n2017 (vs 2010)\nThe regional health profile\nEquality\nGrade gap between monolingual and bilingual students at public school leaving exam\n1.6\n1.7\n2020 (vs 2018)\nBUF\nEquality\nNumber of users of digital post\n\n\n\n\nEquality\nLife expectancy among short- and highly educated\n\n\n\n\nEquality\nNumber of children growing up in poverty\n\n\n\n\nNetworks\nAverage commuting distance\n12.7 km\n23.2 km\n2019 (6-city)\nStatBank\nNetworks\nShare of persons who are often unwantedly alone\n6.6\n6.2\n2017 (vs 2010)\nThe regional health profile\nNetworks\nNumber of visits to cultural and leisure facilities\n\n\n\n\nNetworks\nNumber of adult education associations\n\n\n\n\nHealth\nNumber of citizens per sports facility\n1288\n583\n2020 (6-city)\nStatBank\nHealth\nLife expectancy\n79.7\n81.0\n2016:2020 (6-city)\nStatBank\nHealth\nShare of persons with poor mental health\n15.5 pct.\n13.0\n2017 (vs 2010)\nThe regional health profile\nHealth\nShare of daily smokers\n17.3 pct.\n20.0\n2017 (vs 2010)\nThe regional health profile\nHealth\nShare of students who are rarely or never bullied\n91.8 pct.\n91.4 pct.\n2020 (vs 2018)\nBUF\nHealth\nNumber of members in sports associations\n\n\n\n\nHealth\nYouth mental health\n\n\n\n\nHealth\nWell-being among children in 6th-9th grade\n\n\n\n\nHealth\nSmoking among youth\n\n\n\n\nHealth\nAlcohol consumption among youth\n\n\n\n\nHealth\nPhysical activity among adults\n\n\n\n\nHealth\nPhysical activity among children and youth\n\n\n\n\nEducation\nNumber of library loans per citizen\n4.1\n4.8\n2019 (6-city)\nStatBank\nEducation\nShare of NEET youth\n9.0 pct.\n10 pct.\n2019 (6-city)\nStatBank\nEducation\nStaffing ratios, municipal institutions 3-5 years. Children per pedagogue\n6.5\n6.1\n2019 (6-city)\nStatBank\nEducation\nCompetence coverage in public schools, pct. of hours\n86.4\n89.8\n2019/2020 (6-city)\nBUM\nEducation\nGrade point average at public school leaving exam\n7.5\n7.4\n2020 (vs 2019)\nBUF\nEducation\nTransition to youth education\n89.6 pct.\n86.5 pct.\n2019 (vs 2018)\nBUF\nEducation\nShare of youth from Copenhagen with a youth education\n\n\n\n\nWater\nHomes without own WC\n1 pct.\n1 pct.\n2021 (6-city)\nStatBank\n(Note: There is no data for all shown indicators.)\nTable 2: Planetary Indicators, Copenhagen's Doughnut\nDoughnut\nIndicator\nDimension\nAvg. Dane\nUpper planetary limit\nData Source\nNitrogen emission\nNitrogen emissions\nConsumption\n23 kg/capita\n11.11 kg/capita\nEORA\nPhosphorus emission\nPhosphorus emissions\nConsumption\n2.7 kg/capita\n1.1 kg/capita\nEORA\nLand use for agriculture\nLand use\nConsumption\n0.31 ha/capita\n0.27 ha/capita\nEORA\nClimate change\nCO2 emissions\nProduction\n1.9 (CPH)\n3.2\nCopenhagen's CO2 account\nClimate change\nCO2 emissions\nConsumption\n11 ton/capita / 17 ton/capita\n3.2 / 3.2\nDanish Energy Agency / CONCITO\nBiodiversity\neHANPP*\nConsumption\n3.1 ton C/capita\n2.6 ton C/capita\nO'Neill, Fanning et al. [2018]\nFreshwater use\nFreshwater use\nConsumption\n175 m3/capita\n832 m3/capita\nBidstrup, Ramsheva [2012]\nFreshwater use\nFreshwater use\nProduction\n108 m3/capita\n832 m3/capita\nBidstrup, Ramsheva [2012]\n*embodied Human appropriation of net primary production (The amount of organic matter built up through photosynthesis)\nAppendix 2: Summary from Involvement Meetings on the Doughnut Model\nStakeholders and experts have been consulted in connection with the administration's work with the doughnut model. There has generally been great interest in participation. All stakeholders support the City of Copenhagen setting ambitious goals for sustainability in a broad sense, but opinions are divided on whether the doughnut model is the best model for this. Existing knowledge of the Doughnut model is limited among most, and the general feedback has thus been very high-level. All participants are happy to contribute to any further dialogue.\nStakeholders and Selection\nThe administration has selected stakeholders based on the following principles: I) umbrella organizations in areas with clear relevance to one or more sub-areas in the doughnut model as well as the UN's Sustainable Development Goals, II) organizations that contribute unique knowledge and perspectives on concrete measuring points, calculation methods, and data, and III) experts within the climate and environmental area as well as management tools within the public sector.\nThe following have participated: Danish UN Association, The 92 Group, Bridge to the Future, Danish Trade Union Confederation, Local Government Denmark, Confederation of Danish Industry, C40, CONCITO, Save the Children, KVINFO, City of Amsterdam, Professor Kathrine Richardson, University of Copenhagen and the Climate Council, Doughnut Economics Action Lab (DEAL, Kate Raworth), and the Copenhagen Doughnut network.\nDue to the COVID-19 situation, the involvement has taken place online with several participants simultaneously to create dialogue and dynamics. All meetings have been initiated with a briefing on the administration's work and the City Council's decisions.\nThe Doughnut Model as a Management Tool\nNone of the participating stakeholders consider the doughnut model as a tool for hard management. For those who know and work with the model, it is primarily desired to be used as a dialogue tool, and among others, there was some uncertainty about developing goals and requirements for, for example, companies, partners, etc., based on a relatively unknown and complex model.\nKathrine Richardson pointed out that it was never the intention that the planetary boundaries should be a local or regional management tool, but rather provide a global perspective. The overall objective is that the societal benefit should be optimized with a minimum use of resources. She recommended that the municipality prepare a baseline and then work on reducing resource consumption over time without having a firmly defined end goal.\nImplementation and Use\nIn Amsterdam, the implementation of the model follows two tracks. The first track is to incorporate the model's parameters and indicators into the city's State of the City report, which is published every two years. Here, social and climate and environmental aspects are worked with in a local and global perspective, although based on a limited data set. The goal is that the data should be used in a 5-year strategic framework. The second track is based on a project assessment tool that is being developed by the Doughnut Economics Action Lab (DEAL) and the consultancy Circular Economy. This project assessment tool is expected to be developed during 2021. Amsterdam does not expect the tool to be used in all areas of the municipality's operations.\nAcross the participants, the following application possibilities have been suggested:\nThe model can form the basis for continuous dialogue about the good life (e.g., at the district level).\nThe model can function as a scoring tool when new policies and projects are to be approved.\nThe model should be scalable and copied by others (e.g., NGOs or local committees or others), and so it is worth considering anchoring the work in a standing committee with a particular view to follow-up and evaluation.\nThe model's success depends on transparency, co-determination, and ownership.\nFinally, shadow reports from NGOs and other civil society organizations can help make room for popular participation.\nPoints of Attention\nSeveral stakeholders pointed out that many companies and organizations are only now operationalizing the UN's Sustainable Development Goals, and that it will therefore be a comprehensive process to switch to a new model. It should be carefully considered whether the Doughnut model should replace or supplement known standards and to what degree, for example, partners or trading partners are expected to have knowledge of the Doughnut model in order to live up to the City of Copenhagen's sustainability requirements.\nA few of the participants assessed that the City of Copenhagen lives up to the requirements in the inner ring, while it is the outer planetary boundary that is the city's challenge. The Doughnut model should be about creating a transformation process and creating a new narrative about the good life. In continuation of this, the thinking from the Doughnut model is desired to be reflected in priorities throughout the City of Copenhagen, and concern was expressed as to whether this was just another \"green growth scam\". For this group, concerns about natural areas, biodiversity, construction, stress, and mental well-being as well as private consumption particularly came up in the conversation.\nOther stakeholders, e.g., KVINFO and Save the Children, experience to a greater extent that there is also a need to raise the level on the social parameters. There was great openness here for a holistic approach that balances the outer and inner ring through concrete projects/focus areas. However, it was not possible to discuss concrete indicators, so a major task remains here.\nFuture Involvement\nIt is the Finance Administration's assessment that the involvement process has been beneficial for the work with the model.\nIt is thus the recommendation that future involvement be expanded to more actors (e.g., open invitations to events/conferences), and that priority be given to representation from relevant societal groups.\nThe involvement process has also been characterized by the fact that knowledge of the model is limited. Future involvement can advantageously take its starting point in concrete problems and familiar situations, which the administration subsequently translates to the doughnut model.\nIn the completed involvement process, concrete indicators and boundary values have not been discussed with the participants. It will be relevant to involve selected organizations and experts in future work with this.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 9/16; document character range [0, 10288).\nDocument ID: C13D09. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Épalinges\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C13D01 | Réponse à la motion « Pour un plan climat à Épalinges » — Demande d’un crédit d’études pour l’élaboration d’un plan de transition écologique et sociale | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D02 | Plan de transition écologique et sociale — Consultation des sociétés locales — Synthèse | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D03 | Plan de transition écologique et sociale — Sondage à la population — Synthèse publique | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D04 | Rapport de gestion 2024 de la Municipalité d’Épalinges | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D05 | Le Palinzard — N° 225 — Juin 2025 | C | Type: Journal communal | False |  | Doughnut-related source in revised SI |\n| C13D06 | Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D07 | Budget 2026 | A | Type: Budget report | False |  | Doughnut-related source in revised SI |\n| C13D08 | Plan de transition écologique et sociale — Acteurs économiques | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D09 | Plan de transition écologique et sociale — Synthèse du rapport technique — Épalinges, agissons ensemble pour demain ! | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D10 | Plan de transition écologique et sociale d’Épalinges — Rapport technique | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D11 | Portrait Donut de la commune — Méthodologie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D12 | Plan de transition écologique et sociale — Cohérence avec Cité de l’Énergie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D13 | Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs | B | Type: Indicator definitions, methods, sources and threshold explanations (Bio-Éco and Municipality of Épalinges); original-language text extracts; PDF pp. 3–21 | False |  | Doughnut-related source in revised SI |\n| C13D14 | Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges | B | not specified | False |  | Doughnut-related source in revised SI |\n\nPolicy-text evidence:\nPlan de transition écologique et sociale — Synthèse du rapport technique — Épalinges, agissons ensemble pour demain !\nTime: 2026; foreword dated June 2026; supplied digital edition created August 17, 2026\nProvided by: Municipality of Épalinges\nAvailable at: https://www.epalinges.ch/wp-content/uploads/2026/09/20260817_PTES_Synthese_Digital.pdf\n\nAfin de répondre aux changements climatiques, à l’érosion de la biodiversité, aux tensions sur les ressources naturelles ainsi qu’aux nombreuses inégalités sociales, la Commune d’Épalinges, sur demande du Conseil communal, s’est engagée dans l’élaboration d’un Plan de transition écologique et sociale (PTES) ambitieux et réaliste.\nBasé sur la théorie du Donut combinant les limites planétaires et les droits sociaux, ce plan affirme que la transition écologique ne peut se faire qu’en prenant soin des besoins de toutes et tous et invite à mettre en place des politiques publiques fortes, à faire évoluer nos modes de pensée et nos habitudes de vie.\nCe PTES est le fruit d'un processus collectif ayant impliqué la population, les sociétés locales, l’Administration communale et la Municipalité et rassemble des mesures dans différents domaines : l’aménagement du territoire, la biodiversité, la mobilité, la cohésion sociale, le sport, ou encore la culture notamment. Certaines sont déjà en œuvre, d’autres seront planifiées dans les mois et les années à venir. Loin d’être un document figé, ce plan constitue une feuille de route amenée à évoluer.\nConsciente de sa responsabilité, la Municipalité d’Épalinges réaffirme sa volonté de déployer une politique respectueuse des limites planétaires et attentive au bien-être de la population.\nÉpalinges, juin 2026.\nDes objectifs écologiques et sociaux sont fixés aux niveaux international, national et cantonal. La commune étant l’autorité la plus proche du territoire et de la population, elle a donc un rôle clé à jouer pour accélérer la transition.\nDepuis de nombreuses années, Épalinges agit pour une société plus durable et est reconnue pour ses engagements : obtention du label Cité de l’Énergie en 2018, du prix Minergie-Rating National en 2025 et du label Commune en santé en 2026.\nCe Plan de transition écologique et sociale met en valeur les actions déjà en œuvre et va encore plus loin pour atteindre un équilibre harmonieux entre sobriété et qualité de vie. Ses objectifs :\n1 présenter une vision cohérente à court, moyen et long termes,\n2 étendre les considérations à l’ensemble des limites planétaires au-delà du climat,\n3 ancrer la dignité humaine et la justice sociale dans la transition,\ndéfinir les axes stratégiques sur lesquels la Commune peut et veut agir et fixer des objectifs concrets,\n5 impliquer les actrices et acteurs concernés et les informer,\n6 élaborer et appliquer un plan d’action permettant d’atteindre les objectifs.\n« Épalinges vise la neutralité carbone\nd’ici 2050 à l’échelle du territoire et\nen 2040 pour son administration. »\nPour élaborer ce plan de transition, la Commune s’est adressée à divers publics afin de recueillir leurs idées, besoins et points de vue. Ont été consultés :\n1 plusieurs services communaux lors de deux ateliers d’échanges,\n2 la population en répondant à un questionnaire, en votant sur des actions et en proposant de nouvelles pistes via une plateforme numérique,\n3 les sociétés locales lors de deux soirées interactives,\n4 la jeunesse via un sondage en ligne,\nle secteur économique lors d’une rencontre avec le président de l’Association des Commerçants et Artisans d’Épalinges.\nLa Commune d’Épalinges remercie chaleureusement toutes les personnes qui ont contribué à l’élaboration de ce PTES.\nLes pages suivantes présentent les axes principaux et des exemples d’actions que la Municipalité prévoit de mettre en place. Le rapport technique, disponible sur le site internet communal, contient davantage d’informations, dont les actions déjà menées, les objectifs et les valeurs cibles pour 2030, 2040 et 2050. Les indicateurs seront suivis régulièrement pour s’assurer que la trajectoire est respectée et adapter le plan d’action si nécessaire.\nLes objectifs du PTES s’alignent sur ceux du label Cité de l’Énergie Gold pour les thématiques communes. Ainsi, Épalinges vise la neutralité carbone d’ici 2050 à l’échelle du territoire et en 2040 pour son administration.\nUn bilan carbone permet de quantifier les émissions de gaz à effet de serre produites par une entité donnée (entreprise, ville, pays, etc.). Cette analyse comprend les émissions directes produites à l'intérieur de la zone concernée et les émissions indirectes liées à ses activités mais générées en dehors de ses frontières.\nBien que le PTES aille au-delà de la thématique du climat, le bilan carbone est un outil intéressant car il offre une vision d’ensemble des domaines générant le plus d’émissions. Cela permet aussi de comparer avec d’autres collectivités. Pour celles-ci, le bilan carbone distingue les émissions du territoire dont celles des ménages et entreprises, et celles de l’Administration communale.\nLes émissions de l’Administration se fondent sur les bâtiments dont la Commune est propriétaire, ses investissements, ses achats et les déplacements des employé-e-s. Les deux domaines les plus émetteurs ont une contribution équivalente : l’énergie d’une part et la construction et les infrastructures d’autre part. Pour ces dernières, les émissions sont estimées sur la base des investissements réalisés, cela varie donc d’une année à l’autre.\nTERRITOIRE ET ADAPTATION\nAssurer un urbanisme cohérent et répondant aux enjeux climatiques\nAdapter le bâti et les infrastructures au changement climatique\nIntégrer des points d’eaux dans les projets d’aménagement\nPlanter des arbres d'essences indigènes et adaptés aux conditions climatiques sur le domaine public\nDemander un standard élevé en matière de durabilité pour les plans d'affectation\nRécupérer les eaux de pluie dans les nouvelles constructions et grandes rénovations\nMOBILITÉ\nRéduire les kilomètres parcourus\nAccompagner le report modal vers une mobilité décarbonée\nAméliorer la cohabitation entre les différents modes de déplacement\nAccompagner le passage à l'électromobilité\nAssurer la sécurité aux abords des écoles et promouvoir les déplacements piétons et à vélo des élèves\nAnalyser le réseau cyclable et identifier les améliorations possibles\nPrivilégier dans les quartiers résidentiels, aux abords des écoles et dans les zones commerciales, les zones 30km/h\nPoursuivre l'installation de bornes de recharge sur le domaine public\nÉNERGIE ET CONSTRUCTION\nRenforcer la production d’énergies renouvelables locales et promouvoir la sobriété énergétique\nConstruire de manière durable, préserver et rénover l’existant.\nMaximiser la production et l'autoconsommation d'énergie solaire sur le territoire communal\nAccompagner les propriétaires dans la rénovation de leur bâti et de leurs installations techniques\nValoriser la ressource géothermique et le bois-énergie\nPlanifier l'assainissement du patrimoine communal selon le plan directeur (Epiqr/Investimmo)\nRESSOURCES NATURELLES\nPréserver et valoriser le cadre naturel et paysager d’Épalinges\nFavoriser la biodiversité sur les parcelles privées\nCréer de petits étangs et milieux humides\nRelier les espaces naturels existants pour réduire les obstacles au déplacement de la petite faune\nRéduire la pollution lumineuse\nACCOMPAGNEMENT AU CHANGEMENT ET VILLE EXEMPLAIRE\nSensibiliser la population aux enjeux environnementaux et sociétaux\nPoursuivre le rôle de ville exemplaire\nPoursuivre les activités de sensibilisation auprès de la population en lien avec la durabilité et continuer à participer à des événements thématiques annuels\nMettre en place un suivi des objectifs du PTES à l'aide d'indicateurs\nÉlaborer une charte d'événements écoresponsables pour les manifestations sur la commune\nCOHÉSION SOCIALE ET ÉGALITÉ DES CHANCES\nFavoriser le bien vivre ensemble, les rencontres intergénérationnelles et la convivialité\nPermettre la conciliation entre la vie professionnelle et privée\nEncourager l'égalité et assurer l'intégration de chacun-e\nEncourager et soutenir des projets citoyens écologiques et sociaux\nIntégrer dans toutes les nouvelles constructions des logements d'utilité publique (LUP)\nMettre en place au sein de l'Administration communale l'utilisation de la communication facile à lire et à comprendre (FALC)\nMODE DE VIE ET ÉCONOMIE LOCALE\nRenforcer l’économie locale et favoriser l’économie circulaire\nEncourager et faciliter l'adoption de modes de vie plus durables\nInformer les entreprises et les commerces locaux sur les démarches possibles en termes de durabilité\nMettre en place un point de vente pour des produits régionaux\nPromouvoir la seconde main en organisant des événements ou en informant sur les alternatives existantes (bourse à vélos, matériel de ski, vêtements, ...)\nMettre en place une bibliothèque d'objets\nSANTÉ, SPORT ET CULTURE\nEncourager et soutenir les offres liées à l'activité physique et culturelle\nPréserver et promouvoir la santé des habitant-e-s\nProposer davantage de lieux pour la pratique du sport et des loisirs pour toutes et tous\nÉlaborer une politique sportive communale fixant un cadre stratégique\nAméliorer l'information et les gestes de prévention et de protection pour la population pour les événements climatiques extrêmes\nPour tout savoir sur le Plan de transition écologique et sociale, retrouvez cette synthèse et consultez le rapport technique et les annexes en scannant le code QR ci-contre ou rendez-vous sur www.epalinges.ch/PTES.\nLe rapport technique est le document qui présente toute la démarche et qui servira de guide pour la réalisation des mesures et des objectifs à court, moyen et long termes. Il explique le contexte global, les enjeux actuels et à venir, les engagements pris à plus large échelle et au niveau communal, la théorie du donut avec les limites planétaires et les droits sociaux, les démarches consultatives, le portrait de la commune, la vision et les objectifs, le plan d’action avec les huit thématiques et les valeurs cibles.\nLes annexes détaillent plus précisément la théorie du donut et les indicateurs choisis pour le portrait communal. La synthèse des consultations de la population, des sociétés locales et de la jeunesse sont également publiques.\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

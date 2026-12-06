@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Amsterdam.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C01D01 | The Amsterdam City Doughnut a Tool for Transformative Action | B | City Portrait/Report | False | False | high |\n| C01D02 | Implementation Agenda for a Circular Amsterdam 2023-2026 | A | Plan | False | True | low |\n| C01D03 | Here’s why the world’s recovery from COVID-19 could be doughnut shaped | B | Other | False | False | high |\n| C01D04 | Amsterdam Circular 2020-2025 Strategy | A | Strategy | False | True | high |\n| C01D05 | Doughnut Economics within urban climate action: a comparative study between Amsterdam, Copenhagen and Stockholm | D | Other | False | False | high |\n| C01D06 | Circular Economy Programme: Lessons and Recommendations 2020-2021 | A | Plan | False | True | high |\n| C01D07 | Policy: Urban development | A | Policy/Guidance | False | True | medium |\n| C01D08 | City of Amsterdam Voluntary Local Review 2022 | B | Other | False | False | low |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"confirmed\", \"boundary_case\": true, \"boundary_case_note\": \"Formal strategic embedding coexists with civic experimentation. Circular-programme monitoring and procurement do not establish comprehensive Doughnut implementation or verified overseas outcomes.\", \"city\": \"Amsterdam\", \"institutional_depth\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"On 19 May 2020, the City Council adopted the Amsterdam Circular Strategy 2020-2025,\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Authoritative strategy adoption and continuing implementation resolve earlier adoption uncertainty. The explicitly Doughnut-informed programme institutionalises strategic use; portrait pilots and incomplete procurement integration remain relevant.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": null, \"rq1_framework_use\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C01D01] The Amsterdam City Doughnut a Tool for Transformative Action\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"employing the global Doughnut to assess and select 17 circular directions for city action.\"}], \"primary\": \"Strategic\", \"rationale\": \"Formal strategy and implementation outweigh isolated narrative windows. Portrait diagnosis remains substantial; participation and vision persist, while monitoring concerns the circular programme rather than comprehensive Doughnut performance.\", \"secondary\": \"Diagnostic\"}, \"rq2_governance_entry\": {\"confidence\": 0.93, \"evidence\": [{\"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The City of Amsterdam participates in and supports the Amsterdam Doughnut Coalition\"}], \"primary\": \"Collaborative\", \"rationale\": \"Joint municipal, expert, resident and coalition work establishes collaborative entry. Council adoption strengthens top-down uptake; international pilot support and grassroots initiatives provide additional pathways without establishing exclusive origins.\", \"secondary\": \"Top-down\"}, \"rq3_normative_orientation\": {\"confidence\": 0.99, \"evidence\": [{\"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"a climate-neutral, equitable economy, within the planet’s limits.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit social-foundation and ecological-ceiling integration governs the stated framework. Materials, emissions and circularity dominate operational measures, supporting an ecological secondary tendency rather than displacing integration.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.99, \"evidence\": [{\"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The City has a responsibility towards countries that suffer from negative effects of material use in Amsterdam.\"}], \"primary\": \"Global responsibility\", \"rationale\": \"Formal transboundary responsibility reinforces portrait evidence on historical inequality and labour exploitation. Footprint accounting and supply-chain transparency operationalise this orientation; overseas improvements remain unverified.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"We can use this knowledge to adjust our policies, or to improve our procurement conditions, enforce regulations more effectively, and provide better support.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Authoritative implementation evidence establishes strategic governance beyond the early portrait pilot. Coalition activity, neighbourhood workshops and Doughnut Deals sustain community experimentation; outward responsibility remains a strong orientation.\", \"secondary\": \"Community experimental\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Municipal leadership coexists with collaboration and civic experimentation; integrative commitments have ecological operational emphasis. Global responsibility is explicit, while practical instruments emphasise supply chains.\", \"city\": \"Amsterdam\", \"institutional_depth\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C01D04] Amsterdam Circular 2020-2025 Strategy\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"By 2030, the City will implement 100% circular procurement and will also reduce its overall consumption by 20%.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Authoritative strategy embeds Doughnut-informed procurement, planning, targets and monitoring. Exploratory tools and pilots remain significant; commitments do not establish completed implementation or effectiveness.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"Verify dissertation claims about legally binding planning, control mechanisms and the DEAL contract. Reported external-emissions percentages require scope verification; core strategic embedding has authoritative support.\", \"rq1_framework_use\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C01D04] Amsterdam Circular 2020-2025 Strategy\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Where the City Doughnut provides a snapshot of the city, the monitor provides continuous insight into the ecological ceiling and the social foundations\"}], \"primary\": \"Strategic\", \"rationale\": \"Formal strategy and policy instruments establish strategic primacy. Developing monitoring provides the strongest secondary function; participatory development, diagnostic assessment and vision also remain evidenced.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C01D04] Amsterdam Circular 2020-2025 Strategy\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"As the municipal authority, we are taking the lead and want to set a good example\"}], \"primary\": \"Top-down\", \"rationale\": \"Municipal leadership anchors uptake, with substantive stakeholder collaboration. Grassroots Doughnut initiatives and international expert support contribute without establishing primary bottom-up or externally introduced entry.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C01D04] Amsterdam Circular 2020-2025 Strategy\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The monitor does not only examine the use of materials and the cycles they pass through, but also focuses on social aspects\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit integration of social foundations and ecological limits governs interpretation. Materials, circularity and emissions dominate operational measures; affordability and distributional safeguards preserve substantive social commitments.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C01D04] Amsterdam Circular 2020-2025 Strategy\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"consumption here influences prosperity elsewhere, for example, through working conditions during the extraction of raw materials and the manufacture of products.\"}], \"primary\": \"Global responsibility\", \"rationale\": \"Authoritative links to overseas prosperity and labour meet the global-responsibility threshold. Consumption footprints, procurement and indirect-emissions monitoring substantiate supply-chain extension; overseas outcomes remain unverified.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C01D04] Amsterdam Circular 2020-2025 Strategy\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The courses of action, which will ultimately help us achieve the ambitions, describe which instruments are used in which way.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Municipal instruments, coordination and monitoring dominate. Overseas labour and ecological concerns support global responsibility secondarily; community experimentation is complementary, while broader equity-reform attribution relies partly on dissertation interpretation.\", \"secondary\": \"Global responsibility\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Formal strategic uptake coexists with civic experimentation, ecological operational emphasis, incomplete social monitoring and weak implementation safeguards. Global responsibility is explicit; effective overseas safeguards remain unproven.\", \"city\": \"Amsterdam\", \"institutional_depth\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C01D06] Circular Economy Programme: Lessons and Recommendations 2020-2021\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"In early 2022, the Amsterdam Circular Monitor was delivered in the form of a publicly accessible dashboard\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Formal adoption, implementation programmes and an operational Doughnut-based dashboard establish institutional depth. Pilots remain substantial; structural ownership and procurement enforcement remain incomplete.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"Verify Doughnut attribution in urban development policy. Distinguish SDG-based VLR indicators from Doughnut monitoring; formal programme evidence independently confirms institutional uptake.\", \"rq1_framework_use\": {\"confidence\": 0.98, \"evidence\": [{\"document_title\": \"[C01D06] Circular Economy Programme: Lessons and Recommendations 2020-2021\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The Doughnut is the foundation for the Amsterdam Circular 2020-2025 Strategy and the Amsterdam Circular Monitor.\"}], \"primary\": \"Strategic\", \"rationale\": \"Formal strategy integration anchors use; operational monitoring is secondary. Vision, portrait diagnosis and participatory workshops also matter. Monitoring measures citywide flows rather than programme outcomes.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C01D06] Circular Economy Programme: Lessons and Recommendations 2020-2021\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"the Doughnut model, which was embraced by Amsterdam City Council in 2020.\"}], \"primary\": \"Top-down\", \"rationale\": \"Council adoption and municipal leadership anchor uptake. Joint expert development and resident workshops establish collaboration; external involvement does not establish primarily external introduction.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.98, \"evidence\": [{\"document_title\": \"[C01D06] Circular Economy Programme: Lessons and Recommendations 2020-2021\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"firmly embedding both social values and circular criteria to reduce pressure on the environment.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit social–ecological integration anchors the framework and some projects. Materials, emissions and circularity dominate implementation; social-impact monitoring remains prospective.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C01D08] City of Amsterdam Voluntary Local Review 2022\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"malnutrition is often prevalent amongst factory workers who produce goods that are used in Amsterdam, due to low wages and excessive hours of work.\"}], \"primary\": \"Global responsibility\", \"rationale\": \"Formal programme commitments and overseas labour concerns establish global responsibility. Material footprints operationalise supply-chain extension. Local planning emphasis does not negate outward commitments or prove global safeguards.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C01D06] Circular Economy Programme: Lessons and Recommendations 2020-2021\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"More than twenty municipal departments participated, from the City Management Team to policy departments and implementation services.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Strategy, coordination and monitoring dominate governance architecture. Civic coalitions and partner-led pilots establish community experimentation; global responsibility and equity initiatives remain additional purposes.\", \"secondary\": \"Community experimental\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Strategic use overlaps with Monitoring and Vision. The SDG-focused window provides contextual evidence; its local emphasis does not override explicit Doughnut commitments elsewhere.\", \"city\": \"Amsterdam\", \"institutional_depth\": {\"confidence\": 0.8, \"evidence\": [{\"document_title\": \"[C01D08] City of Amsterdam Voluntary Local Review 2022\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"This integrated approach fits within the broader framework of Doughnut Economics that was adopted by the city\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Explicit municipal adoption and strategic incorporation support institutional embedding. The SDG review pilot does not establish Doughnut-specific accountability, budgets or mandatory procedures.\", \"secondary\": null}, \"researcher_review_reason\": \"Verify strategic embedding and monitoring arrangements against underlying policy texts. Both reports concern C01D08; the registry alone supplies no substantive evidence from higher-authority policies.\", \"rq1_framework_use\": {\"confidence\": 0.85, \"evidence\": [{\"document_title\": \"[C01D08] City of Amsterdam Voluntary Local Review 2022\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"where the Doughnut Economy was introduced as a compass to bring material use closer to the debates on climate adaptation and energy neutrality\"}], \"primary\": \"Strategic\", \"rationale\": \"Explicit strategic integration supports primacy; Doughnut-specific monitoring supports the secondary code. Collective storytelling adds Vision, while SDG indicators alone establish no additional Doughnut monitoring.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.86, \"evidence\": [{\"document_title\": \"[C01D08] City of Amsterdam Voluntary Local Review 2022\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"a collective effort of the city and a number of (inter)national citizen organisations\"}], \"primary\": \"Collaborative\", \"rationale\": \"Joint municipal and civic portrait preparation establishes collaboration; municipal adoption supports Top-down. Academic VLR collaboration and Raworth’s presentation provide context without establishing dominant external introduction.\", \"secondary\": \"Top-down\"}, \"rq3_normative_orientation\": {\"confidence\": 0.98, \"evidence\": [{\"document_title\": \"[C01D08] City of Amsterdam Voluntary Local Review 2022\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"an economy that provides for the basic needs of everyone, without damaging the earth beyond its ecological limits.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit integration of basic needs and ecological limits establishes balance. The other window’s mixed social and environmental SDGs are consistent contextual evidence.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C01D08] City of Amsterdam Voluntary Local Review 2022\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"respect the health of the whole planet and the well-being of people worldwide and not only take local interests into account.\"}], \"primary\": \"Global responsibility\", \"rationale\": \"Explicit worldwide responsibility, overseas labour conditions and consumption footprints support both codes. Local SDG review priorities do not contradict these Doughnut-specific commitments; implementation remains unverified.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.87, \"evidence\": [{\"document_title\": \"[C01D08] City of Amsterdam Voluntary Local Review 2022\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"to align our monitoring practices and also our design principles.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Municipal strategy, monitoring and design principles establish the primary prototype. Explicit global commitments support the secondary; collaborative preparation alone does not establish community experimentation.\", \"secondary\": \"Global responsibility\"}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

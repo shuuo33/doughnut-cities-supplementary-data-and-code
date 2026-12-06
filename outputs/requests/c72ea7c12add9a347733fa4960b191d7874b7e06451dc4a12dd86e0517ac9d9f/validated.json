@@ -1,0 +1,114 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The case concerns a National Park rather than a city. Coding is restricted to this monitoring document window and does not establish characteristics of the complete corpus.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+      },
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The State of the Park report is an important synthesis of all the data being gathered in relation to the doughnut.  It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The document specifies recurring Doughnut assessments and a reporting mechanism linked to management-plan review. This supports institutional embedding in monitoring and review, while leaving actual delivery and implementation outcomes unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Outward responsibility cannot be confidently classified from this window: monitoring is framed around the National Park, but no substantive evidence establishes whether indicators cover external footprints or global responsibilities. Review additional windows before assigning a case-wide RQ4 code.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A series of indicators have been selected as the best metrics for understanding and tracking change in the National Park in relation to the Doughnut Economics:"
+      },
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+      },
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "Indicator selection, tracking, annual assessment, and periodic reporting dominate the framework's use. Feeding the resulting evidence into management-plan review provides a meaningful secondary strategic function.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Indicators were identified through detailed workshop sessions with expert contributions from BBNPA officers and the National Park’s Stakeholder Reference Panel."
+      },
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Monitoring and reporting will be inclusive of all partners taking action together."
+      },
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Provided by: Bannau Brycheiniog National Park Authority"
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "Joint indicator development by authority officers and the Stakeholder Reference Panel provides concrete evidence of collaboration. Authority provision and the formal monitoring arrangements also support a secondary top-down tendency. The original route of framework adoption is not established here.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It is therefore important to measure and report on progress towards achieving the missions, and on wider indicators of National Park sustainability – the extent to which ecological ceiling (Planetary Boundaries) and the social foundation (Sustainable Development Goals) are being breached."
+      },
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The ‘safe and just space’ in the middle of the ring which reflects ecological and human wellbeing in the unique context of Bannau Brycheiniog National Park."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The monitoring framework explicitly combines ecological ceilings, social foundations, and ecological and human wellbeing. The window does not establish a dominant emphasis on either side.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "The window does not substantively address supply chains, external footprints, global inequality, or transboundary responsibility. Its territorial monitoring focus alone is insufficient to establish a local inward orientation; references to Planetary Boundaries and action beyond the Park do not establish global responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+      },
+      {
+        "document_title": "Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The State of the Park report is an important synthesis of all the data being gathered in relation to the doughnut.  It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Doughnut indicators support recurring assessment, reporting, and management-plan review. Stakeholder involvement contributes to this governance process, but the window does not establish community experimentation, equity reform, or global responsibility as an additional dominant purpose.",
+    "secondary": null
+  }
+}

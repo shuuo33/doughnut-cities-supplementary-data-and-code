@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal reporting and investment assessment support early institutionalisation; preliminary tools and limited demonstrated decision influence retain pilot characteristics. Global responsibility remains prospective.",
+  "city": "Grenoble",
+  "institutional_depth": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C17D03] Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The environmental and social analysis grid has been deployed on around twenty projects in the 2024-2028 multi-year investment programme."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal municipal reporting, departmental coordination and investment assessment establish institutional embedding. Preliminary portraits, exploratory deployment and uncertain allocation effects preserve a substantial pilot tendency.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify routine budget influence, deployment counts, assessment tool’s explicit Doughnut linkage, and operational external-impact coverage. C17D02’s geographic attribution remains uncertain.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C17D03] Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "as a decision-making tool in the strategic prioritisation of investment projects in 2024."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Investment prioritisation and policy coordination establish strategic primacy; the city portrait supports diagnostic secondary. Workshops, narrative framing and evaluation add participatory, vision and monitoring tendencies.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C17D04] Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the City of Grenoble has launched the « Grenoble 2040 » dynamic."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Authoritative municipal initiation establishes government-led entry. Reported expert workshop collaboration supports a bounded collaborative secondary; planned co-construction and intercity exchange alone establish neither collaboration nor external introduction.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C17D04] Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "socially just and environmentally safe."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Formal policy framing and assessment integrate social justice, basic needs and wellbeing with ecological limits. Peripheral circularity material does not override this explicit dual commitment.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "[C17D05] Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Supply and traceability"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Territorial indicators and municipal assessments dominate. Supply and traceability criteria support supply-chain secondary; exported harms and child labour indicate prospective global responsibility, without demonstrated systematic implementation.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C17D04] Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "define target objectives and harmonise sectoral public policies;"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal strategy, investment assessment and coordination dominate. Reported citizen workshops support community experimental secondary, although distinct civic experimentation remains less established than administrative uptake.",
+    "secondary": "Community experimental"
+  }
+}

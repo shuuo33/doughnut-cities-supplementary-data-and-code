@@ -1,0 +1,130 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents a municipal youth consultation for the ecological and social transition plan, but contains no explicit reference to Doughnut Economics. Codes describe the consultation evidenced here; its specific relationship to the Doughnut framework requires verification elsewhere in the corpus. Measures and individual proposals are consultation material, not proof of adoption or implementation.",
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Propositions issues de la plateforme de consultation citoyenne"
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Durée : Septembre 2025 - 14 participations"
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "A bounded consultation exercise with recorded participation supports project-level activity. Municipal involvement and the listing of possible measures do not establish formal adoption, recurring accountability, budget allocation, or implementation of the Doughnut framework.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The substantive text establishes a youth consultation within transition planning, but does not explicitly identify Doughnut Economics as its organising framework. The framework-use and governance-prototype codes are therefore provisional. The window also leaves the adoption and implementation status of the consulted measures unresolved.",
+  "rq1_framework_use": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Propositions issues de la plateforme de consultation citoyenne"
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "PROPOSITIONS INDIVIDUELLES\nPropositions extraites en vrac, sans ordre particulier"
+      }
+    ],
+    "primary": "Participatory",
+    "rationale": "The dominant activity is gathering youth preferences and individual proposals through consultation. Vote counts describe consultation responses rather than monitoring policy performance. The connection between this participation and Doughnut Economics is not explicit in this window.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Par le Secteur Énergie et durabilité, avec la collaboration du Centre d’animation socioculturelle Palinzard (CAP)"
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Propositions issues de la plateforme de consultation citoyenne"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The municipal Energy and Sustainability Sector leads the documented exercise. Collaboration with CAP and citizen contributions provide a meaningful collaborative tendency, although the text does not establish shared decision authority or the original route through which Doughnut Economics entered city governance.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Mettre en place un budget participatif pour encourager des projets citoyens écologiques et sociaux"
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Améliorer l'accessibilité aux lieux publics pour toutes et tous (aménagements de l'administration, lisibilité du site, signalétique, ...)"
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Maximiser la production d'énergie solaire sur le territoire communal"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The consultation brings social accessibility, inclusion, recreation, and shared facilities together with energy, biodiversity, water, and circularity. The proposed participatory budget explicitly connects ecological and social projects. This supports an integrative orientation without establishing explicit use of Doughnut thresholds.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Améliorer la continuité des voies cyclables à Epalinges et avec les autres communes"
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Sauvegarder les espaces verts actuels des projets de construction"
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Favoriser la vente directe de légumes et fruits locaux"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The documented concerns focus on municipal and nearby mobility, amenities, green space, and local food. Circularity and reuse proposals do not explicitly connect these actions to external footprints, supply-chain impacts, or global justice. This classification applies only to the present window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.68,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Propositions issues de la plateforme de consultation citoyenne"
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Mettre en place un budget participatif pour encourager des projets citoyens écologiques et sociaux"
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Encourager et favoriser la création d'espaces partagés (ateliers, espaces de travail, etc.)"
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "Youth participation and proposals for citizen projects and shared spaces make community experimentation the closest prototype for this window. The exercise is municipally led, and the proposed activities are not demonstrated as implemented. Its specific status as a Doughnut governance prototype remains provisional.",
+    "secondary": null
+  }
+}

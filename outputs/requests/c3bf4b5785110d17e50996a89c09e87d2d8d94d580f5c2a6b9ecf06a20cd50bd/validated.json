@@ -1,0 +1,79 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "All supplied reports concern formal transition measures without an explicit Doughnut link. They establish the policy context, while Doughnut-specific attribution remains unresolved.",
+  "city": "Brussels Capital Region",
+  "institutional_depth": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In December 2021, the resources of Brusoc SA were strengthened via a 15 million euro recapitalization."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Existing financing and formal regional instruments establish institutional transition governance. Pilots remain significant; prospective commitments do not demonstrate completed implementation or Doughnut-specific embedding.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify the explicit connection between Doughnut Economics and the regional strategy. Formal transition governance is evidenced, but framework use and its entry route remain unconfirmed.",
+  "rq1_framework_use": {
+    "confidence": 0.2,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Strategic transition instruments appear throughout, but every report flags missing Doughnut attribution. Neither strategic use nor monitoring can be established specifically for the framework.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The framework for this will be submitted to the Government beforehand."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Regional authorities direct and finance transition measures, with meaningful civic, business and academic partnerships. These arrangements support provisional coding, not Doughnut's historical entry route.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Analyze the current situation of Brussels commerce in terms of sustainability by considering social and environmental dimensions;"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Social accessibility, inclusion, health and equity accompany environmental objectives across sectors. Ecological emphasis remains pronounced in production, materials, logistics and circularity.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This work on supply chains and logistical chains will also be conducted on a scale extending beyond the Brussels-Capital Region."
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Beyond-region supply chains, indirect impacts and lifecycle measures establish outward extension. Fair trade, human rights and child-labour engagement support limited global responsibility alongside substantial local priorities.",
+    "secondary": "Global responsibility"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.71,
+    "evidence": [
+      {
+        "document_title": "[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "COMINT 7: Integrate economic transition into the \"(neo-)export\" self-diagnostic"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Planning, regulatory alignment, financial incentives, decision tools and administrative coordination define the transition architecture. Its attribution to Doughnut remains provisional; no secondary prototype is established.",
+    "secondary": null
+  }
+}
