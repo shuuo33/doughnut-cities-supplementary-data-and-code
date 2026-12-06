@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The case is a national park rather than a city. This window documents a statutory management plan and explicit global responsibility commitments, but does not explicitly mention Doughnut Economics. Codes describe the evidenced governance characteristics; their attribution to Doughnut use requires researcher review.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Management Plan forms the statutory Well-being Plan for Bannau Brycheiniog (Brecon Beacons) National Park."
+      },
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To this end, Y Bannau: The Future, the Management Plan for Bannau Brycheiniog National Park is a plan of national significance and must be taken into consideration in the development of other statutory documents, such as Local Development Plans, Strategic Development Plans and other plans, programmes and policies which could have a bearing on the National Park and its special qualities."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text establishes a statutory plan with a formal relationship to other planning documents. This supports institutional depth for the management plan, but does not establish that Doughnut Economics itself has been institutionalised.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Doughnut Economics is not explicitly identified in this window. Formal planning, collaborative governance, integrated objectives and global responsibility are directly evidenced, but their relationship to the framework remains unverified here. RQ1 and RQ5 are therefore provisional interpretations of the plan's functions. No inference is made about evidence elsewhere in the corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.58,
+    "evidence": [
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Management Plan sets out five bold missions to shape the future of the National Park and is an invitation to other organisations and individuals to collaborate in making that future a reality."
+      },
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Management Plan is the key document that coordinates this collaborative task, to ensure that our collective action is done to deliver on our purposes and duty, and to conserve this area for the benefit of future generations."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant evidenced function is setting missions and coordinating collective action through a management plan. Classification as a mode of Doughnut framework use is provisional because the framework is not explicitly named. Consultation alone does not establish a distinct participatory use of Doughnut.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The National Park Authority is required by section 66(1) of the 1995 Environment Act to prepare and keep under review a Management Plan for their area."
+      },
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Plan is produced by the National Park Authority, however, it is developed in consultation with a range of stakeholders with the aim of defining a shared vision for the area."
+      },
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It is a shared task to be undertaken by all those who live/work in and/or have some statutory obligation to the area."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The authority produces the plan under a statutory obligation, making formal institutional leadership dominant. Stakeholder involvement in development and a shared implementation role support a meaningful collaborative tendency. This establishes the plan's governance arrangement, rather than the historical route by which Doughnut Economics entered it.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Management Plan for Bannau Brycheiniog (Brecon Beacons) National Park – a plan for the geographic area of the National Park – is critical in galvanising the action needed to respond to the climate, nature, and well-being crises, and to maintain the National Park’s special qualities for now and future generations."
+      },
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It is no good thinking solely about how our purposes and duty apply here in the National Park if, for example, our visitor economy is taking an unfair share of global carbon, contributing to climate change, inflating the housing market beyond local wages causing outmigration and service pressures in already deprived areas on our periphery."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The plan explicitly brings climate, nature and wellbeing together. Its visitor-economy example connects carbon impacts with housing affordability, displacement and deprivation, providing substantive evidence of integrated social and ecological concerns.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Our objective in implementing the National Park’s statutory purposes and duty is to contribute positively to this globally responsible well-being goal, and to avoid actions that could be to the detriment of the global environment, society, and economy."
+      },
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Our actions on the local level impact those systems, both directly and indirectly."
+      },
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It is no good thinking solely about how our purposes and duty apply here in the National Park if, for example, our visitor economy is taking an unfair share of global carbon, contributing to climate change, inflating the housing market beyond local wages causing outmigration and service pressures in already deprived areas on our periphery."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Global responsibility is an explicit objective and is substantiated by attention to unfair appropriation of global carbon and adverse effects beyond the park boundary. The window establishes a normative commitment and reasoning about transboundary impacts, without demonstrating operational footprint accounting or implementation outcomes.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.67,
+    "evidence": [
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Management Plan is the key document that coordinates this collaborative task, to ensure that our collective action is done to deliver on our purposes and duty, and to conserve this area for the benefit of future generations."
+      },
+      {
+        "document_title": "The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Our objective in implementing the National Park’s statutory purposes and duty is to contribute positively to this globally responsible well-being goal, and to avoid actions that could be to the detriment of the global environment, society, and economy."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant governance vehicle is a statutory strategy coordinating collective action and influencing other plans. Global responsibility is a meaningful additional orientation, explicitly attached to implementing statutory purposes and duties. Attribution of this prototype to Doughnut Economics remains provisional.",
+    "secondary": "Global responsibility"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window describes a transition from a public vision towards a shared sustainability road map. It supports an emerging strategic tendency, but does not establish completed adoption, implementation mechanisms, or institutional embedding.",
+  "city": "Barcelona",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Barcelona Moves Towards a New Economic Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "For all of these reasons, Barcelona is now working towards Doughnut Economics."
+      },
+      {
+        "document_title": "Barcelona Moves Towards a New Economic Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "sustainability initiatives which, on this occasion, will be based on and inspired by the principles of Doughnut Economics."
+      }
+    ],
+    "primary": "Narrative/advocacy",
+    "rationale": "The governmental post announces a direction and prospective application to sustainability initiatives. The window does not establish a completed Doughnut-based strategy, operational project, or accountable implementation mechanism.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Coding is provisional for this window. The source announces prospective strategic uptake, but does not demonstrate its implementation or institutional depth. Outward responsibility is not established. The other registry entries have not been used as substantive evidence.",
+  "rq1_framework_use": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Barcelona Moves Towards a New Economic Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The Doughnut Economics model is a response to the necessary change to which this declaration commits us."
+      },
+      {
+        "document_title": "Barcelona Moves Towards a New Economic Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "the Citizens Commitment to Sustainability, which is the road map through which the B+S network organisations and the City Council make a commitment to undertake sustainability initiatives which, on this occasion, will be based on and inspired by the principles of Doughnut Economics."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "Doughnut Economics primarily supplies a broad transformation narrative. Its intended role in the renewed sustainability road map also supports a strategic tendency, although operational integration is not demonstrated.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "Barcelona Moves Towards a New Economic Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "the road map through which the B+S network organisations and the City Council make a commitment to undertake sustainability initiatives"
+      },
+      {
+        "document_title": "Barcelona Moves Towards a New Economic Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "In order to do this, it has the support of the Doughnut Economics Action Lab (DEAL), the organisation jointly founded by Kate Raworth to help cities put the theory of Doughnut Economics into practice."
+      },
+      {
+        "document_title": "Barcelona Moves Towards a New Economic Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The Doughnut Economics model is a response to the necessary change to which this declaration commits us."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "The announced pathway combines commitments by network organisations and the City Council with expert support from DEAL. The Climate Emergency Declaration provides an additional governmental impetus. DEAL's support does not establish that external actors introduced the framework.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Barcelona Moves Towards a New Economic Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "to move from an economic model based on continual growth, which involves an ever-increasing consumption of natural resources and the multiplication of inequalities, to one that respects the planet’s ecological limits and guarantees a decent life for everyone."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The stated transformation explicitly joins ecological limits and resource consumption with inequalities and a decent life for everyone.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.25,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "References to consumption and planetary limits do not specify external footprints, supply chains, transboundary effects, or global justice. This window also provides insufficient evidence to confidently classify the orientation as primarily inward. No conclusion about the complete corpus follows.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.63,
+    "evidence": [
+      {
+        "document_title": "Barcelona Moves Towards a New Economic Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "the Citizens Commitment to Sustainability, which is the road map through which the B+S network organisations and the City Council make a commitment to undertake sustainability initiatives which, on this occasion, will be based on and inspired by the principles of Doughnut Economics."
+      },
+      {
+        "document_title": "Barcelona Moves Towards a New Economic Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "We also aim to make full use of this time of change to rethink the way the B+S network works, in order to generate a greater impact."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The clearest proposed governance application is to orient a shared sustainability road map and associated initiatives. Network reorganisation suggests a civic coalition tendency, but concrete participation processes, experiments, and local pilots are not described sufficiently to assign a secondary prototype.",
+    "secondary": null
+  }
+}

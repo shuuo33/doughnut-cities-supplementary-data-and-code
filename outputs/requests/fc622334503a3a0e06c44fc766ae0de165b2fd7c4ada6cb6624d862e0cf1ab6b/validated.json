@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents a government-hosted, participatory City Portrait exercise with substantial diagnostic content. Existing targets and performance data do not by themselves establish a recurring Doughnut monitoring system or formal institutional embedding. External environmental impacts are explicit, but the boundary between supply-chain extension and global responsibility remains interpretive.",
+  "city": "Portland",
+  "institutional_depth": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "On Sept. 26, 2019, the City of Portland hosted the first of three Thriving City Initiative (TCI) workshops with a diverse group of stakeholders."
+      },
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The group then examined Portland's City Portrait, which brings together existing city targets and recent data on city performance for each of the four lenses."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The documented activity is a workshop programme using an exploratory City Portrait. Government hosting and the inclusion of existing policy targets support public-sector involvement, but this window does not establish formal adoption, implementation responsibilities, dedicated budgets, or recurring reporting for the framework.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review the provisional distinction between participatory diagnosis and institutional monitoring, and between supply-chain extension and global responsibility. The window explicitly identifies outsourced environmental impacts but provides limited evidence of an accompanying global responsibility commitment. The City Portrait is described through TCI and its four lenses without explicitly naming Doughnut Economics in this window. No substantive claims are drawn from the other documents' registry entries.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Working in small groups, participants used Portland's City Portrait to explore the stories of everyday objects to unveil the rich interconnections between the four lenses and understand the dynamics and impacts of the city better."
+      },
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With this new perspective, participants then uncovered the underlying forces that drive the city's current consumption-intensive behavior and lifestyle patterns (called \"drivers\")."
+      },
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The group then examined Portland's City Portrait, which brings together existing city targets and recent data on city performance for each of the four lenses."
+      }
+    ],
+    "primary": "Participatory",
+    "rationale": "The dominant documented use is to organise stakeholder workshops, small-group exploration, and collective vision-making. Diagnostic use is also substantial: participants compare targets and current conditions and identify underlying drivers. The presence of performance data alone does not establish ongoing monitoring.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "On Sept. 26, 2019, the City of Portland hosted the first of three Thriving City Initiative (TCI) workshops with a diverse group of stakeholders."
+      },
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Participants were introduced to TCI's City Portrait model and its four different lenses (social, ecological, local and global), which allow local government, community leaders, and stakeholders to examine the current state of a city and create a vision for a thriving place."
+      },
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "They created the following first expression of a vision for a Thriving Portland for each of the Deep Drivers (words are theirs):"
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "Stakeholders undertake substantive joint diagnosis and vision creation within a city-hosted process. Top-down entry is a meaningful additional tendency because the municipal government convenes the workshops and multiple public departments participate. The window does not establish who originally introduced the framework or demonstrate external control of the process.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Participants were introduced to TCI's City Portrait model and its four different lenses (social, ecological, local and global), which allow local government, community leaders, and stakeholders to examine the current state of a city and create a vision for a thriving place."
+      },
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This results in innovations in finance, like the creation of a Portland “P-Corp” Program (a localized B-Corps program), in everybody having their fundamental basic needs met and having a deeper connection to the environment."
+      },
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The tree canopy covers the whole city of Portland, not just some neighborhoods, and there is connectivity between our green areas, with green belts running through the city."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The four-lens structure explicitly integrates social and ecological concerns. Workshop visions connect basic needs, equity, environmental quality, and equitable access to nature. Social equity receives substantial attention within this integrated orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "50-60% of China's air pollution is associated with products and services that are exported to other countries including the US."
+      },
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Land is cleared worldwide to produce food that is consumed in the US. Beef production requires more than 50 times more land than plant-based foods."
+      },
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "CITY TARGET/2030 Reduce consumption-related emissions by encouraging sustainable consumption"
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "The portrait explicitly recognises environmental impacts embodied in imports, food consumption, and consumption-related emissions. These support an outward extension beyond territorial impacts. The international examples concern US consumption generally; this window provides a less explicit account of Portland's own responsibility for systematic outsourcing, global inequality, or labour conditions, so Global responsibility is not assigned.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Working in small groups, participants used Portland's City Portrait to explore the stories of everyday objects to unveil the rich interconnections between the four lenses and understand the dynamics and impacts of the city better."
+      },
+      {
+        "document_title": "Exploring Portland's City Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Participants were then invited to imagine alternative, thriving visions for their city by considering the following prompt: “Imagine that you wake up in a Thriving Portland in 2025, and this Deep Driver has been transformed. What is city life like now?\""
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "The demonstrated governance activity centres on stakeholder participation, exploratory diagnosis, and collective experimentation with possible futures. Equity reforms and policy instruments appear in participants' visions, but this window does not establish their implementation or incorporation into government strategy. The prototype classification applies to the documented workshop process and does not imply grassroots initiation.",
+    "secondary": null
+  }
+}

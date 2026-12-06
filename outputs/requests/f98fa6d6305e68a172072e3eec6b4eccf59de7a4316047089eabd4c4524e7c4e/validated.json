@@ -1,0 +1,120 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": true,
+  "boundary_case_note": "The case concerns a National Park and its authority rather than a city municipality. Codes describe the governance evidenced in this window only.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the National Park will put resource into monitoring the impacts of this plan, reporting on them, and advocating for further action where the data shows us the plan is not being effective."
+      },
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This chapter looks at each sector of the Doughnut and defines how we want to measure our progress towards the just and safe space."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text embeds Doughnut-based measurement within the plan's monitoring and reporting arrangements and commits authority resources to this work. This supports formal governance incorporation, although actual delivery and reporting performance are not demonstrated in this window.",
+    "secondary": null
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "For that reason it provides the most appropriate tool to help us monitor our progress in delivering this plan. We can use the key indicators of the Doughnut to measure the progress made towards lasting social and environmental sustainability for the Park."
+      },
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The plan is based on the primary goal to enable the users of the Park:"
+      },
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To visualise this goal we use an adapted version of Kate Raworth’s Doughnut Model of planetary and social boundaries."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "The dominant use is explicitly indicator-based progress measurement. Strategic use is also meaningful because the adapted Doughnut expresses the plan's primary goal and guides assessment of its delivery.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the National Park will put resource into monitoring the impacts of this plan, reporting on them, and advocating for further action where the data shows us the plan is not being effective."
+      },
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The urgency of the issues we face mean that we must ensure that we embed its delivery into everything we do, whilst working with our partners to encourage them to do the same."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "This window presents authority-led implementation and resourcing. Partners are mentioned, but their roles and contributions are insufficiently specified to establish meaningful joint governance or a Collaborative secondary code. The original route of framework introduction is not established.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To utilise the natural resources of the Park within planetary boundaries (not use more of natural resources than the Earth can sustain for the benefit of future generations)"
+      },
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Whilst at the same time ensuring all people have enough resources to meet their basic needs (achieving the wellbeing goals) by raising living standards above the social foundation"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The plan explicitly joins resource use within planetary boundaries with meeting basic needs and raising living standards above the social foundation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The plan is based on the primary goal to enable the users of the Park:"
+      },
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We can use the key indicators of the Doughnut to measure the progress made towards lasting social and environmental sustainability for the Park."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The stated operational focus is the Park, its users, and its sustainability. Planetary boundaries supply an ecological frame, but this window does not explicitly address external footprints, supply chains, or global justice. This classification does not establish their absence elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "For that reason it provides the most appropriate tool to help us monitor our progress in delivering this plan."
+      },
+      {
+        "document_title": "Measuring, Monitoring, Evaluating and Reportin",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We take a long term view on this action, and for that reason it has been necessary to develop a series of indicators along a trajectory over a period of about 50 years."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Doughnut indicators support long-term plan delivery, progress assessment, and corrective action. Social needs are part of the integrated goal, but this window does not demonstrate a distinct social-policy reform programme warranting an Equity reform secondary code.",
+    "secondary": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Hampshire’s evidenced application is a highways pilot. Both Winchester reports concern a separate authority; their proposed strategies, participation and global aspirations cannot establish Hampshire’s uptake.",
+  "city": "Hampshire County Council",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C18D01] Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "adapting the doughnut economic model for highways delivery, and scoring highway innovations"
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Adaptation and scoring occur within a highways trial programme. Intended adoption into routine operations does not demonstrate completed institutional embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "County classifications rest on weight-C pilot evidence. Verify subsequent embedding and external introduction; retain Winchester material separately unless an explicit county adoption link is established.",
+  "rq1_framework_use": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C18D01] Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "to develop a holistic decision-making tool for highway services, which better informs the social and environmental impacts of highway service delivery."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Decision-tool development establishes strategic use. Innovation scoring supports a secondary monitoring tendency, although recurring Doughnut performance reporting is unproven.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C18D01] Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Working with Circle Economy and Doughnut Economics Action Lab, to develop a holistic decision-making tool for highway services"
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "Joint development with specialist organisations supports collaboration; council programme leadership supports top-down entry secondarily. External funding and participation do not establish external introduction.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C18D01] Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The project is seeking to promote a step change in the normalisation and uptake of zero carbon techniques, solutions, and materials"
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Highway decarbonisation dominates objectives. Explicit consideration of social and environmental impacts supports secondary integration, while specific social outcomes remain unspecified.",
+    "secondary": "Balanced-integrative"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "[C18D01] Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Three Hampshire corridors have been selected as test beds for trialling innovations."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Demonstrated responsibility concerns county highways and infrastructure. Materials references alone do not establish external footprint accountability; Winchester’s global aspirations cannot be attributed to Hampshire.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C18D01] Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "scoring highway innovations to support a data led approach to undertaking practical changes on the trial corridors"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The application develops public-service decision tools and operational assessment. Council-led trials support strategic governance; Winchester’s civic experimentation does not establish a Hampshire secondary prototype.",
+    "secondary": null
+  }
+}

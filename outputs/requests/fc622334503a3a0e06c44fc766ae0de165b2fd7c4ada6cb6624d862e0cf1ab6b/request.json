@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 3/4; document character range [0, 15625).\nDocument ID: C31D03. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Portland\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C31D01 | About the TCI Pilot Project | C | Other | False | False | low |\n| C31D02 | How Can Portland Work Toward a Thriving Recovery from COVID-19? | B | Other | False | False | low |\n| C31D03 | Exploring Portland's City Portrait | B | City Portrait/Report | False | False | high |\n| C31D04 | Sustainable Consumption and Production Report and Two-year Workplan | A | Plan | False | True | high |\n\nPolicy-text evidence:\nExploring Portland's City Portrait\nTime: September 28, 2019\nProvided by: Bureau of Planning and Sustainability, BPS\nAvailable at: https://www.portland.gov/bps/climate-action/thriving-cities/news/2019/9/28/exploring-portlands-city-portrait \nType: Report (Portland.gov)\n\nOn Sept. 26, 2019, the City of Portland hosted the first of three Thriving City Initiative (TCI) workshops with a diverse group of stakeholders.\n\nCity Portrait\nParticipants were introduced to TCI's City Portrait model and its four different lenses (social, ecological, local and global), which allow local government, community leaders, and stakeholders to examine the current state of a city and create a vision for a thriving place.\nThe group then examined Portland's City Portrait, which brings together existing city targets and recent data on city performance for each of the four lenses.\nWorking in small groups, participants used Portland's City Portrait to explore the stories of everyday objects to unveil the rich interconnections between the four lenses and understand the dynamics and impacts of the city better.\nDeep Drivers of unsustainable consumption\nWith this new perspective, participants then uncovered the underlying forces that drive the city's current consumption-intensive behavior and lifestyle patterns (called \"drivers\"). These \"Deep Drivers\" were identified as:\nCapitalism (short-term profit)\nStatus/success = stuff\nSocial inequity\nDisconnect between people and nature\nLack of community space\nBasic needs are not prioritized\nThriving vision\nParticipants were then invited to imagine alternative, thriving visions for their city by considering the following prompt: “Imagine that you wake up in a Thriving Portland in 2025, and this Deep Driver has been transformed. What is city life like now?\" They created the following first expression of a vision for a Thriving Portland for each of the Deep Drivers (words are theirs):\n\nCapitalism serves people, planet and profit\nsketch of three overlapping circles depicting profit, housing, and nature, with an equal sign on the circles' intersection\n\"In 2025, Portland will have changed capitalism so that it instils the values of people, planet and profit. This results in innovations in finance, like the creation of a Portland “P-Corp” Program (a localized B-Corps program), in everybody having their fundamental basic needs met and having a deeper connection to the environment. Initiatives include a City of Portland Bank, river taxis, 30-hour workweeks, the creation of community investment trusts, a public takeover of utilities, more community charging infrastructure, more habitat downtown, and more.\"\nStatus/success = I have enough\nSketch of a fire with text \"I have enough\"\n\"When we wake up in 2025 in a thriving future, Portland will sound quieter — there will be less noise from trucks and more birdsong, [and] water and air quality will be improved as diesel and other pollution from freight will be dramatically reduced. Portland will look different — there will be more smaller houses as well as communal living facilities, here will be no billboards or other advertising, there will be fewer shopping malls and no need for storage facilities, leaving more room for community gardens, parks, and other community space. Rather than more stuff, success will be defined by more time: more time to spend with family and friends, to cook meals at home, and for hobbies and recreational activities. There will be better work/life balance with less focus on careers and shorter workweeks. Simplicity and minimalism will be valued. Our city government will play an active role in creating community space and connection. Our city government will measure what we value, including the percentage of employees who have taken a paid vacation, and the percentage of residents who report that they have enough. There will be systems in place to ensure that people who do not have enough can get enough (meet their basic needs).\"\n\nSocial equity\nsketch of people surrounded by words education, community, health, work, transport, leadership, basic needs\n\"When we wake up in 2025, we know we live in a community where social inequities have been overcome. Reparations for past harms have been acknowledged and paid. In our neighborhoods we hear a diversity of languages and experience a diversity of cultures that are accepted and celebrated. The community and its individuals have agency and leadership. Our mayor is a Cowlitz woman. We provide for our community’s health and wellness without regard for one’s race, income or circumstances. We meet everyone’s basic needs and provide access to transportation and education, to whole and fresh foods, and to natural spaces throughout the community where we can gather together as one. Ours is a resilient community that embraces local wealth building (natural, social, and human capital) and we are stronger for it.\"\n\nConnections between people and nature\nsketch of the Willamette River with trees on both sides and train tracks going to coast and Mt. Hood\n“Imagine a world where you are getting out into nature every day, including during your workday. This means that we are bringing nature here. It’s not this abstract concept that we go to, but something that is present and accessible to everyone. We have eco-roofs, pollinator pathways that run through the city, you can swim in the Willamette River (and it’s crystal clear). We have access to more parks and healthy food, not only because we value them, but because we fund them. The tree canopy covers the whole city of Portland, not just some neighborhoods, and there is connectivity between our green areas, with green belts running through the city. All Portlanders feel safe accessing their natural areas and have increased 'street-smarts' as well as 'nature-smarts,' with a basic understanding of how these systems function.”\n\nCommunity space is available\nSketch of box with \"share resources\" noting opportunities like electronics, kitchen, garden, and transportation written around it.\n\"In order to create more community, a community space is required — like a Community Center. This is an OPEN and FREE space, where people can come and go freely. The Center would include a tool library, a community garden, offer classes like cooking and repairs, and provide support for those who need an extra hand to take care of children or elderly. This space will be open and connected to other similar centers around the city, and it would be run by community members who receive fair wages to help run the place.\"\n\nBasic needs are prioritized\nSketch of houses, trees, bus, vegetables, hospital, people with sticky notes as labels\n\"Portlanders no longer accept the status quo of residents' basic needs no longer being met, such as housing, nutrition, and mobility. A key value of a thriving Portland is a commitment to people and community, and ensuring that the most vulnerable groups are not overlooked. Just like a grandmother being mugged on the street, residents should rise up at the sight of suffering and act to ensure solutions are implemented. Everyone has a role in community development and are rewarded for their participation.\"\nThe following departments and organizations were part of the journey:\nMultnomah County Office of Sustainability\nOffice of Commissioner Amanda Fritz\nOregon Department of Environmental Quality\nPortland Bureau of Emergency Management\nPortland Bureau of Environmental Services\nPortland Bureau of Parks and Recreation\nPortland Bureau of Planning and Sustainability\nPortland Bureau of Transportation\nPortland City Attorney’s Office\nPortland City Auditor’s Office\nPortland City Budget Office\nPortland Clean Energy Fund\nPortland Fire and Rescue\nPortland Housing Bureau\nPortland Office for Community Technology\nPortland Office of Management and Finance\nPortland Water Bureau\nProsper Portland\nWHAT WOULD IT MEAN FOR THE PEOPLE OF PORTLAND TO THRIVE?\nMEANING FOR PEOPLE\nCITY TARGET\nCITY STATUS\nHEALTH\nAvoid or mitigate negative health impacts and provide opportunities for Portlanders to improve health.\nLife expectancy in Portland is 80.5 years, 1/2 year higher than the national average.\nHOUSING & ENERGY\nStrive to produce and provide at least 10,000 new regulated affordable and efficient housing units, of which at least 5,000 will be affordable to households in the 0-80% MFI level. Target Year: 2035\nThe Portland Housing Bureau has exceeded its anticipated 500 new affordable housing units a year and is on track to reach the 10,000 new regulated affordable housing units in the next 10 years.\nWATER\nAll Portlanders have safe and reliable water, wastewater and storm water services. Target Year: 2035\nThe Portland water system has a drinking water supply that meets the needs of 882,000 residents, more than one-quarter of Oregon's population.\nFOOD\n90% of Portlanders live within a half-mile of a market or store that sells healthy, affordable food. Target Year: 2035\n14% of Oregonian households are food insecure.\nCONNECTIVITY\n80% of Portlanders live in \"complete neighborhoods\" with safe and convenient access to goods and services. Target Year: 2035\n43% of Portlanders have convenient access to transit, jobs, and daily needs.\nCOMMUNITY\nEnsure a safe and peaceful community by fostering community responsibility, civic engagement and preparedness. Target Year: 2035\n95% of Portland neighborhoods have active Neighborhood Emergency Teams. Over 60% of Portlanders feel satisfied with Portland as a place to be a part of a community.\nCULTURE\nSupport a thriving arts and culture community including a diverse range of arts and culture organizations with open access to their venues.\n25% of citizens believe that Portland has a good arts and culture scene (because no other method of measuring).\nPEACE & JUSTICE\nPortland continues to have among the lowest rates of violent crime and is comparable to similar cities. Target Year: 2035\nThe homicide rate is 2.3 per 100,000 residents, 1/2 the national average.\nSOCIAL EQUITY\nPortland is prosperous, healthy, equitable and resilient. All residents share in these positive outcomes. Target Year: 2035\nIncome inequality is 6% lower than the national average.\nPOLITICAL VOICE\nCommunity members have meaningful opportunities to participate in and influence all levels of planning and decision-making.\n67% of Portlanders feel that they do not have the power to influence political outcomes.\nEQUALITY IN DIVERSITY\nPortland supports employment opportunities and economic inclusion efforts for all residents.\nIn 2013, people of color earned 25% less than whites on average.\nJOBS\nClose the employment gap rate between white workers and workers of color by 2020.\nIn 2015, the unemployment rate for workers of color in Portland was 9%, compared with 5.2% for white workers.\nINCOME\n90% of households are economically self-sufficient. Target Year: 2035\n12% of Portland households in 2015 did not meet their basic needs.\nEDUCATION\nHigh school graduation rates and college enrollment rates are high. Target Year: 2035\n87% of youth graduate from high school and obtain some form of higher education.\nMOBILITY\n70% of commuters walk, bike, or take public transit to work. Target Year: 2035\n85% of trips are made by sustainable modes of transport including public transit.\nWHAT WOULD IT MEAN FOR PORTLAND TO THRIVE WITHIN ITS NATURAL HABITAT?\nAIR QUALITY REGULATION\nHOW NATURE DOES IT\nPORTLAND IS\nPlants capture airborne contaminants in the air and improve air quality.\nImproving air quality by planting local plants near sources of pollution.\nCITY TARGET/2035\nCITY STATUS\nAll Portlanders have a cleaner, safer, and livable natural experience in their daily lives.\nCurrent air pollution is 5% to 20% higher than the state limit.\nCARBON SEQUESTRATION\nHOW NATURE DOES IT\nPORTLAND IS\nGrowing plants absorb carbon from the air to create biomass.\nPlanting trees and using building materials that capture and CO2 rather than release it.\nCITY TARGET/2030\nCITY STATUS\nSequester more carbon from treed green infrastructure and natural areas.\nIn 2005, 1.4 MM tons of CO2 were sequestered due to the development and management of the urban forest.\nCLIMATE REGULATION\nHOW NATURE DOES IT\nPORTLAND IS\nPlants and trees regulate forest temperatures through evapotranspiration, transpiration and shading.\nReducing the urban heat island effect by using native vegetation on green roofs and providing more trees in the city.\nCITY TARGET/2030\nCITY STATUS\nReduce risks and impacts from heat, drought and wildfire by preparing for hotter, drier summers with an increased incidence of extreme heat days.\nPortland's urban heat island effect is the 4th strongest in the US, 4.2°F hotter than neighboring rural areas.\nWATER REGULATION\nHOW NATURE DOES IT\nPORTLAND IS\nGrasslands and wetlands manage overflow from rivers and maintain the water quality.\nCreating green roofs that filter and clean water by using native plants and microorganisms.\nCITY TARGET/2035\nCITY STATUS\nWatershed health is improved, and the Willamette River and local streams meet water quality standards.\nPortland's green infrastructure captures and filters 2 billion gallons of stormwater run-off each year.\nHABITAT SUPPORT\nHOW NATURE DOES IT\nPORTLAND IS\nThe various habitats in the area support local ecosystems and diverse biodiversity.\nPromoting low-quality habitats by landscaping with native species chosen from the Willamette Valley.\nCITY TARGET/2035\nCITY STATUS\nThe urban forest canopy, natural habitat corridors, and habitat borders, and green roofs can be found throughout the community.\nPortland's tree canopy covers about 26% of the land.\nEROSION PROTECTION\nHOW NATURE DOES IT\nPORTLAND IS\nSoil biodiversity plays a valuable role in managing pollution and managing erosion.\nImproving soil biodiversity by reducing paving and using native plants as ground cover.\nCITY TARGET/2030\nCITY STATUS\nReduce risks and impacts from landslides by preparing for warmer winters with the potential for more intense rain events.\nThere are currently an average of 20 landslides per year in the City of Portland, costing $1.5 - $3 million in losses per year.\nOCEAN ACIDIFICATION\nCO2 dissolved in oceans has increased ocean acidity by 30% since the beginning of the Industrial Revolution.\nEXCESSIVE FERTILIZER USE\nFertilizers are extensively used to boost crop yields but can damage the quality of soil and waterbodies. \nUp to 25% of US lakes are at risk from excessive fertilizer run-off.\nOVERFISHING \n70% of global fish stocks are fished at or beyond their limits.\nFRESHWATER WITHDRAWALS\nGlobal freshwater withdrawals have tripled over the past 50 years, with 70% of withdrawals due to agriculture.\nNON-CIRCULAR WASTE\nPortland generates nearly 1.4 tons of waste per person each year - 45% goes to landfills and 55% is recycled or converted to energy. CITY TARGET/2030 Recover 90% of all waste generated.\nEXCESSIVE LAND USE\nLand is cleared worldwide to produce food that is consumed in the US. Beef production requires more than 50 times more land than plant-based foods.\nOZONE-LAYER DEPLETION\nSince 1986, global use of ozone-depleting substances has declined by over 90%.\nAIR POLLUTION\n50-60% of China's air pollution is associated with products and services that are exported to other countries including the US.\nCLIMATE CHANGE\nMultnomah County's CO emissions fell 20% from 1990 to 2013, but plateaued around 15% by 2017. This is largely due to an 8% increase in transportation sector emissions from 1990 to 2017. \nCITY TARGET/2050 Reduce local carbon emissions by 80% from 1990 levels. \nCITY TARGET/2030 Reduce consumption-related emissions by encouraging sustainable consumption\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

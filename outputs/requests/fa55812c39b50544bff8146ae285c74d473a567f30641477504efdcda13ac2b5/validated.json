@@ -1,0 +1,150 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window places Grenoble between project/pilot and institutional/governance depth: the Doughnut-derived tool has been applied to investment-programme projects and connects to established decision processes, but remains an initial trial with governance arrangements still being developed. Local responsibility dominates, with a meaningful supply-chain extension.",
+  "city": "Grenoble",
+  "institutional_depth": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The environmental and social analysis grid has been deployed on around twenty projects in the 2024-2028 multi-year investment programme."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "These suggestions have been forwarded to the project leaders so that they can take them into account and make any necessary adjustments to the projects before they are validated and implemented."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Designed as part of a cross-cutting, exploratory approach, the tool is being implemented gradually, allowing for regular, repeated adjustments."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "An inter-disciplinary committee with responsibility for the rollout of the framework is currently being set up, and will be gradually joined by representatives from each strategic department or service."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Actual application to the municipal investment programme and feedback to project leaders support an operational governance classification. However, this is early embedding: exploratory deployment and an unfinished committee justify retaining project/pilot as a substantial secondary tendency. The window does not establish mandatory use, recurring reporting, or demonstrated changes to final allocations.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Review the institutional-depth boundary: the report documents operational use within investment planning, but also describes an initial trial and arrangements still being established. It reports around twenty projects deployed and elsewhere around thirty trial projects, without clarifying the difference. These uncertainties concern this window and do not establish absence of deeper institutionalisation elsewhere in the corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Following the publication of the first diagnosis in the form of a Doughnut Portrait of the area (December 2022) and the analysis of Grenoble City Council's main plans and policy strategies, a decision-making tool has been developed to help with the prioritization and allocation of the local authority's investment projects."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In order to share the concept with the citizens of Grenoble, various workshops are organised on a regular basis in order to question our current lifestyles at an individual and collective level, and explore those we would like to see in the medium and long term."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It is also intended to improve the monitoring and reporting of the City Council's actions, and could contribute to the sustainable development report published each year by giving an account of the transition-related activities carried out in the local area."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant application is an investment-prioritisation and project-redirection tool linked to municipal policy objectives and departmental coordination. Regular public workshops provide a substantial participatory application. Diagnostic origins and monitoring ambitions are present, but the window primarily documents decision support; recurring monitoring remains partly prospective.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Grenoble City Council wanted to explore the operational potential of Doughnut Economics as a key to analysing local authority investment projects by systematically assessing their cumulative effect on planetary boundaries and social justice issues."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Finance and Management Control Department pre-selected the projects on the basis of their stage of completion, their impact on the region, and their technical qualities."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With the aim of getting workshop partici-pants to really feel and experience the concept of the Doughnut, an experience-based, immersive approach was developed in collaboration with Rob Shorter, a colleague of Kate Raworth."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal leadership and administrative departments direct the operational application and project selection. Joint development of the public-workshop approach with an external expert supports a secondary collaborative tendency. Network inspiration does not establish that the city's uptake was primarily externally introduced.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This tool has been designed in the opposite way, putting all impact criteria on the same level and taking the view that all of the issues addressed are equally important in moving towards an ecologically safe and socially just space, as advocated in Doughnut Economics."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Grenoble City Council wanted to explore the operational potential of Doughnut Economics as a key to analysing local authority investment projects by systematically assessing their cumulative effect on planetary boundaries and social justice issues."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The framework explicitly combines planetary boundaries with social justice and assigns equal importance to its environmental and social criteria. This is a stated design principle as well as an operational assessment structure.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Drawing heavily on Doughnut Economics, this framework is intended to cover a wide range of environmental and social aspects where the local authority has administrative and political jurisdiction and can take action at its own level."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "About, by, and for the Grenoble area and the inhabitants of the City of Grenoble"
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It also takes into account all stakeholders directly or indirectly impacted by the project, from regular council employees, service providers, and suppliers, to users, beneficiaries, and citizens."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Origin of resources, raw materials and materials (local, national, international)"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The main assessment scopes concern municipal operations, the Grenoble area, and its inhabitants. Supplier inclusion and explicit tracking of material origins extend responsibility into supply chains. The window does not substantiate a systematic global-justice or outsourcing-responsibility orientation; its external scope principally means the local area outside the municipal organisation.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Ultimately, this decision-making tool aims not only to bring public policies and the general direction of travel of the local authority's budgetary policy more into line, but also to disseminate a new reference framework for developing and implementing projects that systematically take into account the environmental and social impacts which are sought, expected, and generated."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With citizen workshops, exhibitions, and corporate sessions, visitors were invited to discover, explore, and apply this concept by picturing themselves in a positive future."
+      },
+      {
+        "document_title": "Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Regulatory constraints, the impact of post-poning projects, financial issues, and policy priorities remain the dominant criteria in project decision-mak-ing and allocation."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant prototype uses Doughnut Economics to support municipal investment decisions, policy alignment, evaluation, and coordination. Public workshops and immersive experimentation provide a meaningful secondary community-experimental tendency, although these activities are municipality-led. The tool informs political judgement, and the report explicitly acknowledges that other criteria remain dominant in final decisions.",
+    "secondary": "Community experimental"
+  }
+}

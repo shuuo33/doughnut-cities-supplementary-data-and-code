@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The integrated reports support institutional use beyond a participation pilot: C02D05 reports a completed Donut assessment of all climate-concept measures, while C02D04 reports council adoption of the climate concept. However, the supplied material does not establish that the adopted version retained every Donut provision in the final draft, and the sustainability budget remains prospective. The city's broad integrative orientation also coexists with predominantly ecological implementation.",
+  "city": "Bad Nauheim",
+  "institutional_depth": {
+    "confidence": 0.86,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "C02D05 provides the strongest operational evidence: all climate-concept measures reportedly underwent a Donut Check, and the framework informs municipal strategic coordination and proposed budget steering. C02D04 separately documents council adoption of the climate concept. Together these support institutional use more strongly than the narrative and pilot classifications warranted by the narrower C02D01–C02D03 windows. This judgement rests on reported policy assessment and strategic incorporation; it does not assume that the prospective sustainability budget operates or that all final-draft provisions survived adoption.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Original source texts were not supplied, and the reports combine quotations and paraphrases in a single evidence field. Character-by-character verification against the sources is therefore unavailable; all evidence lists are empty to avoid presenting unverified text as exact source excerpts. Review should verify the adopted climate concept against C02D05's final draft, confirm retention of Donut provisions, and establish whether the proposed sustainability budget and any Donut-specific reporting are operational.",
+  "rq1_framework_use": {
+    "confidence": 0.94,
+    "evidence": [],
+    "primary": "Strategic",
+    "rationale": "C02D02 assigns the framework a municipal goal-setting and steering role, C02D03 reports its implementation as a control tool, and C02D05 substantiates this direction through completed assessment of climate measures and proposed Donut-based administrative and political budget decisions. These operational details outweigh the narrower participatory emphasis of C02D01 without displacing it: residents, municipal experts and civic organisations jointly developed and evaluated measures using the Doughnut's dimensions. Participatory is therefore the strongest secondary function. Vision remains a supporting role across C02D01–C02D03, and the completed Donut Check adds a diagnostic function. C02D04's general climate monitoring and international discussions in C02D03 do not establish operational Donut-specific monitoring.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.93,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "Municipal ownership is established across the reports through council initiation of participation in C02D01, the city's steering claims in C02D02–C02D03, and administrative staffing and strategic integration in C02D05. Collaborative is a substantial secondary tendency: C02D01 directly documents joint Doughnut-related measure development by citizens and municipal experts, while C02D04–C02D05 describe substantive Climate Forum participation in the climate concept. Collaboration characterises policy development, whereas municipal authority provides the strongest evidence of governance entry. External consultancy and DEAL-organised exchange do not establish external introduction of the framework.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.89,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "The city-wide sustainability statement in C02D02 explicitly joins human wellbeing and responsible resource use, making integration the strongest account of the framework's overarching normative purpose. C02D05 reinforces this through the joint pursuit of carbon reduction and local quality of life. Ecological-ceiling oriented is a strong secondary tendency in implementation: C02D01's participation programme centres on six ecological dimensions, and C02D04–C02D05 concentrate on emissions, energy, resources and mobility. The length or number of climate-policy windows does not override the broader municipal statement. C02D03 offers supporting holistic language, but its repeated wording and framework-level references provide weaker evidence than C02D02.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [],
+    "primary": "Local inward focus",
+    "rationale": "Across C02D01–C02D05, the dominant objectives concern local liveability, environmental conditions, energy, transport and territorial emissions. C02D05 nevertheless establishes a limited supply-chain extension through recorded indirect energy-procurement emissions and a proposed sustainable, fair and climate-friendly procurement measure. Its territorial accounting explicitly excludes some consumption factors, limiting the breadth of that extension. These findings concern the wider municipal programme; a distinct Donut-specific external-footprint mechanism is not established. References to all people in C02D02 and international exchange in C02D03 do not substantiate global justice, labour-condition or systematic outsourcing responsibilities.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.93,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "The strongest framework-specific evidence concerns municipal steering: C02D02–C02D03 describe a control tool, and C02D05 reports completed policy assessment, cross-departmental strategic integration and proposed budget steering. C02D01 establishes a meaningful community experimental tendency through a future workshop, citizen co-development and public deliberation. C02D04 adds context about collaborative climate governance, but its mechanisms should not independently be attributed to the Doughnut. The supplied reports do not establish social-policy reform or global responsibility as the dominant governance purpose.",
+    "secondary": "Community experimental"
+  }
+}

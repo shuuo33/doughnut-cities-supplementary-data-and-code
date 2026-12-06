@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains Nanaimo City Plan policy summaries but no explicit reference to Doughnut Economics. Its content also differs from the supplied document title, which names Greater Victoria. The codes describe the visible policy content provisionally; they do not establish that these policies implement the Doughnut framework.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Integrates heritage resource management into development approval and planning processes"
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Supports ongoing formal agreements with the Regional District of Nanaimo for growth management, waste management, sewer services, transit operations, and recreation services"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text describes formal planning processes and intergovernmental agreements, supporting institutional depth for the policies presented. Their connection to institutionalised Doughnut use is not established in this window.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the document attribution and whether these City Plan summaries are explicitly connected to Doughnut Economics elsewhere. This window supports coding the substantive policy orientation more strongly than framework use, governance entry into Doughnut adoption, or a Doughnut governance prototype. Missing links here should not be interpreted as absent from the complete corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.38,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "RELATED CITY PLAN CONTENT"
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Section E5 Relationships outlines a commitment to collaboration, communication, and coordination for the good of all"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The window maps goals to City Plan policies and coordination commitments, making Strategic the closest provisional code. It does not explicitly identify the Doughnut as the framework organising this work. The isolated reference to monitoring water use does not establish Doughnut monitoring.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.43,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Maintains a Growth Containment Boundary aligned with the city boundary and an Urban Containment Boundary to focus housing and jobs primarily within existing urban areas"
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Supports cooperation with the Province, Regional District of Nanaimo, and stewardship groups on environmental management"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal planning, regulation, and service provision dominate the visible governance approach. Cooperation with stewardship groups and other governments provides a meaningful collaborative tendency, but neither passage establishes the route through which Doughnut Economics entered city governance.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Support strategic economic development and link commercial and industrial strategies to the land use and rural and environmental protection priorities of the region."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Support and facilitate the provision of appropriate, adequate, attainable, affordable, and adaptable housing."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Maintains an Urban Containment Boundary that separates urban uses and areas for growth from lands with significant natural, agricultural, or ecological values"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The policy summaries combine affordable housing, accessibility, and social needs with ecological protection, growth containment, and economic planning. The explicit linkage between development and environmental protection supports an integrative orientation, although planetary ceilings are not explicitly discussed.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Supports and advocates for food security and nutrition for all residents"
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Protect and enhance the capacity of the region to produce and process food."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The visible concerns centre on residents, municipal services, and regional land and food systems. Circular economy and logistics references do not explicitly address external footprints, supply-chain harms, or global justice. This classification applies only to the window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.46,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Sets a hierarchy for growth centres with a focus on Downtown as the Primary Urban Centre"
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Restricts short term rentals and prevents conversion of market rental buildings to strata when rental vacancy rates are low"
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Supports improved access to health and housing services through partnerships to help meet the needs of marginalized residents"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Spatial planning and coordinated municipal policy dominate the window. Concrete housing protections and support for marginalized residents justify Equity reform as a secondary tendency. These describe the policy content; the window does not directly establish their role in a Doughnut governance prototype.",
+    "secondary": "Equity reform"
+  }
+}

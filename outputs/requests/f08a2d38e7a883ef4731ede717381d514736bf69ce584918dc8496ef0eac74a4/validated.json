@@ -1,0 +1,115 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window describes a published municipal transition plan and a Doughnut-guided process extending to measures, but does not establish formal adoption, implementation responsibilities, budgets, or recurring accountability. Institutional depth remains provisional.",
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Bio-Éco présente la publication du PTES d’Épalinges et son recours au modèle de Kate Raworth."
+      },
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Le bureau indique avoir accompagné la commune dans l’adaptation de la méthode de DEAL, le diagnostic environnemental et social, la définition des thèmes et indicateurs du portrait, l’élaboration des mesures et la participation citoyenne en ligne."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The window establishes a substantive planning and portrait project with measures and participation. Its connection to a published municipal plan suggests possible institutional embedding, but the provider's announcement does not establish the formal status or accountable implementation mechanisms needed for a confident Institutional/governance classification.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The substantive evidence consists of a French synopsis of a provider announcement. It supports framework use and joint work, but leaves formal institutional embedding and the relative importance of diagnostic versus strategic uses uncertain. Outward responsibility is coded only for the local emphasis visible here; other corpus windows may support additional classifications.",
+  "rq1_framework_use": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "L’annonce décrit le Donut comme le fil conducteur de la démarche, depuis les principes jusqu’aux actions territoriales."
+      },
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Le bureau indique avoir accompagné la commune dans l’adaptation de la méthode de DEAL, le diagnostic environnemental et social, la définition des thèmes et indicateurs du portrait, l’élaboration des mesures et la participation citoyenne en ligne."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut guides the transition-planning process through to territorial actions and measure development. Diagnostic use is a substantial additional tendency, explicitly supported by the environmental and social diagnosis and portrait indicators. Online participation is also mentioned, but receives less emphasis. Indicators alone do not establish monitoring.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Le bureau indique avoir accompagné la commune dans l’adaptation de la méthode de DEAL, le diagnostic environnemental et social, la définition des thèmes et indicateurs du portrait, l’élaboration des mesures et la participation citoyenne en ligne."
+      },
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Elle évoque notamment la biodiversité, la cohésion sociale, la mobilité et le logement, et remercie les autorités, les services communaux et les personnes participantes."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "The account describes substantive joint work between the municipality and an expert bureau, alongside citizen participation. External methodological support is clear, but the window does not establish that the bureau or DEAL initiated the municipality's uptake, so Externally introduced is not assigned.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "L’objectif associe satisfaction des besoins essentiels et respect des limites écologiques."
+      },
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Elle évoque notamment la biodiversité, la cohésion sociale, la mobilité et le logement, et remercie les autorités, les services communaux et les personnes participantes."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The objective explicitly joins essential needs and ecological limits, and the listed themes span both social and ecological concerns.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "L’annonce décrit le Donut comme le fil conducteur de la démarche, depuis les principes jusqu’aux actions territoriales."
+      },
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Elle évoque notamment la biodiversité, la cohésion sociale, la mobilité et le logement, et remercie les autorités, les services communaux et les personnes participantes."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The visible emphasis is on territorial actions and municipal social and ecological concerns. This is a window-specific classification: the excerpt provides no explicit basis for supply-chain extension or global responsibility, and does not establish their absence elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Bio-Éco présente la publication du PTES d’Épalinges et son recours au modèle de Kate Raworth."
+      },
+      {
+        "document_title": "Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "L’annonce décrit le Donut comme le fil conducteur de la démarche, depuis les principes jusqu’aux actions territoriales."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Doughnut primarily serves as the organising framework for municipal transition planning and action development. Participation and social themes are present, but the window does not establish community experimentation or equity reform as a distinct dominant or secondary governance prototype.",
+    "secondary": null
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains extensive municipal indicators, departmental responsibilities, and policy commitments, but no explicit reference to Doughnut Economics. It supports coding the surrounding governance context, while leaving Doughnut-specific use, entry, institutionalisation, and prototype unresolved. This limitation applies only to this window.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Unit of Measure: Percentage | Baseline 2019: 12.13 | Target 2023: 11.54\nResponsible: Secretariat of Social Housing and Habitat"
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "52030050006: Master housing plan adjusted and adopted. (Sec. Social Housing and Habitat)"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The policy text contains baselines, dated targets, named responsible authorities, and formal planning commitments, supporting institutional depth for the municipal policy architecture. The listed outputs should be read as planned commitments rather than independently verified accomplishments. This window does not establish that Doughnut Economics itself is embedded in this architecture.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Check other corpus windows for an explicit connection between Doughnut Economics and the development plan's indicators, formal commitments, governance actors, and policy priorities. The contextual codes below must not be interpreted as confirmed Doughnut uptake. Framework use and governance prototype remain unclassified because this window supplies no attributable evidence.",
+  "rq1_framework_use": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window contains a substantial monitoring architecture, but no excerpt connects that architecture to Doughnut Economics. Indicators alone cannot establish a Monitoring or Strategic mode of framework use.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "52010010001: Public Policy on Human Rights formulated, approved, and adopted. (Sec. Peace and Civic Culture)"
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "52010010016: Intersectoral and inter-institutional spaces coordinated in strategies of co-responsibility and cooperation in territorial peace consolidation alongside territorial leaders. (Sec. Peace and Civic Culture)"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal departments hold responsibility for formal policy commitments, supporting a provisional Top-down reading of the governance context. Cooperation with territorial leaders provides evidence of participatory implementation, but does not establish a collaborative route of Doughnut entry. The actual entry of Doughnut Economics cannot be determined from this window.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Goal Description: By December 2023, the number of people benefiting from programs for the protection of rights of the population in vulnerable conditions increases from 34,057 to 100,129."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "52020110006: District Care System, designed and in implementation process. (Sec. Social Welfare)"
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "52010010003: People participating in the promotion and protection of Human Rights, nature, sentient beings, and the prevention of their violations. (Sec. Peace and Civic Culture)"
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "53020010004: Neighborhoods with selective routes for solid waste with the inclusion of informal recyclers implemented. (UAESP)"
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Health, education, housing, rights, care, and support for vulnerable populations dominate this window. A meaningful integrative tendency connects human rights with nature and combines recycling with informal-worker inclusion. These connections support a secondary Balanced-integrative code, although no explicit social-foundation/ecological-ceiling framework is articulated.",
+    "secondary": "Balanced-integrative"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Goal Description: In the 2020-2023 period, 10% of usable waste is utilized and incorporated into the recycling chain of Santiago de Cali."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "52030040005: Strategic Plan for Food Sovereignty, Security, and Nutrition for the District of Cali and its influence area designed and implemented. (Sec. Social Welfare)"
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "53010010001: Hectares of recharge restored and conserved in EMCALI's supply basins. (EMCALI)"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The stated responsibilities concern city and regional service provision, food security, waste management, and water-supply basins. Regional reach remains consistent with Local inward focus. Recycling chains and supply basins do not by themselves establish responsibility for external consumption footprints or global supply chains. No secondary outward-responsibility code is supported here; this does not establish its absence elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window shows strategic administration and extensive social-policy commitments, but provides no evidence attributing either to Doughnut Economics. Selecting Strategic governance or Equity reform as a Doughnut governance prototype would require a connection not present in this window.",
+    "secondary": null
+  }
+}

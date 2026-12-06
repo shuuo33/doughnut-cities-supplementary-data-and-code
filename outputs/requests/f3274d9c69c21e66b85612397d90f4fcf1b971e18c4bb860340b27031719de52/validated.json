@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window presents a structured policy framework with missions and a proposed measurement component, but does not establish its formal adoption, operational implementation, or recurring monitoring. Institutional depth is therefore provisional.",
+  "city": "West Midlands Combined Authority",
+  "institutional_depth": {
+    "confidence": 0.72,
+    "evidence": [
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Inclusive Growth Framework has eight fundamentals."
+      },
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "missions – What success looks like and means in practice\nmetrics – How we measure success"
+      },
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Our climate strategy, #WM2041, sets out our vision to achieve net zero emissions by the year 2041."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text incorporates the doughnut into a named framework with policy considerations, missions, and a measurement structure, and connects its climate fundamental to an existing regional strategy. This supports provisional strategic embedding. The window does not demonstrate formal adoption of the doughnut framework, assigned accountability, actual monitoring, or implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Assess institutional depth against subsequent windows: the framework's structure supports provisional governance embedding, but formal adoption and operational use remain unverified. All classifications apply only to this window.",
+  "rq1_framework_use": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This tension – and the tensions between the seven human-focused fundamentals – are a helpful guide to how we can create inclusive growth."
+      },
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "For example, knowing that people living in poverty are also using the least carbon shows people making policies and investments associated with carbon reduction that they need to address the poverty alongside that effort, as they will otherwise risk worsening that poverty."
+      },
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "At present, we are over-using natural resources (overshoot) and we are not meeting the seven fundamentals of our people (shortfall)."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The doughnut structures an inclusive growth framework and guides policy and investment choices through social and ecological tensions. Diagnostic use is also explicit in the assessment of overshoot and shortfall. Mention of metrics indicates an intended measurement component but does not establish actual monitoring.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Provided by: West Midlands Combined Authority"
+      },
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In 2019, WMCA declared a climate emergency. Our climate strategy, #WM2041, sets out our vision to achieve net zero emissions by the year 2041."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The window presents an authority-provided framework connected to WMCA's own climate strategy. This supports governmental uptake in this window, while leaving the framework's original development process unresolved. Listing power and participation as a fundamental does not demonstrate collaborative or grassroots entry.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The inclusive growth doughnut proposes that our economy is only fit-for-purpose if it meets the needs and aspirations of people whilst being regenerative of the environment."
+      },
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The counterfactual is also true – it is possible to bring ourselves within planetary limits in a way which does harm to people; that also needs to be avoided."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The framework explicitly holds human needs and planetary limits together, including the risks of environmental action worsening poverty and of meeting social needs through ecological overshoot. Seven human-focused fundamentals and the detailed climate section do not override this explicit integrative orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In our climate and environment fundamental, we're focusing on five important areas for our region: how we use energy, manage waste, reduce emissions, protect biodiversity, and adapt to ensure we can cope with a changing climate."
+      },
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Investing in the resilience of our places so that our communities can adapt to the challenges of climate change."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The substantive priorities concern regional resource use, emissions, biodiversity, community resilience, and social needs. References to planetary limits, circularity, and resource consumption do not explicitly connect regional activity to external footprints, supply chains, or global justice. This classification describes the window, not the complete corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The eight fundamentals are set out as follows:\nsummary – a description of the fundamental\nconsiderations – Understanding what good looks like and how we achieve it\nmissions – What success looks like and means in practice\nmetrics – How we measure success"
+      },
+      {
+        "document_title": "Inclusive Growth Framework Fundamentals",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Mission\nCarbon emissions decoupled from economic growth and reduced to net zero by 2041"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant governance function is to structure policy direction through fundamentals, considerations, missions, and intended metrics. Equity is integral to that strategy, but this window does not demonstrate a distinct programme of social-policy reform sufficient for a secondary Equity reform code.",
+    "secondary": null
+  }
+}
