@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Maniyur is a rural Gram Panchayat. Reported budget adoption coexists with a prospective compass action plan; formal uptake and operational implementation require distinction.",
+  "city": "Maniyur Gram Panchayat",
+  "institutional_depth": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Doughnut Economics Based Budget in Maniyur GP",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "an operational framework embedded within budgeting, implementation, and monitoring systems."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "C24D01's explicit budget embedding supports institutional uptake; C24D03's prospective compass remains project-stage. C24D02 adds narrative advocacy. Operational implementation remains unverified.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify budget provisions, compass adoption, actual participation and recurring reporting. Distinguish C24D01's reported institutional embedding from C24D03's proposed operational mechanisms.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "SO EVERY POLICY, PROJECT, OR BUDGET DECISION IS CHECKED AGAINST THESE TWO RINGS."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Budget integration and proposed decision tools establish Strategic use. Detailed proposed annual indicators support Monitoring secondarily; participatory planning and vision remain additional tendencies.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "Doughnut Economics Based Budget in Maniyur GP",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Panchayat has also received voluntary technical and conceptual support from a team led by Dr. Jos Chathukulam"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Government leadership and budget adoption establish entry. Expert support, academic partners and joint action-plan authorship substantiate collaboration; external initiation and completed grassroots participation remain unestablished.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Planning within Ecological Limits while ensuring Social Well-Being"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "All documents explicitly combine social wellbeing and ecological limits; the action plan translates both into joint project-assessment criteria.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "DEFINE WHAT MANIYUR MUST NOT EXCEED:"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Across the corpus, substantive objectives concern residents and local ecosystems. Planetary framing and international comparisons establish neither supply-chain responsibility nor global justice commitments.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "FROM TOP-DOWN PLANNING → TO COMMUNITY-DRIVEN SUSTAINABILITY"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Budgeting, planning and proposed evaluation dominate. Ward validation, participatory mapping and community-driven ambitions support a proposed Community experimental tendency; specific equity reforms remain undocumented.",
+    "secondary": "Community experimental"
+  }
+}

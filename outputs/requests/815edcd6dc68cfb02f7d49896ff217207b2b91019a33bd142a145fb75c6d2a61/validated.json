@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal reporting and administrative adoption support institutional embedding, while the portrait remains preliminary, political influence limited, and outward responsibility only partly developed.",
+  "city": "Grenoble",
+  "institutional_depth": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C17D03] Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "An inter-disciplinary committee was recently set up, bringing together expert staff from all departments"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Statutory reporting, departmental adoption and cross-departmental coordination establish bounded institutional embedding. Preliminary portraits and limited political influence retain a substantial project/pilot tendency.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify routine decision and budget influence, the assessment tool’s explicit Doughnut linkage, and external-footprint implementation. These remain uncertain despite formal reporting and administrative adoption.",
+  "rq1_framework_use": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C17D03] Doughnut Economics: A New Compass for Thinking the Future of Grenoble?",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This environmental and social analysis grid was ini-tially designed as a decision-making tool."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Decision tools and policy coordination support Strategic primacy; the authoritative initial portrait establishes Diagnostic secondary. Scorecards and evaluation indicate monitoring tendencies, with political influence constrained.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C17D04] Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the City of Grenoble has launched the « Grenoble 2040 » dynamic."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal initiation, political commitment and departmental adoption establish government-led entry. Interviews, external support and planned co-construction do not establish collaborative or externally initiated uptake.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C17D04] Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "socially just and environmentally safe."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Formal policy framing, the portrait and assessment axes explicitly integrate basic needs, health, cohesion and justice with ecological boundaries, climate, biodiversity and resources.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C17D05] Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Supply and traceability"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Territorial indicators and municipal project boundaries dominate. Supply criteria and prospective global lifestyle impacts support limited supply-chain extension; systematic global justice responsibility remains unestablished.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C17D04] Sustainable Development Progress Report of the City of Grenoble 2022",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "define target objectives and harmonise sectoral public policies;"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal policy evaluation, long-term coordination and project assessment dominate. Participatory ambitions and social criteria do not establish distinct community-experimental or equity-reform programmes.",
+    "secondary": null
+  }
+}

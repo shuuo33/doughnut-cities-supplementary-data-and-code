@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Berg formally embeds Doughnut in municipal sustainability programmes, but its demonstrated use remains primarily an overarching vision with strategic alignment. Reported integration of sustainability dimensions into routine planning and follow-up strengthens the institutional classification without establishing Doughnut-specific decision tools, monitoring, or accountability.",
+  "city": "Berg",
+  "institutional_depth": {
+    "confidence": 0.85,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "The reports on the two A-weight formal programmes establish explicit municipal adoption and connect Doughnut components to municipal sustainability programmes. This supports institutional embedding at programme level. The B-weight municipal page additionally reports ordinary planning and follow-up integration for sustainability dimensions; this qualifies the operational picture but does not demonstrate Doughnut-specific implementation mechanisms. The explanatory and normative character of the documented use remains a secondary tendency.",
+    "secondary": "Narrative/advocacy"
+  },
+  "researcher_review_reason": "Original source texts were not supplied. The reports label their evidence fields as quote_or_paraphrase, so no passage can be verified character by character against its source. All evidence lists are therefore empty. Coding synthesises all three reports, prioritising the A-weight formal programmes while retaining supplementary B-weight evidence. Researcher review should verify source wording and determine whether general sustainability planning and follow-up operationalise Doughnut itself.",
+  "rq1_framework_use": {
+    "confidence": 0.85,
+    "evidence": [],
+    "primary": "Vision",
+    "rationale": "The A-weight programme reports describe Doughnut chiefly as a normative account of social wellbeing within ecological limits and connect its components to municipal programmes. This supports Vision as primary and Strategic as secondary. The B-weight page's Strategic-primary interpretation adds evidence of planning alignment, but its operational claims concern sustainability dimensions generally. It therefore strengthens the strategic tendency without establishing that operational strategic use predominates. General follow-up references do not establish Doughnut monitoring.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.92,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "Both formal programme reports present adoption as a municipal institutional choice, corroborated by the municipal page's account of administrative integration. General citizen involvement aspirations do not establish collaborative introduction. The reports support government-led uptake while leaving the original adoption process incompletely documented.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "Across the formal programmes and municipal page, the reported framing explicitly combines social foundations and ecological limits, with the economy serving those ends. The economic programme and municipal page give ecological limits prerequisite or binding status, supporting an ecological secondary tendency. The social programme's emphasis on health, wellbeing and unjust inequalities is also substantive and remains part of the integrated orientation; the differing emphases reflect programme scope rather than incompatible city-level commitments.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.82,
+    "evidence": [],
+    "primary": "Local inward focus",
+    "rationale": "The formal programmes foreground municipal residents, local wellbeing, resource use and ecosystems. The B-weight municipal page supplements this with ecological-footprint reduction, production and consumption, and sustainable procurement, supporting Supply-chain extension as a secondary tendency. Those references remain relevant despite their absence from the other reports. The supplied material does not establish explicit responsibility for global inequality, labour conditions, extraction or systematic outsourcing of harms.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.8,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "The strongest supported prototype is municipal strategic governance through a shared framework linking formal sustainability programmes. The municipal page's account of routine planning and follow-up provides supplementary support, qualified by its general sustainability scope. This prototype remains less firmly operationalised than the programme-level adoption. Social equity goals do not by themselves establish a distinct Doughnut-led equity reform, and the reported outward references do not establish a global-responsibility prototype.",
+    "secondary": null
+  }
+}

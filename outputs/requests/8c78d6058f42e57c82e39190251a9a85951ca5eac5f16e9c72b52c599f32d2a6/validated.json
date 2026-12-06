@@ -1,0 +1,94 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The article describes a plan adopted by Amsterdam but provides no details of its formal status or implementation. This supports tentative strategic uptake alongside predominantly narrative evidence.",
+  "city": "Amsterdam",
+  "institutional_depth": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "Here’s why the world’s recovery from COVID-19 could be doughnut shaped",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Amsterdam is embracing the so-called doughnut, an economic model that envisions “a world in which people and planet can thrive in balance”."
+      },
+      {
+        "document_title": "Here’s why the world’s recovery from COVID-19 could be doughnut shaped",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "So, as Kate Raworth explains, the need for approaches like that of the doughnut plan adopted by Amsterdam “could hardly be greater right now”."
+      }
+    ],
+    "primary": "Narrative/advocacy",
+    "rationale": "The window mainly communicates and advocates Amsterdam’s broad Doughnut ambition. Reported plan adoption suggests possible institutional uptake, but the text does not establish a formal strategy, implementation mechanism, or accountable governance arrangement. This classification describes the evidence in this window, not the full case.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Government entry and the strategic governance prototype are tentative inferences from reported city adoption. The window does not establish adoption procedures, operational integration, or the geographical scope of Amsterdam’s responsibility.",
+  "rq1_framework_use": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Here’s why the world’s recovery from COVID-19 could be doughnut shaped",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Amsterdam is embracing the so-called doughnut, an economic model that envisions “a world in which people and planet can thrive in balance”."
+      },
+      {
+        "document_title": "Here’s why the world’s recovery from COVID-19 could be doughnut shaped",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "So, as Kate Raworth explains, the need for approaches like that of the doughnut plan adopted by Amsterdam “could hardly be greater right now”."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "Doughnut is presented primarily as a compass for balancing human needs and ecological limits. The explicit reference to an adopted plan supports a secondary strategic tendency, although its content and operational use are unspecified.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "document_title": "Here’s why the world’s recovery from COVID-19 could be doughnut shaped",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "So, as Kate Raworth explains, the need for approaches like that of the doughnut plan adopted by Amsterdam “could hardly be greater right now”."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Reported adoption of a city plan suggests government-led uptake. No adopting body or decision process is identified, so the classification remains tentative. Raworth’s authorship of the model does not establish an externally introduced governance pathway.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Here’s why the world’s recovery from COVID-19 could be doughnut shaped",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Amsterdam aims to offer everyone fair social terms within safe ecological limits."
+      },
+      {
+        "document_title": "Here’s why the world’s recovery from COVID-19 could be doughnut shaped",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "She believes that Amsterdam’s example could inspire many more places to better balance people’s basic needs with preserving planetary resources."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The Amsterdam-specific statements explicitly hold social needs and ecological limits together.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.25,
+    "evidence": [],
+    "primary": "Unclear",
+    "rationale": "The window does not specify whether Amsterdam’s approach addresses local impacts, supply chains, or global justice obligations. General references to planetary resources and local-to-global futures do not establish an Amsterdam-specific outward responsibility commitment. Missing evidence does not establish a local inward focus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.53,
+    "evidence": [
+      {
+        "document_title": "Here’s why the world’s recovery from COVID-19 could be doughnut shaped",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "So, as Kate Raworth explains, the need for approaches like that of the doughnut plan adopted by Amsterdam “could hardly be greater right now”."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Reported adoption of a Doughnut plan makes strategic governance the best-supported prototype, provisionally. The window provides no substantive account of decision tools, policy coordination, or implementation, and its balanced social ambition alone does not demonstrate equity reform.",
+    "secondary": null
+  }
+}

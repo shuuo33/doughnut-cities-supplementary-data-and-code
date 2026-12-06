@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 4/4; document character range [0, 11078).\nDocument ID: C28D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: North Saanich\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C28D01 | North Saanich Official Community Plan (DRAFT) | A | Plan | False | True | high |\n| C28D02 | North Saanich Official Community Plan Bylaw No. 1587 (2025) | A | Plan | False | True | high |\n\nPolicy-text evidence:\nNorth Saanich Official Community Plan Bylaw No. 1587 (2025)\nTime: July 14, 2025\nProvided by: the Council of the District of North Saanich\nAvailable at: https://northsaanich.ca/your-community/official-community-plan/ \nType: Policy (North Saanich Official)\n\n3. VISION, GOALS AND OBJECTIVES\n3.1 Vision Statement\nThe following is District's vision statement:\nLooking forward twenty years from now...\n\"Eetsun-Hunnumut\" (The Land Where It Is Good To Be)\nThe District of North Saanich is an inviting, safe, and sustainable community with a strong agricultural, marine, and rural character harmoniously integrated with nature. North Saanich historic ties with the WSÁNEĆ people; specifically, the BOKECEN (Pauquachin) First Nation and WSIKEM (Tseycum) First Nation. create strong partnerships, social bonds, and development opportunities, which strengthen the cultural integrity of both communities. The people of North Saanich are proud of their community and its natural setting. North Saanich's friendly people, diversity of culture, history, character, agricultural roots, and small-town atmosphere make it very attractive for people to visit and call home. North Saanich is a great place for families, children, seniors, and others who appreciate a quiet, less complicated lifestyle with the amenities of a complete, sustainable community. The natural beauty and environmental quality found in North Saanich are its strongest characteristics.\nVISION District of North Saanich HOME TO A SUSTAINABLE COMMUNITY\nGOAL PROTECT THE NATURAL ENVIRONMENT AND RURAL, AGRICULTURAL CHARACTER\nOBJECTIVE ENSURE DEVELOPMENT SUPPORTS COMMUNITY VALUES\n\n3.2 Sustainability Framework\nThe District is committed to meeting its present needs without compromising the ability of future generations to meet their own needs. Sustainability will be achieved through community participation and reconciliation of short and long term economic, social, environmental, and cultural well-being. The District will achieve this shared Community Vision, a picture in which everyone can see themselves.\nThe District is committed to being a sustainable community. Over the years, many frameworks have been developed to help communities define and work towards this goal. At their core, these frameworks place emphasis on having the community function as a balanced inter-related system so all ecological needs (including human social and ecological ones) can be met in the future. In addition, these frameworks help communities by:\na) identifying key components of the inter-related system that need to stay in balance with each other, and\nb) emphasizing the need to measure and report (and adjust actions) based on the outcomes of the key components and the community’s corresponding goals and objectives.\nTo help enable the District’s evidence-based decision-making to reach its sustainable community goal, this OCP uses the Doughnut Economic framework to identify the key components of sustainability that must be accounted for and measured. The proposed targets and indicators (see section 6, Implementation) for each key component have been selected as they are quantitative characteristics of the community largely under the control of the District where data is available. The District has selected the Doughnut Economics framework as it has been successfully applied in many cities and communities around the world.\nDoughnut Economics is a framework for sustainable development that seeks to balance human well-being and ecological sustainability. Doughnut Economics’ core principles are:\na) Ecological Ceiling: acknowledges the Earth’s biophysical limits and aims to avoid overstepping planetary boundaries, ensuring ecological integrity and sustainability.\nb) Social Foundation: emphasizes the necessity of meeting basic human needs and rights, advocating for social equity and justice.\nc) Local and global considerations: When considering what a community needs to thrive, the community also needs to consider its functioning and its impacts on both the local and the global environment/community.\nOn a local level, the Doughnut Economics framework can guide communities in ensuring access to essential resources such as clean water, nutritious food, affordable housing, and quality education for all residents. By prioritizing these social foundations, communities can promote human well-being and create an enabling environment for economic prosperity.\nSimultaneously, the theory emphasizes the importance of preserving local ecosystems and biodiversity. By recognizing and respecting the ecological ceilings specific to each region, communities can develop sustainable practices that protect natural resources, reduce pollution, and mitigate the impacts of climate change.\nOn a global scale, the Doughnut Economics framework provides a blueprint for addressing complex challenges such as poverty, inequality, and environmental degradation. It recognizes the interconnectedness of social and ecological systems, encouraging a holistic approach to development that considers the well-being of both people and the planet.\n3.2.1 Applying Doughnut Economics to the District\nThis comprehensive and holistic model is also a visualizing tool which uses two concentric circles denoting a doughnut:\na) Inner Circle (Social Foundation): Represents the minimum standards required for a good life, such as access to food, water, health, education, income, peace, and political voice. Falling below this circle signifies human deprivation.\nb) Outer Circle (Ecological Ceiling): Represents the planet's environmental limits, encompassing scientifically established critical planetary boundaries like climate change, biodiversity loss, and pollution. Exceeding this circle signifies ecological degradation.\nBetween the two circles in the doughnut is the “safe and just space for humanity”, which is a sustainable, thriving community – where we aim to be.\nThe Doughnut Economics framework can be integrated into a process of strategy creation in the context of a rural community. The Doughnut Economics framework provides support particularly for constructing strategies and envisioning goals, as well as for devising indicators for developing a continual process of monitoring. The Doughnut’s application as a measuring instrument also makes it resilient to changes in policy, material circumstances, or in political leadership. It is crucial to follow the principle of initially starting with already available data and then to build from there.\nBy promoting regenerative practices and circular economies, the Doughnut Economics framework aims to decouple economic growth from resource depletion and environmental harm. It encourages the adoption of sustainable production and consumption patterns, fostering a shift towards renewable energy sources, responsible waste management, and the preservation of natural habitats.\nMoreover, the framework emphasizes the importance of international cooperation and knowledge-sharing. By collaborating across borders and sectors, nations can collectively address global challenges, such as climate change, biodiversity loss, and resource scarcity, while ensuring equitable access to resources and opportunities for all.\nThrough its comprehensive approach, the Doughnut framework provides a roadmap for achieving the United Nations Sustainable Development Goals (SDGs), which aim to end poverty, protect the planet, and ensure prosperity for all. By integrating social and environmental considerations into decision-making processes, the Doughnut framework offers a path towards a more just, equitable, and sustainable future for humanity.\nThe significance of the Doughnut framework lies in its ability to redefine our understanding of sustainable development. It acknowledges the interdependence of social well-being and environmental preservation, encouraging a regenerative and distributive economic model that respects planetary boundaries while ensuring basic human needs are met. Policies, goals, and objectives identified in this OCP can be cross-referenced against the North Saanich “doughnut” and should be measured through data and indicators to determine whether the community is achieving sustainability. Planning for the community, through policy development, and its consequences, can then be systematically translated into data measurements to ensure the community achieves sustainability through the doughnut lens.\n3.3 Goals of the OCP\nRecognizing that communities are dynamic in nature, the underlying principle of the OCP is to ensure that if changes happen within the District, they are sustainable. Development must be responsive to the opportunities and constraints offered by the unique geography of each site, respect the past and be compatible with the current values of the community, as expressed through this Plan.\nThe OCP goals are that North Saanich grows and changes in a way that:\n3.3.1 Retains and enhances the rural, agricultural, and marine character of the community.\n3.3.2 Supports Indigenous reconciliation.\n3.3.3 Is resilient to climate change.\n3.3.4 Supports energy and greenhouse gas reduction.\n3.3.5 Meets local housing needs as identified in the District’s Housing Need Report.\n3.3.6 Protects, restores, and enhances the ecosystem integrity of the natural environment, including the marine, fresh waterways, land, and wildlife habitat using nature-based solutions first.\n3.3.7 Preserves, protects, and increases land used for agriculture both within and outside the Agricultural Land Reserve.\n3.3.8 Supports increased sustainable agriculture and local food production for local food security.\n3.3.9 Maintains existing levels of service and infrastructure in the community while improving connectivity.\n3.3.10 Supports economic activity in areas compatible with the District character and in partnership with First Nations.\n3.3.11 Supports an equitable, decolonized, socially inclusive, culturally diverse community where people can age in place and have the support they need.\n3.3.12 Supports stewardship of areas with heritage value, including Indigenous cultural heritage.\n3.3.13 Supports community amenities and services, including educational, health care, cultural, artistic, recreational, and athletic for all community members.\n\nThat North Saanich, in its decision-making:\n3.3.14 Cooperates, and fosters respect and understanding with First Nations, neighbouring agencies and municipalities, and the federal and provincial governments.\n3.3.15 Undertakes evidence-based decision-making that includes respectful use of traditional ecological knowledge, use of a climate mitigation and resilience “lens,” and monitoring and reporting on OCP goals.\n3.3.16 Supports transparent community communication, engagement, and education in recognition of the importance of the community’s collective expertise, knowledge, and creativity.\n\n3.4 Objectives of the OCP\nTo achieve its goals, North Saanich has established objectives for the OCP. These\nobjectives are located at the beginning of each section. For a full list, please see\nAppendix A.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 2/8; document character range [0, 9287).\nDocument ID: C43D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: West Midlands Combined Authority\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C43D01 | Inclusive Growth Framework Fundamentals | A | Other | False | True | low |\n| C43D02 | Using Doughnuts to Deliver Shared Prosperity | B | Other | False | False | high |\n| C43D03 | The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority | B | City Portrait/Report | False | False | low |\n| C43D04 | Net Zero & Environment: Community Participation Principles | B | Other | False | False | low |\n\nPolicy-text evidence:\nUsing Doughnuts to Deliver Shared Prosperity\nTime: March 17, 2022\nProvided by: Claire Spencer\nAvailable at: https://publicpolicydesign.blog.gov.uk/2022/03/17/using-doughnuts-to-deliver-shared-prosperity/ \n\nLike many other local and combined authorities in the UK, the West Midlands Combined Authority (WMCA) has had cause to re-examine what good looks like when it comes to economic strength: or in the language of the here and now, levelling up. My role – a Senior Policy Advisor focused on inclusive growth – was created in recognition of the fact that the leadership of the WMCA wanted a different growth model, one which understood diversity, disparity and how that plays out in place, but didn’t yet know how that should be designed or delivered. This blog post reflects on how Kate Raworth’s ‘doughnut’ model has helped us to do both, what we have learned about it putting it into practice over the last three years, and what the road ahead of us might look like.\nUnderstanding what people value\n\"A more deliberate and socially purposeful model of growth, measured not only by how fast or aggressive it is; but also, by how well it is created and shared across the whole population and place, and by the social and environmental outcomes it realises for our people\"\nWMCA’s definition of inclusive growth\nIn the early days of considering what to do with the concept of inclusive growth, WMCA reached out to local civil society groups, notably those concerned with economic justice, and those who worked directly with the sort of citizens who most needed to participate in and benefit from a strong economy. In one of these sessions, a woman who did interfaith work in Sandwell turned to me and said “It’s the deathbed test, isn’t it? Valuing those things that people most reflect on when their life is coming to an end”.\nThis was a sharp observation, and it had hit on something I had been trying to articulate. There are things that matter to human beings and to the world we inhabit, that do not feature in how we do economics. Whether it is the joy we experience from nature, the way that time spent with friends restores us, or the relief when our families are in good health – none of this value really counts, unless it can be monetised, or traded.\nIt followed that if we were to do inclusive growth properly, then how we defined and articulated ‘what good looks like’ would have to overcome this flaw. This was not about sidelining growth, jobs, and trade – it was making space for other things that matter, valuable things, and thereby holding the economic activity we are trying to nurture to higher standards than before. Importantly, this revealed a key possibility – seeing the investment into public services, and the investments into economy and infrastructure, as working towards shared missions. The WMCA definition of inclusive growth alludes to this shared endeavour – but it needed to be made explicit, a lens which could be applied to what we do, and how we do it.\nWhat good looks like: the Inclusive Growth Framework\nThis lens is what we now know as the Inclusive Growth Framework, structured using the logic from Kate Raworth’s Doughnut Economics. It has the climate change challenge and the restoration of the environment as the outer limit on growth, and the meeting of human needs and aspirations as the inner one. To achieve the eight missions of the framework is to achieve economic strength. The interconnectedness of each is recognised, and the opportunities and challenges inherent in that brought to the fore.\nPart of the challenge we had from the outset was ensuring that the framework did not become a data dashboard, filled with every indicator anyone could think of – this is a compass, not a map. To keep it focused, we tried to distil the essence of each section (or ‘fundamental’) into a bellwether mission – one which would tell us more than about itself alone:\n\n\nClimate Resilience\nReducing CO₂\nAffordable and Safe Places\nDesigning out homelessness\nConnected Communities\nImproving accessibility of resources and opportunities\nEducation and Learning\nIncreasing skills levels\nHealth and Wellbeing\nReducing health inequalities\nEquality\nReducing employment inequalities\nInclusive Economy\nIncreasing household income\nPower, Influence and Participation\nCitizens feeling that they have influence and agency\nEach of these missions has a headline indicator to underpin it, and three further indicators which capture greater breadth. So, for example, the Climate Resilience fundamental takes alignment to the WMCA carbon budget as its headline indicator and is backed by further indicators relating to access to green space, recycling rates and levels of fuel poverty. These indicators have – in most cases – a desired target, a present-day reality, and a view of previous returns to gauge whether things are moving in the right direction. In this way, a view of the ‘shortfall’ and ‘overshoot’ can be formed.\nAnother important dimension to this is how we reflect disparities between population groups and places. The doughnut model is flexible enough to be recreated at multiple spatial levels, and the indicators that underpin it have been chosen so that\nHow we have used it (so far)\nIn implementing the intentions of the Inclusive Growth Framework and the body of wider thinking it draws from, we borrow the terms ‘dark matter’ and ‘in the light’ – or if you like, embedding inclusive growth, and inclusive growth in action. A few examples of what it has enabled us to do are as follows:\nEnhance appraisal and assurance: with each transfer of resources from the WMCA is an opportunity to do inclusive growth – so when the assurance framework was brought up to date, we took the opportunity to work with the consultants to embed inclusive growth ‘hooks’ in every potential pathway that an investment might take. This involved adding new sections to all the templates for the different stages of business case development. This ensures that anyone seeking to draw down resources from the WMCA must articulate how they would make it fairer, greener and healthier.\nAdapt real investments: we have worked with Solihull Metropolitan Borough Council on unlocking inclusive growth from an investment that both institutions are making into Kingshurst, a town in the north of the borough. Drawing on Solihull’s high aspirations for what the new homes, health centre and public realm could do, we worked with them to create their own doughnut for Kingshurst. This was used it as a lens to ensure the proposals met the vision that both they and residents have for Kingshurst. This led to an increase in the proposed amount of affordable housing (from 40% to 100%), clear standards for sustainability, and community involvement in the design of the health centre and the public realm.\nBuild inclusion into strategy: our climate change strategy, WM2041, was the first strategy to be shaped around the principles of the doughnut. This allowed the region to couch the need to meet a carbon budget in a wider set of aspirations, and faced into some key tensions – for example, the tension between building more homes and reducing emissions, or the tension between increasing prosperity whilst conserving planetary resources.\nInclusive Growth Business Partners: we have grown a peer and shared learning network within the WMCA and its key partners of people who want to increase their inclusive growth literacy. These Inclusive Growth Business Partners learn the basics of inclusive growth, and are then supported to shape their own learning journey through workshops and projects.\nWhat’s next?\nTo date, the framework has been used, substantially, to shape vision and to tend live work to the good – it shows what we want to achieve and is a useful lens for working out what is missing. WMCA has not yet used it to hold itself accountable, as an institution or as a region. Indeed, it is not entirely straightforward to do so. After all, the WMCA and its local authorities are not the only institutions that change – for example – healthy life expectancy. And it is not in the spirit of systems thinking and leadership to claim an outcome (positive or negative) as belonging to one partner above all others. Nonetheless, there is a clear opportunity to use this to drive our understanding of what is working, what isn’t, and the relationship between those things – and this is something we are hoping to explore in the coming months. There seems to be a particular opportunity around internal audit, which we are keen to develop further.\nThe WMCA’s Applied Inclusive Growth team is also keen on making the Inclusive Growth Framework more inclusive by introducing a community research component – a regular heartbeat of conversation with those people who most need this to work, to check against the quantitative data. This is not about taking the experience of (e.g.) 100 people and trying to extrapolate it – rather, the objective is to compel us to find those 100 experiences when drawing insight from the data and asking ourselves harder questions if we cannot.\nCrucially, we know this is work that needs to span generations – and we are planting the seeds and building the networks of fellow travellers who will make it possible to act this way in the long run.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

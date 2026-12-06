@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 5/16; document character range [0, 4606).\nDocument ID: C01D03. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Amsterdam\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C01D01 | The Amsterdam City Doughnut a Tool for Transformative Action | B | City Portrait/Report | False | False | high |\n| C01D02 | Implementation Agenda for a Circular Amsterdam 2023-2026 | A | Plan | False | True | low |\n| C01D03 | Here’s why the world’s recovery from COVID-19 could be doughnut shaped | B | Other | False | False | high |\n| C01D04 | Amsterdam Circular 2020-2025 Strategy | A | Strategy | False | True | high |\n| C01D05 | Doughnut Economics within urban climate action: a comparative study between Amsterdam, Copenhagen and Stockholm | D | Other | False | False | high |\n| C01D06 | Circular Economy Programme: Lessons and Recommendations 2020-2021 | A | Plan | False | True | high |\n| C01D07 | Policy: Urban development | A | Policy/Guidance | False | True | medium |\n| C01D08 | City of Amsterdam Voluntary Local Review 2022 | B | Other | False | False | low |\n\nPolicy-text evidence:\nHere’s why the world’s recovery from COVID-19 could be doughnut shaped\nTime: May 19, 2020\nProvided by: Emma Charlton\nAvailable at: https://www.weforum.org/stories/2020/05/doughnut-model-amsterdam-coronavirus-recovery/ \n\nDoughnut plan seeks to balance the needs of people and the environment.\nAmsterdam aims to offer everyone fair social terms within safe ecological limits.\nThe idea was conceived by Kate Raworth, an Oxford University economist.\nA shortfall of investment in climate action will be a key risk as the world emerges from COVID-19.\nBut there’s also an opportunity to incorporate sustainability in future plans.\nProgress on climate action and sustainability could be a significant casualty of the COVID-19 coronavirus crisis, according to a new report from the World Economic Forum.\nCOVID-19 Risks Outlook: A Preliminary Mapping and Its Implications warns that \"years of progress could be lost through underinvestment in infrastructure adaptation, withdrawals from previous commitments and weaker climate activism\".\nIt also raises the alarm bell on a potential vicious cycle of \"continued environmental degradation, biodiversity loss and further zoonotic infectious disease outbreaks”.\nBut incorporating green programmes into recovery plans presents an opportunity to rebuild better, changing the way industries operate. The Netherlands' biggest city offers an example of how this might work in practice.\n\nAn order of doughnuts\nAmsterdam is embracing the so-called doughnut, an economic model that envisions “a world in which people and planet can thrive in balance”.\nThe brainchild of Kate Raworth, a senior research associate at Oxford University’s Environmental Change Institute, the doughnut is a way of thinking about economics based on the priorities set out by the United Nations Sustainable Development Goals.\nOne of its key aims is that no one should be left in the hole in the middle of the doughnut, falling short on the essentials of life. At the same time, humanity must live within the outside circle of the doughnut, ecological boundaries that aim to preserve the Earth’s resources.\nThe doughnut shape left in-between those two circles is the sweet spot – where everyone on the planet has a good social foundation and the Earth’s resources aren’t being overexploited. Striking this balance is in focus as the world begins to emerge from the COVID-19 pandemic and strives to find a way forward.\nTools for fostering sustainability, like the doughnut, will be important as officials grapple with the fallout from coronavirus, explains the COVID-19 Risks Outlook report.\nWhat is the World Economic Forum doing about the coronavirus outbreak?\nResponding to the COVID-19 pandemic requires global cooperation among governments, international organizations and the business community, which is at the centre of the World Economic Forum’s mission as the International Organization for Public-Private Cooperation.\nSince its launch on 11 March, the Forum’s COVID Action Platform has brought together 1,667 stakeholders from 1,106 businesses and organizations to mitigate the risk and impact of the unprecedented global health emergency that is COVID-19.\nThe platform is created with the support of the World Health Organization and is open to all businesses and industry groups, as well as other stakeholders, aiming to integrate and inform joint action.\nAs an organization, the Forum has a track record of supporting efforts to contain epidemics. In 2017, at our Annual Meeting, the Coalition for Epidemic Preparedness Innovations (CEPI) was launched – bringing together experts from government, business, health, academia and civil society to accelerate the development of vaccines. CEPI is currently supporting the race to develop a vaccine against this strand of the coronavirus.\nBuilding back better\n\"Sustainability-focused stimulus packages by large economies, and potential changes in production models and consumer behaviours may support the sustainability agenda,\" explains the report. But, brown stimulus measures, cuts in investment and any weakening of climate commitments risk stalling progress.\nSo, as Kate Raworth explains, the need for approaches like that of the doughnut plan adopted by Amsterdam “could hardly be greater right now”. She believes that Amsterdam’s example could inspire many more places to better balance people’s basic needs with preserving planetary resources.\n“As we all start thinking about how we will emerge from this crisis, let us seek to be holistic in how we reimagine and recreate the local-to-global futures of the places we live,” she says.\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

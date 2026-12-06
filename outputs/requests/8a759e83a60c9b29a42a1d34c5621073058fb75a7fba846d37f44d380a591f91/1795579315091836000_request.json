@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 3/3; document character range [44590, 63425).\nDocument ID: C44D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Yerevan\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C44D01 | Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia | B | Other | False | False | high |\n| C44D02 | Yerevan 2.0: Towards More Inclusive and Greener Recovery | B | Other | False | False | low |\n\nPolicy-text evidence:\nComponent\n1. New\neconomic model for\ncity recovery\n1.1. Yerevan City Portrait is developed and endorsed by Yerevan municipality\nOfficial\nreports,\nproject logs,\nMunicipality\nletters\n0\n2020\n1\n-\n1\nOfficial data sources,\nproject progress reports\n\n1.2. Number of partnerships established for  downscaling the Doughnut Economic Model (DEAL, C40 cities, Yerevan municipality)\nOfficial\nreports,\nproject logs,\nMoUs\n0\n2020\n3\n-\n3\nProject progress reports, MoUs\n\n1.3. Advisory Council on gender equality,\nwomen & youth issues established adjunct to the Municipality\nOfficial\nreports,\nRespective\nDecision of\nYerevan local\ncouncil;\nProtocols,\nreports;\nList of\nmembers;\nProject logs\n0\n2020\n1\n-\n1\nOfficial data sources,\nProject progress reports, MoUs\n\nRisk: lack of motivation at  the Municipality to form an Advisory Council\nComponent\n2. Digital\nReadiness\nAssessment; Data and\nService   Mapping\n2.1. Completed local services mapping\nProject logs, service\nmapping report\n0\n2020\n1\n-\n1\nProject progress reports, mapping report\n\n2.2. Completed data mapping on municipal level\nProject logs,\ndata mapping\nreport\n0\n2020\n1\n-\n1\nProject progress reports, mapping report\n\n2.3. Completed digital readiness assessment\nDigital\nreadiness\nassessment\nreport, project\nlogs\n0\n2020\n1\n-\n1\nProject progress reports, Digital Readiness\nAssessment report\n\n2.4. Number of selected services to be\nredesigned based on the identified criteria\nProject logs\n0\n2020\n2\n-\n2\nProject progress reports\n\n2.5. Number of gender analysis systems\nestablished for sex-age disaggregated data collection\nProject logs,\nMunicipality\nlogs\n0\n2020\n1\n-\n1\nOfficial data sources,\nproject progress reports\nComponent 3.\nRedesigning municipal\nservices\n3.1. Research exercise among users based on design thinking methodology\nProject logs;\nResearch\ndocumentatio\nn and reports;\nFindings and\nrecommendati\nons in place\n0\n2020\n2\n-\n2\nPrimary and secondary\nresearch, project progress report\n\n3.2. Research exercise of business\nprocesses of the selected services to be redesigned\nProject logs\nResearch\ndocumentatio\nn and reports\nFindings and\nrecommendati\nons in place\n0\n2020\n2\n-\n2\nPrimary and secondary\nresearch, project progress report\n\n3.3. Prototypes ofredesigned services based on research findings\nOfficial\nreports,\nproject logs,\nco-design\nsession\nminutes\n0\n2020\n2\n-\n2\nPrimary and secondary\nresearch, project progress report\n\n3.4. Tested prototypes are digitalized\nOfficial\nreports,\nproject logs\n0\n2020\n1\n1\n2\nPrimary and secondary\nresearch, project progress report, website\n\n3.5. The ratio of online/offline use of services is shifted towards online through behavioral   experiments\nOfficial\nreports,\nproject logs,\nwebsite/mobil\ne app data\nN/A\n2020\n-\n+10%\n+10%\nOfficial data sources,   primary data collection\n\n3.6. Piloted offline selected services\nOfficial\nreports,\nproject logs\n0\n2020\n1\n1\n2\nOfficial data sources,\nproject progress reports\n\n3.7. Established service management system\nOfficial\nreports,\nproject logs,\nMunicipality\nlogs\n0\n2020\n1\n1\n2\nOfficial data sources,\nproject progress reports\n\nⅥ. MONITORING AND VALUATION\nIn accordance with UNDP’s programming policies and procedures, the project will be monitored through the following monitoring and evaluation plans:\nMonitoring Plan\nMonitoring Activity\nPurpose\nFrequency\nExpected Action\n\nProgress data against the results indicators\nQuarterly, or in the\nSlower than expected progress\nTrack results\nin the RRF will be collected and analysed to\nfrequency required\nwill be addressed by project\nprogress\nassess the progress of the project in achieving the agreed outputs.\nfor each indicator.\nmanagement.\n\n\n\nMonitor and Manage Risk\nIdentify specific risks that may threaten\nachievement of intended results. Identify and monitor risk management actions using a\nrisk log. This includes monitoring measures and plans that may have been required as   per UNDP’s Social and Environmental\nStandards. Audits will be conducted in   accordance with UNDP’s audit policy to manage financial risk.\n\n\n\n\nBi-annually\nRisks are identified by project\nmanagement and actions are\ntaken to manage risk. The risk\nlog is actively maintained to\nkeep track of identified risks and actions taken.\n\nLearn\nKnowledge, good practices and lessons will be captured regularly, as well as actively\nsourced from other projects and partners and integrated back into the project.\n\nAt least annually\nRelevant lessons are captured   by the project team and used to inform management decisions.\n\nAnnual Project\nQuality Assurance\nThe quality of the project will be assessed\nagainst UNDP’s quality standards to identify project strengths and weaknesses and to\ninform management decision making to improve the project.\nAt Design,\nImplementation\nand Closure\nstages\nAreas of strength and weakness will be reviewed by project\nmanagement and used to inform decisions to improve project\nperformance.\nReview and Make\nCourse Corrections\nInternal review of data and evidence from all\nmonitoring actions to inform decision making.\n\nAt least annually\nPerformance data, risks, lessons and quality will be discussed by   the project board and used to\nmake course corrections.\nProject Report\nA progress report will be presented to the Project Board and key stakeholders,\nconsisting of progress data showing the\nAnnually, and at the end of the   project (final\n\n\nresults achieved against pre-defined annual  targets at the output level, the annual project quality rating summary, an updated risk long with mitigation measures, and any\nevaluation or review reports prepared over the period.\nreport)\n\n\n\n\n\nProject Review (Project Board)\nThe project’s governance mechanism (i.e., project board) will hold regular project\nreviews to assess the performance of the\nproject and review the Multi-Year Work Plan to ensure realistic budgeting over the life of  the project. In the project’s final year, the\nProject Board shall hold an end-of project review to capture lessons learned and\ndiscuss opportunities for scaling up and to\nsocialize project results and lessons learned with relevant audiences.\n\n\n\n\nSpecify frequency\n(i.e., at least\nannually)\n\n\nAny quality concerns or slower than expected progress should be discussed by the project\nboard and management actions agreed to address the issues\nidentified.\n\n\nVII. ULTI-YEAR WORK PLAN\nProject Title: Yerevan 2.0: towards more inclusive and green recovery Project Number: 00132256-00124874\nEXPECTED OUTPUTS\nPLANNED ACTIVITIES\nPlanned Budget by Year\nRESPON SIBLE   PARTY\nPLANNED BUDGET\n\n\nY1   2021\nY2   2022\n\nFunding source\nBudget Description\nAmount\nComponent 1: New economic model for city recovery\n1.1 Adaptation and application of City Portrait methodology based on\nDoughnut economics\n\n\n\n\n63,177\n\n\n\n\n0\n\n\n\nUNDP\n\nRapid\nFinancin\ng\nFacility\n(RFF)\n\nIntl/local consult.\nContractual\nservices-companies\nWorkshops\n\n\n\n\n63,177\n\n1.2 Identification and selection of the ‘tipping points’ along the City\nPortrait dimensions\n\n\n\n\n\n\n\n1.3       Formation        and        capacity development    of    Advisory    Council adjunct to the Yerevan municipality\n\n\n\n\n\nLocal consult.\n\n\nSub-Total for Component 1\n\n63,177\nComponent         2:         Digital Readiness  Assessment;  Data and Service Mapping\n2.1 Digital (Service) Readiness Assessment\n\n\n41,525\n\n\n473\n\n\nUNDP\n\n\nRFF\nLocal/int’l  consultants\n\n\n41,998\n\n2.2 Data mapping\n\n\n\n\nLocal/int’l  consultants\n\n\n2.3 Establishment of gender analysis    system at the Yerevan Municipality\n\n\n\n\nLocal/int’l  consultants\n\n\nSub-Total for Component 2\n\n41,998\nComponent 3:\nRedesigning              municipal\nservices\n3.1.      Design thinking methodology application\n\n\n\n149,816\n\n\n\n31,876\n\n\n\nUNDP\n\n\n\nRFF\nLocal/int’l  consultants\n\n\n\n181,692\n\n3.2.      User research on gender-\ndifferentiated potential impact of planned services\n\n\n\n\nLocal/int’l  consultants\n\n\n3.3.      Optimization and redesign of\nthe selected two municipal services, incl. capacity development\n\n\n\n\nLocal/int’l\nconsultants,\ncontractual service- companies\n\n\n3.4.      Digitalization of selected municipal services\n\n\n\n\nLocal/int’l consultants\n\n\n3.5.      Designing and implementing two behavioural experiments\n\n\n\n\nLocal/int’l\nconsultants\nAudio-\nvisual/comms\n\n\n3.6.     Advocacy and awareness raising\n\n\n\n\nLocal/int’l\nconsultants\nComms.\n\n\nSub-Total for Component 3\n\n181,692\nComponent        4:        Project\nManagement, M&E\n4.1.   Project   Management   and   M&E costs\n50,482\n12,651\nUNDP\nRFF\nPO, PA, visibility,\ntranslation,\noperations costs\n63,133\n\nSub-Total for Component 4\n\n63,133\nDonor contribution\n\n\n\n\n\n\n350,000\nCO contribution\n\n\n\n\n\n\n274,000\nTOTAL\n\n\n624,000\n\nVIII. GOVERNANCE AND MANAGEMENT ARRANGEMENTS\nThe project will be managed by the Project Board at the highest level, composed of representatives from the key national beneficiaries, including the Yerevan Municipality and MTAI, representatives of the Project Executive (UNDP) and Project Supplier (UNDP). The project Board will convene at least once a year and be responsible for decision making on proposals and recommendations coming from any of its members.  The day-to-day project management will be carried out by the Project Coordinator, who will work closely with UNDP Innovation and SDG Finance Portfolio, the National SDG Innovation Lab and “Women and Youth for innovative local development” project which is part of UNDP Gender Equality and Women Empowerment Programme (WEGE) to ensure efficient and effective project implementation and ensure coordination of action among the different components of the project. The WEGE Programme Management will provide advisory support, oversight and quality assurance on gender dimension of the project.\n\nIX. LEGAL CONTEXT  \nThis project document shall be the instrument referred to as such in Article 1 of the Standard Basic Assistance Agreement between the Government of Armenia and UNDP, signed on 8 March 1995.  All references in the SBAA to “Executing Agency” shall be deemed to refer to “Implementing Partner.” \n \nThis project will be implemented by UNDP (“Implementing Partner”) in accordance with its financial regulations, rules, practices and procedures only to the extent that they do not contravene the principles of the Financial Regulations and Rules of UNDP. Where the financial governance of an Implementing Partner does not provide the required guidance to ensure best value for money, fairness, integrity, transparency, and effective international competition, the financial governance of UNDP shall apply.\n\n1.UNDP, as the Implementing Partner will comply with the policies, procedures and practices of the United Nations Security Management System (UNSMS.) \n \n2.UNDP as the Implementing Partner will undertake all reasonable efforts to ensure that none of the project funds are used to provide support to individuals or entities associated with terrorism and that the recipients of any amounts provided by UNDP hereunder do not appear on the list maintained by the Security Council Committee established pursuant to resolution 1267 (1999). The list can be accessed via http://www.un.org/sc/committees/1267/aq_sanctions_list.shtml.  This provision must be included in all sub-contracts or sub-agreements entered into under this Project Document. \n3.Social and environmental sustainability will be enhanced through application of the UNDP Social and Environmental Standards (http://www.undp.org/ses) and related Accountability Mechanism (http://www.undp.org/secu-srm).    \n4.UNDP as the Implementing Partner will: (a) conduct project and programme-related activities in a manner consistent with the UNDP Social and Environmental Standards, (b) implement any management or mitigation plan prepared for the project or programme to comply with such standards, and (c) engage in a constructive and timely manner to address any concerns and complaints raised through the Accountability Mechanism. UNDP will seek to ensure that communities and other project stakeholders are informed of and have access to the Accountability Mechanism.  \n \n5.In the implementation of the activities under this Project Document, UNDP as the Implementing Partner will handle any sexual exploitation and abuse (“SEA”) and sexual harassment (“SH”) allegations in accordance with its regulations, rules, policies and procedures. \n6.All signatories to the Project Document shall cooperate in good faith with any exercise to evaluate any programme or project-related commitments or compliance with the UNDP Social and Environmental Standards. This includes providing access to project sites, relevant personnel, information, and documentation. \n7.UNDP as the Implementing Partner will ensure that the following obligations are binding on each responsible party, subcontractor and sub-recipient: \na.Consistent with the Article III of the SBAA [or the Supplemental Provisions to the Project Document], the responsibility for the safety and security of each responsible party, subcontractor and sub-recipient and its personnel and property, and of UNDP’s property in such responsible party’s, subcontractor’s and sub-recipient’s custody, rests with such responsible party, subcontractor and sub-recipient.  To this end, each responsible party, subcontractor and sub-recipient shall: \ni.put in place an appropriate security plan and maintain the security plan, taking into account the security situation in the country where the project is being carried; \nii.assume all risks and liabilities related to such responsible party’s, subcontractor’s and sub-recipient’s security, and the full implementation of the security plan. \nb.UNDP reserves the right to verify whether such a plan is in place, and to suggest modifications to the plan when necessary. Failure to maintain and implement an appropriate security plan as required hereunder shall be deemed a breach of the responsible party’s, subcontractor’s and sub-recipient’s obligations under this Project Document. \nc.In the performance of the activities under this Project, UNDP as the Implementing Partner shall ensure, with respect to the activities of any of its responsible parties, subrecipients and other entities engaged under the Project, either as contractors or subcontractors, their personnel and any individuals performing services for them, that those entities have in place adequate and proper procedures, processes and policies to prevent and/or address SEA and SH. \nd.Each responsible party, subcontractor and sub-recipient will take appropriate steps to prevent misuse of funds, fraud or corruption, by its officials, consultants, subcontractors and sub-recipients in implementing the project or programme or using the UNDP funds.  It will ensure that its financial management, anti-corruption and anti-fraud policies are in place and enforced for all funding received from or through UNDP.  \ne.The requirements of the following documents, then in force at the time of signature of the Project Document, apply to each responsible party, subcontractor and sub-recipient: (a) UNDP Policy on Fraud and other Corrupt Practices and (b) UNDP Office of Audit and Investigations Investigation Guidelines. Each responsible party, subcontractor and subrecipient agrees to the requirements of the above documents, which are an integral part of this Project Document and are available online at www.undp.org.  \nf.In the event that an investigation is required, UNDP will conduct investigations relating to any aspect of UNDP programmes and projects. Each responsible party, subcontractor and sub-recipient will provide its full cooperation, including making available personnel, relevant documentation, and granting access to its (and its consultants’, subcontractors’ and sub-recipients’) premises, for such purposes at reasonable times and on reasonable conditions as may be required for the purpose of an investigation. Should there be a limitation in meeting this obligation, UNDP shall consult with it to find a solution. \ng.Each responsible party, subcontractor and sub-recipient will promptly inform UNDP as the Implementing Partner in case of any incidence of inappropriate use of funds, or credible allegation of fraud or corruption with due confidentiality. \nWhere it becomes aware that a UNDP project or activity, in whole or in part, is the focus of investigation for alleged fraud/corruption, each responsible party, subcontractor and sub-recipient will inform the UNDP Resident Representative/Head of Office, who will promptly inform UNDP’s Office of Audit and Investigations (OAI). It will provide regular updates to the head of UNDP in the country and OAI of the status of, and actions relating to, such investigation. \nh.UNDP will be entitled to a refund from the responsible party, subcontractor or subrecipient of any funds provided that have been used inappropriately, including through fraud or corruption, or otherwise paid other than in accordance with the terms and conditions of this Project Document.  Such amount may be deducted by UNDP from any payment due to the responsible party, subcontractor or sub-recipient under this or any other agreement.  Recovery of such amount by UNDP shall not diminish or curtail any responsible party’s, subcontractor’s or sub-recipient’s obligations under this Project Document. \nNote:  The term “Project Document” as used in this clause shall be deemed to include any relevant subsidiary agreement further to the Project Document, including those with responsible parties, subcontractors and sub-recipients. \ni.Each contract issued by the responsible party, subcontractor or sub-recipient in connection with this Project Document shall include a provision representing that no fees, gratuities, rebates, gifts, commissions or other payments, other than those shown in the proposal, have been given, received, or promised in connection with the selection process or in contract execution, and that the recipient of funds from it shall cooperate with any and all investigations and post-payment audits. \nj.Should UNDP refer to the relevant national authorities for appropriate legal action any alleged wrongdoing relating to the project or programme, the Government will ensure that the relevant national authorities shall actively investigate the same and take appropriate legal action against all individuals found to have participated in the wrongdoing, recover and return any recovered funds to UNDP. \nk.Each responsible party, subcontractor and sub-recipient shall ensure that all of its obligations set forth under this section entitled “Risk Management” are passed on to its subcontractors and sub-recipients and that all the clauses under this section entitled \n“Risk Management Standard Clauses” are adequately reflected, mutatis mutandis, in all its sub-contracts or sub-agreements entered into further to this Project Document.\n\nYerevan embraces “Doughnut mindset”\nReprioritizing priorities; Yerevan embraces “Doughnut mindset” on its way to sustainable development\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

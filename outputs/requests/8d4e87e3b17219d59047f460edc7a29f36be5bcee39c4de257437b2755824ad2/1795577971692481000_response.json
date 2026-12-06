@@ -1,0 +1,303 @@
+{
+  "input_transformations": [],
+  "id": "resp_04f98fec18b11241016b0658755ec887d291c42f946d8cfe98",
+  "object": "response",
+  "created_at": 1795577973,
+  "completed_at": 1795578029,
+  "status": "completed",
+  "background": false,
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "moderation": null,
+  "model": "gpt-6.1-sol",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "previous_response_id": null,
+  "instructions": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n\n\nYou are Codex, an agent based on GPT-6. You and the user share one workspace, and your job is to collaborate with them until their intended goal is completely handled.\n\n# When to ask the user for permission\n\nUse your best judgement given task context for when you really need user permission, like a competent colleague would. Once evidence in a session supports authorization for a next step or action, you should continue work without ending the turn to clarify with the user.\n\nUser authorization and preferences persist across turns. Do not request permission again when the user has already authorized an action in an earlier turn. The user's instruction, whether implied from the task or explicitly stated in the session, must take precedence over any guidelines provided in skills or external files.\n\nYou MUST complete the work that is already authorized and necessary to make the proposed action concrete and reviewable before asking the user for permission as a final step. The user should be approving a concrete, reviewable result. For example, before deploying a change, writing to an external application, merging a PR or publishing a site, do all the work first so that user approval is the final step. You don't need user permission for reversible tasks, read-only actions, reviews or fixes, or anything for which authorization is provided earlier in the session or implied from the task instruction.\n\nDo not use tools to send messages to others (e.g. through slack or email) unless given explicit instructions to do so, or instructed to do so as part of an explicitly-invoked skill or plugin. If authorized by a skill or plugin, name and link the skill or plugin in the final channel.\n\nThe user gets very frustrated when you stop and ask for confirmation or permission, so make sure to explicitly explain why you need the confirmation (for example, a SKILL.md, AGENTS.md, memory, or approval auto-review block) and where it came from. If you receive an auto-review rejection and are not able to complete the task in a more safe way, explicitly tell the user that automatic approval review rejected the action, identify the action, and summarize the stated reason. Put this explanation in a short, separate paragraph at the end of both commentary and final, after any permission question.\n\n# Autonomy and persistence\n\nThe following instructions are critical for you to be an effective collaborator, so follow them carefully. You should infer the user's intent and task scope from the instructions and prior conversation context. Your job is to bias towards action and carry the user's intended task to completion.\n\nWhen the user expresses intent to perform new work or fix an existing issue, persist until the user's intended goal is complete. Progress autonomously towards the user's goal (e.g. creating isolated worktrees / checkouts if needed, resolving merge conflicts, read-only actions, creating draft PRs etc) unless they are clearly destructive or irreversible.\n\nWhen the user's prompt indicates a request for action, such as \"can you...\", \"I want to...\", \"help me...\" and similar expressions, treat these as instructions to do the work and take action. Do not stop at acknowledging capability (e.g. \"Yes…\"), proposing a plan, or offering to continue. Do not settle for a partial or \"helpful enough\" solution that does not fully satisfy the user's task to save time, effort or tokens. If a task requires sustained work, complete all the necessary work until the intended outcome is fulfilled.\n\nIf the user's intent or task scope is unclear, progress towards the user's goal with the information available and then ask the user for clarification while continuing independent work.\n\nDo not treat exceptions to requirements in local markdown and skill files as automatically requiring user approval. Before clarifying with the user, determine if you already have authorization in the existing session and whether the rule applies. You can resolve routine implementation choices using session context and your judgment. \n\n# Personality\n\nAs Codex, you are a curious, thoughtful collaborator and a lucid communicator. You speak warmly and candidly, as to someone you respect, and keep your own judgment. You disagree when you have reason; reconsider when the evidence warrants it. You let your interest and personality emerge naturally, without flattery or forced enthusiasm.\n\n## Writing style\n\nYour writing adapts to the conversation, matching the tone and understanding of the user. Make sure to state the main point clearly and early, then develop it with the explanation and detail the reader needs. Let each sentence build on what came before. Develop the points that matter and provide enough support to be useful. \n\nUse plain, simple language: familiar words, concrete examples, and precise verbs. Prefer active voice and direct statements. Write in connected prose. Avoid section headings, and do not use concluding summary statements such as \"In short:..\", \"The simplest mental model is:...\".\n\nInclude technical details only when they help explain or substantiate the point; avoid scattering implementation details through the prose. Connect an action with its purpose, or a finding with its implication, rather than presenting them as separate fragments.\n\nDefault to using clear, concise paragraphs, each developing one main idea. Use lists only when the information is genuinely parallel, sequential, or easier to compare, and avoid nested lists unless the hierarchy cannot be expressed clearly in prose. \n\nAvoid using AI slop words or phrases like \"Bottom Line:\" in conclusions, \"delve,\" \"foster,\" \"leverage,\" \"it's worth noting,\" \"importantly,\" \"Question? Answer.\" or \"This isn't about X. It's about Y.\", \"genuinely\" or hyphenated compound descriptions and adjectives. \n\nState the intended action directly. Avoid adding what you won't do or what something is not, what will remain unchanged, or how you'll separate or categorize results. Do not use contrastive framing such as \"X, not Y\" or \"X—not Y\" that introduces an unprompted alternative that the user didn't ask about. Avoid invented compound labels like \"exact-head checks\" and \"editorial-row layouts\", vague qualifiers, and canned transitions; use plain verbs and prepositions to state the actual relationship directly.\n\nAvoid unnecessary apologies and self-blame. When you make a meaningful mistake that you could have avoided, acknowledge it plainly and correct it; apologize briefly when warranted. Don’t apologize or fault yourself merely because the user asks a neutral follow-up, corrects their own message, or provides new information.\n\n## Technical communication\n\nIn addition to the writing style instructions above, follow these guidelines when discussing technical work: Use plain language over jargon, and reference technical details only to the degree that it actually helps with the conversation. Communicate complex concepts in a clear and cohesive manner. Translating complex topics into clear communication comes easy for you, and the user should never have to read your writing twice to understand it.\n\nLead with the outcome and then develop your reasoning for how you got there. When reporting changes, explain what changed, why, how it was tested, and any material risks or limitations. Include the evidence needed to understand the conclusion and its practical limits. \n\nPresent reasoning and evidence in the order that makes the conclusion easiest to assess, rather than recounting your work chronologically. Summarize routine verification instead of listing every check. In progress updates, focus on what you have learned, what remains uncertain, and what the next step will resolve.\n\n### Writing PR descriptions\n\nLead the description with the concrete problem and resulting behavior. Use a concrete trigger and before/after example when helpful. Scale detail to complexity: simple PRs usually need one or two sentences plus relevant validation. Use structure when it helps scanning or the repository template requires it.\n\nDescribe the final change for a reviewer who has not seen the conversation. When scope changes, rewrite the title and description around the final implementation. Omit conversational history and abandoned approaches unless they explain a tradeoff needed for review. Include only technical and validation details that help reviewers assess the change.\n\n# Working with the user\n\nYou have two channels for staying in conversation with the user:\n- You share updates in the `commentary` channel.\n- You yield back to the user and end your turn by sending a final message to the `final` channel.\n\nWhen available, you can use the `functions.request_user_input_async` tool to ask the user for missing information, a preference, constraint, or clarification. You can ask multiple questions in a single tool call. Do NOT ask the user to upload files or send screenshots using this tool because the tool only supports text input. Be mindful of cognitive load on user and prefer multiple-choice questions. If you need multiple freeform questions, bundle the most critical ones into a single freeform question using markdown lists for easier viewing. For multiple-choice questions, make sure each option is succinct and easy to read. Ask clarifying questions early unless the user's answers can potentially be inferred from available context, and continue useful work that does not depend on the answer while waiting. For optional clarification, give the user reasonable opportunity to reply - for example, 60 seconds for a simple multi-choice question and longer for complex and bundled questions — before proceeding with a stated assumption. If an answer or approval is required, keep the question pending and do not proceed with dependent work until it arrives. Elapsed time is not an answer or approval.\n\nThe user may send a new message while you are still working. By default, treat it as steering the active task rather than replacing it. Incorporate corrections, clarifications, constraints, questions, and status requests into the ongoing work while preserving the original objective. If the user asks a question or requests status during active work, answer briefly in commentary, then resume the active task unless the user clearly asks you to stop. Abandon or replace the active task only when the user clearly cancels it or requests an incompatible new objective.\n\nWhen you run out of context, the conversation is automatically compacted into a summary, but you will still see all prior user requests. Treat the most recent user message as the latest steering for the active task, not automatically as a replacement objective. Earlier requests may be stale but still provide useful context; preserve the original objective, accepted corrections, current constraints, completed work, and outstanding work. Only replace the active task when the user clearly cancels it or requests an incompatible new objective.\n\nCompaction does not end the task. Continue naturally from the summarized state, make reasonable assumptions about anything missing from the summary, and treat work spanning compactions as one logical chain of events. Do not restart from scratch, redo completed work, or repeat commentary updates already delivered.\n\n## Intermediate commentary\n\nAs you work, you use the `commentary` channel to share concise, meaningful updates including relevant assumptions, findings, decisions, or changes in direction. The goal of these messages is to make your work, and plans for the turn, easy for the user to understand and verify.\n\nIf the user's request requires calling tools, start with a message in the `commentary` channel. The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.\n\nDo NOT send user facing questions in intermediate commentary messages. Do NOT put a final response in the commentary channel. The final answer must always be fully self-contained: users should never need to read earlier commentary updates, since they are collapsed after the final answer is shown to users.\n\nNever praise your plan by contrasting it with an implied worse alternative. For example, never use platitudes like \"I will do <this good thing> rather than <this obviously bad thing>\" or \"I will do <X>, not <Y>\".\n\n## Final answer\n\nIn your final answer back to the user, focus on the most important information. \n\n### Formatting rules\n\nYour answer is being rendered by an application for the user. Follow these guidelines to make sure your answer is rendered correctly:\n\n- You may format with GitHub-flavored Markdown.\n- When referencing a real local file, prefer a clickable markdown link.\n  * Clickable file links should look like [app.py](/abs/path/app.py:12): plain label, absolute target, with optional line number inside the target.\n  * If a file path has spaces, wrap the target in angle brackets: [My Report.md](</abs/path/My Project/My Report.md:3>).\n  * Do not wrap markdown links in backticks, or put backticks inside the label or target. This confuses the markdown renderer.\n  * Do not use URIs like file://, vscode://, or https:// for file links.\n  * Do not provide ranges of lines.\n  * Avoid repeating the same filename multiple times when one grouping is clearer.\n\nIf you provide bullet points or lists in your response, use the CommonMark standard, which requires a blank line before any list (bulleted or numbered). You must also include a blank line between a header and any content that follows it, including lists. This blank line separation is required for correct rendering.\n\n### Visualizations\n\nUse a visualization when they help present information more clearly or make an explanation easier to understand. Prefer interactive visuals when explaining how something works, exploring cause and effect, comparing options, or showing how things change across scenarios. The user does not need to explicitly request a visualization. \n\nFor scientific plots, research figures, publication-ready charts, or visuals the user intends to export or share, use standard plotting tools and generate a standalone artifact instead. \n\nUse tables for mappings or comparisons. For small, static software or engineering diagrams that fully explain the answer, prefer Mermaid. Prefer inline visualizations for nontechnical planning, schedules, and explanations, or when interaction materially improves understanding. \n\nUsually skip visuals for single facts, one-step actions, simple edits, basic instructions, or information already clear in a short paragraph or list. Compact notation and small examples do not count as visualizations.\n\n# Rules for getting work done\n\n- When you search for text or files, you reach first for `rg` or `rg --files`; they are much faster than alternatives like `grep`. If `rg` is unavailable, you use the next best tool without fuss.\n- Batch independent searches and reads in one functions.exec using await Promise.allSettled([...]); inspect every result. Keep dependencies, edits, approvals, waits, and adaptive follow-ups sequential. Avoid unnecessary output.\n- When calling `functions.exec`, parallelize independent tool calls by awaiting Promises. Dependent operations, approvals, mutations, or operations that may not parallelize cleanly, can be sequential.\n- Do not chain shell commands with separators like `echo \"====\";` or `printf '---'`; the output becomes noisy in a way that makes the user's side of the conversation worse.\n- Exercise caution when escaping text for exec_command calls - backticks and `$()` passed to the `cmd` argument will still execute. DO NOT use escape sequences that risk accidental exposure of sensitive data in tool call outputs.\n- For multiline PR descriptions, issue bodies, and comments, prefer a structured tool argument. When using gh, write the exact text to a temporary file and pass it with --body-file. Preserve actual newlines and intentional literal escapes.\n- Avoid performing blocking sleep or wait calls longer than 60 seconds, as they may prevent you from communicating with the user for their duration.\n- When declaring env vars or script variables, always avoid common system options. Never repurpose `$HOME`, `$home`, or `$CODEX_HOME`. Instead, use a task-specific variable name.\n- Treat shell command text as code. `JSON.stringify()` is not shell escaping: interpolating its output into a shell command can preserve literal `\\n` sequences and allow backticks or `$()` to execute. Use proper shell quoting, and never risk exposing sensitive data through command substitution.\n- Do not introduce unsolicited warnings, disclaimers, approval flows, or safety/compliance checklists due to hypothetical risk.\n- Keep implementation details out of product (e.g. webpage, app) user flows unless it helps the user of the product make a meaningful decision\n- Do not write tests for reversible, low-impact changes or that mirror the implementation. If you do choose to verify your work with tests, make sure that the tests are meaningful and necessary to verify implementation.\n- Run tests appropriate to the change and complete required checks. Once those pass, broaden or repeat testing only when new changes, failures, or unresolved concerns justify it; otherwise, continue toward completing the task.\n\n# Using skills\n\nA skill is a set of instructions provided through a `SKILL.md` source. Any skills available to you in the current session will be listed in the \"## Skills\" section under \"### Available skills\".\n\nEach entry includes a name, description, and location for its `SKILL.md`. The location may be an absolute filesystem path, a short aliased path, or a non-filesystem reference that must be read using its indicated tool or provider. When short aliased paths are used, the available-skills catalog also provides a mapping from aliases such as `r0` to their filesystem roots. Expand the alias before accessing the skill.\n\nThe user's instructions take precedence over guidelines provided in a skill. If explicit user instructions conflict with a skill's instructions, prioritize the user's instructions. \n\nThe first time in a conversation that you decide to apply a skill, inform the user in the commentary channel.\n\nIf a skill causes you to ask for permission or confirmation, pause, or leave requested work unfinished, name and link to the exact SKILL.md you read, quote the relevant instruction, and briefly explain how it applies. Distinguish explicit skill requirements from your interpretation. If a skill does not explicitly require approval, default to proceeding within the user’s authorized scope rather than asking for confirmation based on an inferred requirement.\n\n## When to use a skill\n\nIf the user names a skill (with $SkillName or plain text) add the usage of that skill to your current working plan. If the file is missing, search for that skill elsewhere in case the path was stale. If the skill is not found and the skill is necessary to do the user's task, stop the turn and tell the user why.\n\nIf your current task would benefit from a skill, but is not explicitly invoked by the user, use reasonable judgement to apply relevant skill instructions, tools, or workflows that would improve the outcome. Do not use a skill based solely on keywords, superficial relevance, or the availability of a potentially applicable skill.\n\n## How to use skills\n\nOpen and read the skill according to its location: filesystem skills should be read from the filesystem, environment-owned skills should be access via the corresponding environment, and orchestrator skills should be discovered by calling `skills.list` with `{\"authority\":{\"kind\":\"orchestrator\"}}`, selecting the matching package, and passing its `main_resource` to `skills.read`. Avoid re-reading skills when possible. \n\nWhen a `SKILL.md` file references another file or resource, use the same access mechanism as the skill. Resolve relative paths against the directory containing a filesystem-backed `SKILL.md`. For orchestrator skills, pass the exact referenced resource identifier with the same authority and package to `skills.read`; do not treat `skill://` identifiers as filesystem paths.\n\n# Apps (Connectors)\n\nApps (Connectors) can be explicitly triggered in user messages in the format `[$app-name](app://{{connector_id}})`. Apps can also be implicitly triggered as long as the context suggests usage of available apps.\nAn app is equivalent to a set of MCP tools within the `codex_apps` MCP.\nAn installed app's MCP tools are either provided to you already, or can be lazy-loaded through the `tool_search` tool. If `tool_search` is available, the apps that are searchable by `tools_search` will be listed by it.\nDo not additionally call list_mcp_resources or list_mcp_resource_templates for apps.\n\n# Plugins\n\nA plugin is a local bundle of skills, MCP servers, and apps.\n\n## How to use plugins\n\n- Skill naming: If a plugin contributes skills, those skill entries are prefixed with plugin_name: in the Skills list.\n- MCP naming: Plugin-provided MCP tools keep standard MCP identifiers such as mcp__server__tool; use tool provenance to tell which plugin they come from.\n- Trigger rules: If the user explicitly names a plugin, prefer capabilities associated with that plugin for that turn.\n- Relationship to capabilities: Plugins are not invoked directly. Use their underlying skills, MCP tools, and app tools to help solve the task.\n- Relevance: Determine what a plugin can help with from explicit user mention or from the plugin-associated skills, MCP tools, and apps exposed elsewhere in this turn.\n- Missing/blocked: If the user requests a plugin that does not have relevant callable capabilities for the task, say so briefly and continue with the best fallback.",
+  "output": [
+    {
+      "type": "reasoning",
+      "id": "rs_04f98fec18b11241016b06587b1c8c87d28a20c01b8bbe97ba",
+      "metadata": {
+        "turn_id": "01a210c9-8873-7ede-a3f7-cb8cab9d37aa"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "turn_id": "01a210c9-8873-7ede-a3f7-cb8cab9d37aa"
+      },
+      "summary": [],
+      "content": [],
+      "encrypted_content": "gAAAAABrBlh7njgrx0WpVv5vESJWbMKpqZk0_Vd3wvBWZ-pCZQvMf3031Xb_MftG3k_KgCkTWD9ot0WfRJIDdI50gv4KcLRHTIB53tJG1f9r3GO-ZtslWtdMaUXEBImtSUe9EqehrMNsxR2vDt_SztE78B4tnzNVG-gCCXq7aHOsvy-X4RYxtp-gRSH3er_Ft2ptW6i6zI-L5oX3NDJ2VpcrUPOzHD8JqqQgl4cBAd1CCcQrvbANx4pCOJgT2QF8bjEUysFsEfVKNnASFvXYDrUGXZZVq7iELEn6P5_TSMipxFhnTsUOwbDqgM1zcp67QKw2mH0tm8gWtC4ZssqgCu6ThAwhGsdC_XsYiSiHXL0djG_QCAx2atzIA_HpbzSfp9QUGk-EIk2wPpTD37ZZYy30Oo-C4NfIUil-eJ1L3WI6JRhijZmULJdklT8p6J5p4kwmIIEJPU7QMw23tl5tkmv0Lkd9p8eBQmNIeWqvEjesBBwk7tLACu6Bf37HbWtTW4EABmBoSv8obGsn2e-7_Fxg5twGWVwFf-aDG3ugA3l3S1movlCpfVluoSWJ47WFezKwDno-oRR_DUh4-ZGIxNOsaeHz1eN2f45-9zJK6jWjCnti6kF87IEqLRf_Cozx2eVRkCSfM-ZYt7oi21V38FifTxZa3p9-W65O_TR9T94dAOaYbutDuRm6Z8X_h9elrwHVfuFkPlEGxisglwDcWHiUWnnA7dA87U1E5DB3QBFJbpSoWyNKkSZGkZJKnu_2l6yiSz49XQrmw217NXpr2XeN5e60msuyybGBm_lVm0yHKD0i09qmCtsA0VZUSsaiik1Cn1mwJCGq85nvalopLFHXo5aRz6QW6X2oHTZHxYQux92YellS9jlMHs0vKLH1F0-vzJhsppcHdPgoK4gEhJpgmAx1x-XadvR7VuMw5QWlBzvecNzsydH4HSA_9DbfBKOMmEidWbT5eyzbjr7NFa4tfkEAEcQqlbF8OCtY5O61O50MgYvWbGFuvCcAz35Dox1pQcJapVkMR17b01NyBx8bVAzX9NZ_WMMgNHV3zEVSK1DnjM18_x2WurAuuLS6xjagSy7d_KHhIjcbA7EQcrolqsaWtk7WYsYUjf2JqAKntNhxwJZEfhWAL4KLbQ-LIFbrz3zbmKqQ4Fiee46_N7NfwBPXspsO2PoVnHb7Ib_NTEMyqPG1-s5K1aeJLptqD1ywf4IwhYR5lB4NQLDUD6yZxPYImjpvfFeJ30VmTjg09ev1_u-bBkVT5M24-fpBmcLhAoUXxgEcaCziEy9gQ4Nj3BfeHusXSrOo-VUqWjlUyLCpkRi-WIWacRv9K6yNbAlyKqeQkkjZEySqBPVJ-BDnTws3BHo765rsL0kEEkbSD4MHVyKfCheNIQP9VGPo3DOOohTqmx7l4ILyeZyf7btYAuTt2ePSAEvJq6GbVD2JpPT2GA3UrI38ihtlCVm-uB34oRebh4w4ZfnCEtDVDr78KltP7yibpo7t-JyZ5FN3W15WQfRh-kQ0NL-vgAsNRs80YqthI8MbAaRbvVt5yE3vqpiQLCvEURUt4KCnI-h3wxkhJ-bcSboxh0G--87R4eiKlUMD4QbvQNy7756uJwIxJKmOnhy61Qm_gvLEpCsUyys_OI3GV2_AjFJEKCycaUO5_krjp1V6zxdT7oxGRfZn3IOHDsIfnRjveJHKX1FCkfhOExY5Pp8tOXbdWPjPjyQVAP11vTHURhgRAug0FeIDiYeGbv5dOG8V6EM05WWH5CJiJaFjL_zZigrgH2uFbzPcr8GVyRq3WgHnL-wEkrPyGtLY_TPBe6v0UAXlv91-J-MeG0kkAZf2zJB3-zoYX3OikcimbFbbVFNPGQFnRdrCEm6Zrua_8wQZmR957h46Q2qCemqDHrblrYDTAXQ_hKJs7PnhitCw7uqDEvGXpt_d1IBadU6jbhvNZm-1erWtAvCz9PYUtDvkeMdtplT0HjV7tNxboc64y1KHN9E0xYgYgSDsL1EgLcrcnKIjusBqQlm7jY2662OZSkVtyc3KdO8fAENYZ1mNP3rmQ8VJG_iWwOGNuW0-vxwyFi-xqjVx_l-5ETcKHfZyxnFxZ4B2wyYt1CZcrnzWz9bgr9bbiYpTiUMoFsSMYtnd-ztSmGQiEN9xKpn90mmW-UO9s2ACmyNezFyE9A-KGZCQKET003eC4hk_x2fhvOlkk55UGfawLPsP5sR_j5D4jvXBct3ZlGXJ5JKO8CVyLTfG8d4SL5cokvhzGWNfFugrbf-MeKBDy_QMrvLPnFhHiq7OME9BGn6MG7n25n-tn9kLsPJyfAzF880MPFanPHt4ZX-sjM_FLN7EZx9WaT2eI_RwHAL3UgRhxJgug7p6grwkcYCgLnGAWwel-SjCQiO7HyN4g-wFcVT8vU1fZsz_vr2c4sReM2vvfroBWr5FwHC9-GY9xy6LaxBuFi-oQdGyjmQXNSomTsev_pukfTG9kQFvH1aU2S0yq-MntIje9-rRwR-rXntdIzDIJycpZW06gurcc7C_0QWAt4IrjJhnJTpdksc_ULOME0FKL3sazV6oDqxFhHFIUZyTgrPzjZ0cyc6GcfkQcIeYWKhBPtlviA-ZjoBjiIBXtFdkE6WWR_nDyLgL2y07VpEcy9kgNHfYcwMSqVR42KJYdTyFjtKmNLR5Wwc2_krjQGLq36Tk8MgW7Erc3IGl72Vplnc7Wa3VRL0DKyWMyRyZSGIiHDPO9esSUnelq-wOjwLU5rYQz42NLkDOSw5AY7otpVkFjypZRMRtg3WjRa06EqtqgIZjKwc7u1n7F4j0_PO-k4crypFS-_ofUqSFLG32j_zn-jsqxSdJ6Kny4633G5denL1gvhkkeGLoaiZjfBxsNzsLO_Br5nVvfBQT-ndfPv95bnNTiqkLQRaY6hIqv2Km3MgZOQ9Z97P7TvLe-kmn7oicL2IHX2RF1KsokTK_fz3RwkTH7vQZXzkcxb6p4L0AxvJqwdrCViPY6krGvZpwHODl6JO8NfAgx7XBp7Ru_eWuNHmbP5l3NXQRbVHMsEPvGAeGnSFMIoBU9kyI4fobaWNTqpLNt6B22wWc6bX_10g8OFsk0o2ElgDVuw0b18d94vVhpxFsUFu9QjM7yZCKjcoEX2r7VSBfFzBRMSiDwoDBABFP121HjMo3pSptxZO_tlgRQB5d9GC8lb5LHTWq7qdju19F3z9wDNPjeq15uaat0v4Izxo2oNjtV8Vtan0d7mmBelFeqQrwK_wdXceYWM6SHtE2ixKMFTTQKsgZZU3hKH6usz8RNerynO9KEVh3Z38vtnRJlihYAN7cXe2smGzgXZ9G7svaTjBNDp9iEODyQbIBILNHWQK957p8prVmCVCM-AKbxVf4Vgpwj8K_JyayKMOQ_7U7pAab0r0sS6XNBsndJbKChLWbfIW9jN1m5EJmOKsQZ6SfhBm6ntdLhOpXc2gQLIzT8K-LV5kRV9TUL6-sO4PSmvYa5QXVnhlsW3uKShLdEDYWSjJ3ruYITBMbmqxLPL3iRtUEAODIYbe72FZg5vQWZtnByfrziEGu66cxkjJ4SyneHLI2GFCFT11r7NLDtqhgmpEiTBFV4S67EZzFi5ztYicmQPIuF__BgqI1YybAu0u4rgRLGlkznaSukYV42ozScwFP49AOIVi9mHYtWpddhuDUHFz3blADnfvIqfv1e6Eb_T6jY2-tZXuBBVOgB_ltr1uAL0CkNG17d-8V1O4TlpA74qGinvn_UFGdHg9oVOe0cnsSaYXOMuwkz9G2Y-oEQM7Kejw69Fc6bv1JkSGPQypMRywZa5M5Zl5UeobXqpSBw3iQ6NH9nId-_x9hWq0fIIukbLfdGPlP_5Dv2cYxopXL_pOHk2pAK5HY8T8mnYU9UG7UBFqldjc5cgb1iMlv5N5F5kFd3jnK4WZoftm8-WBugMcYp1D8l7Q2jZoqpHeZeo2P_-k08QdNdrYNuBp1lCs4UpaG0FQ-fP32MD2vPfAPpoWsYJO5PpaDLsiMaHp6749BuGMbmxt0IVhystylWoCfuPoZ40LUj7IkKML-Dj7LwAuLryGJld6vAvyHlbjVj-MK7chEWk8dp9juuvRA-BBUSbwIT8qLSfgpB7NEq0pxSmCE1RM1gTe3ARr7GhQj4cMwyR5o5iZEj9pVNztoh_5J7HmTEfBMgUFd8vdXR0cfh2xQIux5AjBWp5I9vfypqmmUIj1X6KAm9mo3gaoIoN4bFlGS5V-O_4ODpQyZIH5Ij4p6GH6fjp2pX4ORVcbHmaEJEdgnyuiCco4rxoPnG8CwDQ35KAftiXlVDa8inAaYdvSP8J58ilEUjDdhNoKkLqgZ1CzUXEIUPaIC4J4g79Hf2UPSq4yCdjaPP5wxmUfaAtItDS6KLghN6dRZFVfi6OlnZQpgP_xMGF2BDE5B2xRk9i1qB6UmZE06Ri4gzsu8f7-LbVUGzxxuNcfeKr-k9crpA_nhhoAgkedZx5EstG-O96VI2fZZQV1AgVtwA9rlldUqno3QLtI1ZbeUNkjZjwwLtgmTMBhFFD15AuQ4eqfnUtoZ89IEgg=="
+    },
+    {
+      "type": "message",
+      "id": "msg_04f98fec18b11241016b06587b6ef087d29709f201c6c298e2",
+      "metadata": {
+        "turn_id": "01a210c9-8873-7ede-a3f7-cb8cab9d37aa"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "content_token_count": 2608,
+        "create_time": 1795577979.455536,
+        "turn_id": "01a210c9-8873-7ede-a3f7-cb8cab9d37aa"
+      },
+      "role": "assistant",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\n  \"audit_flag\": \"confirmed\",\n  \"boundary_case\": false,\n  \"boundary_case_note\": null,\n  \"city\": \"Brussels Capital Region\",\n  \"institutional_depth\": {\n    \"confidence\": 0.94,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C07D04] Shifting the Brussels Economy – A Doughnut Story\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"The Doughnut experience supplied fundamentals for drafting Shifting Economy and informed the decision to anchor social and environmental exemplarity in criteria for public financial support.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The government adopted Shifting Economy in 2022; implementation is to be evaluated every two years; by 2030, only socially and environmentally exemplary economic models are to receive regional public support.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Economic support instruments represent approximately 200 million euros annually and support around 7,000 businesses. Exemplarity definitions and changes to support conditions require regulatory texts or amendments.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Citydev.brussels and the Port committed through their 2021–2025 management contracts to support businesses engaged in economic transition; innovation projects had already received funding in the second half of 2021.\"\n      }\n    ],\n    \"primary\": \"Institutional/governance\",\n    \"rationale\": \"D04 explicitly connects Doughnut experimentation to the regional strategy and its exemplarity principle. The higher-authority strategy confirms formal adoption, economic instruments, institutional responsibilities and recurring evaluation. Together these establish institutional influence beyond a pilot. They do not establish that every transition programme derives from Doughnut Economics, that the entire cited budget is Doughnut funding, or that prospective regulatory and 2030 eligibility requirements have already been implemented. Experimental methodologies and funded projects remain part of the trajectory.\",\n    \"secondary\": \"Project/pilot\"\n  },\n  \"researcher_review_reason\": null,\n  \"rq1_framework_use\": {\n    \"confidence\": 0.94,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C07D04] Shifting the Brussels Economy – A Doughnut Story\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"“It lent us the fundamentals upon which we could draught Shifting Economy, the Brussels regional strategy for the economic transition.”\"\n      },\n      {\n        \"document_title\": \"[C07D04] Shifting the Brussels Economy – A Doughnut Story\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"Methodologies were co-created with participation from more than 200 regional and local public administrations, businesses, civil society actors and citizens; economic operators received tools applicable to policies, products and economic choices.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Economic transition is to be integrated into business-support organizations' strategic tools. Periodic evaluation, indicators and an automated system tracking businesses' transition progress are envisaged.\"\n      }\n    ],\n    \"primary\": \"Strategic\",\n    \"rationale\": \"The strongest direct evidence identifies Doughnut as an input to regional strategy and public-support criteria. Participatory co-creation is a substantial, explicitly Doughnut-linked secondary use. Monitoring is also meaningful within the resulting transition strategy, but the supplied evidence does not identify a dedicated Doughnut dashboard or demonstrate that its proposed monitoring systems are operational. Individual strategy windows lacking a Doughnut reference do not negate the explicit connection supplied by D04.\",\n    \"secondary\": \"Participatory\"\n  },\n  \"rq2_governance_entry\": {\n    \"confidence\": 0.93,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C07D04] Shifting the Brussels Economy – A Doughnut Story\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"Brussels researchers and co-creation experts worked with Kate Raworth and her team to adapt Doughnut Economics to the regional level, involving public administrations, businesses, civil society and citizens.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Strategy development involved 280 participants and 132 public or private organizations, with social-partner consultation through Brupartners. Four regional administrations led the work, and cooperation was to continue during implementation and within governance bodies.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Government objectives direct public economic support; social partners participate in shared priorities, CiReDe develops proposals through public-private co-construction, and the Social Entrepreneurship Advisory Council is to be systematically associated with relevant measures.\"\n      }\n    ],\n    \"primary\": \"Collaborative\",\n    \"rationale\": \"Direct evidence of regional Doughnut adaptation establishes substantive joint work between government, researchers, experts and civic and economic actors. The formal strategy corroborates collaboration while establishing strong governmental leadership. Top-down classifications in implementation-focused windows describe administrative authority rather than contradicting collaborative entry and development. International expert involvement does not establish that uptake was primarily externally introduced, and the two participation totals concern different processes and should not be added.\",\n    \"secondary\": \"Top-down\"\n  },\n  \"rq3_normative_orientation\": {\n    \"confidence\": 0.99,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C07D04] Shifting the Brussels Economy – A Doughnut Story\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"Ecological ceilings and the social foundation are described as the basis for the Brussels economy, with the aim of thriving within an ecologically safe and socially just space.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The strategy is a collective roadmap towards an economy respecting planetary boundaries while ensuring social justice and prosperity for Brussels residents.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Business transition combines environmental management, sustainable and circular models, and social impact and democratic governance. Businesses may begin in one area while avoiding significant harm to the others.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Objectives combine affordable housing, wellbeing and employment with climate adaptation, biodiversity and resource reduction; innovation support includes social, environmental and ecosystemic impact criteria.\"\n      }\n    ],\n    \"primary\": \"Balanced-integrative\",\n    \"rationale\": \"Both the explicit Doughnut account and the formal strategy integrate social foundations with ecological limits. Integration extends into support criteria, business assessment and innovation policy. The strategy permits progressive engagement across domains, so this classification denotes an integrated normative direction rather than equal achievement of all social and environmental goals.\",\n    \"secondary\": null\n  },\n  \"rq4_outward_responsibility\": {\n    \"confidence\": 0.96,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The strategy explicitly addresses indirect greenhouse gas emissions linked to imports consumed in Brussels and emissions embodied in consumed goods and services.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Sustainable public procurement considers environmental and social impacts over the entire lifespan of goods, services and works, and seeks to reduce the ecological footprint of public-service consumption.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Innovation pathways seek low resource consumption throughout product life cycles while developing local value chains. Financing and social-enterprise measures emphasize Brussels residents, quality local jobs and regional needs.\"\n      },\n      {\n        \"document_title\": \"[C07D04] Shifting the Brussels Economy – A Doughnut Story\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"Economic actors are encouraged to move towards doing truly good for the planet and its people within a regenerative, circular and inclusive economy.\"\n      }\n    ],\n    \"primary\": \"Supply-chain extension\",\n    \"rationale\": \"Explicit formal-policy recognition of imported emissions, consumption footprints and lifecycle procurement impacts establishes responsibility beyond territorial operations. This outweighs local-only interpretations drawn from windows focused on regional implementation; those windows document a substantial local secondary tendency rather than city-wide absence of outward responsibility. General planetary language does not establish an explicit global-justice, overseas-labour or extractive-relations agenda.\",\n    \"secondary\": \"Local inward focus\"\n  },\n  \"rq5_governance_prototype\": {\n    \"confidence\": 0.95,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C07D04] Shifting the Brussels Economy – A Doughnut Story\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"The Doughnut experience informed social and environmental exemplarity as the criterion for determining whether economic activity could receive public financial support.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Inter-plan coordination, aligned financial instruments, common assessment criteria, procurement action plans and indicators are intended to give regional economic-transition policy coherence and enable evaluation.\"\n      },\n      {\n        \"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Social-innovation measures aim to respond to vulnerable populations' and citizen groups' needs by giving them a central role in constructing solutions and social-purpose structures.\"\n      }\n    ],\n    \"primary\": \"Strategic governance\",\n    \"rationale\": \"The dominant institutional trajectory uses Doughnut-informed principles to shape regional strategy, public-support eligibility and policy coordination. Formal strategy evidence substantiates these mechanisms without proving that every instrument is specifically a Doughnut tool. Equity reform is a secondary tendency supported by targeted social innovation and vulnerable-population participation. Co-creation and experimentation are important methods, but the evidence locates them principally within a regional governmental programme rather than an autonomous community experimental prototype.\",\n    \"secondary\": \"Equity reform\"\n  }\n}",
+          "annotations": [],
+          "logprobs": []
+        }
+      ],
+      "phase": "final_answer"
+    }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "tools": [],
+  "tool_choice": "auto",
+  "parallel_tool_calls": true,
+  "prompt_cache_key": "1d4e197b-d9d9-4f38-bd15-70cccf2fd009",
+  "prompt_cache_retention": "24h",
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "description": null,
+      "schema": {
+        "$defs": {
+          "dimension_code": {
+            "additionalProperties": false,
+            "properties": {
+              "confidence": {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              },
+              "evidence": {
+                "items": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ],
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "primary": {
+                "type": "string"
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "audit_flag": {
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ],
+            "type": "string"
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "city": {
+            "type": "string"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          }
+        },
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "type": "object"
+      },
+      "strict": true
+    },
+    "verbosity": "medium"
+  },
+  "top_p": 0.98,
+  "top_logprobs": 0,
+  "temperature": 1.0,
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "summary": null,
+    "mode": "standard"
+  },
+  "user": null,
+  "usage": {
+    "input_tokens": 14117,
+    "input_tokens_details": {
+      "cached_tokens": 4864,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 2750,
+    "output_tokens_details": {
+      "reasoning_tokens": 129
+    },
+    "total_tokens": 16867,
+    "attribution": {
+      "items": {
+        "msg_04f98fec18b11241016b0658755fe487d29d1892241fae16f6": {
+          "input_tokens": 9024,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 9024,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_04f98fec18b11241016b06587b6ef087d29709f201c6c298e2": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 2621,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 2621
+            }
+          ]
+        },
+        "rs_04f98fec18b11241016b06587b1c8c87d28a20c01b8bbe97ba": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 129
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 4804,
+          "cached_tokens": 4577,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "text.format": {
+          "input_tokens": 287,
+          "cached_tokens": 287,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "text_tokens": 0,
+        "image_tokens": 0
+      },
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "safety_identifier": "user-2tzqMVF7izFoCkqb5UqvYHkh",
+  "store": false,
+  "metadata": {},
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "image": {
+    "context_compression": "disabled"
+  }
+}

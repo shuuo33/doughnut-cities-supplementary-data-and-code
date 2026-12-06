@@ -1,0 +1,49 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "The supplied material contains coding reports and quoted or paraphrased evidence, but not the underlying source texts. Verbatim contiguous occurrence therefore cannot be rechecked. The formal strategy documents are authoritative for the strategy's characteristics, while their explicit relationship to Doughnut Economics remains unestablished in the supplied reports.",
+  "city": "Brussels Capital Region",
+  "institutional_depth": {
+    "confidence": 0.35,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "The reports describe government adoption, recurring evaluation, public financing, procurement, management contracts, implementation bodies and monitoring arrangements. These indicate institutional depth for the regional economic-transition strategy. Because the underlying documents were not supplied, the reported passages could not be verified verbatim and are omitted as evidence.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "All report-level evidence was excluded because the underlying source text was unavailable for verification of exact, contiguous quotations. In addition, the highest-authority strategy document is not reported to contain an explicit Doughnut Economics reference, so attribution of its formal mechanisms to Doughnut uptake requires review against the source documents.",
+  "rq1_framework_use": {
+    "confidence": 0.3,
+    "evidence": [],
+    "primary": "Strategic",
+    "rationale": "The available reports consistently describe Doughnut-related work as feeding into the Shifting Economy regional strategy, economic-support criteria and policy methodologies. Participatory co-creation and monitoring are also reported, but the source quotations could not be independently verified.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.45,
+    "evidence": [],
+    "primary": "Collaborative",
+    "rationale": "The reports describe joint work involving regional administrations, researchers, experts, businesses, civil society, citizens and social partners, alongside clear government adoption and administrative leadership. Collaborative is primary, with a strong top-down component. Exact source verification remains outstanding.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.55,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "Across the reports, the documented agenda combines social justice, wellbeing, employment and inclusion with planetary boundaries, climate, resource use, circularity and biodiversity. This supports a balanced-integrative classification, subject to verification of the underlying text.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.48,
+    "evidence": [],
+    "primary": "Supply-chain extension",
+    "rationale": "The reports include consumption-based and indirect emissions, imports, lifecycle impacts and procurement footprints, which support supply-chain extension. Local employment, regional production and resident wellbeing remain substantial secondary concerns. No verified evidence was supplied for a global-responsibility classification.",
+    "secondary": "Local inward focus"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.52,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "The reported governance trajectory centers regional strategy, cross-departmental coordination, economic-support instruments, procurement, eligibility criteria and monitoring. Participatory and equity-oriented elements are present, but the dominant reported prototype is strategic governance. Attribution to Doughnut Economics remains provisional because the strategy document's explicit framework connection is not established.",
+    "secondary": "Equity reform"
+  }
+}

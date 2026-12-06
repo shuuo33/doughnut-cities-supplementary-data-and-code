@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The adopted plan explicitly frames a safe and just space and includes a doughnut diagram; explicit Doughnut attribution and framework-specific operationalisation remain unverified.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The present Development Plan places its action framework in a safe and just space"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The adopted development plan formally embeds the framework. Programme targets and assigned agencies support institutional context, but do not establish Doughnut-specific implementation, budgeting or monitoring.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify Doughnut attribution and links to programmes, indicators and equity reforms. Retain reported food-security indicator variants pending source review; generic implementation provisions cannot establish framework-specific monitoring.",
+  "rq1_framework_use": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "through this Development Plan we want to propose a new framework of action for the city"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Explicit plan-level framing supports Strategic use, with a redistributive and regenerative Vision. Other windows' generic indicators, diagnostics and participation do not establish additional framework uses.",
+    "secondary": "Vision"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "ARTICLE 1: ADOPTION. Adoption of the 2020-2023 Development Plan"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Formal municipal adoption and district-planning attribution establish governmental uptake. Public-private cooperation, universities and environmental collectives qualify implementation, but do not establish collaborative framework introduction.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the minimums necessary for the guarantee of social rights, as well as by the maximum ecosystem capacities of the territory."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration governs the overall classification. Extensive rights, housing and inclusion programmes support a social secondary tendency; ecological programmes substantiate the ceiling component.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Restore ecosystems in the urban and rural areas of Santiago de Cali"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Territorial welfare and ecosystems predominate. Food chains, fair prices, international solidarity and planetary language remain relevant, but do not establish external-impact responsibility or global justice.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.81,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Implement affirmative actions to close social and economic gaps."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The framework demonstrably orients formal strategy. Substantial affirmative-action, housing and rights programmes support provisional Equity reform; their specific dependence on Doughnut remains unverified.",
+    "secondary": "Equity reform"
+  }
+}

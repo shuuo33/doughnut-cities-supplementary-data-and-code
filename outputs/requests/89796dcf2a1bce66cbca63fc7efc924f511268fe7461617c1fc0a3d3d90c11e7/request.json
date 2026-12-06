@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 8/9; document character range [0, 8628).\nDocument ID: C04D07. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Bath & North East Somerset\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C04D01 | Building A Fair, Green, Creative and Connected Bath with North East Somerset An Economic Strategy for Bath and North East Somerset 2024-2034 | A | Strategy | False | True | high |\n| C04D02 | Corporate Strategy 2023-2027 | A | Strategy | False | True | high |\n| C04D03 | Annual Climate and Nature Progress Report 2023-24 | A | Monitoring/Progress | False | True | medium |\n| C04D04 | Bath and North East Somerset Local Plan 2022 to 2042: Launch Document | A | Plan | False | True | high |\n| C04D05 | Bath and North East Somerset Issues, Challenges and Spatial Priorities | B | Other | False | False | low |\n| C04D06 | Bath and North East Somerset Council Local Plan 2022–2042: Options Document | A | Plan | False | True | high |\n| C04D07 | Council Meeting 19th September 2024: Statements & Questions from Public | C | Speech/Event/Workshop | False | False | low |\n| C04D08 | North Somerset Council | B | Other | False | False | low |\n\nPolicy-text evidence:\nCouncil Meeting 19th September 2024: Statements & Questions from Public\nTime: September 19, 2024\nProvided by: Bath and North East Somerset Council\nAvailable at: https://democracy.bathnes.gov.uk/documents/s83987/Statements%20QA%20-%20public.pdf \n\nQuestion from Matthew Thomas\nMy name is Mathew Thomas - I've been a resident of BaNES for over 25 years. I'm sure all councillors will share my concerns about the almost daily news reports of extreme weather events, for example this year's Spring was confirmed as the hottest on record by the Met Office. I am particularly interested in how BaNES council is planning to address one of the biggest contributors to greenhouse gas emissions, which are embedded in our Food-System. There is overwhelming scientific peer-reviewed evidence and data that meat and dairy production are one of the most significant contributors to climate breakdown, and the biggest cause of biodiversity loss. A 2018 Oxford University study stated that the biggest change we can all make to reduce our environmental impact is to adopt a plant-based diet, and a new Oxford University study published in July 2023 shows that the environmental impact of a meat-diet is far higher than one which is plant-based.\nProgressive councils elsewhere in the country are leading the way, by ensuring that all food and drink provided for their council meetings and events is plant-based by default. You might be aware of Oxfordshire County Council's decision to serve only plant-based food in council meetings and events, with city councils in Cambridge and Exeter following suit among others. As animal agriculture accounts for more emissions than the entire transportation sector globally, do you support an initiative for BaNES to transition in-house events to plant-based food for any catering, internal or external, to make changes in-line to those made by other climate leading councils? And of course to ensure to support our local food producers. After declaring a Climate Emergency, this really is the logical and necessary next step. It's a very small step and easy to implement, but one which will have a big impact, and it would be inspiring to see this happen here in Bath. So, I put it quite simply, that, regardless of whether you are personally a vegan, vegetarian, or flexitarian, do you agree that BaNES council should lead by example on the climate and ecological emergency and as a key step, simply agree to serve only plant-based food & beverages, at the very small number of internal council events that are catered for each year? This, in conjunction with the council run \"Pomegranate\" canteen in the Civic Centre Offices in Keynsham to also transition to a fully plant-based menu by 2025?\nAnswer from: Cllr Sarah Warren\nB&NES Council does not have any catering at its full Council, Cabinet or committee meetings. Sandwiches and tea/coffee used to be provided before full Council, but this ended with the pandemic.\nThe Council does not provide any 'in-house' catering at its other buildings. All catering is provided by the operators of these buildings (e.g. Searcy's at the Bath Pump Rooms, Better at the leisure centres) or by concession holders (e.g. a local business runs a small café in the Keynsham Civic Centre) who will make commercial decisions on what menus they provide - but this will include vegetarian and vegan options. Individuals and organisations holding events at Council-owned venues (e.g. the Guildhall) make their own arrangements with outside caterers.\nP 02\nQuestion from Nicolette Boater\nPage 5 of the 2024 Climate and Nature Progress report states that \"Participants mapped initiatives already underway as well as the challenges and opportunities to further the approach in our district\" at the 3rd October 2023 Doughnut Economics Workshop held in Bath Abbey. On the 10th January 2024 Cllr. Warren circulated Workshop participants with a report on this event the Council had commissioned from Carra Santos (a Doughnut Economics Action Lab registered consultant) that highlighted \"considerable potential for 'The Doughnut' to be the basis for shared vision uniting interconnected interests\" but also identified significant 'Challenges, tensions and barriers\" that would need to be addressed in order realise this potential. Given the Council's much publicised intent to incorporate a Doughnut Economics approach into its 2020-24 Corporate Strategy, Local Plan update and Economic Strategy, what progress has the Council made over the last year in overcoming the challenges, diffusing the tensions and navigating the obstacles to doing so (and especially those identified in the report it commissioned)?\nAnswer from: Cllr Paul Roper\nSince the Doughnut Economics workshop held at Bath Abbey on $3^{rd}$ October 2023, the council has created a new Sustainable Economy service that brings together inter-connected agendas, including climate and nature, the economy, business and skills, with the aim of increasing collaboration across workstreams and ensuring a single direction of travel for the future of the economy. The programme of work under the Sustainable Economy service includes supporting and promoting sustainable businesses and alternative business models across the district, including for example B-Corps and community energy companies. This autumn the council will be holding a series of community conversations across the district, inviting more of our communities to engage with and share ideas on these and other topics related to climate, nature and the future economy, with the aim of further developing our programme of work based on the principles of Doughnut Economics.\nP 03\nQuestion from Nicolette Boater\nFollowing the adoption of its Economic Strategy and associated partnership approach to its delivery in January 2024, what progress has the Council made in;\n(i) formalising partnerships arrangements commensurate with the Economic Strategy's ambition, whilst also\n(ii) developing governance mechanisms that enable and empower participation from all of the diverse communities, organisations and businesses in our district (rather than just the \"anchor institutions\" featured in pages 3 and 4 of the Economic Strategy) so as to ensure that the Council's renewed commitment to \"Giving People a Bigger Say\" really is an underpinning Core Policy?\nAnswer from: Cllr Paul Roper\nOur Economic Strategy can only be delivered by developing and deepening our partnership working with a wide range of organisations, businesses and communities.\nAs well as work with the anchor institutions as referred to in the question, and reflected in the launch of our Civic University Agreement in May of this year, our Future Ambition partnership arrangements include a number of theme groups. These cover the key themes within the strategy and involve a range of stakeholders including third sector and business. These theme and governance arrangements will continue to evolve in the light of new UK government policy and in particular its agenda for growth. More information can be found at www.futureambitionbath.com.\nRecent and upcoming activity to engage diverse stakeholders and residents in our Economic Strategy delivery includes:\nAs part of our climate and nature theme, we are undertaking a \"community conversation\", focusing on the voices and experiences of Bathford, Bathampton, and Batheaston residents. The event will bring the community together to share concerns, explore solutions, and learn about local initiatives, leading to meaningful action for the community and informing the Council's forthcoming refresh of our Climate & Nature Strategy, which contributes to a Greener Economy.\nIn relation to the housing theme, Curo and the council held our area's first Housing Summit on Tuesday 9th July, which attracted more than 100 people and which highlighted the need to address our area's high housing costs and below-average earnings.\nUnder the connectivity theme, the Bath Digital Festival saw a theme of digital inclusivity, identifying the need to tackle local digital inequalities and to ensure all Bath and North East Somerset residents get access to the benefits a digitally connected life can offer. Including a specific workshop on the Economic Strategy 'Digital doughnuts in Bath'.\nUniversity of Bath chaired a Inclusive Innovation workshop to explore what inclusive innovation means in B&NES and how collective action can move this element forward.\nPresentations and discussions around the Economic Strategy and the Business and Skills Plan at the B&NES SEND group, B&NES Targeted Recruitment and Training Management Board and the Youth Forum.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}
