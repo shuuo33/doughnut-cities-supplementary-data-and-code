@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal planning and operational monitoring are established, but supplied reports do not explicitly connect these mechanisms to Doughnut Economics.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C27D04] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A progress report of the Priority Actions will be presented to Council each fall."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal planning, budget guidance, departmental coordination and operational indicator reporting establish institutional depth; Doughnut-specific attribution remains provisional.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify explicit Doughnut attribution, original adoption pathway, and monitoring publication chronology. Some indicators remain incomplete; budget guidance does not establish binding allocation rules.",
+  "rq1_framework_use": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "E6.1.1 Maintain an Integrated Action Plan that brings together City-led actions for collective review and consideration."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Integrated policy implementation dominates citywide; operational indicators establish substantial monitoring, including diagnostic thresholds. Framework attribution remains provisional.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "in collaboration with the community, and approved by Council."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council approval and municipal implementation predominate. Community collaboration in plan creation supports a secondary tendency; original Doughnut entry remains unverified.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "meeting our social needs while living within our ecological ceiling."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit social needs and ecological ceilings unite monitoring, reinforced by integrated housing, equity, mobility, climate and habitat policies.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Protect and enhance the capacity of the region to produce and process food."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Substantive responsibilities concern local and regional wellbeing and environments. Planetary aspirations and circularity do not establish external footprint or global justice accountability.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C27D04] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It is intended to be regularly referenced and reviewed by all City departments to guide their work."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Coordinated municipal planning, budget guidance and performance reporting dominate. Participation and equity remain components rather than distinct prototypes; Doughnut attribution requires verification.",
+    "secondary": null
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains detailed municipal implementation actions but no explicit reference to Doughnut Economics. Codes describe the policy content visible here; its relationship to Doughnut adoption and its representativeness of the complete city case require verification.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Continue to utilize the Affordable Housing Statutory Reserve Fund to support the creation of affordable housing units."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Continue to implement the Council endorsed Plan to implement the Truth and Reconciliation Commission's Call to Action #57 and the United Nations Declaration on the Rights of Indigenous Peoples (UNDRIP) by providing City staff with learning opportunities to build cultural competency and strengthen the City's role as an inclusive employer and community."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Establish and support the Advisory Committee on Accessibility and Inclusiveness as required by the Accessibility BC Act."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The window identifies a statutory funding mechanism, continued implementation of a Council-endorsed plan, and a formal advisory mechanism. These substantiate institutional depth for the municipal policy agenda. They do not independently demonstrate that Doughnut Economics itself is institutionally embedded, and many additional actions remain prospective.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the explicit connection between these implementation actions and Doughnut Economics in other corpus windows. Strategic use, governance entry, and the governance prototype are provisional interpretations of this policy agenda, not direct evidence of how the Doughnut framework entered or operates in Nanaimo. The concentration on social policy may reflect the section boundaries of this window.",
+  "rq1_framework_use": {
+    "confidence": 0.57,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Complete the review and update of the Manual of Engineering Standards and Specifications (MOESS) to align with the Complete Street Design Guidelines and City Plan objectives."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a prioritization framework for Complete Streets retrofits to guide future capital investments."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Monitor housing data (e.g., vacancy rates, affordability indicators, new construction) to inform policy decisions and report on progress."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant visible use is implementation planning through standards, prioritization tools, and policy alignment. Housing indicators and progress reporting provide a meaningful secondary monitoring tendency. Both classifications remain provisional as modes of Doughnut use because the framework is not explicitly named in this window.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.62,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "WHAT THE CITY DOES ► Creates land use plans and zoning bylaws that regulate the type, location, and density of housing. ► Provides incentives (e.g., density bonusing, tax exemptions) to encourage affordable housing development. ► Facilitates partnerships and provides City land for affordable housing projects where possible."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Continue to work in partnership with Snuneymuxw First Nation, School District 68, and BC Housing to jointly plan and develop the Fifth Street Properties to create an integrated community site providing housing, education, and recreation opportunities as supported by the joint Memorandum of Understanding."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal planning, regulation, incentives, and administrative implementation dominate the visible governance arrangements. Joint planning under a memorandum of understanding establishes a substantive collaborative tendency. This supports a characterization of current delivery arrangements but does not establish the historical route of Doughnut introduction.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The private market alone cannot meet the housing needs of all residents, particularly those with lower incomes or specific needs. City intervention and partnerships are required to facilitate the creation of subsidized and non-market housing."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Undertake a comprehensive review and update of park and facility allocation guidelines with a lens of equity and inclusivity."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Growing food locally improves access to fresh, healthy produce, reduces the carbon footprint of our food system, and builds community resilience."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Housing affordability, vulnerable residents, accessibility, wellbeing, reconciliation, and inclusion dominate this window. Food policy explicitly connects social benefits and carbon reduction, preserving evidence of integration, but this localized example does not establish a dominant balanced orientation across the excerpt or the complete case.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Work with regional partners to explore the development of a regional food hub to support local farmers and food processors."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Reconciliation begins with acknowledging the historical and ongoing impacts of colonization. True partnership requires ongoing dialogue, respect, and shared decision-making."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Work with Snuneymuxw First Nation towards the transfer of 100 Comox Road property adjacent to Maffeo Sutton Park."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibilities are predominantly directed toward city residents, local infrastructure, regional food provision, and relationships with Indigenous nations. The explicit acknowledgment of colonization and proposed land transfer are substantive justice commitments, but their framing here is local. The food-system carbon reference does not explicitly establish external supply-chain accounting or transboundary responsibility. This classification applies only to this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Create a tenant relocation policy to support tenants impacted by redevelopment and displacement."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a comprehensive Diversity, Equity, and Inclusion (DEI) Strategy for the City of Nanaimo organization and its service delivery."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a City-wide Accessibility Master Plan to systematically address physical and systemic barriers across all municipal services and infrastructure."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a prioritization framework for Complete Streets retrofits to guide future capital investments."
+      }
+    ],
+    "primary": "Equity reform",
+    "rationale": "The visible agenda predominantly advances housing security, inclusion, accessibility, and wellbeing through municipal policy reform. Strategic governance is a meaningful secondary tendency because these objectives are organized through municipal strategies, standards, and investment tools. Several reforms are proposed rather than completed, and their specific attribution to Doughnut Economics remains unverified.",
+    "secondary": "Strategic governance"
+  }
+}

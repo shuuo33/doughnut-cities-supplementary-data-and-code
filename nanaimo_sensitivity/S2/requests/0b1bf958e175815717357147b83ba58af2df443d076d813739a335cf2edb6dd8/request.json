@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Nanaimo.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C27_CITYPLAN | City Plan: Nanaimo ReImagined | A | Plan | False | True | high |\n| C27D03 | City Plan Monitoring | A | Plan | False | True | high |\n| C27D04 | Integrated Action Plan | A | Plan | False | True | high |\n| C27D05 | Integrated Action Plan: Council Priority Actions Progress Report-2025 | A | Plan | False | True | high |\n| C27D06 | Integrated Action Plan: Council Priority Actions Progress Report-2024 | A | Plan | False | True | high |\n| C27D07 | Integrated Action Plan | A | Plan | False | True | high |\n| C27D08 | Update on Doughnut Economics Framework | B | Other | False | False | high |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"confirmed\", \"boundary_case\": true, \"boundary_case_note\": \"Formal framework adoption resolves window-specific attribution gaps. Monitoring remains prospective; local responsibility includes procurement extensions. Social-policy instruments do not establish Doughnut-caused reform.\", \"city\": \"Nanaimo\", \"institutional_depth\": {\"confidence\": 0.99, \"evidence\": [{\"document_title\": \"[C27_CITYPLAN] City Plan: Nanaimo ReImagined\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"all bylaws enacted or works undertaken by Council must be consistent with the plan.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Explicit Doughnut adoption within the statutory community plan establishes institutional embedding; discretionary actions and prospective monitoring limit implementation claims.\", \"secondary\": null}, \"researcher_review_reason\": null, \"rq1_framework_use\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C27_CITYPLAN] City Plan: Nanaimo ReImagined\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"evaluate choices through the framework of the Nanaimo Doughnut\"}], \"primary\": \"Strategic\", \"rationale\": \"Doughnut structures integrated policy and decision guidance. Planned metrics, targets, and reporting support secondary monitoring, without demonstrating operational tracking.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C27_CITYPLAN] City Plan: Nanaimo ReImagined\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"WHEREAS the Council of the City of Nanaimo wishes to adopt a new official community plan, by bylaw;\"}], \"primary\": \"Top-down\", \"rationale\": \"Council adoption establishes governmental entry. Documented community collaboration supports a secondary collaborative tendency; sectoral partnerships alone do not establish joint framework introduction.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.98, \"evidence\": [{\"document_title\": \"[C27_CITYPLAN] City Plan: Nanaimo ReImagined\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"people can meet their needs within the limits of social foundations and environmental capacity.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit framework integration governs interpretation across windows. Housing, inclusion, and wellbeing establish a strong social tendency alongside substantive circularity, climate, and ecosystem commitments.\", \"secondary\": \"Social-foundation oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.9, \"evidence\": [{\"document_title\": \"[C27_CITYPLAN] City Plan: Nanaimo ReImagined\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"C1.6.11 Incorporate circular economy principles in the City's corporate policies and procurement practices.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Policies principally serve local and regional needs. Procurement and full product lifecycles extend responsibility; planetary language and international cooperation establish no explicit global-justice commitment.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C27_CITYPLAN] City Plan: Nanaimo ReImagined\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"By providing integrated direction, City Plan serves to unify traditionally separate policy documents\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Integrated municipal planning dominates. Affordable-housing instruments and equitable service access support secondary equity reform, although their causal dependence on Doughnut adoption remains unproven.\", \"secondary\": \"Equity reform\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Formal planning and operational monitoring are established, but supplied reports do not explicitly connect these mechanisms to Doughnut Economics.\", \"city\": \"Nanaimo\", \"institutional_depth\": {\"confidence\": 0.93, \"evidence\": [{\"document_title\": \"[C27D04] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"A progress report of the Priority Actions will be presented to Council each fall.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Formal planning, budget guidance, departmental coordination and operational indicator reporting establish institutional depth; Doughnut-specific attribution remains provisional.\", \"secondary\": null}, \"researcher_review_reason\": \"Verify explicit Doughnut attribution, original adoption pathway, and monitoring publication chronology. Some indicators remain incomplete; budget guidance does not establish binding allocation rules.\", \"rq1_framework_use\": {\"confidence\": 0.85, \"evidence\": [{\"document_title\": \"[C27_CITYPLAN] City Plan: Nanaimo ReImagined\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"E6.1.1 Maintain an Integrated Action Plan that brings together City-led actions for collective review and consideration.\"}], \"primary\": \"Strategic\", \"rationale\": \"Integrated policy implementation dominates citywide; operational indicators establish substantial monitoring, including diagnostic thresholds. Framework attribution remains provisional.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.77, \"evidence\": [{\"document_title\": \"[C27_CITYPLAN] City Plan: Nanaimo ReImagined\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"in collaboration with the community, and approved by Council.\"}], \"primary\": \"Top-down\", \"rationale\": \"Council approval and municipal implementation predominate. Community collaboration in plan creation supports a secondary tendency; original Doughnut entry remains unverified.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.98, \"evidence\": [{\"document_title\": \"[C27D03] City Plan Monitoring\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"meeting our social needs while living within our ecological ceiling.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit social needs and ecological ceilings unite monitoring, reinforced by integrated housing, equity, mobility, climate and habitat policies.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.88, \"evidence\": [{\"document_title\": \"[C27_CITYPLAN] City Plan: Nanaimo ReImagined\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Protect and enhance the capacity of the region to produce and process food.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Substantive responsibilities concern local and regional wellbeing and environments. Planetary aspirations and circularity do not establish external footprint or global justice accountability.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.88, \"evidence\": [{\"document_title\": \"[C27D04] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"It is intended to be regularly referenced and reviewed by all City departments to guide their work.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Coordinated municipal planning, budget guidance and performance reporting dominate. Participation and equity remain components rather than distinct prototypes; Doughnut attribution requires verification.\", \"secondary\": null}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Formal institutional embedding is clear; completion of Doughnut training, budgeting integration, and operational indicator monitoring remains unverified.\", \"city\": \"Nanaimo\", \"institutional_depth\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C27D07] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The IAP is a living document to be regularly reviewed and updated to align with capital plans and budgets\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Formal planning, Council priorities, recurring review, and budget alignment establish institutional embedding. Repeated commitments in progress reports do not establish completed implementation.\", \"secondary\": null}, \"researcher_review_reason\": \"Verify actions 173–175 and indicator implementation. Monitoring is supported as a planned function; aggregate progress reporting does not confirm operational Doughnut assessment.\", \"rq1_framework_use\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C27D07] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future\"}], \"primary\": \"Strategic\", \"rationale\": \"Doughnut organizes integrated municipal planning and proposed budgeting. The explicitly linked indicator strategy supports secondary Monitoring, despite uncertain implementation.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C27D07] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The priority list is a collection of actions Council has identified\"}], \"primary\": \"Top-down\", \"rationale\": \"Council and administration lead uptake. Joint planning partnerships support secondary collaboration in implementation, without establishing collaborative origins or shared Doughnut authority.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C27D07] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Together, they are meant to guide a balanced approach to achieving our goals.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit integration across social and ecological goals outweighs ecological emphasis in individual sections. Detailed climate, habitat, and resource actions preserve an ecological secondary tendency.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.92, \"evidence\": [{\"document_title\": \"[C27D07] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Develop a consumption-based emissions inventory for the City\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Local wellbeing and environmental management dominate. Consumption accounting, building lifecycle emissions, and circular procurement establish supply-chain extension; explicit global justice responsibility remains unsupported.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C27D07] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Planning coordination and proposed budgeting dominate. Tenant protection and equitable service allocation support secondary Equity reform within the explicitly Doughnut-organized agenda.\", \"secondary\": \"Equity reform\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Formal adoption and implementation commitments coexist with preliminary tools. Global responsibility is explicit in framework intent; documented implementation largely addresses local priorities.\", \"city\": \"Nanaimo\", \"institutional_depth\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C27D07] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Council adoption and formal implementation actions establish institutional embedding; preliminary portrait development retains a project tendency. Operational budgeting remains unverified.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"Verify delivery of training, committee, budgeting, and monitoring commitments; distinguish explicit global responsibility intentions and illustrative procurement applications from operational requirements.\", \"rq1_framework_use\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C27D08] Update on Doughnut Economics Framework\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"the City Doughnut Model and Portrait will serve as tools to evaluate potential land use and policy scenarios.\"}], \"primary\": \"Strategic\", \"rationale\": \"Planning, scenario evaluation, organisational embedding, and proposed budgeting dominate. Indicator development supports secondary Monitoring; vision and participation support these uses.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C27D08] Update on Doughnut Economics Framework\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"During the Special Council meeting held on 2020-DEC-14, Council passed the following motion:\"}], \"primary\": \"Top-down\", \"rationale\": \"Council adoption and staff development establish government-led entry. Substantive implementation partnerships support secondary collaboration, without demonstrating collaborative origins of Doughnut uptake.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C27D07] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Using frameworks like Doughnut Economics ensures that growth benefits everyone without exceeding ecological limits.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit framework language integrates equity and ecological limits. Housing, accessibility, inclusion, and reconciliation establish a substantial social-foundation tendency within implementation.\", \"secondary\": \"Social-foundation oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.81, \"evidence\": [{\"document_title\": \"[C27D08] Update on Doughnut Economics Framework\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"taking responsibility for our ecological and social impacts within our region and wider global context.\"}], \"primary\": \"Global responsibility\", \"rationale\": \"Explicit Nanaimo-specific global responsibility outweighs local-only excerpts. Procurement illustrates supply-chain extension, but remains a mock-up; implementation evidence predominantly concerns local responsibilities.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C27D07] Integrated Action Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Explicit Doughnut applications prioritise municipal planning and budgeting. Equity-focused service reforms warrant a secondary prototype, although their specific Doughnut attribution is less direct.\", \"secondary\": \"Equity reform\"}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

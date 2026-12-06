@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Local implementation predominates; consumption accounting extends responsibility outward, while portrait materials explicitly articulate global social responsibility. Formal embedding coexists with prospective budgeting and training.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "all bylaws enacted or works undertaken by Council must be consistent with the plan."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal planning and operational monitoring establish institutional embedding. Portrait development retains a project component; proposed budgeting and training do not establish completed implementation.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify delivery of proposed Doughnut budgeting and training, operational consequences of global commitments, and framework-specific attribution of sectoral reforms. Earlier monitoring uncertainty is resolved by monitoring evidence.",
+  "rq1_framework_use": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future in a balanced and integrated way."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Adopted planning and decision guidance establish strategic primacy. Explicit City Plan monitoring substantiates secondary monitoring beyond early proposals; vision, diagnosis, and participation remain complementary.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C27D08] Update on Doughnut Economics Framework",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Council passed the following motion: \"That the City of Nanaimo adopt the Doughnut Economic Model as a cohesive vision"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The reported 2020 Council adoption resolves entry uncertainty. Community plan collaboration and joint Indigenous/public implementation support secondary collaboration, without establishing shared adoption authority.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "where we are meeting our social needs while living within our ecological ceiling."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Planning and monitoring explicitly integrate social needs with ecological limits. Housing and inclusion, alongside circularity and emissions, substantiate both poles without a consistent secondary predominance.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a consumption-based emissions inventory for the City"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Authoritative implementation centres local outcomes; consumption accounting substantiates supply-chain extension. Portrait materials explicitly articulate global social responsibility, but operational global commitments remain uncertain.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Planning, coordination, monitoring, and proposed budgeting dominate. Housing, tenant protection, and accessibility support secondary equity reform; Doughnut-specific causation remains partly uncertain.",
+    "secondary": "Equity reform"
+  }
+}

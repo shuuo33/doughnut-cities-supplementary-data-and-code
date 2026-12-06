@@ -1,0 +1,140 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains formal City Plan policies and regional alignment statements, but no explicit reference to Doughnut Economics or demonstration of how the framework shaped these provisions. Strategic use and the governance prototype are therefore provisional. Missing framework-specific evidence in this window does not establish its absence elsewhere in the corpus.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.68,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "E6.3.1 Consider amendments that support the goals and policies of City Plan and provide a strong rationale for consideration of the amendment."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "E6.3.3 Review applications for amendment of City Plan collectively twice a year and submit for Council consideration. Council will only amend City Plan twice each year, except in extraordinary circumstances where such amendment would otherwise be consistent with City Plan goals and policies."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The window establishes formal plan policies and a recurring Council amendment procedure. This supports institutional depth for City Plan itself; the institutionalisation of Doughnut Economics within those mechanisms remains unverified in this window.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review framework-specific evidence elsewhere in the corpus to establish the connection between Doughnut Economics and the formal planning provisions shown here, and to verify the framework's mode of entry. This window supports substantive policy orientations more directly than it supports claims about Doughnut-specific use or institutionalisation.",
+  "rq1_framework_use": {
+    "confidence": 0.48,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Applies a climate change resilience lens to land use, infrastructure, and acquisition planning and policy"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Encourages alignment of land use and mobility networks by incorporating both land use and mobility directions"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Planning lenses and coordination across policy domains make Strategic the best provisional fit. These excerpts demonstrate strategic policy integration, but do not explicitly attribute it to Doughnut Economics. References to consultation and water monitoring do not establish participatory or monitoring uses of the framework.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.56,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "E6.3.3 Review applications for amendment of City Plan collectively twice a year and submit for Council consideration. Council will only amend City Plan twice each year, except in extraordinary circumstances where such amendment would otherwise be consistent with City Plan goals and policies."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Continues to collaborate with First Nations on projects of mutual environmental, economic, social, and cultural interest on their Traditional Territories"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council authority and municipal policy procedures dominate the governance arrangements visible here. Ongoing collaboration with First Nations qualifies this picture, but does not establish collaborative introduction or adoption of Doughnut Economics. The framework's actual entry pathway remains uncertain.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Cities have a unique role and opportunity to shape humanity's chances of thriving in balance with the rest of the living planet this century."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Commits to reducing overall community greenhouse gas emissions to below zero by 2050"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Supports improved access to health and housing services through partnerships to help meet the needs of marginalized residents"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Continues to collaborate with First Nations on projects of mutual environmental, economic, social, and cultural interest on their Traditional Territories"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The window combines an explicit human–planet balance aspiration with ecological targets, housing and health commitments, and collaboration across environmental and social interests. Neither a solely social nor a solely ecological orientation captures this combination.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Supports and advocates for food security and nutrition for all residents"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Supports working with the Regional District of Nanaimo, First Nations, regional partners, and senior levels of government to address regional housing needs"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Protect and enhance the environment and avoid ecological damage related to human activity."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The substantive responsibilities described concern residents, regional housing, and local or regional environmental protection. Circular economy and transport references do not explicitly address external footprints or supply-chain responsibility. The planetary aspiration does not by itself establish global justice obligations. This classification applies only to this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.55,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Section E5 Relationships outlines a commitment to collaboration, communication, and coordination for the good of all"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Applies a climate change resilience lens to land use, infrastructure, and acquisition planning and policy"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Supports incentives for the provision of affordable housing"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Supports and encourages development of accommodation options to rapidly re-house those experiencing homelessness"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Formal policy direction, planning integration, and coordination dominate the visible material. Affordable housing and responses to homelessness provide a meaningful secondary equity-reform tendency. Both describe the policy pattern in this window; their specific relationship to Doughnut Economics requires further evidence.",
+    "secondary": "Equity reform"
+  }
+}

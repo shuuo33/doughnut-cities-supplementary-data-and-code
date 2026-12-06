@@ -1,0 +1,130 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Monitoring Bar figure provides an 'at a glance' annual data portrait of Nanaimo in a chosen year using only Key Indicators based on the Nanaimo Framework in the City Plan: Nanaimo ReImagined."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City is sharing performance indicators and data that could provide meaningful, holistic insights on progress towards achieving City Plan goals."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "You can select a year and view three years of data at a time (i.e., the chosen year and two previous years) in the tables below."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The window demonstrates an operational municipal monitoring framework linked to the City Plan, with annual portraits, sustainability thresholds, and multiyear indicator reporting. This supports institutional depth through monitoring without establishing budget integration, binding decision rules, or other governance mechanisms. Several indicators remain under development or lack data.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window strongly supports municipal monitoring and an integrated social–ecological orientation, but it does not establish how the framework originally entered governance. Top-down therefore describes the observed municipal implementation provisionally. The text calls this the Nanaimo Framework without explicitly naming Doughnut Economics. Temporal provenance also warrants checking: the stated January 21, 2025 date precedes the listed 2025.11.03 updates. These limitations should be retained when combining this window with the wider corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Gain an impression of the status of the Key Indicators through the Nanaimo Monitoring Bar - our annual data portrait."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Supportive indicators will tell us how the City is doing in a specific area and can show us over time if we are moving in the right direction."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "If a key indicator's bar extends from the centre and is red, it means we are transgressing into environmental overshoot or social shortfall."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "Indicators, annual data portraits, sustainability scores, and progress tracking dominate the document. Diagnostic use is also substantive: the framework identifies environmental overshoot and social shortfall against explicit thresholds.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.74,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City is sharing performance indicators and data that could provide meaningful, holistic insights on progress towards achieving City Plan goals."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The framework is meant to guide the City to create a place where the Nanaimo residents and the planet can thrive in balance."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The observable uptake is municipal: the City publishes the indicators and uses the framework to assess City Plan goals. This supports top-down implementation, but the window does not establish the framework's original entry pathway or the roles of civic, academic, or external partners.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The aim is to stay in the centre of the 'sweet spot' where we are meeting our social needs while living within our ecological ceiling."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Monitoring Bar illustrates the challenge of moving inside those boundaries from both top and bottom simultaneously."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The document explicitly joins meeting social needs with respecting ecological ceilings and assesses both simultaneously. Its ecological, housing, safety, equity, and employment indicators reinforce that integrated orientation, although data completeness varies across domains.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The framework is meant to guide the City to create a place where the Nanaimo residents and the planet can thrive in balance."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Climate Change GHG emissions from buildings and infrastructure (tCO2e) 135,971 2024"
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "* NOTE: Ocean Health and Air Quality are not areas of impact currently managed at the City-level and do not currently have key indicators. Their monitoring could be activated in the future if they become significant issues that the City has tools to manage."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The monitoring presented concerns Nanaimo's social conditions, infrastructure, community emissions, and local environmental management. The reference to the planet expresses a broad ecological ambition but does not establish consumption-based accounting, supply-chain responsibility, or global justice commitments. This classification applies only to the evidence in this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City is sharing performance indicators and data that could provide meaningful, holistic insights on progress towards achieving City Plan goals."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It also helps recognize the areas we are doing well and find areas of improvement as well as track our progress over time so that our actions propel us towards our ultimate aim."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The framework functions primarily as a municipal performance-monitoring instrument supporting City Plan goals and identifying areas for improvement. Social indicators contribute to this integrated monitoring system, but the window does not demonstrate a distinct equity-reform programme or community-experimental governance model.",
+    "secondary": null
+  }
+}

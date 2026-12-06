@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal Doughnut policy uptake is explicit; attribution of broader planning, monitoring, and equity mechanisms to the framework remains partly inferential.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "An explicit numbered Doughnut policy establishes formal embedding; implementation and monitoring provisions reinforce institutional depth without proving Doughnut-specific outcomes.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the framework’s historical entry and relationship to broader implementation mechanisms. Supplied reports establish formal uptake but only partly establish framework-specific operational influence.",
+  "rq1_framework_use": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Explicit Doughnut policy direction anchors strategic use. Companion indicators and recurring reviews support secondary monitoring, although their framework-specific attribution remains provisional.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.74,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "in collaboration with the community, and approved by Council."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council authority and municipal policy uptake dominate. Community collaboration qualifies plan development and implementation; the original Doughnut entry pathway remains uncertain.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "respects the environment, helps meet our social needs, and supports thriving businesses throughout the community."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Social inclusion, housing, wellbeing, and ecological protection are integrated. The explicitly Doughnut-linked circular-economy policy adds an ecological emphasis.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Supports and advocates for food security and nutrition for all residents"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibilities centre on local and regional needs. Planetary aspirations and circularity do not establish external footprints, supply-chain obligations, or global justice.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Maintain an Integrated Action Plan that brings together City-led actions for collective review and consideration."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Formal planning, departmental coordination, investment guidance, and monitoring dominate. Housing and accessibility support secondary equity reform, with broader Doughnut attribution provisional.",
+    "secondary": "Equity reform"
+  }
+}

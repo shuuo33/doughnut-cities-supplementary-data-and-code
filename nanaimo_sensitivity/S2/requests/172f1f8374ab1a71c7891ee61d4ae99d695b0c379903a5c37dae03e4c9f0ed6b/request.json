@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 8/19; document character range [308000, 327556).\nDocument ID: C27_CITYPLAN. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Nanaimo\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C27_CITYPLAN | City Plan: Nanaimo ReImagined | A | Plan | False | True | high |\n| C27D03 | City Plan Monitoring | A | Plan | False | True | high |\n| C27D04 | Integrated Action Plan | A | Plan | False | True | high |\n| C27D05 | Integrated Action Plan: Council Priority Actions Progress Report-2025 | A | Plan | False | True | high |\n| C27D06 | Integrated Action Plan: Council Priority Actions Progress Report-2024 | A | Plan | False | True | high |\n| C27D07 | Integrated Action Plan | A | Plan | False | True | high |\n| C27D08 | Update on Doughnut Economics Framework | B | Other | False | False | high |\n\nPolicy-text evidence:\n development proposals are reviewed by City Staff and Council to determine consistency with the goals, policies, and land use outlined in City Plan. If a proposal aligns with the overall goals and policies in the Plan, but does not conform to specific land use designation or policy, Council has the option to consider amending City Plan to support specific considerations for that parcel.\nDesired Outcomes\nOpportunity for meaningful updates to City Plan so it remains relevant to current conditions, supports innovation, and responds effectively to issues or opportunities.\nA process that supports consideration of potential amendments while limiting frequent amendment requests and those that may not fit the intent of City Plan.\nPolicies\nE6.3.1 Consider amendments that support the goals and policies of City Plan and provide a strong rationale for consideration of the amendment.\nE6.3.2 Consult and involve neighbourhoods who may be affected by changes to City Plan.\nE6.3.3 Review applications for amendment of City Plan collectively twice a year and submit for Council consideration. Council will only amend City Plan twice each year, except in extraordinary circumstances where such amendment would otherwise be consistent with City Plan goals and policies.\n257\nSCHEDULES\nPORT THEATRE\nWalk with the dreamers, the believers, the courageous, the cheerful, the planners, the doers, the successful people with their heads in the clouds and their feet on the ground. Let their spirit ignite a fire within you to leave this world better than you found it. — Wilferd Peterson\nTICKETS\nCity of Nanaimo\nSchedule 1. City Boundary & Urban Containment Boundary\nLegend\nCity Boundary\nUrban Containment Boundary (UCB)\nLand Outside Urban Containment Boundary (UCB)\nAgriculture Land Reserve (ALR)\nAPPENDICES\nCities have a unique role and opportunity to shape humanity's chances of thriving in balance with the rest of the living planet this century. — Thriving Cities Initiative\nAPPENDIX A: REGIONAL CONTEXT STATEMENT\nA-1 A-2\nGOAL 1: Prepare for Climate Change and Reduce Energy Consumption\nReduce GHG emissions and energy consumption, promote adaptive measures to prepare for climate change impacts.\nRELATED CITY PLAN CONTENT\nC1.1 Greenhouse Gas Emissions Reduction / C1.2 Climate Adaptation & Hazard Mitigation\nSets target for 100% renewable energy by 2050\nSupports shift to zero carbon and energy efficient buildings and zero carbon transportation by 2050\nCommits to reducing overall community greenhouse gas emissions to below zero by 2050\nApplies a climate change resilience lens to land use, infrastructure, and acquisition planning and policy\nPrioritizes communication and capacity building to help residents prepare for climate change impacts\nC1.4 Healthy Watersheds\nSupports regular review and updates to standards and regulations for stormwater and rainwater management including linkages to Regional District of Nanaimo's Drinking Water and Watershed Protection Program\nC1.5 Water, Sewer, & Stormwater Services\nApplies climate science in infrastructure life cycle planning\nAcknowledges that overland flooding from heavy rainfall may increase and supports planning for overland flood paths to reduce potential impacts\nC1.6 Solid Waste Management\nSupports elimination of organic matter sent to the regional landfill by 2030\nC2.1 Connected Communities\nPromotes healthy and compact communities\nEncourages alignment of land use and mobility networks\nSeeks to manage transportation demand to reduce vehicle emissions\nC2.2 Integrated Walk, Roll, Cycle, & Transit Network\nPrioritizes walking, rolling, cycling, and transit routes\nSupports addition of rapid and frequent transit routes\nSeeks to make walking, rolling, cycling, and transit more efficient and attractive to be competitive with driving\nC3.5 Emergency Management\nPrepares the City to manage known hazards and emerging threats, including natural hazards\nSupports regular updates to the City's Emergency Plan\nSupports alignment to the Regional District of Nanaimo's Hazard Risk and Vulnerability Assessment\nA-3\nGOAL 2: Protect the Environment\nProtect and enhance the environment and avoid ecological damage related to human activity.\nRELATED CITY PLAN CONTENT\nC1.3 Urban Tree Canopy, Natural Areas, & Greenways\nPrioritizes maintenance and expansion of the urban tree canopy\nC1.4 Healthy Watersheds\nEncourages protection of existing natural lands and enhancement of natural areas\nContinues to support linked greenways\nDirects new and existing development to support watershed health through best management practices for rainwater management\nC1.8 Artificial Lighting & Dark Skies\nEncourages balancing of dark skies and community safety to reduce harmful effects of light pollution on ecosystems and wildlife\nC2.3 Recreational Trails\nBalances trail planning efforts to support access to natural areas without compromising natural values\nC4.9 Parkland & Park Amenity Management / C4.10 Waterfront Use & Protection / D2.1 City Boundary & Urban Containment Boundary\nPrioritizes natural areas, wildlife corridors, tree stands, and environmentally sensitive features in park acquisition objectives\nRequires protection of natural features during parkland development\nEncourages management of parks to support full life cycle of natural features\nSeeks to partner with First Nations and others to co-manage parks that are identified as mutual priorities\nConsiders marine and adjacent terrestrial habitat values in waterfront planning\nPrioritizes waterfront lands - freshwater and marine for future parkland acquisition\nSeeks to manage access to and within vulnerable waterfront areas and restore waterfront water quality and habitat\nMaintains an Urban Containment Boundary that separates urban uses and areas for growth from lands with significant natural, agricultural, or ecological values\nD4.8 Green Spaces\nSupports park dedication and acquisition, including consideration of additional dedication of lands that protect environmentally sensitive areas\nA-4\nGOAL 3: Coordinate Land Use & Mobility\nEnsure land use patterns and mobility networks are mutually supportive and work together to reduce automobile dependency and provide for efficient movement of goods and people.\nRELATED CITY PLAN CONTENT\nC2.1 Connected Communities\nEncourages alignment of land use and mobility networks by incorporating both land use and mobility directions\nPrioritizes walking, rolling, cycling, and transit routes in all Urban Centres\nAligns road standards with adjacent land uses\nC2.2 Integrated Walk, Roll, Cycle, & Transit Network\nEncourages provision of active transportation amenities in and between Urban Centres\nSupports rapid and frequent transit networks connecting the city's Urban Centres\nSeeks to work with others to coordinate land based, marine, and air transportation networks to reduce reliance on personal vehicles when connecting between modes\nRecognizes the E&N corridor as an integral active transportation corridor\nD4.3 Centres\nLocates the city's seven Urban Centres to align with mobility hubs\nEncourages Urban Centres to evolve into complete communities that allow daily needs to be met within each Urban Centre\nRequires each Urban Centre to have a centrally located transit exchange or transit stop with integrated pedestrian access\nD4.4 Corridors\nAligns the city's Corridors with planned rapid and frequent transit routes\nPrioritizes safe and accessible movement of pedestrians, cyclists, and transit in Corridor development\nA-5\nGOAL 4: Concentrate Housing & Jobs in Rural Village and Urban Growth Centres\nEstablish distinctive activity centres and corridors within growth containment boundaries that provide ready access to places to live, work, play, and learn.\nRELATED CITY PLAN CONTENT\nD2.1 City Boundary & Urban Containment Boundary\nMaintains a Growth Containment Boundary aligned with the city boundary and an Urban Containment Boundary to focus housing and jobs primarily within existing urban areas\nAdjusts the Urban Containment Boundary to exclude lands in the south that are not intended for urban growth, helping to focus future growth within existing urban areas (see Schedule 1: City Boundary & Urban Containment Boundary)\nD4.3 Centres\nEstablishes seven Urban Centres that offer a broad range of housing types; employment opportunities; community amenities; and excellent transit, pedestrian, and rolling routes\nSets a hierarchy for growth centres with a focus on Downtown as the Primary Urban Centre\nEach Urban Centre has a distinct focus and character\nD4.4 Corridors\nEstablishes Corridors along primary transit routes and encourages mixed-use and multi-unit residential development that provide both destinations and critical connections between Urban Centres\nD4.5 Neighbourhoods\nEncourages modest infill in neighbourhoods, especially those in close proximity to Urban Centres or Corridors to encourage walking, cycling, rolling, and transit access to core service areas\nIn locations further from Urban Centres or Corridors, encourages formation of local hubs around school sites (through partnerships), where educational activities can be combined with day-to-day small scale neighbourhood needs such as daycare; recreation; culture and wellness space; corner store; cafe; cultural amenities; and other local-serving elements\nGOAL 5: Enhance Rural Integrity\nProtect and strengthen the region's rural economy and lifestyle.\nRELATED CITY PLAN CONTENT\nD2.1 City Boundary & Urban Containment Boundary\nMaintains an Urban Containment Boundary that separates urban uses and areas for growth from lands with significant natural, agricultural, or ecological values\nRecognizes Nanaimo as a centre for growth in the region and encourages densification in Urban Centre, Corridor, and Neighbourhood designations to reduce pressure on rural areas\nRedesignates lands in the south end of the city from Resort to Resource Management and adjusts the Urban Containment Boundary to exclude these lands in keeping with surrounding land uses and servicing capacity (see Schedule 1: City Boundary & Urban Containment Boundary)\nD4.8 Green Spaces\nDesignates ALR, forested, and environmentally sensitive lands as Resource Management lands, not intended for urban development\nDiscourages removal of lands from the Agricultural Land Reserve (see Schedule 2: Future Land Use Designations)\nA-6\nGOAL 6: Facilitate the Provision of Affordable Housing\nSupport and facilitate the provision of appropriate, adequate, attainable, affordable, and adaptable housing.\nRELATED CITY PLAN CONTENT\nC3.2 Affordable Housing\nConsiders a range of tools to support and encourage new affordable housing and limit loss of existing affordable housing\nSeeks to increase the variety of housing options and tenures to meet changing housing needs\nSupports incentives for the provision of affordable housing\nRestricts short term rentals and prevents conversion of market rental buildings to strata when rental vacancy rates are low\nSupports working with the Regional District of Nanaimo, First Nations, regional partners, and senior levels of government to address regional housing needs\nC3.3 Intergenerational Living\nEncourages aging-in-place through adaptable unit requirements and increased universal accessibility in new and existing housing\nC3.1 Community Safety & Security / C4.2 Equity & Inclusivity\nSupports improved access to health and housing services through partnerships to help meet the needs of marginalized residents\nEncourages more effective coordination of services to meet community health and housing needs\nSupports and encourages development of accommodation options to rapidly re-house those experiencing homelessness\nEncourages opportunities to co-locate civic facilities and affordable housing and integrate community-servicing facilities in affordable housing projects\nD4.3 Centres\nEncourages a variety of housing forms to meet all demographics and incomes in Urban Centres (see Figure 25: Residential Land Use Overview)\nD4.5 Neighbourhoods\nEncourages infill and innovative housing forms to increase housing options in Neighbourhoods (see Figure 25: Residential Land Use Overview)\nSupports conversion of character homes to multi-unit residential where appropriate\nSupports secondary suites\nA-7\nGOAL 7: Enhance Economic Resiliency\nSupport strategic economic development and link commercial and industrial strategies to the land use and rural and environmental protection priorities of the region.\nRELATED CITY PLAN CONTENT\nC5.1 Economic Capital\nEnsures adequate supply of appropriately zoned lands for existing business expansion and new business operations\nRecognizes the city's potential as the transportation, cargo, and logistics hub of Vancouver Island and seeks to enable efficient movement of people, goods, and services\nEncourages positioning of Nanaimo as a Health Care Centre of Excellence\nC5.2 Human, Social, & Environmental Capital\nSeeks to retain existing talent and attract new talent to the area\nPromotes green economic development opportunities including green energy and energy conservation\nSeeks to establish the use of circular economy principles\nC5.3 Business Development / C5.4 Innovation & Technology / C5.5 Place Making & Investment Attraction\nSeeks to support business retention and expansion\nWorks collaboratively with First Nations to identify areas of joint action and economic development initiatives that bring shared prosperity\nEncourages robust internet connectivity and access\nSupports working towards designation as an \"Intelligent City\" that puts data and digital technology to work\nEncourages development and leveraging of the technology sector\nEncourages strategic investment in key assets like the Downtown and the Waterfront\nPromotes a strong reputation within and beyond the city as an attractive place to live, learn, work, and invest\nC5.6 Tourism\nProtects and promotes the city's assets that make it desirable to visit\nPromotes development of Indigenous led tourism opportunities and experiences through partnerships with First Nations\nSupports collaboration on destination development plans, tourism, and marketing\nD4.6 Industrial Lands\nEncourages a regional approach to managing industrial lands\nDiscourages re-designation of industrial lands to other uses\nEncourages clean, sustainable industrial uses and consideration for eco-industrial networks\nLimits office, residential, or recreational uses in industrial areas\nPromotes and supports economic agriculture and food processing opportunities\nD4.7 Waterfront\nRecognizes and supports marine based industrial uses in parts of the waterfront\nMaintains marine transportation access for the working harbour\nA-8\nGOAL 8: Enhance Food Security\nProtect and enhance the capacity of the region to produce and process food.\nRELATED CITY PLAN CONTENT\nD2.1 City Boundary & Urban Containment Boundary\nMaintains a Growth Containment Boundary aligned with the city boundary and an Urban Containment Boundary that separates urban uses and areas for growth from lands with significant natural, agricultural, or ecological values\nRecognizes Nanaimo as a centre for growth in the region and encourages densification in Urban Centre, Corridor, and Neighbourhood designations to reduce pressure on rural areas\nC3.4 Food Security\nSupports and advocates for food security and nutrition for all residents\nSupports local food infrastructure on City owned lands including farmers markets, urban farms, and community gardens\nEncourages collaboration on food security at a regional level\nD4.8 Green Spaces\nAllows for agricultural uses in the Resource Management designation\nDiscourages removal of lands from the Agricultural Land Reserve\nGOAL 9: Celebrate Pride of Place\nCelebrate the unique natural beauty, culture, history, and arts of the region.\nRELATED CITY PLAN CONTENT\nC4.1 Truth & Reconciliation\nSeeks to preserve, celebrate, and elevate Indigenous heritage in collaboration with First Nations including through place-naming, signage, art, and other measures\nC4.3 Access for All\nSeeks to reduce barriers in the community so people of all ages and abilities can move freely\nC4.5 Culture\nRecognizes the importance of culture in contributing to quality of life\nEncourages continued growth of the culture sector through experiences and collaboration\nC4.6 Archaeology & Heritage\nMaintains a Heritage Conservation Program\nIntegrates heritage resource management into development approval and planning processes\nSeeks to increase public awareness and understanding of heritage and First Nations\nC4.7 Public Art Projects & Programs\nSeeks to integrate public art into the experience of the community\nC4.8 Community Events, Festivals, Tournaments, & Gatherings\nEncourages community festivals, celebrations, and events\nSupports continuing to work with First Nations to support the development of venues and co-hosting of local, regional, provincial, and national sporting and cultural events\nEncourages creation of spaces that support events and gatherings\nA-9\nGOAL 10: Provide Services Efficiently\nProvide efficient, cost effective services and infrastructure.\nRELATED CITY PLAN CONTENT\nD2.1 City Boundary & Urban Containment Boundary\nDoes not support extension of servicing beyond the Urban Containment Boundary, except for health or environmental reasons\nPromotes concentration of people and jobs in urban centres to support more efficient use of services\nC1.5 Water, Sewer, & Stormwater Services\nRestricts growth in areas with sewer, water, drainage, or infrastructure capacity limitations until there is confirmed funding and plans to address shortfalls\nSeeks to coordinate infrastructure upgrades to optimize community investments\nContinues to monitor water use to ensure protection of our drinking water source\nSupports the Regional District of Nanaimo's Liquid Waste Management Plan\nSeeks to manage stormwater efficiently, including the role of natural assets in stormwater management\nC1.6 Solid Waste Management\nSeeks to increase public awareness and participation in the zero waste mandate\nSeeks to set fees for solid waste collection to provide service at an acceptable cost while reducing unnecessary waste\nC3.6 Recreation, Culture, & Wellness\nEncourages thoughtful planning, design, and management of new or upgraded civic facilities to maximize benefit and lifespan of investment\nGOAL 11: Enhance Cooperation Among Jurisdictions\nFacilitate an understanding of, and commitment to, the goals of growth management among all levels of government, the public, and key private and voluntary sector partners.\nRELATED CITY PLAN CONTENT\nC3.6 Recreation, Culture, & Wellness / C4.1 Truth & Reconciliation / C4.4 Political Voice & Engagement / Various Sections\nEncourages collaboration with community partners in the joint use and development of recreation, sport, culture, and wellness facilities\nContinues to collaborate with First Nations on projects of mutual environmental, economic, social, and cultural interest on their Traditional Territories\nSupports continued engagement with First Nations governments in accordance with Protocol Agreements\nSeeks to provide opportunities for all community members to engage meaningfully in civic life\nSupports ongoing formal agreements with the Regional District of Nanaimo for growth management, waste management, sewer services, transit operations, and recreation services\nSupports cooperation with the Province, Regional District of Nanaimo, and stewardship groups on environmental management\nSection E5 Relationships outlines a commitment to collaboration, communication, and coordination for the good of all\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

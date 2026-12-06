@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Municipal implementation is explicit, but this window does not explicitly connect actions to Doughnut Economics.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Allocate funding for public art into capital budgets for above ground City projects"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Budget integration and recurring municipal actions support institutional depth; specific institutionalisation of Doughnut Economics remains unverified in this window.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Codes describe this window’s implementation agenda. Verify its explicit Doughnut connection elsewhere; framework entry history remains uncertain.",
+  "rq1_framework_use": {
+    "confidence": 0.56,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Maintain a Land Acquisition Strategy to identify desirable locations for future parks, trails and nature areas, recreation, culture, and heritage sites."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Strategy implementation dominates the action agenda, but explicit use of Doughnut as a planning framework is not established here.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In collaboration with Snuneymuxw First Nation, develop and implement a strategy for increasing Indigenous youth participation in recreation, culture, and sport."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "City-directed implementation predominates, with substantive Indigenous partnerships. These establish collaborative delivery, while the framework’s original entry route remains uncertain.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a City-wide Accessibility Master Plan to systematically address physical and systemic barriers across all municipal services and infrastructure."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Accessibility, reconciliation, inclusion, recreation, and wellbeing dominate. Environmental park improvements appear, but explicit social–ecological balance is not established.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Ensures equitable distribution of parks across neighbourhoods."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Actions address municipal services, neighbourhoods, and local Indigenous relationships. This window provides no explicit supply-chain or global responsibility commitments.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.71,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a comprehensive Diversity, Equity, and Inclusion (DEI) Strategy for the City of Nanaimo organization and its service delivery."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Formal municipal strategies and implementation actions dominate, with substantial equity reform content; attribution to Doughnut governance remains provisional.",
+    "secondary": "Equity reform"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 1/20; document character range [0, 17971).\nDocument ID: C27D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Nanaimo\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C27D01 | The Nanaimo City Doughnut | B | Other | False | False | high |\n| C27_CITYPLAN | City Plan: Nanaimo ReImagined | A | Plan | False | True | high |\n| C27D03 | City Plan Monitoring | A | Plan | False | True | high |\n| C27D04 | Integrated Action Plan | A | Plan | False | True | high |\n| C27D05 | Integrated Action Plan: Council Priority Actions Progress Report-2025 | A | Plan | False | True | high |\n| C27D06 | Integrated Action Plan: Council Priority Actions Progress Report-2024 | A | Plan | False | True | high |\n| C27D07 | Integrated Action Plan | A | Plan | False | True | high |\n| C27D08 | Update on Doughnut Economics Framework | B | Other | False | False | high |\n\nPolicy-text evidence:\nNanaimo\nThe Nanaimo City Doughnut\nTime: June 07, 2021\nProvided by: Community Social Planning Council\nAvailable at: https://communitycouncil.ca/wp-content/uploads/2021/08/BenGeselbracht-June7th.pptx.pdf \nType: Report (Nanaimo City Council)\n\nDecember 2020, Nanaimo Council motion: \n“That the City of Nanaimo adopt the Doughnut Economic Model as a cohesive vision for all City initiatives and planning processes; and that a city portrait for Nanaimo be created to scale down the doughnut economics framework, that the city portrait be blended with the REIMAGINE NANAIMO process and that the appropriate measurable targets and indicators relevant to the community be identified and included in the framework to track progress.”\nNanaimo Doughnut Vision and Framework \n”To be a thriving city that respects the well-being of all people and the health of the whole planet”\nREIMAGINE NANAIMO\nSocial Foundations\nLIVE\nhealth (environment, housing, water, food)\nenabled (economic health, jobs, business, energy)\nempowered (governance, peace, equity, diversity)\nconnected (livability, social, community)\nCONNECT, RECREATE & GET OUTSIDE\nMOVE\nWORK\nCARE\nADAPT & STAY GREEN\nEcological Ceiling\nwater resources\nair quality\nbiodiversity\nchemical pollution\nclimate change\nland health\nocean health\nsoil and waterway health\nwaste\n\nCoherence: The quality of forming a unified whole\n“Just as an equalizing tuning system permitted twenty-four different musical scales to integrate and to influence one another for the first time—so cities need a framework to unify their many disparate programs, departments, and aspirations...When a community has a vision, and a plan for how to carry it out, and is able to coherently integrate its disparate elements, then it begins to be well tempered. Coherence is essential for cities to thrive.” -Jonathan F.P. Rose (The Well Tempered City)\n\nMobilizing Coordinated Action\nFrameworks:\nCommunicate a clear vision, purpose and direction;\nThey are aspirational, organized around objectives; and\nThey include key performance indicators to assess progress.\n\nNanaimo's City Portrait\nHow can Nanaimo become a home to thriving people in a thriving place while respecting the wellbeing of all people and the health of the whole planet?\nNanaimo World (Globe Icon)\nECOLOGICAL CEILING\nNanaimo：What would it mean for Nanaimo to thrive within its natural habitat?\nCleanse the air\nHouse biodiversity\nStore carbon\nCycle freshwater\nWorld：What would it mean for Nanaimo to respect the health of the whole planet?\nClimate change\nFertilizer use\nLand-use change\nWater use\nSOCIAL FOUNDATION\nNanaimo：What would it mean for the people of Nanaimo to thrive?\nHealthy\nConnected\nEnabled\nEmpowered\nWorld：What would it mean for Nanaimo to respect the wellbeing of people worldwide?\nWorkers' wages\nWorkers' health & safety\nCommunity impacts\n\nThe Doughnut as a Unifying Framework for Reimagine Nanaimo\nThe Official Community Plan;\nParks, Recreation and Cultural Plan;\nActive Sustainable Transportation Plan;\nEconomic Development Strategy;\nWater Supply Strategic Plan, and\nClimate Action Plan.\n\nRelated Current Plans & Indicators\nRegional Growth Strategy Annual Update\nAffordable Housing Strategy\nHealth & Housing Action Plan\nEconomic Development Strategy\nGIS Mapping of Land Use/Parks\nForest Canopy Cover\nWater Quality Indicators\nCommunity GHG Emission Levels\n\nEcological\nProtect and enhance our environment (air quality, biodiversity, chemical pollution, climate change, land use and land health, ocean health, soil and waterway health, waste, water resources)\nTOP INDICATORS\nGHG Emissions (community-wide)\nProtected Environmentally-Sensitive Areas and Lands\nSurface Water Quality\nCollected Waste / Household\nWater Consumption / Capita\n\nHealthy Build a more sustainable community (housing, water, food) TOP INDICATORS\nChronic / Episodic Homelessness\nHousing Affordability\nVacancy Rate\nMix of Housing Types in Neighbourhoods\nConnected Support access and well-being for all (mobility, culture, community) TOP INDICATORS\nTransportation By Mode\nDistance Driven Per Capita\nAccess to Daily Needs (includes transit/jobs/services/schools/parks & rec amenities)\nLand Use Mix in Nodes / Corridors\nPublic Waterfront Access\nEnabled Promote a thriving economy (talent, jobs, prosperity) TOP INDICATORS\nWorking Age Population\nNon-Residential Building Permits\nBusiness Growth\nEmpowered Encourage social enrichment (peace, equity, diversity) TOP INDICATORS\nTraffic Injury Rate\nInclusion and Diversity\nInvestment in Arts, Culture, and Heritage\nParticipation in PRC Programs and Services\n\nScenario Development\nVISION / PRINCIPLES\ndescribe the Nanaimo that we want to achieve in the next 25 years\nPRIMARY GOALS\noutline what we need to focus on in order to realize our vision\nTARGETS\nidentify specific, measurable achievements we'll need to make along the way\nKEY INDICATORS\ntrack progress to tell us if we're moving closer or further from our targets\nDIRECTIONS\nprovide the policies and actions we'll follow to take us there\nSCENARIOS\nexplored and evaluated in Phase 2 to see how different directions could help us reach our targets\nCITY POWERS What does the city have the capability to change?\nPURPOSE\nNETWORKS\nGOVERNANCE\nOWNERSHIP\nFINANCE\n\nNext Steps\nreimagine NANAIMO\nSTART-UP & ENGAGEMENT PLANNING\nPHASE 1: GATHERING IDEAS SUMMER - WINTER 2021\nENGAGEMENT SERIES #1 (complete)\nLaunch & Outreach\nActivities Series\nCommunity Survey 1\nPUBLIC ENGAGEMENT\nCOUNCIL / COMMITTEE INPUT\nINTRO\nENGAGEMENT PREPARATION\nENGAGEMENT SUMMARIES\nPROJECT TEAM INPUT\nREGULAR CHECK-INS\nINDICATORS WORKSHOP\nPHASE 2: EXPLORING OPTIONS（We are here） WINTER - SUMMER 2021\nENGAGEMENT SERIES #2\nCommunity Events / Workshops\nCommunity Survey 2\nENGAGEMENT PREPARATION\nENGAGEMENT SUMMARIES\nA: FRAMING OPTIONS WORKSHOP\nB: EXPLORING OPTIONS CHARIETTE\nPHASE 3: DEVELOPING PLANS FALL - WINTER 2021\nENGAGEMENT SERIES #3\nPublic & Stakeholder comment\nDRAFT PLAN REVIEW\nFINAL COMMENT REVIEW\n\nWhat powers does a city have to promote a thriving future?\nPURPOSE\nDefine an ambitious vision\nEstablish targets and monitor them\nNurture values, culture and civic pride\nNETWORKS\nResidents - deliberative democracy\nWorkforce - terms & conditions of work\nAnchor institutions - procurement\nBusinesses - promote local, diverse\nInter-city networks - peer learning\nGOVERNANCE\nExpand who has voice in decision making\nSet and enforce policies, regulations\nEmbrace experimentation & learning\nAdopt new metrics for monitoring success\nOWNERSHIP\nLand and housing\nData sovereignty\nUtilities - water, energy, transport\nPublic facilities (recreation, libraries)\nFINANCE\nEngage through the city budgeting process\nDivest and invest city funds (eg pensions)\nProcurement through city admin & anchor institutions\nProviding subsidies / incentives / grants\nProviding accessible finance / city bank / credit unions\n\nA HEALTHY NANAIMO\nCOMMUNITY WELL-BEING & LIVABILITY\nElement\nDraft Indicator\nDraft Target\nBaseline (if known)\nChronic / Episodic Homelessness\nPoint-in-time count of people experiencing homelessness\nElimination of homelessness by 2025\n433 (2020)\nRental Housing Affordability\nAverage rent of a 2-Bedroom Apartment\nTBD\n$1263 (2020)\nVacancy Rate\nPercent of vacancies in rental accommodation\n3%-5%\n1% (2020)\nMix of Housing Types\nProportion of single-family, ground-oriented and apartment housing types\nTBD\n• 60% single-family\n• 18% ground-oriented\n• 22% apartment\n(2020)\nAN ENABLED NANAIMO\nECONOMIC PROSPERITY\nElement\nDraft Indicator\nDraft Target\nBaseline (if known)\nWorking Age Population\nPercent of population that are of an age likely to be in the workforce (15-64)\n67% of total population\n63% (2020)\nNon-Residential Building Permits\nValue of commercial and public building permits issued\n• General increase\n• Specific target TBD\n$37.5 million (2020)\nAmple & Diverse Business Opportunities\nNumber of total businesses and businesses with employees\n• General increase\n• Specific target TBD\n6,281 businesses with 1+ employees (2020)\nA CONNECTED NANAIMO\nEQUITABLE ACCESS & MOBILITY\nElement\nDraft Indicator\nDraft Target\nBaseline (if known)\nTransportation by Mode\nTrips made by different modes of transportation\nModel split by 2041\n• 12% walking\n• 4% cycling\n• 8% transit\n• 76% vehicle\n2016 Model split\n• 6% walking\n• 2% cycling\n• 6% transit\n• 86% vehicle\nDistance Driven\nAverage distance driven per person per day\n• 10 km/day / person by 2041\n• TBD\n14 km/day / person (2016)\nAccess to Daily Needs\nNumber of households within a 400 m walk to employment lands, essential services, schools, parks, recreation services, parks, and healthcare\nTBD\n• Employment lands: TBD\n• Essential Services: 8%\n• Elementary Schools: 4%\n• Transit: TBD\n• Recreation facilities: TBD\n• Parks: 77%\n• Healthcare: 5%\nGrowth in Nodes & Corridors\nProportion of growth occurring in designated growth areas - urban nodes and corridors\nTBD\nTBD\nTraffic Injury Rate\nNumber of reported crashes throughout the City\nVision zero\nTBD\nAN EMPOWERED NANAIMO\nDIVERSITY, CULTURE, AND SOCIAL INTEGRITY\nElement\nDraft Indicator\nDraft Target\nBaseline (if known)\nInclusion & Diversity\nKey indicators track progress to tell us if we're moving closer or further from our targets\nTBD\nTBD\nInvestment in Arts, Culture and Heritage\nDollars being invested into arts, culture, and heritage\n• General increase\n• Specific target TBD\nTBD\nParticipation in PRC Programs and Services\nPercentage of people participating in PRC programs and services\n• General increase\n• Specific target TBD\nTBD\nPublic Waterfront Access\nLength of waterfront with public access and number of public accessible waterfront features\nIncrease\nTBD\n\nClimate change: so the impacts of climate change are minimized for present and future generations\nDraft Indicator\nDraft Target\nBaseline (if known)\nCommunity greenhouse gas emissions (tCO2e)\n• By 2030 reduce to 50%-58% below 2010\n• By 2050 reduce to\n465,000 tCO2e (2010)\nBiodiversity: so our ecosystems are healthy and cared for\nDraft Indicator\nDraft Target\nBaseline (if known)\nArea of Lands Dedicated for Natural Area Protection (PRCI-Zoning)\n• General: increase\n• Specific target TBD\n2,152 ha\nSoil and waterway health: so our lands and waters are healthy and cared for / managed sustainably\nDraft Indicator\nDraft Target\nBaseline (if known)\nNumber of Water Samples at Monitored Sites Meeting BC Water Quality Guidelines\n• Reduced number of samples that fail to meet guidelines\nTBD\nWaste: so we use our resources sustainably\nDraft Indicator\nDraft Target\nBaseline (if known)\nHousehold Waste Sent to the Landfill\n• By 2030 150 kg / household / yr\n• By 2040 120 kg / household / yr\n• By 2050 100 kg / household / yr\n191 kg / household / year (2019)\nChemical Pollution: so our lands and waters are healthy and cared for / managed sustainably\nDraft Indicator\nDraft Target\nBaseline (if known)\nNumber of Water Samples at Monitored Sites Meeting BC Water Quality Guidelines\n• Reduced number of samples that fail to meet guidelines\nTBD\nWater Resources: so everyone has access to clean drinking water and we preserve this resource for future generations\nDraft Indicator\nDraft Target\nBaseline (if known)\nWater Consumption by Residents\n• New target to be set as previous target was exceeded\n206 litres / capita / day (2019)\n\n5 CITY GOALS and 35 CITY PLAN POLICY TOPIC AREAS\nA GREEN NANAIMO: RESILIENT & REGENERATIVE ECOSYSTEMS\nC1.1 Greenhouse Gas Emissions Reduction (City Plan p. 28)\nC1.2 Climate Adaptation & Hazard Mitigation (City Plan p. 34)\nC1.3 Urban Tree Canopy, Natural Areas, & Greenways (City Plan p. 36)\nC1.4 Healthy Watersheds (City Plan p. 39)\nC1.5 Water, Sewer, & Stormwater Services (City Plan p. 41)\nC1.6 Solid Waste Management (City Plan p. 44)\nC1.7 Brownfield Sites (City Plan p. 46)\nC1.8 Artificial Lighting & Dark Skies (City Plan p. 47)\nA CONNECTED NANAIMO: EQUITABLE ACCESS & MOBILITY\nC2.1 Connected Communities (City Plan p. 56)\nC2.2 Integrated Walk, Roll, Cycle, & Transit Network (City Plan p. 58)\nC2.3 Recreational Trails (City Plan p. 64)\nC2.4 Safe Mobility (Vision Zero) (City Plan p. 67)\nC2.5 Complete Streets (City Plan p. 69)\nA HEALTHY NANAIMO: COMMUNITY WELLBEING & LIVABILITY\nC3.1 Community Safety & Security (City Plan p. 72)\nC3.2 Affordable Housing (City Plan p. 75)\nC3.3 Intergenerational Living (City Plan p. 79)\nC3.4 Food Security (City Plan p. 81)\nC3.5 Emergency Management (City Plan p. 84)\nC3.6 Recreation, Culture, & Wellness (City Plan p. 85)\nAN EMPOWERED NANAIMO: RECONCILIATION, REPRESENTATION & INCLUSION\nC4.1 Truth & Reconciliation (City Plan p. 97)\nC4.2 Equity & Inclusivity (City Plan p. 101)\nC4.3 Access for All (City Plan p. 103)\nC4.4 Political Voice & Engagement (City Plan p. 106)\nC4.5 Culture (City Plan p. 108)\nC4.6 Archaeology & Heritage (City Plan p. 110)\nC4.7 Public Art Projects & Programs (City Plan p. 113)\nC4.8 Community Events, Festivals, Tournaments, & Gatherings (City Plan p. 115)\nC4.9 Parkland & Park Amenity Management (City Plan p. 117)\nC4.10 Waterfront Use & Protection (City Plan p. 121)\nA PROSPEROUS NANAIMO: THRIVING & RESILIENT ECONOMY\nC5.1 Economic Capital (City Plan p. 130)\nC5.2 Social, Social, & Environmental Capital (City Plan p. 132)\nC5.3 Business Development (City Plan p. 134)\nC5.4 Innovation & Technology (City Plan p. 136)\nC5.5 Place-Making & Investment Attraction (City Plan p. 138)\nC5.6 Tourism (City Plan p. 137)\n\nHOW IT FITS TOGETHER\nCity Plan - Nanaimo Reimagined combines existing policies and actions, incorporates new information and lays a groundwork for a future of ongoing integration. Below are the elements that form City Plan.\nThe Nanaimo Doughnut is our framework. It articulates the interconnectivity between all aspects of our city and defines the space in which Nanaimo will thrive.\nCity Plan Section B1.1, page 14\nThe Five City Goals represent the five areas of focus for our city's future and how we organize our policies.\nCity Plan Section B2.1, page 16\nOur Policies translate Nanaimo's goals into strategic directions that communicate our intentions and commitments for guiding future choices.\nCity Plan Part C, page 19\nOur City Structure is our physical growth plan that puts our framework and goals into action. It outlines how and where things will change and where they will stay the same in the future.\nCity Plan Part D, page 139\nTaking Action outlines details on development permit areas, building relationships, financial considerations, and what comes next.\nCity Plan Part E, page 221\nMonitoring, located in a separate Monitoring Strategy document, will identify indicators that will be tracked to see progress towards the goals of City Plan.\nMonitoring Strategy\nOur Actions, located in a separate Integrated Action Plan document, will provide specific projects and programs to implement City Plan.\nIntegrated Action Plan\n\nCategory\nIndicator\nGREEN\nReduced GHG Emissions\n\nProtecting Open Space & Natural Areas:\nWith more growth in existing built-up areas, undeveloped lands can be preserved for other uses.\nHEALTHY\nHousing Diversity\n\nHousing Affordability\n\nSupportive Social Services\nCONNECTED\nHousing Near Daily Needs:\nMore new residents in a central core builds critical mass that supports thriving businesses that provide daily needs close to home.\n\nWalk, Bike & Transit Supportive Neighbourhoods\nEMPOWERED\nLiving Close to Parks:\nNew growth in areas close to parks and potential for more park dedication by focusing living to existing built-up areas.\n\nLiving Close to Recreation Facilities:\nOver the past decade, the City has secured more parkland, meaning many people are already living within five minutes of a park.\nENABLED\nLiving Close to Employment Centres:\nWith employment throughout the city and growth in areas close to jobs, opportunities to live closer to work increase.\n\nIndustrial Lands\n\nFinancial Resilience:\nRequires up to 25% fewer new roads and utilities that the City must maintain, helping keep taxes lower.\n\nCONCEPTUAL CITY STRUCTURE LAYERS\nFIVE LAYERS\nGrowth Management is how we separate urban and rural areas, helping to focus growth in a way that creates complete communities, while protecting sensitive natural areas and productive lands.\nCity Plan Section D2, page 152\nThe Blue & Green Network provides places for nature to thrive. The network includes both urban and natural areas and provides spaces that connect Nanaimo to the natural landscapes beyond.\nCity Plan Section D3, page 156\nThe Future Land Use Designations guide how and where we will focus places for living, working, and experiencing Nanaimo. It is how we allocate space within the city to create a vibrant and sustainable mix of uses.\nCity Plan Section D4, page 162\nThe Mobility Network indicates how we will meet the transportation needs of an increasing population and shift to a network that prioritizes a broad range of sustainable transportation options.\nCity Plan Section D5, page 204\nThe Parks, Recreation, & Culture, & Wellness Plan indicates where we will invest in growing critical amenities that will support our community wellbeing and quality of life.\nCity Plan Section D6, page 214\n\nMayors Leaders Table and some Next Steps\nDoughnut Awareness Working Group Recommendations:\nInclude in Council orientation for 2022/23 and establish an ad hoc Committee to develop awareness training for City staff and council to embed the concept through the organization.\nDevelop an awareness program for City entities: Nanaimo Prosperity Corporation, Tourism Nanaimo, and the Systems Planning Organization, and engage with key stakeholders e.g. Port Theatre, Museum.\nDevelop a Doughnut-focused, outcomes-based budgeting philosophy for Council.\nAdvocate for alignment of Doughnut Economy principles across the region.\nEstablish a Doughnut Economics Coalition with the wider Nanaimo community to support and promote the philosophy.\n\nIn Retrospect, Would have been beneficial to have spent more time on the VISION and GOALS. The clearer the PURPOSE is, the clearer the rest of the planning process becomes. During election, unexpected conspiracy theories with Nanaimo Doughnut and World Economic Forum – 10% of vote\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

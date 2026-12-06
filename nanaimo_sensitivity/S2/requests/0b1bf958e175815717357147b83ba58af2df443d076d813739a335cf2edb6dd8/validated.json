@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal embedding is established; implementation remains unevenly verified. Explicit global responsibility coexists with predominantly local actions and prospective supply-chain accounting.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "all bylaws enacted or works undertaken by Council must be consistent with the plan."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Statutory planning, formal action plans, and recurring Council reporting establish embedding. Preliminary tools retain a project tendency; repeated commitments do not establish completion.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify completed training, committee arrangements, budgeting integration, indicator chronology, and operational global-impact requirements; distinguish action-progress reporting from functioning Doughnut assessment.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Explicit planning and decision guidance establish strategic use. Indicators and progress reporting support monitoring, while operational Doughnut assessment and budgeting remain incompletely verified.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C27D08] Update on Doughnut Economics Framework",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "During the Special Council meeting held on 2020-DEC-14, Council passed the following motion:"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council initiation, formal adoption, and administrative implementation establish governmental entry. Community collaboration and substantive partnerships support secondary collaboration without demonstrating shared framework initiation.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Using frameworks like Doughnut Economics ensures that growth benefits everyone without exceeding ecological limits."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration governs classification. Housing, inclusion, and wellbeing support a social secondary tendency; substantial climate, circularity, and habitat commitments preserve ecological emphasis.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "[C27D08] Update on Doughnut Economics Framework",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "taking responsibility for our ecological and social impacts within our region and wider global context."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Explicit global responsibility establishes intended orientation despite locally dominant implementation. Higher-authority consumption-accounting and procurement commitments support supply-chain extension; operational global accountability remains unverified.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Integrated planning, decision tools, and proposed budgeting dominate. Housing protections and equitable services support secondary equity reform; Doughnut-specific causation remains unproven.",
+    "secondary": "Equity reform"
+  }
+}
