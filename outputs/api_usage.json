@@ -1,0 +1,16 @@
+{
+  "returned_model_labels": {
+    "gpt-6.1-sol": 431
+  },
+  "recorded_usage": {
+    "input_tokens": 4815041,
+    "output_tokens": 725619,
+    "total_tokens": 5540660
+  },
+  "failed_attempts": {
+    "ValueError": 68,
+    "APIConnectionError": 12,
+    "RemoteProtocolError": 14
+  },
+  "note": "Includes archived responses from retries. Interrupted responses may have unreported usage; these totals are not a complete provider billing ledger."
+}

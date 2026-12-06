@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future in a balanced and integrated way."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal planning, departmental coordination, recurring reporting and operational monitoring establish institutional embedding. Doughnut-specific budgeting and training remain commitments with unverified completion.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify completion of actions 173–175 and monitoring dates. C27D07 resolves earlier attribution uncertainty; no supplied report covers registered C27D08.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future in a balanced and integrated way."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Planning and coordination anchor framework use; C27D03 establishes operational monitoring beyond earlier prospective wording. Diagnosing social shortfalls and ecological overshoot remains an additional tendency.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C27D06] Integrated Action Plan: Council Priority Actions Progress Report-2024",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "develop awareness training for City staff and council on the City's Doughnut Economic Framework"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council priorities, staff training and municipal implementation establish formal uptake. Community consultation and proposed stakeholder engagement do not establish collaborative introduction; historical origins remain uncertain.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "where we are meeting our social needs while living within our ecological ceiling."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit social-needs/ecological-ceiling integration resolves earlier windows' uncertainty, reinforced by interconnected planning goals and actions combining environmental objectives with equity.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C27D05] Integrated Action Plan: Council Priority Actions Progress Report-2025",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "promote re-use of construction materials in Nanaimo."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Monitoring and implementation centre on local residents, emissions, habitats and services. Circularity partnerships do not establish external-footprint accountability or global justice responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Create a tenant relocation policy to support tenants impacted by redevelopment and displacement."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal coordination, planning and monitoring dominate. C27D07 connects concrete tenant protection and equitable service commitments to the framework, supporting secondary equity reform without demonstrated outcomes.",
+    "secondary": "Equity reform"
+  }
+}

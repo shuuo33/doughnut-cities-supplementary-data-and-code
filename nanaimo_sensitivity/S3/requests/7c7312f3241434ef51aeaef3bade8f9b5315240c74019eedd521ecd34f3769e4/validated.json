@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains detailed municipal implementation planning but no explicit reference to Doughnut Economics. It supports coding the governance characteristics of the action plan provisionally; it does not independently establish that these characteristics represent use of the Doughnut framework.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Review the City's corporate policies and procurement practices to ensure they incorporate circular economy principles"
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Target $365,000 over the next 5 years to enhance safety through traffic calming."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Ensure all street design and construction follows the Complete Street Design Guidelines and the Manual of Engineering Standards and Specifications."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text specifies municipal standards, procurement reviews, spending targets, and scheduled implementation actions. This supports institutional depth for the action plan itself. Several measures are prospective, and this window does not establish either their completion or the institutional embedding of Doughnut Economics specifically.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Check other corpus windows for an explicit connection between Doughnut Economics and this action plan before confirming framework-specific RQ1 and RQ5 classifications or Doughnut institutionalisation. Municipal leadership and partnership arrangements are visible here, but the original route of framework uptake is not established. No inference about absent evidence in the complete corpus is intended.",
+  "rq1_framework_use": {
+    "confidence": 0.46,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Update Transportation Development Cost Charge Projects with prioritization aligned to support Goals and Objectives within City Plan"
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Work with the Regional District of Nanaimo and private waste management contractors to develop a Waste Management and Diversion Monitoring Strategy that includes all users within the city."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Provisionally, the dominant mode is strategic: the window translates City Plan policy into prioritisation, regulations, standards, and implementation actions. Monitoring is a meaningful additional tendency through proposed waste monitoring and other sectoral assessment mechanisms. These are observed plan functions; their attribution to Doughnut Economics requires evidence outside this window.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Implements Complete Streets policies and sets the engineering standards for streets in Nanaimo."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Work with user and bike groups to continue to maintain and expand the diversity of single-track trails at Westwood Lake Park."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Support cross-sector forums to discuss Zero waste in Nanaimo industry, residents, academia, community organizations, and all orders of government."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal policy setting, engineering standards, funding, and programme delivery dominate the governance arrangements shown. Joint work with civic groups and cross-sector forums supports a collaborative secondary tendency. These arrangements do not establish how Doughnut Economics originally entered city governance.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Balance recreation and environmental objectives"
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Parks and open spaces play a critical role for both human activity and enjoyment and protection of environmentally sensitive areas and habitat."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Like in our homes, limiting lighting where and when it's not needed both saves energy and helps promote dark skies, which in turn helps protect wildlife, supports human health, and provides access to night sky viewing."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The window explicitly connects environmental protection and resource savings with health, recreation, accessibility, and equitable mobility. Its integration is substantive, including an express commitment to balance recreation and environmental objectives, although it does not explicitly use social-foundation or ecological-ceiling terminology.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The bylaw will include measures to reduce the amount of waste that goes to landfill from construction and demolition activities, and promote re-use of construction materials in Nanaimo."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Review the City's corporate policies and procurement practices to ensure they incorporate circular economy principles"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The dominant responsibility frame concerns local services, waste, ecosystems, safety, and access. Procurement and construction-material reuse provide a meaningful supply-chain-related tendency under the codebook, but the text does not explicitly connect these measures to external footprints or global justice. Regional infrastructure connections alone do not establish global responsibility.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.53,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Coordinate Complete Street improvements with planned underground utility replacements."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Create a Vision Zero Toolkit to support strategic monitoring, assessing, and mitigation of collision characteristics across the City."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Complete a review and update of City regulations and policies to meet dark sky principles such as the Sign Bylaw, Subdivision Bylaw, and Manual of Engineering Standards."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant observable prototype is municipal strategy implementation through coordinated infrastructure, decision tools, monitoring, and regulatory updates. Participation and accessibility matter, but this window does not establish community experimentation or equity reform as an additional dominant prototype. Attribution of this strategic governance pattern to Doughnut Economics remains provisional.",
+    "secondary": null
+  }
+}

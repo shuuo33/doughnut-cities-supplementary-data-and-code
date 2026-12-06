@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Monitoring Bar figure provides an 'at a glance' annual data portrait of Nanaimo in a chosen year using only Key Indicators based on the Nanaimo Framework in the City Plan: Nanaimo ReImagined."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City is sharing performance indicators and data that could provide meaningful, holistic insights on progress towards achieving City Plan goals."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The substantive text establishes an operational, annual monitoring framework linked to the City Plan, with published indicators and multiple years of data. This supports institutional embedding through monitoring, without establishing budget integration, binding decision rules, or implementation effectiveness.",
+    "secondary": null
+  },
+  "researcher_review_reason": "These codes describe this window only. The text explicitly documents the Nanaimo Framework and its social-needs/ecological-ceiling monitoring architecture, but does not explicitly name Doughnut Economics. Municipal operation supports a provisional Top-down classification, while the original pathway of governance entry remains unestablished. The stated January 2025 document date also differs from the November 2025 update dates and some data shown; verify temporal attribution if relevant to the comparison.",
+  "rq1_framework_use": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Supportive indicators will tell us how the City is doing in a specific area and can show us over time if we are moving in the right direction."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "If a key indicator's bar extends from the centre and is red, it means we are transgressing into environmental overshoot or social shortfall."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It also helps recognize the areas we are doing well and find areas of improvement as well as track our progress over time so that our actions propel us towards our ultimate aim."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "Annual portraits, sustainability thresholds, indicator tables, and progress tracking dominate the window. Diagnostic use is also substantive: the framework identifies environmental overshoot, social shortfall, and areas requiring improvement.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.72,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City is sharing performance indicators and data that could provide meaningful, holistic insights on progress towards achieving City Plan goals."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Monitoring Bar figure provides an 'at a glance' annual data portrait of Nanaimo in a chosen year using only Key Indicators based on the Nanaimo Framework in the City Plan: Nanaimo ReImagined."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The observed uptake is municipal: the City publishes a monitoring framework tied to its formal plan. This supports Top-down as the visible institutional mode, but does not establish who originally introduced the framework or whether collaborative or grassroots processes preceded it.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The framework is meant to guide the City to create a place where the Nanaimo residents and the planet can thrive in balance."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The aim is to stay in the centre of the 'sweet spot' where we are meeting our social needs while living within our ecological ceiling."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Monitoring Bar illustrates the challenge of moving inside those boundaries from both top and bottom simultaneously."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The framework explicitly combines meeting social needs with respecting ecological ceilings and treats progress on both boundaries as simultaneous. The indicator portfolio operationalises this through environmental, housing, safety, equity, and employment measures, although several indicators remain under development.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Key Indicators will tell us how the City is doing at a high-level and how close or how far we are to our end goals."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "* NOTE: Ocean Health and Air Quality are not areas of impact currently managed at the City-level and do not currently have key indicators. Their monitoring could be activated in the future if they become significant issues that the City has tools to manage."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Climate Change Community GHG emissions (tCO2e) 544,287 2024"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The observable monitoring scope centres on city conditions, community emissions, municipal services, and local social outcomes. The aspiration for the planet to thrive supplies a broad ecological horizon, but does not establish supply-chain accounting or explicit global justice responsibilities. This classification does not imply their absence elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City is sharing performance indicators and data that could provide meaningful, holistic insights on progress towards achieving City Plan goals."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "When viewed together, they help us recognize the interconnections among areas of impact."
+      },
+      {
+        "document_title": "City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "If you are looking for City's priority actions and projects, you can find them on the Integrated Action Plan project site here."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant governance function is monitoring progress against City Plan goals through an integrated indicator framework. Social indicators establish attention to equity and wellbeing, but this window does not document a distinct social-policy reform programme sufficient for an Equity reform secondary code. The reference to an action-plan site does not establish the contents or delivery of those actions.",
+    "secondary": null
+  }
+}
