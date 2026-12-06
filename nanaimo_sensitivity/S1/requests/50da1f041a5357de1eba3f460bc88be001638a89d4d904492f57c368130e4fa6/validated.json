@@ -1,0 +1,85 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future in a balanced and integrated way."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal planning, departmental coordination, and operational monitoring establish institutional embedding. Repeated budgeting and training commitments do not establish completed implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future in a balanced and integrated way."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Formal integrated planning establishes strategic primacy; operational City Plan indicators establish monitoring secondarily. Diagnostic assessment is also present within monitoring.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Continue to work in partnership with Snuneymuxw First Nation, School District 68, and BC Housing to jointly plan and develop"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council priorities and administrative embedding dominate uptake. Joint Indigenous and public partnerships establish collaborative implementation; historical adoption origins remain unverified.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "where we are meeting our social needs while living within our ecological ceiling."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration of social needs and ecological ceilings governs planning and monitoring, supported by housing, equity, ecosystem, and emissions commitments.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "promote re-use of construction materials in Nanaimo."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Operational responsibilities emphasize local wellbeing, infrastructure, ecosystems, and waste. Planetary aspirations and circularity partnerships do not establish explicit external footprints or global justice.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Create a tenant relocation policy to support tenants impacted by redevelopment and displacement."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Planning, coordination, and monitoring dominate. Explicit Doughnut organization of the action programme supports secondary equity reform through tenant protection and equitable allocation commitments.",
+    "secondary": "Equity reform"
+  }
+}

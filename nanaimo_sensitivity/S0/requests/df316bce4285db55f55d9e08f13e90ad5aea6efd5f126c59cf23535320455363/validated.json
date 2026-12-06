@@ -1,0 +1,109 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents formal City Plan implementation arrangements but does not explicitly mention Doughnut Economics. Governance characteristics can be coded provisionally, but their connection to the Doughnut framework requires evidence from other windows.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.72,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Integrated Action Plan serves as a guiding document for Council to consider resource allocation through annual budgeting in order to strategically support priority actions."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It is intended to be regularly referenced and reviewed by all City departments to guide their work."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A progress report of the Priority Actions will be presented to Council each fall."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text establishes budgeting guidance, recurring departmental use, and annual reporting for the Integrated Action Plan. These support institutional depth for the planning arrangements described. They do not independently establish institutionalisation of Doughnut Economics, which is not named in this window.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window supports formal strategic planning and government leadership, but does not explicitly connect these arrangements to Doughnut Economics. Balanced-integrative orientation is tentative because the text names social and environmental objectives without explicitly invoking social foundations or ecological ceilings. Outward responsibility cannot be determined from this window.",
+  "rq1_framework_use": {
+    "confidence": 0.53,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Integrated Action Plan is a supporting document to City Plan: Nanaimo Reimagined and lists the “library of actions” the City of Nanaimo is already doing, and would like to do, over the immediate and long term to implement the policies in City Plan: Nanaimo ReImagined."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Overall, the Plan support’s the City’s commitment to integration and interdepartmental communication, with the goal of leveraging opportunity, investing efficiently and equitably, and maximizing community benefit through City actions."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Strategic implementation and interdepartmental coordination dominate the text. This is a provisional classification of the planning activity described; explicit use of the Doughnut framework is unverified. Annual priority-action reporting is present, but the window does not establish Doughnut-based monitoring sufficiently to assign a secondary code.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.68,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Council’s Priority Actions, which form part of the  Integrated Action Plan, reflect the top actions prioritized by Council that may be implemented over the next four years."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "City Plan encourages engagement with neighbourhood associations, and specifically Council hosting an annual engagement opportunity to hear the collective priorities of neighbourhoods."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Over the past two years through the REIMAGINE NANAIMO journey, our community has shaped a vision and path forward for Nanaimo's next 25 years with a new City Plan - Nanaimo ReImagined."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council prioritisation and municipal implementation provide the strongest evidence of government-led governance. Community visioning and neighbourhood engagement qualify this interpretation, but the window does not specify joint authority or implementation sufficient for a Collaborative secondary code. The original entry route of Doughnut Economics remains unverified.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.57,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "How the City addresses growth, while meeting its economic, social, cultural, and environmental objectives is the purpose of City Plan - Nanaimo ReImagined."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The stated purpose combines social and environmental objectives within an integrated planning agenda. This supports a tentative balanced orientation, although explicit commitments to social foundations and ecological ceilings are not present in this window.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.25,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window does not establish a position on supply chains, external footprints, or global responsibility. Its municipal scope alone is insufficient to assign Local inward focus, and missing evidence here does not establish absence elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.59,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Integrated Action Plan serves as a guiding document for Council to consider resource allocation through annual budgeting in order to strategically support priority actions."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Acting as a living document, the Integrated Action Plan will be updated on an ongoing basis, to incorporate new actions and adjust or remove actions that have been achieved, become outdated, or been superseded, accounting for new knowledge and directions from Council or planning processes."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Resource allocation, policy implementation, and ongoing administrative updating support a strategic-governance prototype for the arrangements described. Attribution of this prototype specifically to Doughnut Economics remains provisional.",
+    "secondary": null
+  }
+}

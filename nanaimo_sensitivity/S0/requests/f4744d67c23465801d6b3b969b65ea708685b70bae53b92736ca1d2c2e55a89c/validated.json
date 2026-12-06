@@ -1,0 +1,120 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains substantive municipal planning policies but no explicit reference to Doughnut Economics. Codes describe the visible policy orientation; attribution of these characteristics to Doughnut use remains provisional.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.24 Use the Nanaimo Downtown Plan and Port Drive Waterfront Master Plan as the Area Plans for the Downtown Urban Centre, providing detailed policy guidance for this area. These documents form part of City Plan."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.8 Require Area Plans for Urban Centres to provide more detailed land use and policy guidance for future development to remove constraints, coordinate infrastructure, and identify amenity needs."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The visible policies establish formal planning requirements and integrate subsidiary plans into City Plan. This supports institutional depth for the policy instrument, but does not independently establish institutional embedding of Doughnut Economics.",
+    "secondary": null
+  },
+  "researcher_review_reason": "No explicit Doughnut reference or account of its adoption appears in this window. Strategic use, governance entry, institutional depth, and governance prototype therefore require review against explicit framework evidence elsewhere in the corpus. This window supports substantive policy coding without establishing the framework's causal role or origins.",
+  "rq1_framework_use": {
+    "confidence": 0.49,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Nanaimo's Future Land Use Designations provide a framework to guide how future development can fit together to create vibrant and diverse areas for living, working, and experiencing our city."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.8 Require Area Plans for Urban Centres to provide more detailed land use and policy guidance for future development to remove constraints, coordinate infrastructure, and identify amenity needs."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Planning direction and infrastructure coordination dominate the visible material. Strategic is provisional because these passages describe City Plan rather than explicitly identifying Doughnut as the framework being used. Density targets support monitoring, but do not establish a distinct Doughnut monitoring function.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.43,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.7 Consider prioritizing City investments in Urban Centres in the following order:"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.59 Continue to collaborate with Vancouver Island University in their future plans for student housing and how best to integrate with the surrounding Harewood Neighbourhood."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal investment priorities and planning requirements indicate government-led policy delivery. Collaboration with the university is also explicit, but concerns implementation and does not establish collaborative entry of Doughnut Economics. The route of framework uptake remains unverified.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Future Land Use Designations are comprised of a mix of land uses, with varying forms and functions, that work together to create complete and equitable areas."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Protection of existing trees and planting of new trees throughout the city for shading, habitat, and reduction of heat-island effects"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Adding housing, jobs, and services in places where some of these uses already exist is a cost effective way for a city to grow and better use existing infrastructure without expanding its footprint."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The window combines equitable access to housing and services with habitat protection, climate adaptation, and growth within the existing urban footprint. Compact development links social provision with resource-conscious spatial planning, although Doughnut terminology is absent.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Future Land Use Designations, which are based on the Conceptual City Structure shown in Figure 11, illustrate how growth will be accommodated within Nanaimo's current boundary."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Water conservation strategies and planning ahead for long term drinking water supply"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibility in this window centres on local land use, services, ecosystems, and climate resilience, with some regional service functions. There is no explicit supply-chain or global justice evidence here. This is a window-specific finding, not a conclusion about the complete corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.63,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.5 Integrate land use and mobility through the creation of compact, dense, and mixed-use Urban Centres that promote walking, rolling, cycling, and public transit, and reduce automobile dependency in Urban Centres."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.4.4 Distribute social and community services among all Urban Centres and Corridors to best meet the needs of residents and target populations. Prioritize locations that are accessible by transit in compact, walkable areas to improve access for all, especially those with limited mobility."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Formal spatial planning and coordination of land use, mobility, infrastructure, and services dominate. Equity reform is a meaningful additional tendency through explicit redistribution and accessibility of social services. Neither tendency is explicitly attributed to Doughnut in this window.",
+    "secondary": "Equity reform"
+  }
+}

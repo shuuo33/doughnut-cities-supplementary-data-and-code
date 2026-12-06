@@ -1,0 +1,120 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window explicitly connects Doughnut Economics to circular-economy policy, while most of the surrounding integrated planning provisions do not name the framework. Strategic and institutional coding is supported within this window, but the extent to which Doughnut Economics drives the broader provisions remains uncertain.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C5.2.6 Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "An explicit Doughnut Economics commitment appears as a numbered City Plan policy, supporting formal strategic embedding. This establishes a policy commitment; the window does not establish implementation results, dedicated budgets, or Doughnut-specific accountability mechanisms.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review the relationship between the explicit Doughnut-linked circular-economy policy and the wider integrated planning framework. The window supports formal policy uptake but provides limited evidence about the framework's original governance entry or its operational role across the plan. Findings are restricted to this window.",
+  "rq1_framework_use": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C5.2.6 Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Our Conceptual City Structure is our physical growth plan that puts our framework and goals into action."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The explicit framework reference directs circular-economy development through a planning policy. The surrounding text also presents an integrated physical growth strategy, although it does not explicitly identify Doughnut Economics as the framework in that passage. No additional mode is sufficiently linked to Doughnut use here to warrant a secondary code.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C5.2.6 Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C5.2.3 Nurture strategic partnerships with community, social, sport, recreational, wellness, cultural, and environmental organizations and provide support for collaborative initiatives."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The uptake visible here is a municipal planning-policy commitment. Partnership provisions show a collaborative policy context, but do not establish that partners jointly introduced or governed Doughnut Economics. The original entry pathway remains unresolved in this window.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Business development targets retention, expansion, and entrepreneurship as pathways to growing a sustainable local economy that respects the environment, helps meet our social needs, and supports thriving businesses throughout the community."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A circular economy that promotes business opportunities towards a net-zero carbon future."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "An inclusive workforce that provides many opportunities for marginalized groups facing social, physical, and equity challenges to participate in training and employment."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The policy context explicitly joins environmental protection, social needs, economic activity, and workforce inclusion. The named Doughnut application has a particular ecological emphasis through circularity and net-zero carbon, but the broader normative orientation in this window integrates social and ecological goals.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A Prosperous Nanaimo benefits everyone who lives, works, does business in, or receives services in Nanaimo."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Healthy ecosystems within Nanaimo play a broader role in a healthy region and beyond."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We will strive to manage urban development and redevelopment in ways that sustain or restore ecosystem functions, even as urban density increases in some areas."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibility is primarily expressed through local livelihoods, urban development, ecosystem protection, and climate resilience. Regional ecological connections are acknowledged. Circular-economy aspirations and global market connections do not themselves establish supply-chain responsibility or global justice commitments. This classification describes only the evidence in this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C5.2.6 Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Land use = mobility = climate action = environmental protection. A city is a linked system where all networks must work together."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The visible Doughnut application advances municipal policy direction within an integrated planning context. Social inclusion and partnerships are present, but this window does not sufficiently connect them to a distinct Doughnut-led equity reform or community experimentation programme.",
+    "secondary": null
+  }
+}

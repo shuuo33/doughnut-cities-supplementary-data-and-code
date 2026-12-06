@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains detailed municipal implementation actions but no explicit reference to Doughnut Economics. Codes describe the governance tendencies visible in these actions; their relationship to Doughnut use remains unverified within this window. Repeated passages are not treated as independent corroboration.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Continue to implement the Council endorsed Plan to implement the Truth and Reconciliation Commission's Call to Action #57 and the United Nations Declaration on the Rights of Indigenous Peoples (UNDRIP) by providing City staff with learning opportunities to build cultural competency and strengthen the City's role as an inclusive employer and community."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Allocate funding for public art into capital budgets for above ground City projects (including, but not limited to parks, facilities, and streets)."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Council endorsement, recurring implementation commitments, and capital-budget provisions substantiate institutional depth for the municipal actions shown. They do not independently establish institutionalisation of Doughnut Economics. Proposed future strategies and projects are not treated as completed implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window supports coding the substantive municipal action agenda, but does not explicitly connect that agenda to Doughnut Economics or establish how the framework originally entered governance. Framework-use and prototype codes are therefore provisional. The social emphasis reflects this window's coverage, not necessarily the balance of the complete city corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.53,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Work collaboratively with the Economic Development and Tourism teams to develop and execute a coordinated marketing strategy for community wellbeing services in the city. Consider potential alignment/integration with a cultural services marketing strategy."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Using the information gathered through City Plan - Nanaimo ReImagined stakeholder and public engagement process, prepare a community needs assessment with recommendations for phased upgrades and additions of new indoor recreation facilities."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The visible agenda translates City Plan policies and engagement findings into coordinated strategies, assessments, and phased implementation actions. Strategic use is the strongest provisional fit, although the window does not explicitly identify these activities as uses of Doughnut Economics. Engagement informs planning, but does not establish a separate Doughnut participation process.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Applies an equity lens to municipal policies, programs, and communications."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Continue to work in partnership with Snuneymuxw First Nation, School District 68, and BC Housing to jointly plan and develop the Fifth Street Properties to create an integrated community site providing housing, education, and recreation opportunities as supported by the joint Memorandum of Understanding."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal policies, staff responsibilities, and City-led implementation dominate the visible governance arrangements. Substantive joint planning with Indigenous and public partners supports Collaborative as a secondary tendency. These arrangements do not establish the historical route through which Doughnut Economics entered Nanaimo governance.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Recreation and culture are fundamental to individual wellbeing and community cohesion. Ensuring programs are accessible to everyone, regardless of age, ability, or income, builds a healthier city."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a City-wide Accessibility Master Plan to systematically address physical and systemic barriers across all municipal services and infrastructure."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Access to high-quality parks and green spaces is essential for physical and mental health, community gathering, and environmental resilience."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Accessibility, inclusion, reconciliation, recreation, and wellbeing dominate this window. Park actions also connect social benefits with environmental resilience, preserving an ecological tendency, but do not explicitly articulate social foundations alongside ecological ceilings strongly enough to support Balanced-integrative as an additional code.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Ensures equitable distribution of parks across neighbourhoods."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Reconciliation begins with acknowledging the historical and ongoing impacts of colonization. True partnership requires ongoing dialogue, respect, and shared decision-making."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibility is expressed through local services, neighbourhood access, ecological improvements, and relationships with Indigenous peoples. Acknowledging colonization is substantive, but the passage does not connect the city to global inequalities, transboundary harms, or outsourced impacts. No supply-chain extension or global-responsibility code is established in this window; this does not imply absence elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Continue the phased implementation of the Beban Park Master Plan and the Beban Park Facility Plan with updates based on engagement from the City Plan - Nanaimo ReImagined process."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a comprehensive Diversity, Equity, and Inclusion (DEI) Strategy for the City of Nanaimo organization and its service delivery."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Undertake a comprehensive review and update of park and facility allocation guidelines with a lens of equity and inclusivity."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Formal municipal planning, phased implementation, and coordination provide the dominant governance mechanism. Equity reform is a meaningful secondary tendency because actions seek changes to service delivery, allocation rules, and systemic barriers. Attribution of this prototype specifically to Doughnut Economics remains provisional without an explicit framework link in this window.",
+    "secondary": "Equity reform"
+  }
+}

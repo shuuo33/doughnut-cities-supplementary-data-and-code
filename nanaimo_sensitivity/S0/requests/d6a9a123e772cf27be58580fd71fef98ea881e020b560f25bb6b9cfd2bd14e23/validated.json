@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains substantive municipal policies but no explicit reference to Doughnut Economics. Codes describe the policy characteristics visible here; their attribution to Doughnut use, uptake, or institutionalisation remains provisional. Repeated passages are not independent corroboration.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.2.11 Maintain a Housing Legacy Reserve Fund for cash-in-lieu contributions negotiated with developers through rezoning and make funds available for affordable and supportive housing across all areas of the city. Review the Housing Legacy Reserve Fund Bylaw on a regular basis to ensure the funds are meeting the diverse needs of residents."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.2.15 Require tenant relocation plans as a condition of rezoning or redevelopment of existing mobile home parks and purpose built rental buildings of four or more units."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The policy text specifies a continuing reserve fund, regular bylaw review, and requirements attached to development decisions. These substantiate institutional policy mechanisms within this window. They do not independently establish that Doughnut Economics itself is embedded in those mechanisms or demonstrate implementation outcomes.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window supports coding substantive municipal policy orientation and mechanisms, but does not explicitly connect them to Doughnut Economics or establish how that framework entered governance. RQ1 and RQ2 are therefore provisional readings of the visible policy approach. RQ5 and institutional depth also require review before being treated as Doughnut-specific findings. The social emphasis reflects the sections supplied, not necessarily the balance of the complete plan or city corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.43,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.2.8 Use the Nanaimo Health and Housing Action Plan (2020), Affordable Housing Strategy (2018), and Housing Assessments as updated, to guide the City such that all people in Nanaimo, regardless of their background, situation, or past experiences, are able to navigate and access a full spectrum of health and housing services."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.5.1 Consider emergency management objectives, including preparedness, response, prevention, mitigation, and recovery, when developing and refining City plans, policies, bylaws, and works."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Strategic is the best provisional fit for the visible policy approach: objectives are translated into planning direction, regulatory tools, and coordination across existing strategies. The excerpts do not explicitly identify these as uses of the Doughnut framework, so confidence in framework-specific classification is low.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.42,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City is committed to our role in supporting visible, sustained progress towards a safe and secure Nanaimo for all."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.4.5 Continue to collaborate and partner with community organizations to support food system activities on City owned land."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.5.12 Continue to work with Snuneymuxw First Nation to build mutual resilience and collaboration on emergency management including maintaining formal agreements and sharing training opportunities to prepare for, respond to, and recover from emergencies."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible policy vehicle is municipally directed, with commitments and instruments assigned to the City. Continuing community partnerships and formal joint emergency-management arrangements support a meaningful collaborative tendency. These passages describe governance arrangements rather than the historical entry of Doughnut Economics, which this window does not establish.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A healthy city means that all people have the opportunity to access and maintain a high standard of living - regardless of their life stage, family composition, abilities, or socio-economic status."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.2.3 Provide additional incentives to new residential development projects where a share of rental units are secured at below market rent levels, targeting low and moderate income households."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.4.8 Encourage the use of circular economy principles and innovations to both reduce wasted food while increasing food security."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Housing affordability, food access, safety, inclusion, intergenerational needs, and wellbeing dominate this window. Food-waste reduction provides a concrete connection between ecological and social concerns, but does not establish an explicit, sustained balance between social foundations and ecological ceilings across the supplied text.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.2.30 Work with the Regional District of Nanaimo, neighbouring First Nations, and local governments to address regional housing needs."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Access to nourishing food for all residents, both in regular times and during emergency situations that impact people's access to food."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Just and sustainable food systems that support self-determination, strengthen regional food systems, and recognize the importance of food from around the world."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibilities are directed principally toward residents and local or regional systems. Recognition of food from around the world broadens the geographic reference, but does not specify supply-chain impacts, overseas labour conditions, external footprints, or global justice obligations. This classification is limited to the supplied window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.2.5 Prioritize the use of City owned land for socially beneficial uses such as affordable and supportive housing, and seek opportunities to partner with agencies and organizations that support community wellbeing."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.6.11 Reduce barriers to recreation services and participation by maintaining fair and equitable fees for programs and services, and ensure recreation passes and programming are accessible to all people."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C3.1.6 Apply an equity and inclusion lens to assessing Crime Prevention Through Environmental Design (CPTED) and consider the needs of users from all backgrounds to prevent exclusionary and discriminatory practices when assessing and enhancing public safety and security."
+      }
+    ],
+    "primary": "Equity reform",
+    "rationale": "The dominant substantive agenda advances affordable housing, equitable service access, inclusion, and wellbeing. Strategic governance is a meaningful secondary tendency because these objectives are pursued through municipal land allocation, fee policies, regulatory requirements, and decision lenses. The prototype describes this window's policy agenda; its attribution to Doughnut Economics remains unverified.",
+    "secondary": "Strategic governance"
+  }
+}
