@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 2/16; document character range [0, 8315).\nDocument ID: C13D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Épalinges\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C13D01 | Réponse à la motion « Pour un plan climat à Épalinges » — Demande d’un crédit d’études pour l’élaboration d’un plan de transition écologique et sociale | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D02 | Plan de transition écologique et sociale — Consultation des sociétés locales — Synthèse | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D03 | Plan de transition écologique et sociale — Sondage à la population — Synthèse publique | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D04 | Rapport de gestion 2024 de la Municipalité d’Épalinges | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D05 | Le Palinzard — N° 225 — Juin 2025 | C | Type: Journal communal | False |  | Doughnut-related source in revised SI |\n| C13D06 | Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D07 | Budget 2026 | A | Type: Budget report | False |  | Doughnut-related source in revised SI |\n| C13D08 | Plan de transition écologique et sociale — Acteurs économiques | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D09 | Plan de transition écologique et sociale — Synthèse du rapport technique — Épalinges, agissons ensemble pour demain ! | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D10 | Plan de transition écologique et sociale d’Épalinges — Rapport technique | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D11 | Portrait Donut de la commune — Méthodologie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D12 | Plan de transition écologique et sociale — Cohérence avec Cité de l’Énergie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D13 | Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs | B | Type: Indicator definitions, methods, sources and threshold explanations (Bio-Éco and Municipality of Épalinges); original-language text extracts; PDF pp. 3–21 | False |  | Doughnut-related source in revised SI |\n| C13D14 | Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges | B | not specified | False |  | Doughnut-related source in revised SI |\n\nPolicy-text evidence:\nPlan de transition écologique et sociale — Consultation des sociétés locales — Synthèse\nTime: September 24 and October 8, 2024 (consultation sessions)\nProvided by: Municipality of Épalinges; Marisa Dürst and the Energy and Sustainability team\nAvailable at: https://www.epalinges.ch/administration/energie-et-durabilite/plan-de-transition-ptes/\n\nPLAN DE TRANSITION ÉCOLOGIQUE ET SOCIALE\nConsultation des sociétés locales\nSYNTHÈSE\nDéroulement\n- Introduction par la Municipale Madame Marisa Dürst - Tour de présentation - Présentation de la théorie du donut - Quizz interactif - Ateliers d’échanges et discussions\n• Santé et bien-être\n• Organisation d’événements\n• Cohésion sociale\n• Communication et réseau\n- Restitution des divers ateliers - Conclusion - Apéritif\nSynthèse des échanges lors des quatre ateliers thématiques\n1. Alimentation, sport, santé physique et mentale, bien-être\nMarisa Dürst\nAlimentation\n- Manque d’accès à une alimentation locale, bio et en vrac, - Volonté d’une ferme, d’une épicerie ou d’un marché, - Volonté de potagers à jardiner, - Appréciation positive du banquet FoodSave, du restaurant de l’Union, de la diversité de magasins à Épalinges.\nSport\n- Volonté de développement des infrastructures communales sportives et d’accueil, - Volonté d’une meilleure répartition d’attribution des salles entre les clubs, - Volonté d’une politique sportive sur le long terme, - Volonté d’ouvrir la piscine au public, - Volonté d’une meilleure coordination entre les clubs, - Volonté d’une meilleure communication et promotion du sport à Épalinges, - Appréciation positive de l’offre en activités sportives.\nSanté physique\n- Volonté de développer (la continuité) des sentiers pédestres, des pistes cyclables et un parcours Vita, - Volonté d’amélioration de la mixité intergénérationnelle, - Appréciation positive de l’offre de soins.\nSanté mentale\n- Volonté de créer un vrai centre de « village » et des places publiques pour favoriser les rencontres, - Volonté de développement d’activités de bien-être, - Volonté d’ouvrir une cellule de soutien psychologique, - Volonté de soutien communal pour des événements de quartiers, - Appréciation positive de l’offre culturelle, du CAP, de la paroisse et de la forêt.\nNature en ville\n- Volonté de développer un circuit didactique en forêt, - Volonté de créer des jardins potagers communautaires, - Volonté de créer davantage de places de jeux pour les enfants.\n2. Organisation d’événements - Mobilité, alimentation, déchets\nAlicia Rudaz\nMobilité\n- Covoiturage : utilisé par les organisateurs, à communiquer et encourager,\n- Transports publics : souvent utilisés par les organisateurs ou membres, choix du lieu à proximité d’un arrêt, démonstration de l’usage des TP, obstacle du coût pour longue distance,\n- Vélo : point de rdv vélo entre organisateurs/membres, volonté de davantage de stationnements vélo, de couverts et de bandes cyclables, manque de politique de mobilité à long terme, volonté d’une communication communale via une carte en ligne et papier,\n- Voiture : facilité/praticité (matériel, seniors), volonté de réduction des parentstaxis.\nAlimentation\n- Gaspillage : événement sur inscription pour estimer les quantités, invitation à prendre des contenants, faire soi-même, distribution et congélation des restes,\n- Options végétariennes : volonté de connaître des traiteurs/producteurs de produits végétariens, communiquer sur les options, obstacle du prix,\n- Local, de saison, bio : volonté de connaître des traiteurs/producteurs de produits bios, volonté d’un lieu pour acheter des produits locaux, volonté de meilleures buvettes communales pour cuisiner sur place, suggestion de convertir le vin de la commune en bio, obstacle du prix.\nDéchets\n- Vaisselle : inviter à prendre ses propres contenants, vaisselle à consigner, volonté de vaisselle dans les refuges, volonté d’un stock communal à louer/emprunter (penser au lavage),\n- Tri : favoriser le vrac, volonté de plus de poubelles (verre, plastique).\n3. Cohésion sociale, inclusivité et culture\nEmma Geiser\nEspaces d’échanges\n- Volonté d’un réaménagement de la Place de la Croix-Blanche, - Volonté de créer un véritable centre, des places de jeux, et espaces de détente aménagés pour plus d’échanges et de convivialité, - Volonté d’aménagements éphémères sur la Place des Fêtes, - Volonté de jardins partagés et coopératifs, - Volonté de relier les différentes centralités avec l’idée d’un tunnel sur la route de Berne, - Volonté de créer un marcher à la ferme avec l’organisation d’évènements (ex : brunch).\nInclusion et intégration\n- Volonté d’un soutien financier communal plus important pour l’inscription à une société locale d’enfants issus de familles à faibles revenus, - Volonté de créer un répertoire et un guide des aides et subventions existantes (pas uniquement les aides communales mais aussi par exemple les aides de l’EVAM) pour simplifier les demandes, - Proposition d’aller jusqu’à une autonomisation des aides (sans passer par une demande) pour celles et ceux qui y ont le droit, - Manque d’infrastructures adaptées aux personnes en situation de handicap, - Volonté d’une promotion et d’une communication active sur les activités des sociétés locales, - Manque de loyers abordables pour les jeunes, - Volonté d’une meilleure gestion de l’accès aux salles pour les sociétés locales, - Volonté d’encourager la mixité sociale et l’intégration professionnelle des personnes migrantes grâce à un partenariat entre les garderies et le GAMEP, - Volonté d’un meilleur soutien pour les fêtes multiculturelles.\nCulture\n- Appréciation très positive de l’offre culturelle de manière générale, - Volonté d’une plus grande diversité et de tarifs plus bas pour les concerts de musiques, - Désaccord sur les animations de la fête du 1er août (feux, cortèges, jeux, ...), - Volonté de développer et favoriser les tarifs abordables pour les jeunes.\n4. Communication et réseau\nNicolas Siniciali\nCommunication à Épalinges\n- Volonté de faire apparaître les premiers événements du mois suivant dans le Sortir à Épalinges, - Volonté d’un rappel le vendredi matin des événements du weekend sur l’application, - Appréciation très positive des canaux de communication de la Commune, sauf du site internet.\nCommunication entre les sociétés locales et la Commune\n- Volonté d’une personne de référence à la Commune pour les sociétés car les points de contacts sont trop nombreux, et d’une meilleure coordination entre les différents services et les sociétés, - Manque d’une société des sociétés pour une meilleure coordination entre elles, - Volonté de faciliter la procédure de réservation des salles pour tous les types d’événements.\nPromotion des sociétés locales\n- Palinzard : volonté de relayer les grands matches des clubs sportifs, d’insérer la liste des associations et personne de contact, de présenter 2-3 associations à chaque édition, de rendre plus équitable au niveau du texte et des images, d’un numéro spécial ou encart de présentation des sociétés locales, de favoriser le bénévolat à disposition des sociétés via Le Palinzard, - Regret de la suppression des panneaux d’affichage dynamique, - Soirée des nouveaux habitants : volonté de slides de présentation de chaque société et de donner une liste avec un descriptif pour chacune d’elles, - Volonté d’organiser un Panathlon Family Games identique à celui de Lausanne en juin ou septembre afin de découvrir les sports, - Volonté de proposer une Journée découverte des sociétés, - Volonté de présenter des sociétés à l’école lors d’un vide grenier avec vente des objets trouvés dont les fonds seraient reversés aux sociétés.\nMise en réseau des sociétés locales\n- Volonté d’espaces publics conviviaux et de lieux de rencontre, - Volonté d’une meilleure disponibilité et aide de services communaux (CAP, ...), - Volonté d’organiser un forum des associations avec démonstrations, - Volonté d’organiser des soirées thématiques réservées aux responsables de sociétés sur des sujets divers comme la gestion d’un club, les finances, la modération ou le sport, - Volonté de faciliter le sponsoring et les synergies entre les commerces locaux et les sociétés locales, - Volonté de proposer des rencontres périodiques entre sociétés locales pour savoir comment être plus actif et dynamiser la vie sociale, l’éducation, la culture, ...\n\n\n\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

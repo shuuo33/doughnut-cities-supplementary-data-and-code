@@ -1,0 +1,78 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window establishes a formally approved regional development programme with strategic and coordination functions, but contains no explicit reference to Doughnut Economics. Formal programme governance cannot establish institutionalisation of the Doughnut framework. These findings apply only to this window.",
+  "city": "Tampere Region",
+  "institutional_depth": {
+    "confidence": 0.2,
+    "evidence": [
+      {
+        "document_title": "Pirkanmaa Regional Development Programme 2022–2025",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Pirkanmaa Regional Development Programme 2022–2025 was approved by the Regional Assembly in November 2021."
+      }
+    ],
+    "primary": "Insufficient evidence",
+    "rationale": "Formal approval establishes the institutional standing of the regional programme. The window does not establish that Doughnut Economics is incorporated into that programme, so institutional depth of Doughnut uptake cannot be assigned.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The available text describes general regional planning rather than explicit Doughnut use. Review other corpus windows for evidence connecting Doughnut Economics to this programme, its governance arrangements, normative objectives, or implementation. The registry alone cannot establish these connections.",
+  "rq1_framework_use": {
+    "confidence": 0.2,
+    "evidence": [
+      {
+        "document_title": "Pirkanmaa Regional Development Programme 2022–2025",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The regional development programme includes in a single package the strategic objectives for development (the regional plan as defined in law) and the guidelines for implementation (the regional development programme)."
+      }
+    ],
+    "primary": "Insufficient evidence",
+    "rationale": "The programme has strategic and implementation functions, but the excerpt does not connect those functions to Doughnut Economics. Strategic framework use therefore remains unverified.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.2,
+    "evidence": [
+      {
+        "document_title": "Pirkanmaa Regional Development Programme 2022–2025",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The regional programme deals with issues that are shared by different Pirkanmaa actors and which require regional cooperation in order to move forward."
+      },
+      {
+        "document_title": "Pirkanmaa Regional Development Programme 2022–2025",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Pirkanmaa Regional Development Programme 2022–2025 was approved by the Regional Assembly in November 2021."
+      }
+    ],
+    "primary": "Insufficient evidence",
+    "rationale": "The text establishes public-authority approval and a regional cooperation remit. It does not describe how Doughnut Economics entered governance or identify meaningful joint work on the framework. Neither Top-down nor Collaborative uptake can be confirmed.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.1,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Regional competitiveness, development, and smart specialisation do not establish an emphasis on social foundations, ecological ceilings, or their explicit integration. No supported normative orientation can be assigned from this window.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.1,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "References to foreign partners, external cooperation, and EU funding do not establish supply-chain impacts or global responsibility. The regional scope of the programme also does not establish a local inward orientation for Doughnut use.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.2,
+    "evidence": [
+      {
+        "document_title": "Pirkanmaa Regional Development Programme 2022–2025",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The main tasks of the regional programme are to strengthen the alignment of activities and the joint development approach among regional actors, to direct resource use and to identify opportunities within the region for external cooperation."
+      }
+    ],
+    "primary": "Insufficient evidence",
+    "rationale": "Policy coordination and resource direction are documented features of the regional programme. Without an explicit connection to Doughnut Economics, they do not support assigning the Strategic governance prototype to Doughnut uptake.",
+    "secondary": null
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 3/4; document character range [86590, 90635).\nDocument ID: C15D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Glasgow\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C15D01 | Thriving Glasgow Portrait | B | City Portrait/Report | False | False | high |\n| C15D02 | Doughnut Workshop with Glasgow City Councillors | C | Speech/Event/Workshop | False | False | high |\n\nPolicy-text evidence:\ng on the City Portrait, TCI will convene changemakers across the city to identify and implement tangible actions to address inequities in consumption patterns.\nThis process will serve to co-create the conditions for regenerative and redistributive systems that support wellbeing within planetary limits to flourish across Glasgow. We encourage residents, businesses, community organisations, institutions and policy makers to join us in this journey. How can you help Glasgow become a thriving city?\nIf you would like more information please visit Thriving Cities Initiative website. To get involved in this process, please contact the Sustainability Team at Glasgow City Council here.\nGALLANT\nThe partnership between Glasgow City Council and the University of Glasgow continues through the interdisciplinary GALLANT research programme (2022-2027). GALLANT will use the insights from this Portrait to work on increasing our understanding of how the different parts of our city system work together.\n\n5.4 A MESSAGE FROM THE GALLANT LEADERSHIP TEAM\nA REFLECTION\nWorking with stakeholders from across the city has been a highlight of the last 18-months. Launching the Thriving Glasgow Portrait demonstrates how GALLANT’s City-University partnership can create shared, ambitious climate and social justice goals and deliver an action plan for a just and sustainable transition at the city scale.\nThe Thriving Glasgow Portrait builds the foundation for our whole-system approach that values stakeholder perspectives and insights in driving rapid and meaningful progress. GALLANT’s living lab approach invites further collaborations with stakeholders, including communities, in our next phases of work. We are continually sharing lessons and experiences with C40 Cities and the Doughnut Economics Action Lab networks of global places connecting us with other academics, policy leaders, and cities across the world to share experience and learning.\nMAKING CONNECTIONS\nAs Glasgow progresses towards its goals, evidence needs to be central in decision-making and planning. The Thriving Glasgow Portrait makes this easier by using GALLANT’s interdisciplinary expertise to ensure that evidence drives systemic transformation where innovation and economic development are responsibly considered through ecological and social lenses.\nMaking connections among relevant actors in the complex city system helps us align emerging thinking with evidence to support systems leadership. Shared understanding of how the city system is changing, the key influences in the current system and what the desired future could look like inform sustainable development.\nDOING IT DIFFERENTLY\n\"If you always do what you've always done, you'll always get what you've always got.\"\nHenry Ford\nGALLANT and our partners recognise that – a climate-resilient, thriving Glasgow, is a city where sustainability and social justice must go hand-in-hand to deliver a low carbon and climate resilient future. To achieve that future, we must do things differently.\nSuccessful transformation will require well-aligned actions, where each action is designed to contribute to the overarching goal of thriving and opens new opportunities for progress. The Thriving Glasgow Portrait will help align our actions. It has built the foundations for a shared understanding, vision, trust and commitment for ongoing innovation and collaboration.\nThe launch serves as Call to Action to those with aligned visions to help drive progress and maintain momentum for systemic change. It helps identify specific contributions that can be made, across a large number of targets highlighted for action. Your participation will help GALLANT generate evidence on key leverage points for change and move sustainable action beyond the paralysis of complexity.\nAs we move forward we are looking to collaborate additionally across sectors and disciplinary silos, creating opportunities for new dialogue, consensus building, and formation of broad coalitions for action. Please get in touch and share your thoughts.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

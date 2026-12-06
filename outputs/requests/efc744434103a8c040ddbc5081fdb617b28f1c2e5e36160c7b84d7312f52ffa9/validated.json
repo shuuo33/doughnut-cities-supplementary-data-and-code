@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The case is a National Park authority and landscape rather than a city government. This window concerns a draft management plan and describes several Doughnut functions prospectively; formal adoption and operational delivery cannot be established from this window.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "10.1  The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information including that on likely significant effects identified through this assessment / appraisal process."
+      },
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "10.2  The project will also bring together the National Park Research Partnerships and a wide range of monitoring mechanisms including the Welsh Government’s Well-being and ERAMMP (Environment and Rural Affairs Monitoring & Modelling Programme) (Environment and Rural Affairs Monitoring & Modelling Programme) monitoring and the National Park’s own emerging vital signs project, well-being reporting, including s6 Environment Act reporting and monitoring undertaken by partnerships."
+      },
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A further workshop is due to be repeated before the National Park Management Plan is approved."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The draft plan assigns the Doughnut a defined role in assessment monitoring and links it to statutory reporting and established monitoring systems. This supports intended governance embedding, but the future tense and pending plan approval limit claims about realised institutionalisation.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Review is needed to distinguish proposed governance arrangements from adopted and operating arrangements. Governance entry is inferred from authority-led planning and research collaboration rather than an explicit account of the Doughnut’s initial introduction. Outward responsibility is supported by consumption and resource-life-cycle passages, but their operational connection to the Doughnut remains limited in this window.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "10.1  The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information including that on likely significant effects identified through this assessment / appraisal process."
+      },
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The current condition and sustainability of the national park are explored in the emerging National Park ‘Doughnut’ included in the draft Plan and State of the Park Report 2020."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "The clearest explicit function is collating and reporting monitoring information. A meaningful diagnostic function also appears in using the emerging Doughnut to explore the Park’s condition and sustainability.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The current condition and sustainability of the national park are explored in the emerging National Park ‘Doughnut’ included in the draft Plan and State of the Park Report 2020."
+      },
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The NPA has a research partnership with the Sustainable Places Research Institute12 and with the University of South Wales13, is an associate of the Environment Platform Wales and works closely with the University of Swansea and Reading University amongst others."
+      },
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Plan developed with involvement, including Citizen Assemblies, Stakeholder Reference Panel and Thematic Partnerships."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible entry point is the authority’s management plan and State of the Park reporting. Research partnerships and participatory plan development establish a substantial collaborative tendency, although this window does not establish who originally introduced the Doughnut.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "7.24  Mitigating and adapting to climate change is a key driver for the draft Plan and is inextricably linked with Nature Recovery."
+      },
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This will place ecosystem resilience at the heart of decision making."
+      },
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Healthy, active, connected communities: Deliver public health approaches for social, economic, and environmental benefits, such as safe green spaces and active transport."
+      },
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Notwithstanding this important national contribution to well-being, local wealth inequality pressures community cohesion."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Climate mitigation, nature recovery and ecosystem resilience dominate this assessment window. Explicit connections to health, community wellbeing and inequality support an additional integrative tendency. This judgement is limited to the window, whose environmental-assessment focus may shape the balance of evidence.",
+    "secondary": "Balanced-integrative"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "However, consumption drives carbon emissions globally (carbon knows no boundaries) and interventions, such as Global Carbon Pricing and Border Taxation appear necessary if emissions are to be kept to the Paris Agreement."
+      },
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Manage the life cycle of natural resources, from extraction through the design and manufacture of products, to using waste as a resource, to build a regenerative economy."
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "The text explicitly recognises consumption-driven global emissions and resource impacts across product life cycles. These extend concern beyond territorial conditions, but do not establish a developed commitment to global justice, labour conditions or accountability for outsourced impacts. International protected-area status alone does not substantiate Global responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "10.1  The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information including that on likely significant effects identified through this assessment / appraisal process."
+      },
+      {
+        "document_title": "C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "10.3  Over time, incorporating a spatial dimension into the National Park doughnut based upon the Landscape Character Areas and /Landscape Character Units may lead to more detailed understanding of the ‘State of the National Park’."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The Doughnut primarily provides a proposed coordinating framework for management-plan monitoring, assessment and spatial understanding. Participation and research collaboration support this function, but the window does not establish a distinct community-experimental, equity-reform or global-responsibility prototype.",
+    "secondary": null
+  }
+}

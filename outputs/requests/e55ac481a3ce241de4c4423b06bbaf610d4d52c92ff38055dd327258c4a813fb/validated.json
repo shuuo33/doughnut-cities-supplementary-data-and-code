@@ -1,0 +1,85 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": true,
+  "boundary_case_note": "Budget and governance evidence establish institutional embedding beyond earlier project stages. Global social responsibility remains unquantified; completed recurring monitoring is unverified.",
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C13D07] Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Mesures Plan de transition écologique et sociale (PTES) 100'000.00"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Authoritative budgeting and assigned municipal oversight establish embedding beyond earlier preparation and narrower project evidence. Implementation commitments do not establish completed recurring reporting.",
+    "secondary": null
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C’est ce modèle, adapté aux spécificités de la Commune, qui a servi de base pour l’élaboration du PTES."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut structures municipal planning and measures. Completed portraits establish diagnostic use; consultations add participation, while indicators and reporting commitments support prospective monitoring.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C13D09] Plan de transition écologique et sociale — Synthèse du rapport technique — Épalinges, agissons ensemble pour demain !",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "sur demande du Conseil communal"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council initiation and municipal leadership outweigh the narrower collaborative classification. Expert contributions and consultations establish meaningful collaboration, without demonstrating external initiation or shared decision authority.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Le respect de ces limites planétaires et la satisfaction des besoins sociaux forment les deux piliers indissociables de l’approche “Donut”."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Authoritative framing and substantive measures integrate social needs with ecological limits. Climate origins and environmental expenditure retain an ecological tendency alongside inclusion, housing and wellbeing.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C13D11] Portrait Donut de la commune — Méthodologie",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Cela se traduit principalement par l’analyse des chaînes d’approvisionnement des produits importés (risques de travail forcé ou de conditions indécentes)"
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Explicit overseas labour and human-rights responsibilities extend beyond footprint accounting. Supply-chain impacts are quantified; global social impacts remain unquantified, and local priorities remain substantial.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Le PTES est un document cadre pour la Commune."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal coordination, measures, funding and oversight dominate. Housing measures support equity reform; participation adds community experimentation tendencies, while global responsibility remains chiefly methodological.",
+    "secondary": "Equity reform"
+  }
+}

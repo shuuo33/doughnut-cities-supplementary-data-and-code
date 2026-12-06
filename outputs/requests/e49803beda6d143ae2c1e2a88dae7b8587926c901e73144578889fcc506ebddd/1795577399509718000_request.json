@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 2/9; document character range [0, 3218).\nDocument ID: C06D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Bannau Brycheiniog (Brecon Beacons) National Park\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C06D01 | Executive Summary | B | Other | False | False | low |\n| C06D02 | Understanding the Plan | A | Plan | False | True | high |\n| C06D03 | Measuring, Monitoring, Evaluating and Reportin | A | Monitoring/Progress | False | True | high |\n| C06D04 | Monitoring | A | Monitoring/Progress | False | True | high |\n| C06D05 | Monitoring and reporting actions by all partners | A | Monitoring/Progress | False | True | high |\n| C06D06 | Mission Led Approach | B | Other | False | False | low |\n| C06D07 | The Management Plan | A | Plan | False | True | high |\n| C06D08 | Brecon Beacons National Park Draft Management Plan 2021 | A | Plan | False | True | high |\n\nPolicy-text evidence:\nUnderstanding the Plan\nTime: April 17, 2023\nProvided by: Bannau Brycheiniog National Park Authority\nOriginal title: Y Bannau yw’r Cynllun Rheoli ar gyfer Parc Cenedlaethol Bannau Brycheiniog.\nOriginal language: Cymraeg\nAvailable at: https://future.bannau.wales/understanding-the-plan/ \n\nY Bannau sets out how the purposes and duty of the National Park should be met working collaboratively with all partners. To help us understand the complexity of this goal we utilise an adapted version of Kate Raworth’s ‘Doughnut’ model of social and ecological boundaries.\nWe use this model because it helps envision a world in which people and planet can thrive in balance, just like Y Bannau envisions a National Park where the environment and people work together to provide a landscape for national wellbeing. We have applied the model to the statutory purposes and duty of the National Park Authority. The first statutory purpose is about protecting the environment. The second purpose is about connecting people with the natural and cultural environments for their enjoyment and wellbeing. The National Park Authority also has a statutory duty to support communities to thrive within the National Park. We must balance the competing demands of the two purposes enabling people to enjoy thriving ecosystems without negative impact\nThe Doughnut takes its name from its shape and consists of two concentric rings.\nThe outer ring is the ecological ceiling. This relates to the National Park’s first purpose and our ambition to restore the environmental sustainability of the National Park.\nThe inner ring is a social foundation. This relates to the National Park’s socio-economic duty and our ambition to ensure that no one living within the National Park is left without life’s essentials\nBetween these two boundaries lies a doughnut-shaped space that is both ecologically safe and socially just. A safe space in which our second purpose activities, relating to human enjoyment of the National Park for recreational purposes, can thrive.\nIn this way, the National Park Doughnut is a framework for understanding the successful implementation of our statutory purposes and duty. It is also a way of showing that any activity that we undertake towards our second purpose has to take place within social and ecological boundaries, without causing harm either way.\nUnderstanding The Challenge\nThe National Park Doughnut helps us to understand the complex relationship between people and planet and how human wellbeing is reliant on the environment and society working in harmony.\nThe image above expresses the current state of the National Park in relation to human wellbeing and the environment. Each dimension is measured against at least one key indicator. The red wedges show the extent of the shortfall or overshoot in the ideal implementation of our purposes and duty. For some sectors such as climate change, and housing – the shift needed to get back into the Doughnut is huge. The aim of Y Bannau is to eliminate all of the red from the Doughnut diagram, and the missions are in response to the biggest over-shoots. As we implement Y Bannau, the Doughnut model will help us understand the Plan’s impact in the real world.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

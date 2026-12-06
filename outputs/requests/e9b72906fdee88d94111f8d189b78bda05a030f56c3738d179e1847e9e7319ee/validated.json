@@ -1,0 +1,108 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains substantive municipal social-policy programmes, implementation targets and assigned responsibilities, but no explicit reference to Doughnut Economics or identifiable Doughnut tools. Policy orientation and formal planning depth can be described provisionally; Doughnut use, entry and institutionalisation cannot be established from this window.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.68,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This program is oriented to strengthen the promotion, active participation and social inclusion of the older adult, developing actions of projection, research and social inclusion in favor of active, functional and healthy aging, through sports, physical activity and recreation strategies that promote participation, integration and life skills; in turn, it is oriented to comply with the Public Policy on Aging and Old Age, adopted by Agreement 0420 of 2017."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "52020050007\nPhysical spaces and public infrastructure adapted for universal accessibility\nPercentage\n10\n30\nSecretariat of Infrastructure"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The policies presented are embedded in a municipal development plan, linked to adopted public policies, and operationalised through baselines, targets and responsible agencies. This classification describes the institutional depth of the policies visible here; it does not establish institutionalisation of Doughnut Economics or completed implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window does not establish a connection between its programmes and Doughnut Economics. Framework use and governance entry remain unclassified. The normative orientation, outward focus and governance prototype describe the visible policy content provisionally, while institutional depth describes formal policy arrangements rather than demonstrated Doughnut embedding. Other corpus windows may establish the missing connection.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "No explicit Doughnut reference or identifiable use of a Doughnut framework appears in this window. Generic strategic lines, participation measures and product indicators do not establish Strategic, Participatory or Monitoring use of Doughnut Economics.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window documents municipal programmes and collaborative policy intentions but does not explain how Doughnut Economics entered city governance. Government authorship and assigned secretariat responsibilities alone cannot establish a Top-down entry pathway for the framework.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In this sense, this dimension is oriented towards solidarity, social and cultural inclusion from the perspective of rights, human development, and interspecies ethics and the protection of sentient beings."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The objective is to overcome the structural gaps of inequality, poverty and exclusion, implementing actions with a differential ethnic approach, in compliance with the Public Policy CaliAfro (Agreement 0452 of 2019)."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Support productive projects that respect indigenous worldview and sustainability."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Rights, inclusion, care, social protection and reducing structural inequalities dominate this window. References to interspecies ethics, sentient beings and sustainability retain an environmental tendency, but do not demonstrate an explicit integration of social foundations with ecological ceilings sufficient for a secondary Balanced-integrative code.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This program is oriented to guarantee the rights of the indigenous population settled in the Special District of Santiago de Cali, recognizing their cosmogony, autonomy and life plans."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Regional encounters for prevention and articulation of actions for mitigation of displacement effects and readiness of receiving municipalities"
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Design action plans for the attention of the migrant population."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The visible programmes primarily address residents' rights and welfare within the city and regional displacement context. Regional coordination and migrant assistance extend attention beyond a narrowly bounded resident population, but do not establish supply-chain responsibility or global justice obligations arising from the city's external impacts. This is a window-specific assessment.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This program aims to eliminate physical, communicative and attitudinal barriers that limit the active participation of people with disabilities in society. Through affirmative actions, accessibility to goods, services and social opportunities will be promoted, enabling comprehensive development, independence and autonomy, within the framework of the Public Policy on Disability (Agreement 0412 of 2017)."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Implement affirmative actions to close social and economic gaps."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This program seeks to restore the fundamental rights of the victims of the armed conflict so that they lead a dignified life, overcome the state of structural vulnerability and facilitate their integration into social, economic and cultural life as rights-holders in a horizon of social responsibility and comprehensive reparation in the face of damage and stigmatization."
+      }
+    ],
+    "primary": "Equity reform",
+    "rationale": "The dominant policy pattern is affirmative action, rights restoration, inclusion and expanded access to social services for disadvantaged groups. Equity reform is therefore a provisional description of this window's governance content. Attribution of this prototype to Doughnut Economics requires evidence from other windows; routine planning and indicators alone do not warrant a secondary Strategic governance code.",
+    "secondary": null
+  }
+}

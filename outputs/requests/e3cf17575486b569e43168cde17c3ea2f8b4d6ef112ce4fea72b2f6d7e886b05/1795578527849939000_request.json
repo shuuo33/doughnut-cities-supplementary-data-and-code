@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 2/3; document character range [0, 5902).\nDocument ID: C24D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Maniyur Gram Panchayat\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C24D01 | Doughnut Economics Based Budget in Maniyur GP | A | not specified | False |  | Doughnut-related source in revised SI |\n| C24D02 | Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat | B | not specified | False |  | Doughnut-related source in revised SI |\n| C24D03 | CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN | A | not specified | False |  | Doughnut-related source in revised SI |\n\nPolicy-text evidence:\nIntegrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat\nTime: April 16, 2026\nProvided by: Dr Jos Chathukulam and Professor John S. Moolakkattu; Centre for Rural Management (CRM), Kottayam\nAvailable at: https://crmindia.org/wp-content/uploads/2026/04/Maniyur-16-April-2026.pdf\n\nSocial Foundation(Inner Circle of the Doughnut)\n1. Food\n2. Health\n3. Education\n4. Income & Work\n5. Water\n6. Energy\n7. Connectivity\n8. Housing\n9. Gender Equality\n10. Social Cohesion\n11. Political Voice\n12. Peace & Justice\nThese 12 items and its details can be seen in 29 Subjects under Panchayats\nEcological Ceiling /Planetary Boundaries (Outer Circle of the Doughnut)\n1. Climate Change\n2. Ocean Acidification\n3. Chemical Pollution\n4. Nutrient Pollution\n5. Air Pollution\n6. Freshwater Disruption\n7. Land Conversion\n8. Biodiversity Breakdown\n9. Ozone Layer Depletion\nThese 9 items and its details can be seen in 29 Subjects under Panchayats\nKey Aspects of People’s Planning and Doughnut-Based Planning\nAspect\nPeople’s Planning\nDoughnut-Based Planning\nCore Idea\nDecentralized Planning led by Local Communities\nPlanning within Ecological Limits while ensuring Social Well-Being\nOrigin\nPopularized in places like Kerala through Participatory Governance Reforms\nDeveloped by Kate Raworth & DEAL\nMain Goal\nEmpower People to decide Development Priorities\nBalance Human Needs with Planetary Boundaries\nApproach\nBottom-up (Grassroots Participation)\nSystems-Based (Integrating Economy, Society, Environment)\nDecision-Making\nLocal Communities, Panchayats, Citizen Groups\nPolicymakers, planners using Ecological and Social Indicators\nFocus Areas\nLocal Development (Infrastructure, Welfare, Livelihoods)\nClimate Change, Resource Use, Sustainability\n\nKey Aspects of People’s Planning and Doughnut-Based Planning (Cont….)\nAspect\nPeople’s Planning\nDoughnut-Based Planning\nKey Principle\nDemocratic Participation and Decentralization\n“Safe And Just Space For Humanity”\nEconomic View\nDevelopment driven by Local Needs and Equity\nEconomy Embedded within Society and Nature\nEnvironmental Concern\nOften Secondary (Depends on Local Priorities)\nCentral (must stay within Planetary Boundaries)\nScale\nLocal/Regional\nGlobal to Local (multi-scale application)\nExample Use\nParticipatory Budgeting in Panchayats and Cities\nUrban Planning Models in Cities like Amsterdam , etc.\nStrengths\nHigh Community Ownership, Context-specific Solutions\nStrong Sustainability Framework, Long-Term Thinking\nLimitations\nMay Lack Technical Expertise /Ecological Focus\nCan be Complex to Implement and Measure\n\nWhy Kerala is Well-Suited for Doughnut-Based Planning\n1. High Social Development, Lower Ecological Footprint (relatively) Kerala already performs strongly on the Social Foundation (Inner Ring of the Doughnut): High Literacy Strong PUBLIC HEALTH SYSTEM Better Gender Indicators Compared to many States in India This aligns well with the Inner Ring of Doughnut Economics—ensuring Basic Human Needs. At the same time, Kerala faces Ecological Stress: Floods (like the 2018 & 2019 Kerala Floods & Landslides) Coastal Erosion Biodiversity loss in the Western Ghats\nThis makes Kerala a “Live Case” where balancing Human Well-Being and Ecological Limits is Urgent.\n2. Strong Decentralised Governance Tradition\nKerala’s People’s Plan Campaign (PPC) launched in the 1990s\nempowered Local Governments.\nLocal Self-governments already Plan Budgets\nCommunities Participate in Decision-Making\nData and Planning Capacity exist at Grassroots Level\nDoughnut Planning requires exactly this: Localised, Participatory Governance.\n3.High Public Awareness & Civic Participation\nKerala has:\nActive Civil Society\nStrong Cooperative Movements\nHigh Political Engagement\nThis makes it easier to:\nDiscuss Sustainability Trade-offs\nCo-create Policies with Citizens\n4. Service-Driven, Not Heavy Industrial Economy\nUnlike Heavily Industrialized Regions, Kerala:\nRelies more on Services, Remittances, Tourism\nHas Flexibility to Redesign Growth Models\nEasier Transition to Regenerative and Circular Systems Compared to Industrial-Heavy States.\n5. Vulnerability to Climate Change\nKerala is highly exposed to:\nSea-Level Rise\nExtreme Rainfall\nLandslides\nDoughnut Thinking (Meeting Needs within Planetary Boundaries) is not just idealistic here—it’s Practical Necessity.\nConstruction of Maniyur Doughnut\nDoughnut Economics proposes an Economic Mindset that's fit for our times. It's not a set of policies and institutions, but rather a way of thinking to bring about the Regenerative and Distributive dynamics that this century calls for.\nSource: Doughnut Economics Action Lab\nManiyur Gram Panchayat is in DEAL\n“Maniyur Gram Panchayat Introduces Doughnut Economics–Based Planning in its 2026–27 Annual Budget\nManiyur Gram Panchayat in Kozhikode district from Kerala presented its Annual Budget for 2026–27 on 2nd March 2026 with a pioneering policy shift toward Doughnut Economics–based planning, marking a significant milestone in decentralized governance in India.”\nSource: Doughnut Economics Action Lab\nSupport from the DEAL for Constructing ‘Maniyur Doughnut’\nMs. Leonora Grcheva leads the ‘Cities & Regions’ at the DEAL and supports the work of Local Governments worldwide.\nSource: Doughnut Economics Action Lab\nSupport for Constructing ‘Maniyur Doughnut’\n1. Prof. John S Moolakkattu, M G University, Kottayam\n2. Prof. A M Jose, Amity University, Haryana\n3. Prof. Gireesan K, Rajiv Gandhi National Institute of Youth Development, Regional Centre, Chandigarh\n4. Prof. P K Viswanathan, Amrita School of Business, Kollam\n5. Dr. P P Balan, Rajiv Gandhi Institute of Development Studies, Thiruvananthapuram\n6. Dr. Jos Chathukulam, Centre for Rural Management(CRM), Kottayam\nConclusion\nIt may be relatively easy to integrate Doughnut Economics into the People’s Planning framework in Maniyur Gram Panchayat.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

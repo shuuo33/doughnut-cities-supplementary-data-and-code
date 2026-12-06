@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 9/9; document character range [0, 2661).\nDocument ID: C04D08. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Bath & North East Somerset\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C04D01 | Building A Fair, Green, Creative and Connected Bath with North East Somerset An Economic Strategy for Bath and North East Somerset 2024-2034 | A | Strategy | False | True | high |\n| C04D02 | Corporate Strategy 2023-2027 | A | Strategy | False | True | high |\n| C04D03 | Annual Climate and Nature Progress Report 2023-24 | A | Monitoring/Progress | False | True | medium |\n| C04D04 | Bath and North East Somerset Local Plan 2022 to 2042: Launch Document | A | Plan | False | True | high |\n| C04D05 | Bath and North East Somerset Issues, Challenges and Spatial Priorities | B | Other | False | False | low |\n| C04D06 | Bath and North East Somerset Council Local Plan 2022–2042: Options Document | A | Plan | False | True | high |\n| C04D07 | Council Meeting 19th September 2024: Statements & Questions from Public | C | Speech/Event/Workshop | False | False | low |\n| C04D08 | North Somerset Council | B | Other | False | False | low |\n\nPolicy-text evidence:\nNorth Somerset Council\nTime: April 12, 2022\nProvided by: North Somerset Council\nAvailable at: http://n-somerset.gov.uk/sites/default/files/2022-05/FullCouncil_ClimateEmergency_March2022.pdf \nType: Government Council (North Somerset Council)\n\n3.9.3 Improved monitoring, reporting and decision making\nThe current action plan format does not easily support progress reporting. Monitoring the success of climate policy and action against changes in emissions is a considerable challenge across the world. The Committee on Climate Change estimates that 60% of the changes required in their “Balance Pathway” towards Net Zero rely on societal or behavioural changes and these types of changes are particularly difficult to monitor.\nThe updated action plan will need to identify different measures of success and methods of reporting progress – for example:\nQuantitative emissions reporting – this is the overall change we are aiming for. However, for the area of North Somerset these can only be reported on annually, and with a two year lag so earlier signalling is required.\nQuantitative activity reporting – things which will have a direct impact on greenhouse gas emissions – for example the amount of energy consumed or miles driven– these can be reported on more regularly but bespoke data collection may be required.\nQuantitative action reporting – things which will have an indirect impact on emissions – for example the number of businesses receiving sustainable business training, the number of renewable installations or homes insulated.\nQualitative progress reporting – progress on specific projects and changes.\nWhere possible target dates will be defined, and quantitative targets will be identified using local or national research. Many of these are either already in place or in development, but will be laid out clearly within the updated Climate Emergency Action Plan.\nA North Somerset Council Programme Management Office is currently under development and one of the objectives for the office is to improve the climate governance in individual project delivery and service planning. To ensure that all projects are delivered with emissions reduction and climate resilience at their core.\nOne method that is being considered for making these improvements is the Cornwall Decision Wheel which is based on Doughnut Economics. This means that environmental impacts such as greenhouse gas emissions, climate adaptation, and biodiversity are considered alongside human impacts such as fuel poverty, community and equalities. The wheel is currently being reviewed and adapted to North Somerset requirements and will be trialled in the coming few months.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

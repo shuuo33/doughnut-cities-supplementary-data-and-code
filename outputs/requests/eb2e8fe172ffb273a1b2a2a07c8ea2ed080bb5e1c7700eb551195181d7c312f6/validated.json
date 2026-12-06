@@ -1,0 +1,130 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The municipal page explicitly adopts the Doughnut Model and connects its components to sustainability programmes. It also reports integration of sustainability dimensions into ordinary planning and follow-up, but does not establish whether Doughnut-specific tools, indicators, or accountability mechanisms are institutionalised.",
+  "city": "Berg",
+  "institutional_depth": {
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The inner circle of the doughnut illustrates the social foundation that guarantees all people sufficient basic resources and a good quality of life, which is the focus of the programme for social sustainability. The outer circle represents the ecological boundaries, as defined in the programme for ecological sustainability."
+      },
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Berg Municipality has incorporated the sustainability dimensions into its ordinary planning and follow-up work in order to make its work effective and purposeful."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The page connects the adopted model to municipal sustainability programmes and describes routine planning and follow-up integration. This supports a qualified institutional classification, although the operational integration explicitly concerns sustainability dimensions rather than a demonstrated Doughnut-specific governance mechanism.",
+    "secondary": "Narrative/advocacy"
+  },
+  "researcher_review_reason": "Review the inference from the model's explicit links to municipal programmes and the reported integration of sustainability dimensions to institutionalisation of Doughnut itself. This window supports strategic alignment but does not demonstrate Doughnut-specific implementation, indicators, or recurring reporting. Procurement and footprint language supports limited outward responsibility, without establishing global justice commitments.",
+  "rq1_framework_use": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We have chosen to work on the basis of the so-called Doughnut Model."
+      },
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The inner circle of the doughnut illustrates the social foundation that guarantees all people sufficient basic resources and a good quality of life, which is the focus of the programme for social sustainability. The outer circle represents the ecological boundaries, as defined in the programme for ecological sustainability."
+      },
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The economy is not an end in itself; it should be seen as a tool for reaching the goal: well-functioning societies within the planet’s boundaries."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The municipality presents Doughnut as its chosen basis for work and maps its components onto sustainability programmes, supporting strategic use. The explanatory framing also provides a strong vision function. General references to follow-up and tourism monitoring do not establish Doughnut-specific monitoring.",
+    "secondary": "Vision"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We have chosen to work on the basis of the so-called Doughnut Model."
+      },
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Berg Municipality has incorporated the sustainability dimensions into its ordinary planning and follow-up work in order to make its work effective and purposeful."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The municipality describes its own adoption and administrative integration. This window provides no substantive account of joint adoption, grassroots mobilisation, or external introduction; the classification concerns the uptake described here, not the complete history of the case.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It highlights the importance of organizing social systems in a way that maintains an acceptable social foundation without exceeding ecological boundaries."
+      },
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The environment is the condition. The planet’s resources set the limits and are a non-negotiable condition for all other development."
+      },
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The goal is a society with a good quality of life, free from unjustified inequalities in life conditions, where good health, education, and greater equality are achieved."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Social wellbeing and ecological limits are explicitly held together. Integration is hierarchical: ecological limits provide binding conditions, social quality of life supplies the goal, and economic growth is presented as an instrument.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The programmes for sustainability describe the municipality’s direction and approach to implementing Agenda 2030 locally."
+      },
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Achieving sustainable development requires reducing our ecological footprint by changing how goods and resources are produced and consumed."
+      },
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "12.7 Promote sustainable public procurement methods"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The dominant application translates sustainability goals into local municipal priorities. Footprint reduction, production and consumption, and sustainable procurement provide a meaningful supply-chain extension, but the window does not explicitly trace impacts beyond Berg or articulate responsibility for global inequalities or outsourced harms.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Berg Municipality has incorporated the sustainability dimensions into its ordinary planning and follow-up work in order to make its work effective and purposeful."
+      },
+      {
+        "document_title": "Sustainable development",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The programmes for sustainability describe the municipality’s direction and approach to implementing Agenda 2030 locally."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The principal governance pattern is municipal direction through linked sustainability programmes and ordinary planning and follow-up. Equity is an explicit normative goal, but the window does not establish a distinct Doughnut-led equity reform programme sufficient for a secondary prototype.",
+    "secondary": null
+  }
+}

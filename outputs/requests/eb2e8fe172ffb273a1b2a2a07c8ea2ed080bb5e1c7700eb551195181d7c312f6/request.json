@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 3/3; document character range [0, 6222).\nDocument ID: C05D03. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Berg\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C05D01 | Programme for Economic Sustainability (Translated) | A | Plan | True | True | low |\n| C05D02 | Social Sustainability Program (Translated) | A | Plan | True | True | low |\n| C05D03 | Sustainable development | B | Other | False | False | medium |\n\nPolicy-text evidence:\nSustainable development\nTime: December 09, 2024\nOriginal title: Hållbar utveckling\nOriginal language: German\nProvided by: Bergs kommun\nAvailabile at: https://berg.se/kommun-och-politik/kommunens-program-och-mal/program-for-ekonomisk-hallbarhet/hallbar-utveckling \n\nWe have chosen to work on the basis of the so-called Doughnut Model. It highlights the importance of organizing social systems in a way that maintains an acceptable social foundation without exceeding ecological boundaries.\nThe Doughnut Model\nThe Doughnut Model argues that it is not possible to understand how healthy an economy is unless it is considered in relation to the quality of people’s lives and the extent to which those lives are lived within the planet’s ecological limits. The model is about not consuming more than the planet can withstand, while at the same time creating socially sustainable and secure communities.\nThe inner circle of the doughnut illustrates the social foundation that guarantees all people sufficient basic resources and a good quality of life, which is the focus of the programme for social sustainability. The outer circle represents the ecological boundaries, as defined in the programme for ecological sustainability. Economically sustainable growth is needed to create the financial resources required to provide quality of life for residents, which is addressed in the programme for economic sustainability.\nA Sustainable Berg\nThe global goals are grouped into three dimensions of sustainable development: ecological, economic, and social. We have chosen a model in which ecological sustainability is seen as a prerequisite for both social and economic sustainability.\nThese dimensions have three different purposes:\nThe environment is the condition. The planet’s resources set the limits and are a non-negotiable condition for all other development.\nEconomic growth is a driver for achieving ecologically and socially sustainable social development without limiting our opportunities for innovation and prosperity.\nThe goal is a society with a good quality of life, free from unjustified inequalities in life conditions, where good health, education, and greater equality are achieved. Successful sustainability work also requires an effective organization.\nUnlike some other sustainability models, this one does not treat social, ecological, and economic aspects as equal in status. Instead, it emphasizes that social and ecological sustainability must always be the higher-order goals. The economy is not an end in itself; it should be seen as a tool for reaching the goal: well-functioning societies within the planet’s boundaries.\nAgenda 2030 in Governance and Management\nThe purpose of Agenda 2030 is to eradicate poverty and hunger, realize human rights for all, achieve gender equality and empowerment for all women and girls, and ensure lasting protection for the planet and its natural resources. The global goals are integrated and indivisible, and they balance the three dimensions of sustainable development: economic, social, and environmental. The page also quotes the Brundtland definition: sustainable development is development that meets present needs without compromising the ability of future generations to meet their own needs.\nSweden’s municipalities carry a major responsibility for making the global goals relevant in relation to local needs and conditions. Berg Municipality has incorporated the sustainability dimensions into its ordinary planning and follow-up work in order to make its work effective and purposeful. The programmes for sustainability describe the municipality’s direction and approach to implementing Agenda 2030 locally.\nGlobal Goals Addressed in the Programme\nGoal 8: Decent Work and Economic Growth\nThis goal means promoting sustained, inclusive, and sustainable economic growth, as well as full and productive employment with decent working conditions for all. By creating good conditions for innovation and entrepreneurship and ensuring decent working conditions, sustainable economic growth can benefit the whole of society. Berg Municipality places particular emphasis on:\n8.3 Promote policies for job creation and increased entrepreneurship\n8.6 Promote youth employment, education, and internships\n8.9 Promote beneficial and sustainable tourism\nGoal 9: Industry, Innovation and Infrastructure\nThis goal involves building resilient infrastructure, promoting inclusive and sustainable industrialization, and fostering innovation. Functional and stable infrastructure forms the foundation of all successful societies, and innovation and technological progress are key to finding sustainable solutions to both economic and environmental challenges. Berg Municipality focuses on:\n9.1 Create sustainable, resilient, and inclusive infrastructure\n9.4 Upgrade industry and infrastructure for greater sustainability\n9.C Ensure access to information and communications technology for all\nGoal 11: Sustainable Cities and Communities\nThis goal is about making cities and settlements inclusive, safe, resilient, and sustainable. Sustainable urban development includes sustainable construction and planning of housing, infrastructure, public spaces, and transport. Although Goal 11 focuses on growing cities, Berg Municipality relates it to its own towns and settlements through:\n11.1 Secure affordable housing\n11.2 Provide sustainable transport systems for all\n11.4 Protect the world’s cultural and natural heritage\n11.7 Create safe and inclusive green spaces for all\nGoal 12: Responsible Consumption and Production\nThis goal aims to ensure sustainable consumption and production patterns. Achieving sustainable development requires reducing our ecological footprint by changing how goods and resources are produced and consumed. The transition to sustainable consumption and production is necessary in order to reduce negative impacts on the climate, the environment, and human health. Within the programme for economic sustainability, Berg Municipality prioritizes:\n12.6 Encourage companies to adopt sustainable practices and sustainability reporting\n12.7 Promote sustainable public procurement methods\n12.B Develop and implement tools for monitoring sustainable tourism\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

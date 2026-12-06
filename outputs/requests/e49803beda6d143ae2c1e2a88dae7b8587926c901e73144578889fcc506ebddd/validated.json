@@ -1,0 +1,130 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": true,
+  "boundary_case_note": "The territorial unit is a National Park rather than a city. The codes describe the National Park Authority’s use of Doughnut Economics in this document window only.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+      },
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The aim of Y Bannau is to eliminate all of the red from the Doughnut diagram, and the missions are in response to the biggest over-shoots."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text explicitly connects the Doughnut to implementation of statutory purposes and duty and to the management plan’s missions. This supports embedding in formal planning, although this window does not establish budgets, accountability arrangements, or completed implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In this way, the National Park Doughnut is a framework for understanding the successful implementation of our statutory purposes and duty."
+      },
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It is also a way of showing that any activity that we undertake towards our second purpose has to take place within social and ecological boundaries, without causing harm either way."
+      },
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Each dimension is measured against at least one key indicator. The red wedges show the extent of the shortfall or overshoot in the ideal implementation of our purposes and duty."
+      },
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "As we implement Y Bannau, the Doughnut model will help us understand the Plan’s impact in the real world."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant use is to guide implementation of statutory purposes and constrain activities within social and ecological boundaries. Diagnostic use is also substantial: indicators identify current shortfalls and overshoots that inform missions. Monitoring is an additional stated prospective use, but this window does not describe a recurring reporting process.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+      },
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Y Bannau sets out how the purposes and duty of the National Park should be met working collaboratively with all partners."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The Authority presents its own application of the framework to its statutory remit. Collaboration is explicitly intended, but the window does not identify partners or demonstrate meaningful joint development or delivery sufficient for a Collaborative secondary code.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We use this model because it helps envision a world in which people and planet can thrive in balance, just like Y Bannau envisions a National Park where the environment and people work together to provide a landscape for national wellbeing."
+      },
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Between these two boundaries lies a doughnut-shaped space that is both ecologically safe and socially just."
+      },
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "For some sectors such as climate change, and housing – the shift needed to get back into the Doughnut is huge."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The document explicitly integrates ecological protection, social essentials, wellbeing, and recreation within a shared framework. Climate change and housing are both identified as major challenges.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The outer ring is the ecological ceiling. This relates to the National Park’s first purpose and our ambition to restore the environmental sustainability of the National Park."
+      },
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The inner ring is a social foundation. This relates to the National Park’s socio-economic duty and our ambition to ensure that no one living within the National Park is left without life’s essentials"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The operational framing concerns environmental sustainability and residents’ social essentials within the National Park. The reference to national wellbeing broadens the intended beneficiaries, but does not establish supply-chain or global responsibility. Those dimensions remain unestablished in this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In this way, the National Park Doughnut is a framework for understanding the successful implementation of our statutory purposes and duty."
+      },
+      {
+        "document_title": "Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The aim of Y Bannau is to eliminate all of the red from the Doughnut diagram, and the missions are in response to the biggest over-shoots."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The framework links statutory responsibilities, implementation boundaries, indicator-based diagnosis, and management-plan missions. Housing and social essentials are substantive concerns, but this window does not describe a distinct social-policy reform programme that would support Equity reform as a secondary prototype.",
+    "secondary": null
+  }
+}

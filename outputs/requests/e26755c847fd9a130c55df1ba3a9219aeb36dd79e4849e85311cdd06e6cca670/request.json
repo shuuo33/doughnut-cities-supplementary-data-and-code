@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 1/3; document character range [0, 6129).\nDocument ID: C14D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Frome\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C14D01 | Frome Town Council Strategy 2019 - 2023 | A | Strategy | False | True | high |\n| C14D02 | FTC CEE Strategy & Action Plan Update 2021/2 | A | Strategy | False | True | high |\n| C14D03 | Building a Picture of Frome Report 2024 | B | City Portrait/Report | False | False | low |\n\nPolicy-text evidence:\nFrome\nFrome Town Council Strategy 2019 - 2023\nTime: May 19, 2021\nProvided by: Frome Town Council  \nAvailable at: https://www.frometowncouncil.gov.uk/wp-content/uploads/2021/05/FTC-Strategy-2019-23-revised-May-2021.pdf\n\nEnvironment \n5.23 In December 2018, the Council declared a climate emergency and pledged to make Frome carbon neutral by 2030. We cannot achieve this goal alone. We will work with the community, higher levels of local Government and others such as the Covenant of Mayors, to achieve this commitment. The Council’s actions will aim to substantially strengthen the town’s resilience with respect to the impacts of anticipated climate and ecological changes and the risks these pose. 5.24 The Council has resolved to establish an Environmental Resilience Framework (ERF) that: a) provides an overarching and cross-cutting framework for the Council’s work addressing climate change and environmental issues, targeting CO2 emission reduction, mitigation, adaptation, biodiversity and ecological concerns; b) explores new initiatives to be pursued; c) ensures that environmental resilience is taken into account in everything that we do as a Council; d) identifies appropriate methods of monitoring and evaluation. \nOur Climate Emergency Strategy and Action Plan is a part of the ERF and will be regularly reviewed. We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics, to ensure a truly sustainable and resilient future. Given the critical importance of National Government policy, legislation and funding in achieving our local targets, we will continue to support efforts to accelerate positive and radical changes at the national level.\n5.25 Our CEE Strategy and Action plan will continue to be informed by Climate Panels, held regularly to ensure the opportunity for local participation. At the same time, we’ll continue to use our media platforms to provide reliable and easily accessible information, such as the science behind the rationale for declaring a CEE, and providing a variety of options for individual and collective action to address reducing personal carbon footprints. We will also continue to provide information about how residents can work collectively as a community to not just achieve carbon neutrality by 2030 but also build genuinely more resilient and sustainable neighbourhoods and local economy. \n5.26 Embedded within our commitment to an Environmental Resilience Framework (ERF), the plan will focus on projects that not only reduce emissions but also maximise benefits to the local community, as exemplified by participating in the Green and Healthy Futures Programme. These benefits include reducing air pollution, improving health and wellbeing, sharing resources, and making homes easier to heat. The plan will especially focus on 1) renewable energy supply and energy efficiency, 2) resource use and waste 3) transport, congestion and pollution (see 5.34 below) \n5.27 We will work to significantly increase renewable energy generation locally, including building on the Solar Streets and Solar for Businesses initiatives that help households and businesses benefit from reduced electricity bills through free or discounted solar power installations. And we will work to reduce energy demand by supporting better energy management and installation of insulation and other energy efficiency measures especially in the town’s older buildings, while also encouraging use of renewables for all new housing and business developments. \n5.28 We will encourage schemes to reduce waste through sharing, repairing and recycling, supporting more businesses to work towards being plastic free and promoting other community and Council activities to encourage reduction of resource use. The plan will also explore resilience in the face of strains on food supplies due to weather extremes, both locally and further afield.\n5.29 We will explore opportunities to improve land use for a wide range of environmental benefits. Where carbon sequestration via an ambitious tree planting programme is insufficient, we will connect with other organisations and businesses to work collectively to reduce the town’s carbon footprint. \n5.30 The Council now looks after over 65 acres of parks and green spaces across the town, from riverbanks to meadows, and woods to play areas. Managing and looking after these spaces to the high standards set by us (and expected by the town) is a unique and pressured challenge, one met by the hard work and initiative of our Town Rangers. The Rangers are very visible in the town and represent the public face of the Council in relation to our parks and green spaces, as well as working with a number of local schools and charities. We‘ll continue to support them as our responsibilities in this area increase. \n5.31 We will explore opportunities to take on more green spaces and more public places; and we will provide the support necessary to ensure that the team and the community can carry on making Frome a better place and a cleaner, greener town. We will strengthen our partnerships with community groups and neighbourhood networks to seek opportunities for community stewardship of Frome’s green spaces and for allotment provision and community growing. \nWe will work with the Allotments Association to help manage waiting lists and to find ways to meet the growing and changing demands for future allotment space. \n5.32 Over the four years of this administration, we will continue to plan how we create and manage open spaces in Frome, focusing on the people that visit and enjoy them but equally balancing the need to conserve and enhance their landscape value and their biodiversity. We want to build on the success of our initial work in rewilding and to work with the community to plant a large number of trees in open spaces, streets and gardens across Frome. \n5.33 We will work with organisations such as Friends of the River Frome to enable delivery of the adopted River Strategy and to incorporate the results of this into the revised Neighbourhood Plan.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

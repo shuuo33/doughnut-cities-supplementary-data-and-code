@@ -1,0 +1,84 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The window is a webinar announcement that reports use of the model as a basis for a regional development plan. This supports provisional strategic and institutional coding, but the plan itself and its implementation mechanisms are not present. The registry's classification of this document as a formal plan does not establish its substantive status.",
+  "city": "Tampere Region",
+  "institutional_depth": {
+    "confidence": 0.68,
+    "evidence": [
+      {
+        "document_title": "How Can the Donut Economy Model Be Used for Spatial Planning at Metropolitan and Regional Level?",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Hannele Tiitto from the Regional Council of Tampere region (Finland) will tell how and why they have used the model as a basis for their regional development plan."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The announcement explicitly reports incorporation into a regional development plan, supporting provisional institutional depth. It provides no direct plan provisions, adoption decision, implementation arrangements, or monitoring mechanisms. The listed evidence weight follows the registry, while confidence reflects the announcement's indirect account.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the reported role of Doughnut Economics in the regional development plan against substantive plan text. The balanced normative orientation is supported by the webinar's framing rather than a detailed account of Tampere Region's priorities. Outward responsibility cannot be classified from this window.",
+  "rq1_framework_use": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "How Can the Donut Economy Model Be Used for Spatial Planning at Metropolitan and Regional Level?",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Hannele Tiitto from the Regional Council of Tampere region (Finland) will tell how and why they have used the model as a basis for their regional development plan."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The clearest case-specific statement describes the model as a basis for regional development planning. The webinar's broader discussion of tools and ideas does not establish additional diagnostic, participatory, or monitoring use in Tampere Region.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "How Can the Donut Economy Model Be Used for Spatial Planning at Metropolitan and Regional Level?",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Hannele Tiitto from the Regional Council of Tampere region (Finland) will tell how and why they have used the model as a basis for their regional development plan."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The identified institutional actor is the Regional Council, and the reported uptake concerns its regional development plan. METREX and DEAL organise or contribute to the webinar, but this does not establish that they introduced the framework to Tampere Region or jointly developed its plan.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "document_title": "How Can the Donut Economy Model Be Used for Spatial Planning at Metropolitan and Regional Level?",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The basic principle of doughnut economics is to focus on meeting the needs of all people within the means of the planet."
+      },
+      {
+        "document_title": "How Can the Donut Economy Model Be Used for Spatial Planning at Metropolitan and Regional Level?",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The expert group highlights the need for rapid and transformative societal changes for a climate transition."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The window explicitly combines human needs with planetary limits. Its climate-transition framing adds an ecological emphasis, but these statements describe the webinar and framework generally; Tampere Region's specific balance of priorities remains uncertain.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.15,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "No excerpt establishes Tampere Region's treatment of external footprints, supply chains, global justice, or a predominantly inward orientation. General references to planetary limits and examples from around the world do not establish outward responsibility. This is a window-specific evidence gap.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "How Can the Donut Economy Model Be Used for Spatial Planning at Metropolitan and Regional Level?",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Hannele Tiitto from the Regional Council of Tampere region (Finland) will tell how and why they have used the model as a basis for their regional development plan."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant case-specific function is governmental regional development planning. The announcement does not provide substantive evidence of community experimentation, equity reform, or global responsibility as additional governance prototypes.",
+    "secondary": null
+  }
+}

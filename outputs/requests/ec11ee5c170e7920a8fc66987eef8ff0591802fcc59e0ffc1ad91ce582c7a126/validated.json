@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window concerns North Somerset Council, a different authority from Bath & North East Somerset. Its substantive policy evidence cannot be attributed to the requested city without clarification. No inference is made about evidence elsewhere in the corpus.",
+  "city": "Bath & North East Somerset",
+  "institutional_depth": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "No institutional-depth classification is supported for Bath & North East Somerset in this window. The other authority's text describes a decision tool under review and a planned trial; this cannot establish institutionalisation in the requested city.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Check the inclusion and intended attribution of C04D08. The window identifies its source as \"Provided by: North Somerset Council\" and states: \"The wheel is currently being reviewed and adapted to North Somerset requirements and will be trialled in the coming few months.\" These excerpts identify a different authority from Bath & North East Somerset. The registry alone does not establish a substantive connection between this initiative and the requested city.",
+  "rq1_framework_use": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window describes prospective strategic use of a Doughnut-based decision wheel by North Somerset Council. It provides no attributable evidence of framework use by Bath & North East Somerset.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The council-led activity described belongs to North Somerset Council. It cannot establish the governance entry route for Bath & North East Somerset.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The other authority's proposed decision wheel explicitly combines environmental and human impacts, but this does not support a normative-orientation classification for Bath & North East Somerset.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "There is no attributable evidence of Bath & North East Somerset's outward responsibility in this window. Neither a local inward focus nor supply-chain or global responsibility can be assigned from the registry or another authority's policy text.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The governance and decision-tool proposals concern North Somerset Council. Assigning a governance prototype to Bath & North East Somerset would require evidence connecting the requested city to those proposals.",
+    "secondary": null
+  }
+}

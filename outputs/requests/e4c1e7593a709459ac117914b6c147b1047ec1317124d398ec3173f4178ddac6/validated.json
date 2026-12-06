@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Diagnostic portraits, participatory projects, and historical monitoring coexist. Municipal sponsorship supports strategic ambitions, while global responsibility exceeds the predominantly local project portfolio.",
+  "city": "Barcelona",
+  "institutional_depth": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "Barcelona City Doughnut (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It will be necessary to further specify the projects resulting from the two workshops"
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Municipal coordination, portraits, workshops, and historical indicators establish project implementation. Adoption language adds advocacy, but supplied evidence does not verify recurring, accountable institutional embedding.",
+    "secondary": "Narrative/advocacy"
+  },
+  "researcher_review_reason": "Verify institutional embedding and prototype dominance against actual policy texts. C03D01–C03D03 appear only in the registry; their authority cannot resolve contradictions without substantive evidence.",
+  "rq1_framework_use": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Barcelona City Doughnut (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "provides a diagnosis that integrally visualizes how each of them is currently doing."
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The integrated portrait diagnoses shortfalls and overshoots and structures substantive participation. Historical indicator tracking demonstrates monitoring; strategic ambitions lack verified routine decision integration.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Barcelona City Doughnut (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "seven projects were presented to the participants that could be promoted jointly by the various agents of the Barcelona + Sostenible Network."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "Municipal coordination combines with substantive civic, business, academic, and DEAL involvement. Council leadership supports secondary top-down entry; external participation does not establish externally driven uptake.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Barcelona City Doughnut (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "we need to focus the 21st-century economy on solving the great challenges of environmental sustainability and social justice jointly."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Social foundations and ecological ceilings explicitly structure the portrait and proposals. Energy-poverty measures integrate both; the project portfolio gives ecological concerns additional prominence.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Barcelona City Doughnut (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "the social well-being of the city of Barcelona is related to the social malaise of the Global South countries"
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Hidden-doughnut analysis connects local wellbeing to distant social injustice and ecological harm. Footprints and proposed supply-chain labour criteria add operational specificity, without establishing binding implementation.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Barcelona City Doughnut (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In each group, the participants debated and, with the support of a worksheet, specified and detailed each of the projects."
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "Demonstrated governance centres on collaborative project design and civic experimentation. Global responsibility strongly shapes analysis; historical monitoring supports strategic governance, but routine institutional integration remains unverified.",
+    "secondary": "Global responsibility"
+  }
+}
