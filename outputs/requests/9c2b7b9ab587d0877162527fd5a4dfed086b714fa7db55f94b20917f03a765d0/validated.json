@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The political account explicitly links Doughnut to Shifting Economy; the formal strategy confirms institutional mechanisms but does not independently identify them as Doughnut instruments.",
+  "city": "Brussels Capital Region",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "2022: Adoption of the Shifting Economy by the government"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Doughnut's documented strategic contribution connects to government adoption, funding criteria and recurring evaluation. Participatory pilots remain relevant; planned regulatory and monitoring measures are not established implementation.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "The cross-document connection resolves window-level attribution gaps generally; verify Doughnut-specific attribution of monitoring and equity measures, and implementation of prospective funding and regulatory commitments.",
+  "rq1_framework_use": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C07D04] Shifting the Brussels Economy – A Doughnut Story",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It lent us the fundamentals upon which we could draught Shifting Economy, the Brussels regional strategy for the economic transition"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Explicit strategic influence and funding criteria establish primary use. Co-creation supports participation; proposed strategy monitoring remains relevant but is not independently established as Doughnut-specific monitoring.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C07D04] Shifting the Brussels Economy – A Doughnut Story",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We co-created several methodologies through this experience and the participation of more than 200 regional and local public administrations, businesses, civil society, and citizens."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "Substantive co-creation establishes collaborative entry. Government sponsorship, adoption and administrative implementation explain top-down tendencies; external expertise does not establish externally led introduction.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "an economy that respects planetary boundaries while ensuring social justice and prosperity for all Brussels residents."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Both the Doughnut account and authoritative strategy integrate social justice with ecological limits. Progressive business eligibility permits initial specialization while requiring avoidance of significant harm elsewhere.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the challenges of reducing direct greenhouse gas emissions and indirect emissions linked to imports consumed in Brussels;"
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Explicit imported emissions and procurement lifecycle impacts establish outward responsibility despite locally focused passages. Regional employment remains substantial; global justice responsibility is not demonstrated.",
+    "secondary": "Local inward focus"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "adopt a global strategy that aligns all financial instruments and ensures their coherence and readability for economic actors."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Strategy, coordinated financing and procurement dominate. Vulnerable populations and social-purpose enterprises support secondary equity reform, though their specific Doughnut attribution remains uncertain.",
+    "secondary": "Equity reform"
+  }
+}

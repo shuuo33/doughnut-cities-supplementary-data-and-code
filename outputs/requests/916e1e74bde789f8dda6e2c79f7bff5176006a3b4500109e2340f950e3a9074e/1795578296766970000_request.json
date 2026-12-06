@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Brussels Capital Region.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C07D01 | Brussels Bud: Shifting the Economy Towards a Green and Just Transition | B | Other | False | False | high |\n| C07D02 | The Brussels Donut: Shifting the Economy Towards an Ecological and Fair Transition | B | Other | False | False | high |\n| C07D03 | Doughnut Portrait of the Brussels Capital Region | B | City Portrait/Report | False | False | high |\n| C07D04 | Shifting the Brussels Economy – A Doughnut Story | B | Other | False | False | high |\n| C07D05 | Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region | A | Strategy | False | True | high |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Formal strategic uptake coexists with an exploratory portrait. Global responsibility is explicit analytically, while operational measurement, administrative capacity and recurring monitoring remain limited.\", \"city\": \"Brussels Capital Region\", \"institutional_depth\": {\"confidence\": 0.91, \"evidence\": [{\"document_title\": \"[C07D02] The Brussels Donut: Shifting the Economy Towards an Ecological and Fair Transition\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"the regional government passed a law defining criteria that businesses must meet to receive support from the government\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Reported strategy and legislated business-support criteria establish institutional uptake; the portrait remains a project requiring support, legitimate targets and methodological consolidation.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"Verify reported statutory embedding against primary policy text, unavailable here. Portrait targets, inconsistent scores, global-social proxies and sustained implementation require review.\", \"rq1_framework_use\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C07D02] The Brussels Donut: Shifting the Economy Towards an Ecological and Fair Transition\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"This concept is at the heart of the region’s broader strategy for economic transition, Shifting Economy\"}], \"primary\": \"Strategic\", \"rationale\": \"Economic strategy and support criteria anchor uptake. The portrait adds substantial diagnosis and experimental monitoring; compass language preserves Vision, without demonstrating recurring official reporting.\", \"secondary\": \"Diagnostic\"}, \"rq2_governance_entry\": {\"confidence\": 0.89, \"evidence\": [{\"document_title\": \"[C07D02] The Brussels Donut: Shifting the Economy Towards an Ecological and Fair Transition\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"The “Donut Team” is now part of the Shifting Economy facilitators consortium\"}], \"primary\": \"Top-down\", \"rationale\": \"Regional political leadership, strategy and legislation establish government-led uptake. Consortium assistance to administrations supports collaboration; portrait-only uncertainty does not negate this broader evidence.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.99, \"evidence\": [{\"document_title\": \"[C07D03] Doughnut Portrait of the Brussels Capital Region\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Instead of pitting social challenges against environmental challenges, this representation seeks to bring these different issues together.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Strategy and portrait explicitly integrate social foundations with ecological ceilings. Uneven indicator coverage reflects data limitations rather than a demonstrated normative preference.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C07D03] Doughnut Portrait of the Brussels Capital Region\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Our consumption patterns have an impact on the people who work to satisfy them or extract the resources we need.\"}], \"primary\": \"Global responsibility\", \"rationale\": \"Explicit fair-share responsibility and overseas labour impacts exceed supply-chain recognition. Regional business emphasis remains relevant; footprint gaps and fair-trade proxies limit operationalisation, not outward orientation.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.92, \"evidence\": [{\"document_title\": \"[C07D02] The Brussels Donut: Shifting the Economy Towards an Ecological and Fair Transition\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"transitioning the economy requires a multi-level approach that breaks down silos between different public agencies.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Economic instruments, administrative coordination and diagnostic tools establish strategic governance. The portrait adds global responsibility, although its adoption and outward impact mechanisms remain incomplete.\", \"secondary\": \"Global responsibility\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"The political account explicitly links Doughnut to Shifting Economy; the formal strategy confirms institutional mechanisms but does not independently identify them as Doughnut instruments.\", \"city\": \"Brussels Capital Region\", \"institutional_depth\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"2022: Adoption of the Shifting Economy by the government\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Doughnut's documented strategic contribution connects to government adoption, funding criteria and recurring evaluation. Participatory pilots remain relevant; planned regulatory and monitoring measures are not established implementation.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"The cross-document connection resolves window-level attribution gaps generally; verify Doughnut-specific attribution of monitoring and equity measures, and implementation of prospective funding and regulatory commitments.\", \"rq1_framework_use\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C07D04] Shifting the Brussels Economy – A Doughnut Story\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"It lent us the fundamentals upon which we could draught Shifting Economy, the Brussels regional strategy for the economic transition\"}], \"primary\": \"Strategic\", \"rationale\": \"Explicit strategic influence and funding criteria establish primary use. Co-creation supports participation; proposed strategy monitoring remains relevant but is not independently established as Doughnut-specific monitoring.\", \"secondary\": \"Participatory\"}, \"rq2_governance_entry\": {\"confidence\": 0.93, \"evidence\": [{\"document_title\": \"[C07D04] Shifting the Brussels Economy – A Doughnut Story\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"We co-created several methodologies through this experience and the participation of more than 200 regional and local public administrations, businesses, civil society, and citizens.\"}], \"primary\": \"Collaborative\", \"rationale\": \"Substantive co-creation establishes collaborative entry. Government sponsorship, adoption and administrative implementation explain top-down tendencies; external expertise does not establish externally led introduction.\", \"secondary\": \"Top-down\"}, \"rq3_normative_orientation\": {\"confidence\": 0.99, \"evidence\": [{\"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"an economy that respects planetary boundaries while ensuring social justice and prosperity for all Brussels residents.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Both the Doughnut account and authoritative strategy integrate social justice with ecological limits. Progressive business eligibility permits initial specialization while requiring avoidance of significant harm elsewhere.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"the challenges of reducing direct greenhouse gas emissions and indirect emissions linked to imports consumed in Brussels;\"}], \"primary\": \"Supply-chain extension\", \"rationale\": \"Explicit imported emissions and procurement lifecycle impacts establish outward responsibility despite locally focused passages. Regional employment remains substantial; global justice responsibility is not demonstrated.\", \"secondary\": \"Local inward focus\"}, \"rq5_governance_prototype\": {\"confidence\": 0.9, \"evidence\": [{\"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"adopt a global strategy that aligns all financial instruments and ensures their coherence and readability for economic actors.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Strategy, coordinated financing and procurement dominate. Vulnerable populations and social-purpose enterprises support secondary equity reform, though their specific Doughnut attribution remains uncertain.\", \"secondary\": \"Equity reform\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"All supplied reports concern formal transition measures without an explicit Doughnut link. They establish the policy context, while Doughnut-specific attribution remains unresolved.\", \"city\": \"Brussels Capital Region\", \"institutional_depth\": {\"confidence\": 0.86, \"evidence\": [{\"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"In December 2021, the resources of Brusoc SA were strengthened via a 15 million euro recapitalization.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Existing financing and formal regional instruments establish institutional transition governance. Pilots remain significant; prospective commitments do not demonstrate completed implementation or Doughnut-specific embedding.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"Verify the explicit connection between Doughnut Economics and the regional strategy. Formal transition governance is evidenced, but framework use and its entry route remain unconfirmed.\", \"rq1_framework_use\": {\"confidence\": 0.2, \"evidence\": [], \"primary\": \"Insufficient evidence\", \"rationale\": \"Strategic transition instruments appear throughout, but every report flags missing Doughnut attribution. Neither strategic use nor monitoring can be established specifically for the framework.\", \"secondary\": null}, \"rq2_governance_entry\": {\"confidence\": 0.64, \"evidence\": [{\"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The framework for this will be submitted to the Government beforehand.\"}], \"primary\": \"Top-down\", \"rationale\": \"Regional authorities direct and finance transition measures, with meaningful civic, business and academic partnerships. These arrangements support provisional coding, not Doughnut's historical entry route.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Analyze the current situation of Brussels commerce in terms of sustainability by considering social and environmental dimensions;\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Social accessibility, inclusion, health and equity accompany environmental objectives across sectors. Ecological emphasis remains pronounced in production, materials, logistics and circularity.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.86, \"evidence\": [{\"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"This work on supply chains and logistical chains will also be conducted on a scale extending beyond the Brussels-Capital Region.\"}], \"primary\": \"Supply-chain extension\", \"rationale\": \"Beyond-region supply chains, indirect impacts and lifecycle measures establish outward extension. Fair trade, human rights and child-labour engagement support limited global responsibility alongside substantial local priorities.\", \"secondary\": \"Global responsibility\"}, \"rq5_governance_prototype\": {\"confidence\": 0.71, \"evidence\": [{\"document_title\": \"[C07D05] Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"COMINT 7: Integrate economic transition into the \\\"(neo-)export\\\" self-diagnostic\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Planning, regulatory alignment, financial incentives, decision tools and administrative coordination define the transition architecture. Its attribution to Doughnut remains provisional; no secondary prototype is established.\", \"secondary\": null}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only.\nRecheck all evidence: every quote must occur verbatim and contiguously in the source text; omit any evidence that cannot be quoted exactly."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

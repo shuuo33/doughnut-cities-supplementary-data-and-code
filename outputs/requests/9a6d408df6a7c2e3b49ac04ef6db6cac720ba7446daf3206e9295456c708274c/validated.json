@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Cornwall is a territorial boundary case for a city comparison: the supplied reports describe a peninsula-wide, non-metropolitan governance area.",
+  "city": "Cornwall",
+  "institutional_depth": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "The integrated reports establish embedding through Cabinet decision assessments, officer review, senior-manager approval, expansion into scrutiny and policy development, and a formal plan with an outcomes framework and specified annual reporting. The weight-A Cornwall Plan supports institutionalisation independently of the weight-C speech. Earlier prospective expansion and later reported implementation are compatible stages of development. Actual delivery of recurring reporting, effectiveness, and comprehensive budget integration remain unverified. Evidence lists are empty because original source text was not supplied for character-by-character verification.",
+    "secondary": null
+  },
+  "researcher_review_reason": "All five supplied reports were integrated. They cover C10D01–C10D05; registry entries for C10D06 and C10D07 provide no substantive evidence and cannot establish implementation or completed annual reporting. Original source texts were not supplied, so excerpts reproduced within earlier coding reports cannot be independently checked character by character. Evidence lists are therefore empty pending source verification. The speech's core institutional claims are corroborated by higher-authority reports, resolving its original speech-only limitation, but prospective carbon-accounting claims remain qualified.",
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Strategic",
+    "rationale": "The dominant operational application is the Development and Decision Wheel as a tool for project design, policy appraisal, Cabinet decisions, mitigation and cross-departmental coordination. Monitoring is a substantial secondary function, supported most authoritatively by the weight-A Cornwall Plan's indicators, dashboard, outcome mapping and specified annual snapshots. That plan's monitoring emphasis complements the decision-tool reports rather than displacing their strategic function. Diagnostic assessment of impacts and trade-offs is also established, but is principally embedded within strategic appraisal. Participation around the plan does not establish Doughnut-organised participation as a separate dominant use. Reported plans for annual carbon accounting do not establish completed reporting.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "Evidence specifically concerning introduction and administrative uptake identifies a council-led pathway through climate-action priorities, senior leadership, officer responsibilities, training and formal decision processes. Collaborative work is substantive: the weight-A plan establishes partnership leadership and shared delivery commitments, while other reports describe joint methodology development and university data partnerships. The plan's collaborative governance therefore qualifies the council-led entry route. Its higher authority establishes partnership governance without demonstrating that partners originally introduced the framework. Neither grassroots-led uptake nor external introduction is established.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "The formal plan and operational accounts explicitly connect social foundations with ecological ceilings, combining fairness, housing, inclusion and wellbeing with climate, resources and environmental protection. Equality assessment is incorporated into the decision mechanism. An ecological secondary tendency is supported by the climate-emergency impetus and the effort to give environmental concerns a formal place in decisions, although the higher-authority plan maintains an explicitly integrated orientation.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [],
+    "primary": "Local inward focus",
+    "rationale": "The substantive assessment and outcome frameworks described across the supplied reports concentrate on Cornwall's residents, workforce, economy, environment and council impacts. The weight-A plan reinforces this territorial focus. General references to planetary boundaries, electricity consumption, local purchasing and a thriving planet do not establish external-footprint assessment, supply-chain harms or global justice obligations. This classification describes the available substantive evidence; it does not establish that outward responsibility is absent from unsupplied sources.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "Doughnut Economics chiefly advances formal decision appraisal, policy coordination, strategic planning and progress measurement. Equity reform is a meaningful secondary tendency grounded in the weight-A plan's commitment to reducing gaps in life chances and its housing, health, education and inclusion objectives. This secondary classification rests on substantive plan outcomes, alongside the integration of equality assessment into administrative processes. Partnership working and consultation support strategic governance without establishing a community-experimental prototype.",
+    "secondary": "Equity reform"
+  }
+}

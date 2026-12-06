@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 1/4; document character range [0, 6056).\nDocument ID: C31D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Portland\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C31D01 | About the TCI Pilot Project | C | Other | False | False | low |\n| C31D02 | How Can Portland Work Toward a Thriving Recovery from COVID-19? | B | Other | False | False | low |\n| C31D03 | Exploring Portland's City Portrait | B | City Portrait/Report | False | False | high |\n| C31D04 | Sustainable Consumption and Production Report and Two-year Workplan | A | Plan | False | True | high |\n\nPolicy-text evidence:\nPortland\nAbout the TCI Pilot Project\nTime: Later than 2020\nProvided by: Kyle Diesner\nAvailable at: https://www.portland.gov/bps/climate-action/thriving-cities/about-thriving-cities#toc-project-background\nType: Project Introduction (Portland.gov)\n\n\"How can our city be a home to thriving people, in a thriving place, while respecting the wellbeing of all people, and the health of the whole planet?\"\n- Thriving Cities Initiative\n\nProject background\nIn our increasingly globalized, connected, and urban world, cities hold a unique role and responsibility to ensure that people and nature alike can thrive, both locally and globally. Now, more than ever, the way that residents in cities live has a far-reaching influence on people and the planet. What is needed is an approach that opens up new insights and possibilities for transformation, to build actual models of thriving, sustainable communities.\n\nProject purpose\nThe Thriving Cities Initiative (TCI) is a city-led collaboration with C40, Doughnut Economics Action Lab, and Circle Economy. Portland, Philadelphia, and Amsterdam are participating in a 2-year pilot program, which began in 2019. C40 has secured additional funding to extend the pilot program for two more years.\nThe Thriving Cities Initiative (TCI) is a journey for cities to explore and embrace a vision for a thriving city that appreciates what makes cities unique while understanding its global influence and responsibility. Together with diverse city representatives, we will embark on a journey to understand how cities can be home to thriving people, in this thriving place, while respecting the wellbeing of all people and the whole planet.\nProject steps\nThe journey consists of three phases:\nPhase A\nCITY PORTRAIT: Baseline assessment of a city through four lenses\nSYSTEMIC DRIVERS: Deep-dive into the root causes of impacts\nTHRIVING VISION: Create a vision for a thriving city of the future\nTCI hosts a workshop for stakeholders to examine the city through the four lenses of the City Portrait: social, ecological, local, and global impacts. After analyzing the current state of the city, stakeholders are asked to identify the systemic drivers that hide behind the challenges the city currently faces. From there, alternative visions for the future of the city are created.\nPhase B\nCOLLECT LOCAL INITIATIVES: Collect inspiring existing local initiatives that are helping the city to thrive\nGLOBAL BEST PRACTICES: Research of inspiring and effective case studies from around the world\nTRANSFORMATIONAL STRATEGIES: Deep-dive into the root causes of impacts\nThis phase includes two workstreams, which are developed in tandem:\nCity staff follow up with workshop participants and stakeholders to better understand the drivers discovered in Phase A. Staff then identify organizations and existing initiatives that are already working to address the drivers and/or are working to achieve the visions from Phase A. They will also identify additional stakeholders to attend the second workshop.\nOn a parallel track, the TCI team will collect global examples of city policies and programs that address the deep drivers and contribute to the visions developed by the participants. The best practices will be analyzed to identify their key outcomes and success factors, and will subsequently be used as an inspiration for developing local strategies.\nPhase C\nSTRATEGIC PARTNERSHIPS: Establish action coalitions between business, government, and residents\nACTION PATHWAYS: Co-create action plans to implement strategies with stakeholders\nSteps in Phase C of TCI's Journey of Inspiration.\nThe final phase focuses on bringing the selected strategies into action. TCI and city stakeholders will identify strategic partnerships to establish with businesses, government, and community. From this, we will develop clear action plans for the practical implementation of these strategies.\n\nProject timeline\nPhase A of TCI for Portland was completed in 2019. The first Thriving Cities Workshop with Kate Raworth was held on Thursday, Sept. 26, 2019, and explored Portland's City Portrait, identifying the deep drivers and starting to form a thriving vision for Portland.\nAn additional workshop - Portland's Thriving Recovery from COVID-19 - was held on Thursday, Sept. 17, 2020, to address the pandemic's effect on thriving cities.\nCITY PORTRAIT Baseline assessment of a city through four lenses\nSYSTEMIC DRIVERS Deep-dive into the root causes of impacts\nTHRIVING VISION Create a vision for a thriving city of the future\nCOVID-19 RELATED INITIATIVES\nCOVID-RECOVERY WORKSHOP Online session between city bureaus to discuss actions towards a thriving recovery from COVID-19\nBRINGING THE PORTRAIT TO BUREAUS City bureaus continue to integrate the concepts and tools of TCI into their recovery strategies\nCOLLECT LOCAL INITIATIVES Collect inspiring existing local initiatives that are helping the city to thrive\nGLOBAL BEST PRACTICES Research of inspiring and effective case studies from around the world\nTRANSFORMATIONAL STRATEGIES Deep-dive into the root causes of impacts\nSTRATEGIC PARTNERSHIPS Establish action coalitions between business, government, and residents\nACTION PATHWAYS Co-creation action plans to implement strategies with stakeholders\nhases B and C have been delayed as a result of the pandemic. Future workshop dates will be determined, continuing the TCI pilot program through 2022, pending continued restrictions of public gatherings.\nDuring these challenging times, the holistic approach of the City Portrait can support cross-bureau discussions around a green and just recovery. Portland will continue to convene and engage city changemakers to build a movement that can adopt the tools and concepts from the TCI program to make Portland a more resilient, sustainable, equitable and prosperous place to live. In 2021, Portland is exploring partnership with TCI to advance the City of Portland/Prosper Portland Economic Recovery Strategy.\nFind more information and updates on the Thriving Cities Initiative Pilot Project homepage.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

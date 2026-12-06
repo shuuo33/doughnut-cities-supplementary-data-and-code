@@ -1,0 +1,108 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents substantive municipal climate governance but contains no explicit reference to Doughnut Economics or evidence connecting these measures to that framework. Climate-policy characteristics can be coded provisionally; Doughnut-specific uptake and institutionalisation cannot be established from this window.",
+  "city": "Bad Nauheim",
+  "institutional_depth": {
+    "confidence": 0.66,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Following the committee resolution on October 31, 2022, the introduction of energy management was started. Due to processing times at the funding agencies, an energy manager was not hired until January 1, 2024."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "For 3 years: Material costs €150,000; Personnel costs €200,000. Effort: 1.5 full-time equivalents (already filled)."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The climate programme includes an actual committee resolution, appointed staff and allocated resources, supporting institutional depth beyond an exploratory project. This classification applies to the climate governance evidenced here, not to demonstrated institutionalisation of Doughnut Economics. Several other measures remain proposed or conditional.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review other corpus windows for an explicit connection between Doughnut Economics and the climate concept, its participation processes, decision tools or reporting mechanisms. RQ2–RQ4 and institutional depth below describe the policy context in this window provisionally; they do not establish those characteristics as modes of Doughnut uptake.",
+  "rq1_framework_use": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window contains strategy, diagnostic baselines, participation provisions and monitoring arrangements, but does not identify Doughnut Economics as their framework. Their presence alone cannot establish a mode of Doughnut use.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.57,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Implementation Responsibility: Energy Manager; FB3.2"
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Following the committee resolution on October 31, 2022, the introduction of energy management was started."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Implementation responsibility:\nActors:\n* Citizenry (active)\n* City & Stadtwerke (supporting)"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Administrative responsibility, committee decisions and municipal implementation dominate the climate measures. The energy-cooperative measure also assigns an active role to citizens with city and utility support, supporting a secondary collaborative tendency. The entry route of Doughnut Economics itself is not evidenced.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The goal is greenhouse gas-neutral municipal properties (role model function of the municipality) as well as permanent relief of the municipal budget."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This aims to improve the urban climate in terms of health promotion, biodiversity, rainwater retention, and energy efficiency."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Bad Nauheim policy decision of 24.02.2022 states that either 15% of the living space must be offered for rent at €8.50/m², or the investor pays €700/m² for 25% of the living space to the city, so that the WoBau (Housing Company) can create affordable housing with this money."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Renewable energy, emissions reduction, energy efficiency and climate adaptation dominate this window. Affordable housing, accessibility and health provide a meaningful secondary social tendency. The text does not explicitly articulate an integrated social-foundation/ecological-ceiling framework, and this orientation is established for the climate policy rather than Doughnut use.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Restriction of activities to the Bad Nauheim city area."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Improvement of the territorial GHG balance (CO2 emission savings in the city area)."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Nationwide final energy consumers: Increasing the share of renewable energies in the German electricity mix."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The measures primarily address municipal properties, local energy generation, residents and territorial emissions. Benefits to the national electricity mix extend beyond the municipality but do not establish supply-chain accountability or global justice responsibility. This classification is limited to the window; it does not imply that outward responsibility is absent elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The climate programme resembles strategic governance through administrative coordination, planning and recurring performance assessment. However, the window does not demonstrate that Doughnut Economics advances these arrangements, so a Doughnut governance prototype cannot be assigned reliably.",
+    "secondary": null
+  }
+}

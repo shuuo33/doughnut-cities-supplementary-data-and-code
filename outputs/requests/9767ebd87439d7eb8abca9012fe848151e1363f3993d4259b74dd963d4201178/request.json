@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 5/9; document character range [0, 8656).\nDocument ID: C06D05. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Bannau Brycheiniog (Brecon Beacons) National Park\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C06D01 | Executive Summary | B | Other | False | False | low |\n| C06D02 | Understanding the Plan | A | Plan | False | True | high |\n| C06D03 | Measuring, Monitoring, Evaluating and Reportin | A | Monitoring/Progress | False | True | high |\n| C06D04 | Monitoring | A | Monitoring/Progress | False | True | high |\n| C06D05 | Monitoring and reporting actions by all partners | A | Monitoring/Progress | False | True | high |\n| C06D06 | Mission Led Approach | B | Other | False | False | low |\n| C06D07 | The Management Plan | A | Plan | False | True | high |\n| C06D08 | Brecon Beacons National Park Draft Management Plan 2021 | A | Plan | False | True | high |\n\nPolicy-text evidence:\nMonitoring and reporting actions by all partners\nTime: April 17, 2023\nProvided by: Bannau Brycheiniog National Park Authority\nAvailable at: https://future.bannau.wales/monitoring/\n\nTermDefinition\nBiodiversity\nThe variability among living organisms from all sources including terrestrial, marine and other aquatic eco-systems. Includes diversity within and between species, habitats and ecosystems.\nCarbon footprint\nMeasures the total greenhouse gas emissions caused directly and indirectly by a person, organisation, event or product.\nCarbon sequestration\nThe uptake of carbon containing substances, in particular carbon dioxide to a storage reservoir (e.g. trees, soils) so reducing atmospheric carbon dioxide.\nCircular economy\nAn alternative to a traditional linear economy (make, use, dispose) in which we keep resources in use for as long as possible, extract the maximum value from them whilst in use, then recover and regenerate products and materials at the end of each service life.\nClimate change\nA change in the state of the climate that can be identified by changes in the mean and/or variability of its properties, and that persists for an extended period, typically decades or longer.\nCondition (of a species or habitat)\nThe capacity to yield services relative to its potential capacity. This is usually described in relation to a desired reference state (good or favourable condition) and is typically defined in terms of extent, distribution, structures and functions, and species composition for habitats and population size structure and habitat quality for species.\nConnectivity\nThe degree to which the landscape facilitates or impedes movement among resource patches.\nDoughnut economics\nA visual framework for sustainable development – shaped like a doughnut – combining the concepts of planetary boundaries with the UN Sustainable Development Goals. The name derives from the shape of the diagram, i.e. a disc with a hole in the middle. The centre hole of the model depicts the proportion of people that lack access to life’s essentials (healthcare, education, equity and so on) while the crust represents the ecological ceilings (planetary boundaries) that life depends on and must not be overshot. The diagram was developed by Kate Raworth.\nEcological footprint\nAn indicator of the total environmental burden that society places on the planet. It represents the area of land needed to provide raw materials, energy and food, as well as absorb pollution and waste created and is measured in global hectares.\nEcosystem\nCommunities of interacting animals, plants and other organisms and their non-living (physical and chemical) environment.\nEcosystem services\nTypically used to categorise the benefits people obtain from ecosystems. The four categories are: provisioning services e.g. food and water; regulating services e.g. flood and disease control; cultural services e.g. spiritual and recreational; and supporting services e.g. soil formation and nutrient cycling.\nGreenhouse gases\nA group of gases that contribute either directly to climate change (including global warming) owing to their positive radiative forcing effect, or indirectly because they can produce increases in tropospheric ozone concentrations and this increases radiative forcing (warming of the atmosphere).\nGroundwater\nAll water which is below the surface of the ground in the saturation zone and in direct contact with the ground or subsoil. It provides baseflow to springs, rivers and wetlands and contributes to drinking water supplies\nHabitat\nAn ecological or environmental space/area that is inhabited by a particular organism or ecological community. It is characterised primarily by its physical features (e.g. soil, climate, water quality etc.) and secondarily by the species of plants and animals that live there. See also “Broad habitat”.\nInvasive non-native species\nPlants, animals, fungi and microorganisms whose introduction and/or spread outside their natural past or present ranges pose a risk to biodiversity or have other unforeseen negative consequences.\nMission\nA big goal designed to set a strategic direction, inspire and galvanise action.\nNatural resources\nThe living and non-living components of ecosystems.\nNet zero\nCutting greenhouse gas emissions to as close to zero as possible, with any remaining emissions re-absorbed from the atmosphere, by natural processes.\nNature positive\nHalting and reversing the current decline in biodiversity so that species and ecosystems begin to recover.\nPlanetary boundaries\nA set of nine processes that regulate the stability and resilience of the Earth within which humanity can continue to develop and thrive for generations to come. Crossing these boundaries increases the risk of generating large-scale abrupt or irreversible environmental changes. Devised in 2009 by former Stock- holm Resilience Centre director Johan Rockström with a group of 28 internationally renowned scientists.\nProtected sites (or protected areas)\nAreas that have been designated under EU and/or UK legislation for specific biological or geological features.\nPublic Service Boards\nA group (board) set up in each local authority area as defined in the Wellbeing of Future Generations (Wales) Act.The boards comprise of the local authority, the local health board for an area any of part of which falls within the local authority area, the Welsh fire and rescue authority for an area any part of which falls within the local authority area, and the Natural Resources Body for Wales (Natural Resources Wales, NRW).\nRegulation(s) (in a legal sense, not the same as regulation of processes and services)\nA “regulation” is a binding legislative act. It must be applied in its entirety across Wales, the UK or EU (depending on the scale the regulation applies to).\nResilience (of ecosystems)\nThe capacity of ecosystems to deal with disturbances, either by resisting them, recovering from them, or adapting to them, whilst retaining their ability to deliver services and benefits now and in the future.\nRisks\nThe likelihood of an outcome (usually negative) to the environment, or the potential impact of a pressure on the environment.\nSemi-natural habitats\nHabitats in which the vegetation is mostly composed of native plant taxa, but where human land use and other activities play a key role in community development and maintenance. Examples are numerous, ranging across the spectrum of major habitat classes in Wales, including most forms of deciduous woodland, dwarfshrub heathland, and many coastal formations. Habitat expressions least influenced by human activities are sometimes called ‘near-natural’; at the other end of the spectrum certain degraded habitats, such as modified bog, are also treated as semi-natural.\nSustainable Development Goals\n17 goals adopted by all United Nations Member States in 2015 to provide a shared blueprint for peace and prosperity for people and the planet, now and into the future.\n1. No Poverty. 2. Zero Hunger. 3. Good Health and Wellbeing. 4. Quality Education. 5. Gender Equality. 6. Clean Water and Sanitation. 7. Affordable and Clean Energy. 8. Decent Work and Economic Growth. 9. Industry, Innovation and Infrastructure. 10. Reduced Inequalities. 11. Sustainable Cities and Communities. 12. Responsible Consumption and Production. 13. Climate Action. 14. Life Below Water. 15. Life on Land. 16. Peace, Justice and Strong Institutions. 17. Partnerships for the Goals.\nTargets\nA target is a clear expression of a policy priority, setting out exactly what the Government wants to have done and by when. Targets let those responsible for delivery know what needs to happen, so that they can plan, monitor and deliver the specified change.\nWell-being\nA context- and situation-dependent state, comprising basic material for a good life, freedom and choice, health and bodily well-being, good social relations, security, peace of mind, and spiritual experience.\nWell-being of Future Generations (Wales) Act\nThis Act is about improving the social, economic, environmental, and cultural well-being of Wales. It will make the public bodies listed in the Act think more about the long-term, work better with people and communities and each other, look to prevent problems, and take a more joined-up approach. This will help us to create a Wales that we all want to live in, now and in the future. To make sure we are all working towards the same vision, the Act puts in place seven well-being goals. Public Service Boards are required to put together Well-being Assessments to help implement action to improve well-being. Wellbeing Indicators will be used to measure the success of actions.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

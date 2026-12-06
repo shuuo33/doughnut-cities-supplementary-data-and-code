@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Recurring reporting establishes institutional embedding, while school planning and decision tools retain exploratory features; binding implementation requirements remain uncertain.",
+  "city": "Tomelilla",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C38D01] City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report.",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "an annual municipal report is made to follow the work with the Quality of Life Program."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Authoritative annual reporting and successive adaptations establish institutional embedding. School planning and research retain pilot characteristics; binding budget and implementation requirements remain unverified.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Clarify the first-report chronology against documented 2022 adaptation, and verify binding school implementation requirements. These uncertainties do not undermine established recurring monitoring.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C38D01] City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report.",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Headings and indicators are evaluated annually and can be changed based on developments, needs and research."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "Authoritative recurring assessments establish Monitoring as primary; planning and decision tools substantiate Strategic use. Diagnostic analysis, vision framing and prospective participation remain additional tendencies.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C38D06] The Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This work began with a study carried out together with RISE (Research Institutes of Sweden)"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal leadership and council oversight establish Top-down uptake; RISE research, SLU collaboration and joint tool development support Collaborative involvement. External introduction remains unproven.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C38D01] City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report.",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "humanity thrives (social foundation) without exceeding the limits of the planetary boundaries (ecological limit)."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Framework definitions, indicators and planning explicitly integrate social needs with ecological limits. Neither orientation consistently predominates across the supplied reports.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C38D04] Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "L3 Greenhouse gas emissions for Tomelilla municipal organization within scope 1, 2, 3 according to Greenhouse Gas Protocol, tons CO₂e"
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Scope 3 accounting and food-purchase emissions establish supply-chain extension beyond procurement aspirations. Local concerns remain substantial; global framing does not establish operational global-justice responsibility.",
+    "secondary": "Local inward focus"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C38D01] City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report.",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The decision support should be able to be used for service letters as well as for decisions on new projects and initiatives."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal monitoring, planning and developing decision tools dominate. Participation, social objectives and procurement activities do not establish separate community-experimental, equity-reform or global-responsibility prototypes.",
+    "secondary": null
+  }
+}

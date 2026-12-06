@@ -1,0 +1,109 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains substantive development-plan programmes, indicators and administrative responsibilities, but no explicit reference to Doughnut Economics. Policy characteristics can be coded provisionally; their connection to Doughnut use or uptake cannot be established here. This limitation applies only to this window.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Strategic Plan for Food Security and Sovereignty formulated and implemented\nNumber\n0\n1\nSecretariat of Social Welfare"
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "District housing subsidies assigned for the acquisition of new homes\nNumber\n1,200\n4,000\nSecretariat of Social Housing and Habitat"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The policies presented are embedded in a development plan with quantified targets and named responsible agencies. This supports institutional depth for the policy agenda, but does not establish institutionalisation of Doughnut Economics or demonstrate completed implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "No substantive passage in this window identifies Doughnut Economics or connects the programmes to that framework. RQ1 therefore remains unclassified. Other codes describe the visible policy agenda provisionally, and RQ2 and RQ5 require particular caution because framework uptake and a Doughnut governance prototype are not directly evidenced. Food-security indicator codes also recur with different descriptions and targets; these variants should be retained pending review.",
+  "rq1_framework_use": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window provides strategy, participation and indicator material, but does not identify these activities as uses of Doughnut Economics. Their presence alone cannot establish Strategic, Participatory or Monitoring framework use.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.55,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This program strengthens the institutional capacity of the Secretariat of Education, modernizes its information systems, improves citizen service, and ensures the proper administration of financial and human resources of the educational sector."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The above requires the participation of everyone, especially actors in the cultural sector, with the aim of materializing democratic governance in a framework of peaceful coexistence"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible agenda is principally articulated through district programmes and administrative agencies. Cultural participation introduces a meaningful participatory qualification, but does not establish joint introduction of the framework. Top-down is provisional for the policy vehicle; Doughnut's actual route of entry remains unverified.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This program addresses the transversal need to reduce social inequalities and extreme poverty in the Special District of Cali."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This perspective integrates physical and environmental urban planning with social development, understanding that the territory and the habitat directly determine the quality of life of the populations."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This program conceives public space as the essential physical dimension for citizen encounter, democratic expression, and ecological balance."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Rights, poverty reduction, inclusion, health, housing, food and education dominate this window. Explicit integration of social development, environmental planning and ecological public space supports a secondary integrative tendency. The text does not explicitly articulate planetary ceilings.",
+    "secondary": "Balanced-integrative"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It promotes local agricultural production, the strengthening of supply chains, the reduction of food loss and waste, and the implementation of the Public Policy on Food Security."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "For its success, it will be fundamental to strengthen pedagogical strategies according to the pandemic and post-COVID-19 crisis and the promotion of peasant and rural culture, in articulation with the urban area, ensuring fair prices for food and promoting the consolidation of organizations of peasants and rural inhabitants for the care of life, food sovereignty and the common good."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibility is principally framed around district inhabitants and urban–rural food relationships. Supply chains and fair prices appear in a local food-security context, without explicit treatment of external footprints, outsourced impacts or global justice. A secondary outward-responsibility code is therefore unsupported in this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.61,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Through social equity strategies, the aim is to guarantee the fundamental rights of the most vulnerable populations, facilitating access to state services, social subsidies, and programs for the generation of opportunities, promoting upward social mobility and social cohesion."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This program aims to reduce the qualitative housing deficit and improve the conditions of precarious human settlements."
+      }
+    ],
+    "primary": "Equity reform",
+    "rationale": "The visible agenda most closely resembles Equity reform through social rights, targeted services, housing improvements and inclusion. This is a provisional policy-profile classification: the window does not establish that Doughnut Economics advances these reforms. Formal planning alone does not justify an additional Strategic governance prototype.",
+    "secondary": null
+  }
+}

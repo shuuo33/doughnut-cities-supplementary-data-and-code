@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 8/8; document character range [0, 8086).\nDocument ID: C38D07. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Tomelilla\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C38D01 | City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report. | A | Monitoring/Progress | False | True | high |\n| C38D02 | Annexes Municipal Portraits 2023 | B | City Portrait/Report | False | False | high |\n| C38D03 | Municipal Portrait 2024: Follow-Up of Sustainable Social Development and Quality of Life (Translated) | B | Monitoring/Progress | True | False | high |\n| C38D04 | Annexes to the Municipal Portrait 2024 (Translated) | B | City Portrait/Report | True | False | high |\n| C38D05 | Sustainability Report 2022 (Translated) | B | City Portrait/Report | True | False | low |\n| C38D06 | The Doughnut Model (Translated) | B | Other | True | False | high |\n| C38D07 | New School Area (Translated) | B | Other | True | False | low |\n\nPolicy-text evidence:\nNew School Area (Translated)\nTime: March 20, 2026\nOriginal title: Munkmodellen\nOriginal language: Swedish\nProvided by: Tomelilla Municipality\nAvailable at: https://tomelilla.se/stadsutvecklingochinfrastruktur/byggprojekt/nyttskolomrade.5328.html \n\nA major school investment is being planned in the area near Österlenhallen and Kastanjeskolan in central Tomelilla. A new primary school will be built here for all children from preschool class to Year 6 who live in the central town. In addition, Kastanjeskolan will be renovated and a new sports hall will be built.\nThe new school is expected to be completed in autumn 2029. The first users of the building will be Kastanjeskolan’s Year 7–9 students and staff, who will temporarily move into the new school while their own school is being renovated. In 2030, the new school is expected to be taken into use by pupils from preschool class to Year 6, once the renovation of Kastanjeskolan has been completed. It has not yet been decided what will happen to the old school buildings. That question will be investigated before a decision is made. The project will continue for several years and will transform the whole district into a place for everyone.\nThe selected construction area, south and west of the upper secondary section of Kastanjeskolan, includes the Trollsländan block and surrounding plots. This page is updated continuously so that the public can follow how the area develops.\nCurrent Updates\nMarch 2026\nThe municipal executive committee decided to assign the administration to sign a supplementary agreement with Skanska so that the company can prepare design work and building permit documents for a new sports hall, including spectator seating, changing rooms, and the surrounding outdoor environment. The new hall will form part of the new school area and will be usable both by the school and by local associations. The design work is expected to continue during spring 2026.\nJanuary 2026\nTomelilla Municipality decided which site plan will serve as the basis for the continued work on the new school area. The plan includes a new F–6 school with specialist classrooms, a dining hall and large kitchen, a new sports hall, and the renovation of Kastanjeskolan. The project will be carried out in several stages: the sports hall will be built first, followed by the new school and then the renovation of Kastanjeskolan. The site plan shows how the buildings may be positioned and serves as an important basis for the next phase of planning.\nSeptember 2025\nTomelilla Municipality and Skanska signed an agreement to build the new school area, which is intended to become a central meeting place for the whole community. The coming autumn was described as intensive, with operational dialogue, prioritisation work, and the start of the search for an architect.\nAugust 2025\nThe municipality reorganised the project structure, moving it from the municipal executive office to the community development department. It also procured an external construction project manager: Byggadministration Harald Olsson AB.\nJune 2025\nProcurement documents for building and designing the whole area were published for contractors to respond to. The project is being procured as a design-and-build contract in collaboration with the client, meaning Tomelilla Municipality. The contractor and municipality are expected to work openly with shared goals, solve challenges together, and make decisions jointly when they are in the best interests of the whole project. Before the procurement documents were finalised, a request for information (RFI) was circulated to gather input from contractors. The municipal executive committee decided at the end of May to proceed with the procurement.\nMarch 2025\nThe municipality carried out geotechnical and environmental technical sampling on the site of the new school area. The purpose was to investigate ground conditions and composition and to detect any possible contamination. The test results, together with the site’s conditions, will form the basis for the continued detailed planning work and design process.\nJanuary 2025\nTogether with researchers from the Swedish University of Agricultural Sciences (SLU), the municipality will:\ndevelop general principles for a sustainable schoolyard\nspecifically develop the new school area in Tomelilla as a model schoolyard in line with both schoolyard research and the Doughnut Model (Doughnut Economics)\nThe project began on January 1 and is funded by Movium, a think tank within SLU. It will run for two years.\nSeptember 2024\nProject manager Göran Lundqvist began the assignment of coordinating the different parts of the project. He is both an architect and a civil engineer. With help from pupils from Byavångsskolan and Lindesborgsskolan, consultants also surveyed the area’s natural values. Among other things, the children identified meadow plants, beech, and ash trees. This survey forms part of the detailed planning process.\nBackground to the New School Area\nThe starting point for the project was the major need to renovate and adapt Lindesborgsskolan. This led to a broader overall approach to preschool through Year 6 schooling in central Tomelilla. After investigation, the most suitable location for the construction was judged to be the north-western part of central Tomelilla, in the Trollsländan block and nearby plots. Close to the area are Kastanjeskolan, Österlenhallen, Österlenbadet, the activity park, and Österlens folkhögskola. During autumn 2023 and spring 2024, the architecture firms WhenWhen! and Wingårdh’s carried out a needs analysis. In addition to replacing Lindesborgsskolan, the study covered the upper school’s space needs and renovation, as well as the area’s potential for the development of central Tomelilla. The analysis was based on the Doughnut Model – Doughnut Economics – as a tool for taking environmental, economic, and social sustainability into account. The document should be seen as a pre-study and a starting point for future decisions. It is during the actual design phase that the final form of the area and the buildings will be determined.\nDuring the course of the investigation, the administration proposed also including Byavångsskolan in the new school, and the municipal council made a decision accordingly. The assessment is that this addition of pupils does not substantially affect the content of the master plan or the underlying analysis. Population forecasts show that the number of children will decrease in the coming years.\nThe Decision\nIn June 2024, the municipal council decided to:\nreplace Lindesborgsskolan and Byavångsskolan with one new combined school\nrenovate and adapt the upper school Kastanjeskolan approve the project timetable for 2024–2030\nThe total investment is estimated at approximately SEK 450 million. Each phase will be reviewed and approved separately by the municipal executive committee. Many decisions and choices will still need to be made before everything is complete, and many details have not yet been settled. They will emerge during the course of the project.\nThe Design of the Area and the School\nIn the master plan, which is based on the needs analysis, development is proposed according to the principles of the Doughnut Model in terms of environmental, social, and economic sustainability.\nThe four basic pillars of the master plan are:\necological regeneration\nregenerative architecture\ntechnological innovation\nsociety and community\nThe new school is intended to become fertile ground for the future from several perspectives. The outdoor environment is also meant to be a place for teaching and learning. In addition to the school buildings, a new sports hall will be built that meets the requirements for more sports than the current halls in the municipality.\nThe school premises will be usable by the public outside school hours, making the area a new meeting place in Tomelilla. Because the project is extensive, it will continue over several years. Children and pupils will be involved in the process and will help shape their new school.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

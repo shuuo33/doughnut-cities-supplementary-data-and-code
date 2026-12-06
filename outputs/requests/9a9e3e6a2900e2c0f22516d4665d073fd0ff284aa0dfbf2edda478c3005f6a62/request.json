@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Tomelilla.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C38D01 | City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report. | A | Monitoring/Progress | False | True | high |\n| C38D02 | Annexes Municipal Portraits 2023 | B | City Portrait/Report | False | False | high |\n| C38D03 | Municipal Portrait 2024: Follow-Up of Sustainable Social Development and Quality of Life (Translated) | B | Monitoring/Progress | True | False | high |\n| C38D04 | Annexes to the Municipal Portrait 2024 (Translated) | B | City Portrait/Report | True | False | high |\n| C38D05 | Sustainability Report 2022 (Translated) | B | City Portrait/Report | True | False | low |\n| C38D06 | The Doughnut Model (Translated) | B | Other | True | False | high |\n| C38D07 | New School Area (Translated) | B | Other | True | False | low |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": false, \"boundary_case_note\": null, \"city\": \"Tomelilla\", \"institutional_depth\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C38D01] City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report.\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"an annual municipal report is made to follow the work with the Quality of Life Program.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Authoritative annual-reporting commitments and successive operational assessments resolve isolated embedding uncertainties. Decision-support and planning applications retain a project/pilot tendency; binding budget integration remains unestablished.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"Original introduction remains undocumented. Reconcile the authoritative report's first-report claim with documented Doughnut use in 2022; recurring institutional monitoring is nevertheless established.\", \"rq1_framework_use\": {\"confidence\": 0.99, \"evidence\": [{\"document_title\": \"[C38D01] City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report.\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Headings and indicators are evaluated annually and can be changed based on developments, needs and research.\"}], \"primary\": \"Monitoring\", \"rationale\": \"Recurring scored assessments dominate. School-area planning and developing decision tools establish strategic use; diagnostic gap identification and prospective participation remain additional, less developed tendencies.\", \"secondary\": \"Strategic\"}, \"rq2_governance_entry\": {\"confidence\": 0.92, \"evidence\": [{\"document_title\": \"[C38D01] City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report.\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"In consultation with officials from various parts of the administration and other experts\"}], \"primary\": \"Top-down\", \"rationale\": \"Municipal administration leads reporting and planning. Joint decision-tool development supports collaborative uptake beyond technical consultation; networks and consultants do not establish external introduction.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.99, \"evidence\": [{\"document_title\": \"[C38D01] City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report.\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"humanity thrives (social foundation) without exceeding the limits of the planetary boundaries (ecological limit).\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit integration spans conceptual framing, social and ecological indicators, affordability-resource tensions, climate-policy alignment and planned spatial development. Neither orientation consistently predominates.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C38D04] Annexes to the Municipal Portrait 2024 (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"L3 Greenhouse gas emissions for Tomelilla municipal organization within scope 1, 2, 3 according to Greenhouse Gas Protocol, tons CO₂e\"}], \"primary\": \"Supply-chain extension\", \"rationale\": \"Existing food-purchase emissions and Scope 3 accounting substantiate outward responsibility beyond planned procurement projects. Local assessment remains substantial; global lenses alone do not establish global-justice responsibility.\", \"secondary\": \"Local inward focus\"}, \"rq5_governance_prototype\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C38D01] City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report.\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The decision support should be able to be used for service letters as well as for decisions on new projects and initiatives.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Recurring municipal monitoring, policy alignment and developing planning tools dominate. Participatory proposals, social initiatives and procurement work do not establish distinct secondary governance prototypes.\", \"secondary\": null}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Recurring Doughnut-informed reporting supports institutional embedding; school applications remain partly exploratory, with the authority of proposed principles in subsequent implementation unresolved.\", \"city\": \"Tomelilla\", \"institutional_depth\": {\"confidence\": 0.87, \"evidence\": [{\"document_title\": \"[C38D06] The Doughnut Model (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"The 2022 Sustainability Report was a first step toward adapting our follow-up work according to the principles of the Doughnut Model.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Successive reporting adaptations establish governance embedding beyond the earlier exploratory stage. School planning and research retain project characteristics; binding implementation requirements remain unverified.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"Verify school implementation requirements and outward-impact commitments. Registry entries C38D01–C38D04 contain no supplied excerpts; their authority cannot resolve these uncertainties.\", \"rq1_framework_use\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C38D06] The Doughnut Model (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Since 2021, Tomelilla Municipality has been working in different ways to integrate the Doughnut Model into planning, follow-up, and evaluation.\"}], \"primary\": \"Strategic\", \"rationale\": \"Planning and decision support dominate. Later reporting adaptations establish Monitoring; school needs analysis adds Diagnostic use, while prosperity framing supplies a Vision tendency.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.93, \"evidence\": [{\"document_title\": \"[C38D06] The Doughnut Model (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"This work began with a study carried out together with RISE (Research Institutes of Sweden)\"}], \"primary\": \"Top-down\", \"rationale\": \"Municipal adoption, administration, and council oversight establish Top-down entry. Initial RISE research and subsequent SLU collaboration substantiate Collaborative involvement without demonstrating external introduction.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.98, \"evidence\": [{\"document_title\": \"[C38D06] The Doughnut Model (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"A society is considered to be doing well when the twelve social foundations are fulfilled without exceeding the nine ecological boundaries.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Framework explanations, governance integration, and school planning explicitly combine social needs and ecological limits; neither orientation consistently dominates.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.83, \"evidence\": [{\"document_title\": \"[C38D05] Sustainability Report 2022 (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"placing clear sustainability demands on goods and services during procurement.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Municipal wellbeing, territorial impacts, and school ecology dominate. Procurement supports secondary supply-chain responsibility; national cross-border safeguards lack demonstrated city-specific Doughnut operationalisation.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C38D06] The Doughnut Model (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"with the Doughnut Model as a tool, the method for collecting supporting material was revised.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Municipal planning, decision tools, and reporting define the prototype. Research, pupil participation, and social objectives do not establish distinct community-experimental or equity-reform governance.\", \"secondary\": null}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

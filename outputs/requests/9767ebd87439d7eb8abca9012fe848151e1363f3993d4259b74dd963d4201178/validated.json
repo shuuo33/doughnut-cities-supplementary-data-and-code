@@ -1,0 +1,78 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "The case is a national park rather than a city. This window contains glossary definitions, including Doughnut Economics, but provides little evidence of how the framework is applied in governance. These limitations concern this window only.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.4,
+    "evidence": [
+      {
+        "document_title": "Monitoring and reporting actions by all partners",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A visual framework for sustainable development – shaped like a doughnut – combining the concepts of planetary boundaries with the UN Sustainable Development Goals."
+      }
+    ],
+    "primary": "Narrative/advocacy",
+    "rationale": "The window establishes descriptive recognition of Doughnut Economics through a glossary entry. Narrative-level inclusion is the closest provisional classification; no substantive passage establishes a Doughnut project, implementation mechanism, or institutional embedding. The document's formal status alone does not establish institutional depth.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Most substantive text consists of generic definitions. It does not establish the dominant mode of applied framework use, the route of governance entry, or a governance prototype. Definitions of targets, indicators, public bodies, and legislation cannot independently demonstrate that Doughnut Economics is operationalised through those mechanisms. Provisional classifications require corroboration from other windows.",
+  "rq1_framework_use": {
+    "confidence": 0.35,
+    "evidence": [
+      {
+        "document_title": "Monitoring and reporting actions by all partners",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A visual framework for sustainable development – shaped like a doughnut – combining the concepts of planetary boundaries with the UN Sustainable Development Goals."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "The definition presents Doughnut Economics as a broad sustainable-development framework, making Vision the closest provisional code. It does not establish actual use as a guiding vision. Despite the document title, the supplied text does not demonstrate Doughnut-based monitoring, diagnosis, participation, or strategic decision-making.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.1,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Authority attribution identifies the document provider, but the window does not describe who introduced or adopted Doughnut Economics. Generic definitions of public bodies and partnership duties do not establish a governance-entry pathway.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Monitoring and reporting actions by all partners",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The centre hole of the model depicts the proportion of people that lack access to life’s essentials (healthcare, education, equity and so on) while the crust represents the ecological ceilings (planetary boundaries) that life depends on and must not be overshot."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The Doughnut definition explicitly combines social essentials and ecological ceilings. This supports an integrative conceptual orientation, although it does not establish how the park balances these concerns in implemented policy. Numerous ecological glossary entries do not by themselves establish ecological dominance.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.4,
+    "evidence": [
+      {
+        "document_title": "Monitoring and reporting actions by all partners",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Measures the total greenhouse gas emissions caused directly and indirectly by a person, organisation, event or product."
+      },
+      {
+        "document_title": "Monitoring and reporting actions by all partners",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "An indicator of the total environmental burden that society places on the planet. It represents the area of land needed to provide raw materials, energy and food, as well as absorb pollution and waste created and is measured in global hectares."
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Definitions of carbon and ecological footprints recognise indirect emissions and resource-related environmental burdens, supporting a provisional supply-chain extension code at the conceptual level. No passage applies these concepts to the park's external footprint or establishes responsibility for global inequality, labour conditions, or extractive relations.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.1,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window does not show what Doughnut Economics mainly advances in practice. Glossary definitions cannot establish strategic governance, community experimentation, equity reform, or global responsibility as the dominant prototype.",
+    "secondary": null
+  }
+}

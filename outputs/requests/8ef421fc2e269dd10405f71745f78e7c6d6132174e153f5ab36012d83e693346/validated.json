@@ -1,0 +1,120 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The window documents a municipally led Doughnut-based plan under development. Diagnostic and participatory activities have occurred, but the action plan, final report and submission to the Conseil communal remain prospective. This supports Project/pilot depth while indicating an intended transition toward institutional governance.",
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "L’élaboration de ce plan a démarré en juin 2024 et devrait se conclure à l’automne 2025. Un préavis sera ensuite soumis au Conseil communal pour les objets relevant de sa compétence."
+      },
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Les troisième et quatrième phases se dérouleront en 2025."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The planning programme is active and has completed initial stages, but formal consideration and the action plan remain forthcoming. Publication in an official management report establishes municipal involvement without establishing that the Doughnut is already embedded in adopted implementation or accountability mechanisms.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review is needed to distinguish intended strategic embedding from completed institutionalisation. This window supports an active planning process but does not establish subsequent adoption or implementation; other corpus windows may resolve that temporal boundary.",
+  "rq1_framework_use": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Le Plan de Transition Écologique et Sociale d’Épalinges (PTES) est une démarche transversale dont l’élaboration se base sur la théorie du Donut de l’économiste Kate Raworth, qui lie les notions de limites planétaires et de droits sociaux pour établir un espace sûr et juste pour l’humanité."
+      },
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Une fois terminé, le PTES constituera l’axe d’action stratégique et opérationnel de la commune dans le domaine de l’action écologique et sociale."
+      },
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "La première phase a consisté en l’analyse de vulnérabilités et le bilan carbone du territoire, un état des lieux interne des mesures existantes, un questionnaire à la population et une consultation des sociétés locales lors de deux soirées dédiées."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The Doughnut explicitly informs the development of a cross-cutting municipal strategy and operational plan. Diagnostic use is a substantial completed component, covering vulnerabilities, emissions and existing measures. Strategic use is established as a planning activity, while its operational implementation remains prospective.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Pour cela, une séance a été organisée en novembre afin de réunir une vingtaine de membres de l’administration ainsi que la Municipalité lors d’un atelier interactif."
+      },
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Pour ce faire, la commune est accompagnée par le bureau de conseil et stratégie BioEco."
+      },
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "La population palinzarde sera à nouveau consultée sur le plan d’action élaboré par BioEco et validé par la Municipalité."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal authorities direct the process and retain validation authority. Collaborative work is a meaningful additional tendency through consultant involvement and public consultation. Consultant support does not establish that the framework was externally introduced.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Le Plan de Transition Écologique et Sociale d’Épalinges (PTES) est une démarche transversale dont l’élaboration se base sur la théorie du Donut de l’économiste Kate Raworth, qui lie les notions de limites planétaires et de droits sociaux pour établir un espace sûr et juste pour l’humanité."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The plan explicitly joins planetary limits and social rights within a safe and just space. The carbon assessment adds concrete ecological content, but the stated framework remains explicitly integrative.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "L’objectif que s’est fixé la commune est d’atteindre les deux tonnes par habitant et par année d’ici 2050."
+      },
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "La première phase a consisté en l’analyse de vulnérabilités et le bilan carbone du territoire, un état des lieux interne des mesures existantes, un questionnaire à la population et une consultation des sociétés locales lors de deux soirées dédiées."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The concrete responsibilities described concern municipal and territorial conditions, local consultation and a per-capita emissions target. The window does not specify the carbon inventory's treatment of imported impacts or supply chains. The general reference to humanity does not establish explicit global responsibility. This classification applies only to the supplied window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Une fois terminé, le PTES constituera l’axe d’action stratégique et opérationnel de la commune dans le domaine de l’action écologique et sociale."
+      },
+      {
+        "document_title": "Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Suivra la priorisation des actions et la rédaction du rapport final."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant purpose is to develop municipal policy direction, priorities and an operational action plan. Participation contributes to that government-led planning process; the window does not establish a distinct community experimental or equity reform prototype.",
+    "secondary": null
+  }
+}

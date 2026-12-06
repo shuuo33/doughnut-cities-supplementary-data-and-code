@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The Doughnut Model informs a school needs analysis, master plan, and funded research project within a council-approved capital investment. This supports strategic use in a concrete municipal project, but the window does not establish whether Doughnut principles are binding requirements for implementation. Institutional depth therefore lies between project-level application and formal governance embedding.",
+  "city": "Tomelilla",
+  "institutional_depth": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The document should be seen as a pre-study and a starting point for future decisions. It is during the actual design phase that the final form of the area and the buildings will be determined."
+      },
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The project began on January 1 and is funded by Movium, a think tank within SLU. It will run for two years."
+      },
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In the master plan, which is based on the needs analysis, development is proposed according to the principles of the Doughnut Model in terms of environmental, social, and economic sustainability."
+      },
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The total investment is estimated at approximately SEK 450 million. Each phase will be reviewed and approved separately by the municipal executive committee."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The clearest direct applications are a project-specific pre-study, proposed master-plan principles, and a two-year model-schoolyard research project. Council approval, investment planning, and phased executive oversight provide a meaningful institutional connection, but do not establish that the Doughnut framework itself has become a binding governance requirement.",
+    "secondary": "Institutional/governance"
+  },
+  "researcher_review_reason": "Review the institutional-depth boundary: the window documents formal approval and oversight of the school investment, while describing the Doughnut-based analysis as a pre-study and its master-plan principles as proposals. It does not resolve the formal authority of those principles in subsequent design, procurement, or implementation.",
+  "rq1_framework_use": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The analysis was based on the Doughnut Model – Doughnut Economics – as a tool for taking environmental, economic, and social sustainability into account."
+      },
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In the master plan, which is based on the needs analysis, development is proposed according to the principles of the Doughnut Model in terms of environmental, social, and economic sustainability."
+      },
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "During autumn 2023 and spring 2024, the architecture firms WhenWhen! and Wingårdh’s carried out a needs analysis."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The framework directly informs development planning and the proposed design principles for a municipal school area. Diagnostic use is also present through the needs analysis underlying the master plan. Participation is described, but its organisation through the Doughnut framework is not established.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "During the course of the investigation, the administration proposed also including Byavångsskolan in the new school, and the municipal council made a decision accordingly."
+      },
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Together with researchers from the Swedish University of Agricultural Sciences (SLU), the municipality will:\ndevelop general principles for a sustainable schoolyard\nspecifically develop the new school area in Tomelilla as a model schoolyard in line with both schoolyard research and the Doughnut Model (Doughnut Economics)"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The documented application sits within a municipality-led investment governed by administrative proposals and council decisions. Joint development with SLU researchers provides a substantive collaborative tendency. External funding and consultant involvement do not establish that external actors originally introduced the framework.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In the master plan, which is based on the needs analysis, development is proposed according to the principles of the Doughnut Model in terms of environmental, social, and economic sustainability."
+      },
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The four basic pillars of the master plan are:\necological regeneration\nregenerative architecture\ntechnological innovation\nsociety and community"
+      },
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The school premises will be usable by the public outside school hours, making the area a new meeting place in Tomelilla."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly combines environmental and social sustainability within the Doughnut-based master plan. Ecological regeneration appears alongside education, shared facilities, and community use, with no clear dominance of either ecological or social aims.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The new hall will form part of the new school area and will be usable both by the school and by local associations."
+      },
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With help from pupils from Byavångsskolan and Lindesborgsskolan, consultants also surveyed the area’s natural values. Among other things, the children identified meadow plants, beech, and ash trees."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The documented concerns are local educational provision, community facilities, schoolyard quality, and site ecology. Procurement is mentioned as a delivery process, without explicit responsibility for supply-chain impacts. This classification applies only to the present window and does not establish the absence of outward responsibility elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The analysis was based on the Doughnut Model – Doughnut Economics – as a tool for taking environmental, economic, and social sustainability into account."
+      },
+      {
+        "document_title": "New School Area (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In the master plan, which is based on the needs analysis, development is proposed according to the principles of the Doughnut Model in terms of environmental, social, and economic sustainability."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Doughnut Economics principally serves municipal planning and design decisions for a major school investment. Research collaboration and pupil involvement add experimental and participatory elements, but the evidence does not establish community-led experimentation or equity reform as a distinct additional governance prototype.",
+    "secondary": null
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 5/7; document character range [0, 7463).\nDocument ID: C10D05. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Cornwall\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C10D01 | Cornwall Decision-Making Wheel | B | City Portrait/Report | False | False | high |\n| C10D02 | The Cornwall Development and Decision Wheel – A New Approach to Decision-Making | B | City Portrait/Report | False | False | high |\n| C10D03 | The Cornwall Plan 2020~2050 | A | Plan | False | True | high |\n| C10D04 | Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting | B | Other | False | False | high |\n| C10D05 | Doughnut Economics Application: Speech by Councillor Julian German | C | Speech/Event/Workshop | False | False | high |\n| C10D06 | Cornwall Council Development and Decision Making Wheel | B | City Portrait/Report | False | False | high |\n| C10D07 | The Cornwall Plan Annual Review 2023 | A | Plan | False | True | high |\n\nPolicy-text evidence:\nDoughnut Economics Application: Speech by Councillor Julian German\nTime: October 29, 2021\nProvided by: Julian German\nAvailable at: https://www.local.gov.uk/lga-independent/events/past-conferences/doughnut-economics-application-speech-councillor-julian\nType: Speech (Local Government Association, Cornwall Council)\n\nView the full transcript from Councillor Julian German's speech at the Independent Group Conference 2021.\nCouncillor Julian German\nCornwall Council\nLGA Independent Group Conference, 29 October 2021\nHello, I am very pleased to be with you today. In thinking about this presentation and what they key messages are, it brings me back to our core principles.  \nNone of us in the broad church of the Local Government Independent Group are paper candidates who slipped through the electoral process. As Cllr Madhuri Bedi referenced in the question to Lord Victor Adebowale earlier, we are part of our community, we bring energy and enthusiasm to the challenges facing our community. We understand the networks within our community, and also those that effect our community. Whether we are stand alone in our authorities, in opposition or administration, we can make a difference, we can be the catalyst for positive change. So do not underestimate the change you can make.  \nWe deal with difficult decisions in complex systems all the time. We probably don’t think of them like this; we have our knowledge and we get on and do it, but if we had the time to analyse what we are doing, we would see the complex system we work in.  \nIn many ways this is what the application of doughnut economics in decision making is about; understanding the web of implications, positive or negative, and giving us the opportunity to make decisions which have the best environmental, social and economic outcomes. And whilst it can be complex, in my notes you will see a link to café disruptif, the easiest community doughnut ever. \nWe all rely on our natural environment to survive and prosper. In Cornwall this is perhaps more evident than in some other places; it is a key source of wealth for us, be it through agriculture, tourism or renewable energy generation, but it is something that underpins the Cornish Identity. Whilst as a Council we have promoted sustainable stewardship and investment through policies such as our Environmental Growth Strategy, environmental concerns had struggled to find a formalised place in our decision-making processes. Declaring a Climate Emergency changed all that. A key priority identified in our Climate Change Action Plan was to incorporate holistic sustainable thinking processes into the way we debate and come to making democratic decisions. To this end, we developed our decision-making wheel. \nSo this is the point of commonality for most of us, declaring the climate and ecological emergency. Then the climate change action plans we have produced. Embedding tackling climate change into council systems is really important, the action plan is one way of doing that. This provides a moment of opportunity for us as individual councillors to influence what is happening, whether that is through scrutiny, or motions to full council, or as a decision taker.\nIn Cornwall we also took the opportunity to create an overarching strategy to 2050, this called Gyllyn Warbarth, Together We Can, the Cornwall Plan. We did this through the Cornwall and Isles of Scilly Leadership Board, ensuring all key partners, LEP, LNP, the Health System, Chamber of Commerce, etc all shared this strategy. In it we used the decision making wheel and UNSDGs to guide us. Part of our inspiration for this was Wales’ Future Generations Act, which is a great way of “thinking beyond the immediate.” Welsh colleagues will be familiar with this but if any of you are not, I urge you to take a look at it. \nThe decision making wheel is based around Kate Raworth’s theory of doughnut\neconomics, that to live and prosper there is a certain amount we need to take from the world, a certain amount of damage we do, whilst at the same time there is only so much we can take before we exceed the planet’s capacity to replenish itself. In between lies a just and fair space where we can live sustainably. The decision making wheel embodies and embeds this principle in its design. There is an inner and outer wheel both consisting of 11 sections or segments. The outer wheel is related to the environment and the inner wheel relates to the social and economic. It is designed so that these sections are considered in conjunction with each other and that the wider effects of proposed initiatives are brought into the decision-making process. It is also a tool to prompt thought on how a project can further benefit the residents and environment in Cornwall. \nLead officers complete one of these wheels during project or policy development to illustrate the positive and negative impacts of the decision being made in an easily accessible form that draws decision-makers to key issues that may require further debate, mitigation or even cancellation. \nTo assist with lead officers rating each segment accurately, the tool is accompanied by detailed guidance with questions about each category carefully tailored in collaboration with representatives from key departments across the Council. The Carbon Neutral Cornwall officer team are responsible for developing and embedding this tool and training all relevant staff in its use. \nWe are now on the second version of the wheel, which is semi-automated, scoring some segments automatically, depending on the answers given. This is combined with the Council’s existing risk assessment tool for new projects and policies to create a single project planning and impact assessment tool. It helps generate a more quantitative picture of our impacts as a Council through aggregating the scores it generates and will feed directly into the council’s carbon inventory to give an annual account of the decisions we are taking as well as the progress against our own carbon reduction targets. \nIn addition to helping with the decision-making process, this exercise is helping build understanding of relevant social, economic and environmental concerns for the work that we do across a broad cross section of people involved in shaping the future direction of the work that we do. It is embedding a new way of thinking at the Council, helping people understand the inter-connectedness of our lives with the environment in which we live by demonstrating the trade-offs between generating social, economic and environmental growth. It is focusing the limited resources of our decision-making structures onto the most relevant issues which, at last, formally include the environment and our impact on it. \nWe have undertaken extensive work to understand baselines. We have been undertaking Greenhouse Gas emissions inventories for the last decade but the wheel is much broader than this, so we have worked with local universities and others to partner with us and bring forward detailed data. This ensure that we can accurately measure how we are progressing, enabling us to think about what future actions are required. \nIn adopting the decision making wheel Cornwall Council are looking to enable our people and planet to thrive. I commend this type of thinking to you. \nCredit to Alex Rainbow who wrote the core of this originally as an article. Any mistakes introduced and personal opinions are my own, Julian German \n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}
