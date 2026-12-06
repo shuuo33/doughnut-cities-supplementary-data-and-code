@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window combines a diagnostic City Portrait with recommendations for strategic governance and explicit global responsibility. Recommendations establish intended directions, but do not demonstrate formal adoption or implementation. The governance prototype is therefore provisional.",
+  "city": "Melbourne",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Greater Melbourne City Portrait is a practical and holistic compass to track how Melbourne is performing as a place that supports people and planet to thrive."
+      },
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Emerging from the City Portrait insights are six core recommendations for government, business, civil society and other actors committed to serving our city:"
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The substantive activity evidenced here is a City Portrait and its recommendations. Calls for adoption, investment and integrated government approaches do not establish formal institutional embedding. This judgement applies only to this window.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review the provisional governance prototype against other corpus windows: this report advocates strategic governance and global responsibility, but does not establish which predominates in implemented practice. Formal institutional uptake cannot be inferred from recommendations or the document registry.",
+  "rq1_framework_use": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "What does the City Portrait tell us about Greater Melbourne? The 2023 release reveals six key insights:"
+      },
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The shortfall and overshoot apparent in the City Portrait reveals the need for action on many fronts, but above all we need to dramatically increase our collective ambitions."
+      },
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With the City Portrait as our holistic compass for progress, the responsibility now sits with government, business and civil society to understand systemic interconnections, internalise negative externalities, and publicly acknowledge trade-offs in our decision making."
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The Portrait primarily identifies social shortfalls, ecological overshoot and interconnected tensions. A meaningful strategic tendency appears in its use to guide policy, investment and integrated decision making, although these are recommendations rather than evidence of adopted decision procedures.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Co-developed with dozens of partners, including experts from across academia, government and industry, the City Portrait points to the types of actions, policy decisions, investments and mindset shifts required to embrace a regenerative future for our city."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "Explicit co-development involving government, academia and industry supports collaborative entry. This demonstrates joint production of the Portrait, without establishing government leadership or formal uptake.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We have the financial, technical and natural resources, and insight we need to meet our human needs within the Ecological Ceiling."
+      },
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Our social and environmental challenges are deeply interconnected."
+      },
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "For example, building more housing on green wedges may temporarily relieve pressure on the market, but will permanently displace wildlife and reduce our ability to grow food locally."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly joins meeting human needs with respecting ecological limits and examines trade-offs between housing, biodiversity and food production.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In particular, the cheap goods and services we frequently take for granted are too often produced by people without the rights and income to meet their basic needs."
+      },
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Melbourne is a wealthy and privileged global city and is a disproportionate contributor to planetary breakdown. This combination of factors leads to global responsibility to understand and respond to our urgent times, build on our strengths, and become a beacon city for regeneration."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Global responsibility is explicit and grounded in both Melbourne's disproportionate ecological contribution and the rights and incomes of people producing its goods and services. Supply-chain extension is a substantive additional expression of that responsibility, although implementation mechanisms are not specified.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.72,
+    "evidence": [
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Governments at all levels should support and accelerate their own efforts to create holistic measures of progress."
+      },
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This includes more integrated government approaches to policy and planning (and other issues across government), business going above and beyond baseline environmental regulations, and cross-sector collaboration in civil society."
+      },
+      {
+        "document_title": "Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Melbourne is a wealthy and privileged global city and is a disproportionate contributor to planetary breakdown."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The recommendations principally advance holistic progress measures, integrated policy and planning, coordinated decisions and systemic investment. Global responsibility is a meaningful additional orientation. The primary prototype describes the governance direction advocated by this report, with limited evidence here of operational government adoption.",
+    "secondary": "Global responsibility"
+  }
+}

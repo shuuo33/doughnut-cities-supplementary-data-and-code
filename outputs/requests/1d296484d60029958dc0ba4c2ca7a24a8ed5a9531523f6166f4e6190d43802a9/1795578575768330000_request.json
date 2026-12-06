@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 3/4; document character range [0, 6837).\nDocument ID: C25D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Melbourne\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C25D01 | Greater Melbourne City Portrait-Making the City Portrait | B | City Portrait/Report | False | False | high |\n| C25D02 | Greater Melbourne City Portrait-Insights & Recommendations | B | City Portrait/Report | False | False | high |\n| C25D03 | A Living Strategy Regen Melbourne | A | Strategy | False | True | high |\n\nPolicy-text evidence:\nGreater Melbourne City Portrait-Insights & Recommendations\nTime: 2023\nProvided by: Regen Melbourne\nAvailable at: https://doughnut.regen.melbourne/about/insights-recommendations \nType: Report (Regen Melbourne)\n\nWhat next for Greater Melbourne\nThe Greater Melbourne City Portrait is a practical and holistic compass to track how Melbourne is performing as a place that supports people and planet to thrive. Co-developed with dozens of partners, including experts from across academia, government and industry, the City Portrait points to the types of actions, policy decisions, investments and mindset shifts required to embrace a regenerative future for our city.\nInsights\nWhat does the City Portrait tell us about Greater Melbourne? The 2023 release reveals six key insights:\n1. The liveability that we have achieved has not been evenly distributed.\nFor all that we have to be proud of, deep-seated inequalities in our city persist. Out of the 14 dimensions that make up our Social Foundation, many of our targets are within reach, but only one dimension, Water, is edging into the sweet spot. With our population rapidly increasing, the pressures on our social systems will only intensify.\n2. The liveability we have is a result of us living beyond our means.\nWe consume too many resources, convert too much land for human use and produce too much waste. In scientific terms, we’ve been exceeding our ‘Ecological Ceiling’, pushing the limits of what the planet can sustain. And, if those excesses aren’t reined in, we’ll be facing more than just ecological disaster, as the effects of climate change widen the cracks in our already fragile systems.\n3. Greater Melbourne isn’t a bubble.\nIt is overly simplistic to try to understand our city without acknowledging our relationships with the surrounding regions and with people globally. This includes acknowledging the impact that our lives have on these people and places. In particular, the cheap goods and services we frequently take for granted are too often produced by people without the rights and income to meet their basic needs.\n4. Our social and environmental challenges are deeply interconnected.\nThe City Portrait reveals the positive and negative feedback loops between dimensions and between the inside and outside of the Melbourne Doughnut. For example, building more housing on green wedges may temporarily relieve pressure on the market, but will permanently displace wildlife and reduce our ability to grow food locally.\n5. We have the resources we need for our city to thrive.\nThe City Portrait reveals the many strengths that we have as a city, including deep expertise from global leaders in urban resilience and the future of cities (many of whom contribute to its development). We have the financial, technical and natural resources, and insight we need to meet our human needs within the Ecological Ceiling. Now that we have the City Portrait to guide us, we just need the will to elevate our ambition to make it a reality!\n6. We have a global responsibility.\nMelbourne is a wealthy and privileged global city and is a disproportionate contributor to planetary breakdown. This combination of factors leads to global responsibility to understand and respond to our urgent times, build on our strengths, and become a beacon city for regeneration.\nRecommendations\nWhat needs to happen to make the Safe and Just Space for Greater Melbourne a reality? Success is far from assured, but it is in sight, and thanks to the City Portrait the path forward is clearer than it has ever been before.\nEmerging from the City Portrait insights are six core recommendations for government, business, civil society and other actors committed to serving our city:\n1. Create, support and adopt more holistic measures of progress.\nIn order to tackle the systemic challenges in our city, we need to go beyond first order effects and simple measures of progress. Governments at all levels should support and accelerate their own efforts to create holistic measures of progress. Businesses and civil society should adopt a systems lens and a multiple-stakeholder approach to success, to more holistically understand their positive and negative impact. Efforts should also be made to increase accessible data pools that can catalyse new ways of organising and presenting progress across the city.\n2. Engage in (and invest in) deep collaboration.\nNone of our major challenges can be solved by single actors, whether government, business or civil society. However, our current economic and political system is built on siloes and departments, hence cross-sector collaboration is difficult. Government, philanthropy and business need to significantly invest in well-oriented collaboration and strengthening social infrastructure.\n3. Normalise integrated decision making and internalise negative externalities.\nWith the City Portrait as our holistic compass for progress, the responsibility now sits with government, business and civil society to understand systemic interconnections, internalise negative externalities, and publicly acknowledge trade-offs in our decision making. This includes more integrated government approaches to policy and planning (and other issues across government), business going above and beyond baseline environmental regulations, and cross-sector collaboration in civil society.\n4. Shift capital towards systemic interventions.\nThe City Portrait reveals the interconnected nature of our systemic challenges. However, government, philanthropic and investment capital largely focuses on single-point solutions with narrow and short term frames of success. This incentivises community, civil society and entrepreneurs to focus on the alleviation of immediate harm and solve narrow, short term problems. In order to create pathways to a safe and just future, capital must now also invest in complex systemic interventions, with long-term multi-order effects. This requires a new investment paradigm built on long-term horizons, principles of diverse experimentation, portfolios rather than single investments, and an embrace of holistic measurement systems.\n5. Increase our collective ambitions.\nWe have choices to make as a city. The shortfall and overshoot apparent in the City Portrait reveals the need for action on many fronts, but above all we need to dramatically increase our collective ambitions. In the face of rising inequality, the climate emergency and many other systemic threats, iterative improvement is no longer enough. We do not have the luxury of time. Building on the knowledge we have in this city and the City Portrait to guide us, it’s time for collective action on a grand scale.\n6. Go out and smell the wattle.\nTake a moment to truly reconnect with nature. Remember, for all of our modern hubris, we are all part of one living ecosystem.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

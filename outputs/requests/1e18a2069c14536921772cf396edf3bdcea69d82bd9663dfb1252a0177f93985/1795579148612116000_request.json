@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 3/3; document character range [0, 16366).\nDocument ID: C40D03. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Vevey\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C40D01 | Programme Vevey | A | Plan | False | True | low |\n| C40D02 | Interpellation: The Vevey Doughnut, to Be Savored Together Before Moving to Action! | C | Speech/Event/Workshop | False | False | high |\n| C40D03 | Response to the interpellation by Mr. Hervé Queyranne (da.) and co-signatories, entitled “The Vevey Doughnut, to Be Savored Together Before Moving to Action!” | C | Speech/Event/Workshop | False | False | high |\n\nPolicy-text evidence:\nResponse to the interpellation by Mr. Hervé Queyranne (da.) and co-signatories, entitled “The Vevey Doughnut, to Be Savored Together Before Moving to Action!”\nTime: March 02, 2026\nOriginal title: Interpellation : Réponse à l’interpellation de M. Hervé Queyranne (da.) et consorts, intitulée « Le Donut de Vevey, à savourer ensemble avant de passer à l’action ! »\nOriginal language: French\nProvided by: Municipalité de Vevey / Communication de la Municipalité au Conseil communal\nAvailable at: https://www.vevey.ch/ConseilCommunal/download.asp?d=6070 \n\nThe Vevey Doughnut, to Be Savored Together Before Moving to Action!”\nMadam President, Ladies and Gentlemen,\nThe interpellation mentioned in the title was submitted at the meeting of the Communal Council on 5 February 2026 by Mr. Hervé Queyranne, on behalf of the décroissance alternatives (da.) group and co-signatories.\nThrough this interpellation, the party questions the Municipality about the communication planned around the Municipality’s Sustainability Action Plan, and more specifically about the theoretical framework known as the “doughnut” on which it is based.\nAs a preliminary point, it is worth recalling the context in which this Sustainability Action Plan is being developed. The Communal Climate Plan, published in September 2022, covers only issues related to reducing greenhouse gas emissions and adapting to climate change. The social (health, equal opportunity, education, etc.), biodiversity, cultural, and economic dimensions are not directly addressed by those measures.\nIn view of this, the Municipality informed the Communal Council on 12 September 2022 (C18/2022) that: “The Climate Plan will be supplemented by an update of the Municipality’s sustainability strategy. Indeed, based on the United Nations Sustainable Development Goals (SDGs), this strategy will focus particularly on the social issues of the ecological transition and will address, among other things, aspects related to health, social cohesion, education, and culture.” This strategic planning is therefore intended to provide an overarching framework for the Climate Plan and to bring all measures for sustainability into coherence, not only climate-related ones.\nWhen the preparation of the Sustainability Action Plan was launched in 2024, the Municipality of Vevey sought the expertise of the Sustainability Competence Center of the University of Lausanne. Considering that the United Nations Sustainable Development Goals (SDGs) expire in 2030, the Municipality opted for a more forward-looking framework: Kate Raworth’s Doughnut model. This collaboration enabled Vevey to join a pilot project bringing together three municipalities in French-speaking Switzerland (Vevey, Meyrin, and Orsières), with the aim of embedding its Sustainability Action Plan in this innovative reference framework.\nThe “Doughnut” is both an analytical and operational tool: it provides a clear diagnosis, together with recommendations that support political choices. A genuine compass, it makes it possible to arbitrate between urgency, costs, and impacts in a context where social and environmental issues intersect. In this sense, it forms the basis of an action plan designed to operationalize sustainability policy.\nFollowing this introduction, the Municipality responds to the interpellator’s questions as follows:\n1. Does the Municipality plan to organize an information session for the Communal Council in order to present the conceptual framework of the Doughnut as well as the Vevey Doughnut profile?\nYes. The Municipality is planning a public presentation of the Sustainability Action Plan when it is published in June 2026. As was the case for the Climate Plan in 2022, this session will take place before a meeting of the Communal Council so that council members, as well as the public, may attend.\nThe presentation will be broadcast live and made available afterwards on the City’s YouTube channel. It will concern the Sustainability Action Plan as a whole, including the Doughnut, without being limited to that aspect alone.\n2. Does the Municipality intend to communicate publicly about this innovative approach, particularly to the population of Vevey?\nYes, a communication mechanism is planned to inform the public about the Municipality’s Sustainability Action Plan in general, and more specifically about the diagnosis that has been carried out. The details have not yet been fully finalized, but they are taking shape as follows:\nPublication of a simplified diagnostic document (to be submitted to the Environment and Energy Commission on 12 March) presenting the purpose of the Sustainability Action Plan and, in particular, the scientific diagnosis on which this action plan is based; \nPublication of the Sustainability Action Plan (measures) and the simplified diagnostic document on the City’s official website; \nPublication of a press release and relaying of information on the official social media channels as well as in the newsletter Vevey s’engage; \nPublic presentation of the Sustainability Action Plan (including the Doughnut), ahead of a meeting of the Communal Council; \nMaking printed copies available at the various municipal service counters; \nPublication in the municipal newspaper, the next issue of which is scheduled for May 2026. \n3. Is the Municipality open to establishing a large-scale participatory mechanism, such as a citizens’ assembly or a similar format, in order to involve the public in developing the future action plan resulting from the Doughnut profile?\nThe Municipality is of course open and attentive to citizen participation. In that regard, during the current legislative term it has undertaken numerous participatory processes focused on specific places or themes. The preparation of the Sustainability Action Plan is no exception to this rule.\nThe option of a citizens’ assembly was examined but set aside due to the number and diversity of the themes to be addressed, the time required for them to be properly understood, the results already obtained during the participatory process for the Climate Plan in 2021 (more than 900 proposals), the project timetable, and the need to keep costs under control.It is important here to recall that participation can take place at several levels and at several moments in the development of a cross-cutting strategy of this scale. As a reminder, the levels of participation can be defined as follows:\n0. Information:Providing data or decisions unilaterally so that everyone understands the subject. The public receives the information but has no influence over the content or choices.\n1. Consultation:Gathering opinions, perceptions, or needs in order to inform a decision. The public expresses itself, but the final decision remains entirely with the organization.\n2. Deliberation / Dialogue:Creating a space for discussion in order to examine the issues, compare options, and enrich reflection. The public contributes to the content, without however sharing in the decision.\n3. Co-construction:Actively involving stakeholders in the development of a project, a solution, or a mechanism. The final decision may remain institutional, but the result is built collectively.\n4. Co-decision:Sharing responsibility for choices with the stakeholders concerned. Decisions are taken jointly according to rules established together.\n5. Empowerment:Giving people the capacity to act, decide, and implement autonomously. The public takes the initiative and assumes governance or management of the project.\nOn the basis of the above, the various participatory stages, involving different levels of participation and occurring at different points in the process, have already taken place or are planned as follows:\nDiagnosis (currently being finalized)\nConsultation of all municipal departments at the launch of the process in September 2024 to identify issues and the Municipality’s room for maneuver. \nCo-construction between September 2024 and November 2025 with an interdepartmental working group that took part in several working sessions to develop the Vevey Doughnut profile and the key indicators. \nInformation provided to the Municipality concerning the doughnut in February 2025. \nCo-construction with a municipal delegation that took part in a working session in February 2025 to define the targets to be achieved. \nConsultation by email of associations active in the previously identified areas in order to identify any gaps and needs for action in the diagnosis, in June 2025. \nConsultation of the relevant municipal departments and the working group on the diagnosis in order to identify any missing elements, in February 2026. \nInformation provided in January 2026 to the Environment and Energy Commission. \nInformation provided to the public through a simplified report, to be issued in April 2026. \nAction Plan\nThe process for preparing this Sustainability Action Plan includes the following participatory components:\nCo-construction, in 2021, with the public through an online platform and information stands as part of the preparation of the Climate Plan, which covered all sustainability issues in order to anticipate this stage of work (more than 900 proposed measures were collected in this context). \nConsultation of members of the Municipality in November and December 2025 to identify expectations, vision, and objectives for the Sustainability Action Plan. \nCo-construction with the relevant departments of the measures concerning them through dedicated workshops in April 2026. \nConsultation of associations and interest groups active in the relevant fields in order to complete the Action Plan in April–May 2026. \nConsultation of the Environment and Energy Commission at its meeting on 30 April 2026. \nConsultation of members of the Municipality on the catalogue of measures in May 2026. \nMonitoring of the Sustainability Action Plan\nThe involvement of the public, and a more committed participatory mechanism, is planned for this specific stage.\nCo-construction in the monitoring of the Sustainability Action Plan by establishing a citizens’ monitoring committee for the Sustainability Action Plan, with the aim of evaluating the implementation and evolution of the measures. \nEmpowerment through the strengthening of the sustainable projects fund (participatory budget) and the intention to extend it to all the issues raised by the Sustainability Action Plan. \nIn view of the above, the Municipality can state that the Sustainability Action Plan is being developed in a participatory manner, mobilizing different modes of participation and different target audiences at different stages of the work. The participatory mechanism that has been put in place is considered to be appropriately scaled in light of the constraints identified above, while also ensuring that the Sustainability Action Plan is the result of collaborative work and collective intelligence.\n4. How does the Municipality intend to implement its sustainability policy and, in this context, how does it intend to use the Doughnut model?\nThe Sustainability Action Plan is the strategic reference document for all areas of communal public action. It allows the Municipality to define objectives, plan the measures to be implemented during the legislative term—and beyond—and prioritize its interventions. The Climate Plan constitutes one of its components.\nOnce the Sustainability Action Plan has been published, the challenge will be to ensure that it is properly understood, taken up, and monitored. Similar to the mechanism already in place for the Climate Plan, an annual meeting bringing together all municipal departments will make it possible to review the progress of the measures. In addition, a system of indicators will make it possible to assess the effectiveness of the actions undertaken and, where necessary, identify any required adjustments.\nThe Municipality nevertheless emphasizes that it cannot act on all aspects of sustainability. The diagnosis derived from the Doughnut therefore serves to identify the areas in which it has significant room for maneuver and where the need for action is most urgent.\nFinally, the success of the strategy depends on political support and on the involvement of all actors across the territory. The goal will be to strengthen the ability of the public, civil society, and the private sector to take action so that they too contribute to achieving the objectives that have been set.\nThus adopted at the meeting of the Municipality on 2 March 2026.\nOn behalf of the MunicipalityThe Mayor | The Deputy SecretaryYvan Luccarini | Chloé Milner\nMember of the Municipality delegated to this matter: Ms. Gabriela Kämpf\nAnnex: Interpellation\nInterpellation: The Vevey Doughnut, to Be Savored Together Before Moving to Action!\nAs members of the Environment and Energy Commission, we recently attended a presentation by the Sustainability Office concerning the establishment, for the City of Vevey, of a territorial profile based on the conceptual Doughnut model, developed in collaboration with UNIL.\nThis model, based on the nine planetary boundaries¹ and on the definition of a social foundation², offers a systemic and balanced reading. The Doughnut model is a powerful tool that makes it possible to assess the order of magnitude of our local impacts on the planetary boundaries and on our social foundation. Vevey is one of the three pilot cities in French-speaking Switzerland experimenting with this approach, with the support of UNIL’s Sustainability Competence Center, and the work carried out by the Sustainability Office is remarkable.\nAfter the Climate Plan, focused mainly on greenhouse gas emissions (GHG) (one of the nine planetary boundaries), the Doughnut now provides a 360° view of our ecological and social impacts, as well as a valuable decision-support tool for identifying levers for action and prioritizing investments. This approach positions Vevey as a pioneering municipality, regularly mentioned at conferences on this topic, even though neither the Communal Council nor the public yet has access to complete and simplified information.\nIn this context, and as was done for the Climate Plan or for other public strategies, it seems relevant to us that the Doughnut model and the Vevey Doughnut profile should be officially presented to the Communal Council, and then communicated more broadly to the public.\nMoreover, the Sustainability Office is now entering a decisive phase: identifying and then building an action plan linked to the levers available to the City. We know, however, that reaching the “safe and just” space, that is, the balance between social justice and respect for planetary boundaries, implies profound transformations\nFootnotes\nThe ecological boundaries that must not be exceeded in order to preserve the balance of the Earth system and the life it sustains. \nThe social foundation defines the minimum conditions for a dignified life for everyone in our ways of life. For these changes to be accepted and understood, the participation of the public is essential.\nIt therefore seems coherent and democratically desirable to consider a participatory mechanism, such as a citizens’ assembly or an equivalent format, in order to:\nexplain and make the Doughnut concept accessible; \npresent the Vevey Doughnut profile; \ninvolve citizens in the development of an action plan. \nSuch an approach would strengthen the transparency, public support, and legitimacy of the decisions to come.\nQuestions to the Municipality\nWe thank the Municipality in advance for kindly responding to the following questions:\nDoes the Municipality plan to organize an information session for the Communal Council in order to present the conceptual framework of the Doughnut as well as the Vevey Doughnut profile? \nDoes the Municipality intend to communicate publicly about this innovative approach, particularly to the population of Vevey? \nIs the Municipality open to establishing a large-scale participatory mechanism, such as a citizens’ assembly or a similar format, in order to involve the public in developing the future action plan resulting from the Doughnut profile? \nHow does the Municipality intend to implement its sustainability policy and, in this context, how does it intend to use the Doughnut model? \nA written response is requested.\nHervé Queyranne for da.Colin Wahli\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

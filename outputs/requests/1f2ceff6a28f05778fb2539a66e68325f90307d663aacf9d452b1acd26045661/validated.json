@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Amsterdam combines formal municipal strategic governance with a substantial civic experimental strand. The early portrait's pilot status and the advocacy article's narrative emphasis describe particular documents and stages; they do not negate the later evidence of institutional embedding. Integration of social and ecological goals is explicit, while operational implementation concentrates on circularity and materials. Formal embedding of a Doughnut-informed programme does not establish comprehensive implementation or monitoring of the entire Doughnut framework.",
+  "city": "Amsterdam",
+  "institutional_depth": {
+    "confidence": 0.93,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "The supplied reports on C01D02, Implementation Agenda for a Circular Amsterdam 2023-2026, connect Doughnut principles to a council-adopted circular strategy, its extension through 2026, implementation funding, and procurement criteria. This A-weight evidence establishes institutional embedding of the Doughnut-informed circular programme and resolves the adoption uncertainty in the B-weight portrait and advocacy article. C01D01's pilot designation applies to the portrait tool; its warning about incomplete responsible-procurement integration remains relevant to implementation depth. Neither the programme's formal status nor its funding demonstrates that all measures were implemented successfully or that the entire Doughnut framework became an accountable governance system.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "All five supplied reports were integrated, including the general-principles window and the implementation window without an explicit Doughnut reference. However, the original source texts were not supplied. Verbatim, contiguous occurrence of the reported excerpts therefore cannot be checked; all evidence arrays are empty to comply with the instruction to omit evidence that cannot be verified exactly. The classifications are a synthesis of the supplied reports, pending source verification. The registry lists C01D04–C01D08, but no reports or source text from those documents were supplied, so no findings are inferred from them. Review should verify the framework-to-programme linkage, the extent of full-framework monitoring, and delivery of procurement and overseas-responsibility commitments.",
+  "rq1_framework_use": {
+    "confidence": 0.91,
+    "evidence": [],
+    "primary": "Strategic",
+    "rationale": "The A-weight C01D02 reports establish Doughnut-informed policy direction within an adopted strategy and continuing implementation agenda. This outweighs the narrower diagnostic, participatory and narrative emphases of individual B-weight windows when assessing city-level use. Diagnostic use remains a substantial secondary tendency: C01D01 describes a four-lens portrait comparing targets with statistics, and reports Doughnut-based assessment and selection of roadmap directions. Completed neighbourhood workshops establish participatory use, while C01D03 and the general-principles window establish vision use. Recurring circular-economy monitoring in C01D02 adds a monitoring tendency, but does not establish a comprehensive Doughnut dashboard or full social-and-ecological performance system.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.87,
+    "evidence": [],
+    "primary": "Collaborative",
+    "rationale": "C01D01 documents substantive joint work among municipal staff, Circle Economy, international expert organisations, residents and a civic coalition in developing and applying the portrait and roadmap. C01D02 corroborates ongoing municipal collaboration with civic, academic and business actors, including participation in the Doughnut Coalition. Collaborative entry therefore best captures the documented uptake pathway. A strong Top-down tendency is established by council adoption, municipal funding and administrative implementation in the higher-authority agenda; these demonstrate formal institutional uptake without disproving the earlier collaborative pathway. The Thriving Cities Initiative supports an externally introduced strand, and neighbourhood initiatives support grassroots activity, but neither establishes the exclusive historical origin of Amsterdam's approach.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "C01D02 explicitly associates the Amsterdam City Doughnut with maintaining social foundations locally and globally while respecting ecological boundaries. C01D01 adds city-specific evidence concerning transport equity and community projects combining social and ecological benefits; C01D03 corroborates the integrative ambition. The general-principles window supports the framework's stated orientation but adds no independent evidence of city implementation. The ecological emphasis identified in the later implementation window reflects the programme's concentration on materials, waste, emissions and circularity, rather than a contradiction of its explicit integrative goals. Repair affordability, employment and housing considerations provide some operational social integration, without establishing equal implementation of both dimensions.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Global responsibility",
+    "rationale": "The A-weight C01D02 reports explicitly assign Amsterdam responsibility towards sourcing countries and communities harmed by its material consumption, including prioritising affected countries for support. These commitments go beyond recognising external footprints. C01D01 provides complementary B-weight evidence concerning historical responsibility, unequal obligations between wealthy and poorer countries, and labour exploitation associated with city consumption. Indirect-emissions accounting, supply-chain transparency and socially responsible procurement establish a substantial Supply-chain extension tendency. The absence of outward-responsibility evidence in the general-principles and advocacy windows does not weaken these affirmative findings. The reports do not establish achieved improvements abroad or complete implementation of responsible procurement.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.92,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "The A-weight implementation agenda provides the strongest evidence of the city's organising governance mechanism: an adopted strategy supported by funding, procurement, regulation, monitoring and policy learning. Its explicit Doughnut linkage in one supplied window contextualises the implementation measures described in the adjacent window, while leaving the causal influence of Doughnut on individual instruments uncertain. C01D01's neighbourhood workshops, Doughnut Deals, coalition and pilot portrait, corroborated by municipal coalition participation and support for neighbourhood initiatives in C01D02, establish Community experimental as a substantial secondary prototype. Global responsibility is a strong normative and policy commitment, but the reports do not establish it as the dominant governance mechanism. Social integration likewise does not establish a predominantly Equity reform prototype.",
+    "secondary": "Community experimental"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains recommendations about the Everyday Economy and refers to the WMCA Inclusive Growth Framework, but does not explicitly mention Doughnut Economics. It supports coding the report's substantive priorities and proposed governance mechanisms, while leaving their relationship to Doughnut uptake unresolved. Recommendations do not establish implementation.",
+  "city": "West Midlands Combined Authority",
+  "institutional_depth": {
+    "confidence": 0.58,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We propose the following recommendations to maximise the use of available levers to better support the EE."
+      },
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The WMCA Inclusive Growth Framework is a potential foundation in which to anchor the desired impact in these sectors, in addition to the needs identified in preliminary data analysis."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The report offers exploratory recommendations and identifies a potential framework for anchoring future interventions. This supports a provisional report-stage classification, but does not demonstrate that its recommendations, or Doughnut Economics, are embedded in formal governance. Existing devolved powers and programmes do not by themselves establish Doughnut institutionalisation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window does not explicitly connect its Everyday Economy analysis to Doughnut Economics. Framework use and governance entry therefore remain unclassified. The other codes describe the priorities and proposal stage visible in this report, rather than established characteristics of the complete city case.",
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "No excerpt explicitly identifies a use of Doughnut Economics. Although the report proposes strategies, analysis and outcome measurement, attributing those activities to the Doughnut framework would exceed the evidence in this window.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.95,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Recommendations address central government, WMCA and local authorities, but their intended recipients do not establish how Doughnut Economics entered governance. The window provides no explicit account of its introduction or uptake.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Develop EE economic strategies for target EE sectors, setting out the improvements in the quality of work and services that will be sought in the coming years and interventions to achieve these."
+      },
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Conduct further research into how poor-quality work, poor-quality housing and transport options interact for people in the lowest-paid EE occupations and the areas of highest share of these jobs."
+      },
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Plan for how the devolved retrofit programme can be used to steadily build a local supply chain for retrofit in the city-region that delivers good quality jobs."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Job quality, low pay, skills access, housing and transport disadvantage dominate the recommendations. Retrofit supplies an environmental connection, but is framed here around local employment benefits; the window does not explicitly hold social foundations and ecological ceilings together.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Engage local authority planning teams to make plans to maximise the job quality benefits of upcoming property development under the Investment Zones, Levelling Up Zones and housing development, aiming to introduce conditionality in the Section 106 process to drive improvements in job quality and local spending during and after construction."
+      },
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Plan for how the devolved retrofit programme can be used to steadily build a local supply chain for retrofit in the city-region that delivers good quality jobs."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The visible recommendations prioritise workers, services, spending and supply-chain development within the city-region. Procurement and local supply chains appear as instruments for improving local job quality, without explicit consideration of external footprints or global social impacts. This classification applies only to this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Use the evidence of this report and other research to plan for which EE sectors should be targeted for sector-wide improvements in job quality and productivity (moving to a high road approach)."
+      },
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "These could include an assessment of the different components of job quality, service quality and productivity that need to be addressed in the sector, matched to proposals for how the CA and its member LAs will apply available policy levers over a defined timescale, with outcomes and outputs to be measured against the desired changes."
+      }
+    ],
+    "primary": "Equity reform",
+    "rationale": "The proposed interventions chiefly seek better employment conditions and services, especially in sectors with poor job quality. Strategic governance is a meaningful secondary tendency because the report proposes sector strategies, coordinated policy levers, defined timescales and outcome measurement. Both classifications concern recommended activity; their connection to Doughnut governance and their implementation remain unestablished.",
+    "secondary": "Strategic governance"
+  }
+}

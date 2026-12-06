@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Copenhagen combines formally authorised, funded annual reporting and a route into budget preparation with an explicitly developmental trial. Institutional embedding is established for the reporting process, while comprehensive use as a management tool remains unresolved. Earlier exploratory assessments and later implementation decisions describe different stages rather than mutually exclusive city-wide conditions. Proposed secretariat arrangements and project-testing expenditure must not be treated as adopted or delivered.",
+  "city": "Copenhagen",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "The supplied C09D03 report identifies an approved council mandate and assigned administrative responsibilities. The C09D04 implementation report provides stronger evidence of operational institutional anchoring: a 2023 budget decision, DKK 1.0 million annually for 2023–2025, annual status reporting, and a specified committee and budget-preparation timetable. These confirmed arrangements take precedence over historical proposals reproduced in the appendix. Project/pilot remains a substantive secondary classification because the funded arrangement is a trial and the 2023 model is explicitly developmental. The reports do not establish comprehensive management-tool deployment, adoption of every appended proposal, or actual effects on budget allocations.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "The original source texts were not supplied, so the reported quotations cannot be checked character by character against their sources. Evidence lists are therefore empty; the classifications integrate all three supplied coding reports, with document attribution retained in the rationales. Review should verify the original wording and distinguish the confirmed three-year reporting trial from historical two-year proposal language, proposed secretariat arrangements, and additional project-testing expenditure. C09D01 and C09D02 appear only in the registry; their substantive contents cannot be inferred from their titles.",
+  "rq1_framework_use": {
+    "confidence": 0.93,
+    "evidence": [],
+    "primary": "Monitoring",
+    "rationale": "Across the reports, the initial strategic ambition develops into a more specifically authorised implementation mechanism. C09D03 and the historical material in C09D04 emphasise budgeting, management tools, and coordination across administrations, while also recording unresolved methodological barriers. The main C09D04 implementation briefing identifies annual indicator-based status reporting as the funded mechanism, making Monitoring the strongest primary classification. Strategic is secondary because reports are scheduled to inform solution proposals and budget notes. Diagnostic assessment of social shortfalls and planetary overshoot is a further substantive function within that reporting mechanism. Stakeholder interest in dialogue is retained as a qualification, but does not establish participation as the dominant framework use. The evidence establishes an authorised annual reporting arrangement rather than independently verified completion of every reporting cycle.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "All three reports identify elected representatives, council decisions, the municipal budget, and Finance Administration coordination as the drivers of uptake. Collaborative is a meaningful secondary tendency because the reports document meetings with civic organisations, researchers, experts, DEAL, C40, and Amsterdam, alongside cooperation across municipal administrations. Early consultation did not include joint specification of concrete indicators or thresholds, and later expert involvement in indicator development was described prospectively. This supports consultation and collaborative development without establishing shared governing authority. External advice does not displace the documented municipal origin of the mandate.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "C09D03 and both C09D04 reports consistently describe an explicit effort to meet social needs within planetary limits, including development of indicators and thresholds for both dimensions. Consultation records disagreement: some participants prioritised ecological overshoot, while organisations including KVINFO and Save the Children identified continuing social deficiencies. These positions qualify the implementation debate but do not override the integrated municipal purpose or establish a dominant ecological or social secondary orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.95,
+    "evidence": [],
+    "primary": "Supply-chain extension",
+    "rationale": "C09D03 explicitly connects the approach to consumption-based environmental externalities and responsibility for imports and consumption. Both C09D04 reports retain consumption-based emissions and planetary footprints. The implementation briefing qualifies their precision: planetary indicators use average-Dane proxies because Copenhagen-specific consumption inventories were considered insufficiently reliable, and the figures carry substantial uncertainty. Worldwide accountability and an expert's global perspective provide broader normative context, but the substantive mechanism remains external-footprint accounting. The supplied reports do not establish a sufficiently developed global inequality, overseas labour, extractive-relations, or global justice commitment to assign Global responsibility as a secondary code.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "The integrated case centres on municipal reporting, administrative coordination, committee consideration, and the translation of identified needs into potential budget proposals. The funded reporting trial provides institutional substance to the earlier strategic agenda while leaving comprehensive management-tool ambitions unresolved. Stakeholder dialogue, exploratory projects, social objectives, and consumption footprints are relevant components, but the reports do not establish community experimentation, equity reform, or global responsibility as a sufficiently distinct secondary governance prototype.",
+    "secondary": null
+  }
+}

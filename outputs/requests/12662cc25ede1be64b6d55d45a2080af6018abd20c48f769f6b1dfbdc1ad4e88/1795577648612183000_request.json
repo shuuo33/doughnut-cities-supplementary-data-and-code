@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 12/12; document character range [234189, 245799).\nDocument ID: C03D04. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Barcelona\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C03D01 | Barcelona Moves Towards a New Economic Model | C | Other | False | False | low |\n| C03D02 | Change for Climate 2030 Plan (Translated) | A | Plan | True | True | high |\n| C03D03 | Citizen Commitment for a Sustainable Barcelona 2024-2034 (Translated) | B | Other | True | False | medium |\n| C03D04 | Barcelona City Doughnut (Translated) | B | Other | True | False | high |\n\nPolicy-text evidence:\nntain DEAL's philosophy. That is, taking into account our responsibility and generating processes that help us highlight them and avoid falling into the trap of populism (representing only a local doughnut without assuming global responsibilities). We have called it the occult doughnut because it deals with indicators of dimensions that are not immediately visible because they are rendered invisible, mostly by political and corporate interests.\nFinally, the evolution of the LS (Local Social) and GE (Global Ecological) indicators has been studied—published in the journal Nature Sustainability at the Spanish scale and recalculated at the city scale in this work (year-by-year doughnut). They are presented for the years 2000, 2004, 2008, 2012, and 2015. The evolution of the local ecological indicators selected for the LE lens and the local social ones selected for the LS lens (trends doughnut) has also been studied, indicating the progress in recent years between the first known data of the indicator and its current value.\nLocal Doughnut: LS & LE (Local Social & Local Ecological)\nThrough this second way of representing the doughnut, we have focused only on presenting the results of the two local lenses, along with their corresponding representative indicators. The local version of the doughnut comprises the representative indicators of the two local lenses: the social and the ecological. The indicators show the local ecological ceiling that must not be exceeded, and the local social foundation that must be met for the city to remain within the doughnut or the \"safe and just space for humanity.\"\nLocal Ecological Indicators (Outer Ring):\nAir quality: [3.90]\nCarbon cycle regulation: [1.50]\nAir temperature regulation: [?]\nWater consumption and cycle: [1.06]\nFood consumption and production: [2.93]\nMaterials consumption and cycle: [1.45]\nNutrient cycle: [1.34]\nAccommodating biodiversity: [1.40]\nEnergy capture and use: [6.84]\nUrban well-being: [1.08]\nLocal Social Indicators (Inner Ring):\nMobility: [0.55]\nCulture: [0.90]\nCommunity: [0.95]\nConnectivity: [0.92]\nWater: [0.90]\nFood: [0.89]\nHousing: [0.85]\nHealth: [0.85]\nEquality in diversity: [0.91]\nSocial equity: [0.80]\nPolitical voice: [0.81]\nPeace and Justice: [0.94]\nWork: [1.00]\nIncome: [0.95]\nEnergy: [0.77]\nEducation: [0.85]\nGlobal Doughnut (Hidden): GS & GE (Global Social & Global Ecological)\nAs the first city to develop a methodology to calculate both the global ecological and global social lenses, the global doughnut shows the consequences of Barcelona's economic activity that often remain hidden due to their complexity and geographical distance. It links the city's social metabolism with the impacts occurring elsewhere. This is the doughnut that complements the local doughnut.\nGlobal Ecological Indicators (Outer Ring):\nPhosphorus fertilizer use: [7.10]\nNitrogen fertilizer use: [2.10]\nAtmospheric pollution: [?]\nNew particles pollution: [?]\nStratospheric ozone: [-]\nMaterial footprint: [4.80]\nEcological footprint: [2.70]\nLand use change: [1.50]\nWater use: [0.86]\nClimate change: [4.04]\nGlobal Social Indicators (Inner Ring):\nPrecarious income: [0.53]\nHealthcare: [0.65]\nNutrition: [0.93]\nLife expectancy: [0.88]\nLife satisfaction: [0.60]\nEmployment: [0.93]\nEquality: [0.65]\nDemocratic quality: [0.71]\nSocial support: [0.78]\nEducation: [0.76]\nEnergy access: [0.79]\nClassic Doughnut: Year-by-Year Evolution\nTracking the evolution of indicators is essential to evaluate performance and progress towards a fairer and more sustainable world. To this end, doughnut charts have been created for the years 2000, 2004, 2008, 2012, and 2015, based on the performance of the indicators selected for the global ecological and global social lenses. These charts offer a historical perspective and allow us to compare the evolution of the indicators over the years. This helps identify trends, strengths, and weaknesses, and guides the necessary actions to improve performance. Furthermore, these representations also help visualize progress towards a more balanced and sustainable development model.\nFigure 46. Year 2000 Evolution\nPhosphorus fertilizer use: [7.00]\nNitrogen fertilizer use: [2.00]\nClimate change: [5.50]\nWater use: [0.80]\nLand use change: [1.20]\nEcological footprint: [3.70]\nMaterial footprint: [3.60]\nFigure 47. Year 2004 Evolution\nPhosphorus fertilizer use: [8.90]\nNitrogen fertilizer use: [2.20]\nClimate change: [6.30]\nWater use: [0.90]\nLand use change: [1.30]\nEcological footprint: [4.00]\nMaterial footprint: [4.20]\nFigure 48. Year 2008 Evolution\nPhosphorus fertilizer use: [6.10]\nNitrogen fertilizer use: [2.10]\nClimate change: [5.30]\nWater use: [0.90]\nLand use change: [1.30]\nEcological footprint: [4.10]\nMaterial footprint: [5.20]\nFigure 49. Year 2012 Evolution\nPhosphorus fertilizer use: [6.10]\nNitrogen fertilizer use: [2.10]\nClimate change: [4.40]\nWater use: [0.70]\nLand use change: [1.30]\nEcological footprint: [3.10]\nMaterial footprint: [4.40]\nFigure 50. Year 2015 Evolution\nPhosphorus fertilizer use: [7.20]\nNitrogen fertilizer use: [2.10]\nClimate change: [4.10]\nWater use: [0.80]\nLand use change: [1.40]\nEcological footprint: [3.10]\nMaterial footprint: [4.70]\nLocal Doughnut Evolution: Trends\nThe trend local doughnut represents the evolution of local indicators over the years according to the availability of data for each of them (depending on the indicator, from between the year 2000 and 2018, up to the year 2022). If the result improves, the indicator is represented inside the doughnut. If it worsens, it is represented outside the doughnut and, in the case of social indicators, its value will be less than 1, while in the case of ecological ones, it will be greater than 1.\nTrend Values (Ecological):\nAir quality: [0.65]\nCarbon cycle regulation: [0.73]\nWater consumption and cycle: [0.78]\nFood consumption and production: [0.95]\nMaterials consumption and cycle: [0.93]\nNutrient cycle: [0.56]\nAccommodating biodiversity: [1.39]\nEnergy capture and use: [1.01]\nUrban well-being: [0.93]\nTrend Values (Social):\nMobility: [1.23]\nCulture: [1.00]\nCommunity: [0.58]\nConnectivity: [1.95]\nWater: [0.78]\nFood: [0.75]\nHousing: [1.01]\nHealth: [0.53]\nEquality in diversity: [1.01]\nSocial equity: [1.00]\nPolitical voice: [0.85]\nPeace and Justice: [1.02]\nWork: [0.92]\nIncome: [0.64]\nEnergy: [0.54]\nEducation: [1.13]\nThe indicators are presented below in a table. (Note: In the original document, colors indicate trend directions—red for worsening, blue for stability, and green for improvement).\nIndicator\nDoughnut Progress\nLocal Social\n\nRisk of water poverty (from year 2011 to 2018)\n0.82\nHouseholds suffering from some or high food insecurity (%) (from year 2006 to 2021)\n0.75\nPeople who claim to feel lonely often or very often (from year 2020 to 2022)\n0.58\nHouseholds that have a computer (laptop and desktop) (from year 2000 to 2020)\n1.95\nPopulation that does not practice any cultural activity regularly (%) (from year 2015 to 2021)\n1.00\nStudents aged 0-3 enrolled in public schools (%) (from year 2015 to 2021)\n1.16\nPeople suffering from energy poverty risk (%) (from year 2011 to 2021)\n0.54\nGINI Index (from year 2000 to 2020)\n1.00\nUnemployment rate in Barcelona (%) (from year 2004 to 2022)\n0.92\nProportion of families that allocate more than 40% of their resources to housing expenses (from year 2016 to 2019)\n1.01\nPercentage of women over 16 who have suffered a situation of gender-based violence during the last year (from year 2010 to 2016)\n1.01\nPopulation with a severe material deprivation rate (from year 2016 to 2020)\n0.64\nDeaths in traffic accidents attended by the Guàrdia Urbana (City Police) (from year 2015 to 2019)\n1.23\nProportion of people who have suffered a coexistence conflict in the last year (from year 2015 to 2020)\n1.02\nPrevalence of poor mental health or risk of psychological suffering (%) (from year 2001 to 2021)\n0.53\nPopulation with no or little interest in politics (from year 2002 to 2021)\n0.85\nLocal Ecological\n\nIEP (Common Bird Index) of native bird species (from year 2005 to 2019)\n1.39\nUrban green area / inhabitant (m²/inhab.) (from year 2000 to 2020)\n0.93\nProportion of energy consumed in Barcelona that has been generated locally with renewable resources (from year 2015 to 2017)\n1.01\nOrganic fraction collected with respect to the amount generated (%) (from year 2002 to 2021)\n0.56\nDomestic consumption of drinking water (liters/inhabitant/day) (from year 2000 to 2021)\n0.78\nMaterial recovery of municipal waste (%) (from year 2016 to 2020)\n0.93\nMeat consumption AMB (kg/person/year) (from year 2006 to 2021)\n0.95\nAnnual average concentration of NO₂ (µg/m³) (from year 2005 to 2020)\n0.65\nLocal CO₂ emissions (CO₂eq/inhab./year) [1992=100] (from year 2000 to 2018)\n0.73\nCredits & Acknowledgments\nTitle: Barcelona City Donut Copyright: ©2023 Ajuntament de Barcelona License: CC BY NC SA The contents of this publication are subject to an Attribution - NonCommercial - ShareAlike (by-nc-sa) license for non-commercial purposes and without derivative works. Copying and redistributing the material in any medium and format is permitted, provided it is not for commercial purposes; as well as remixing, transforming, and building upon the material, provided the creations are distributed under the same license as the original work. The full license can be consulted at https://creativecommons.org/licenses/by/4.0/deed.ca\nEdition: BARCELONA REGIONAL Carrer, 60, 25-27 Edifici Z. Planta 2 Sector A. Zona Franca 08040 Barcelona www.bcnregional.com\nAjuntament de Barcelona Project Coordination: Irma Ventayol, Director of the Climate Change and Sustainability Office\nMUNICIPAL TECHNICAL TEAM: Ona Riera, Marta Cuixart, Helena Barracó\nSIRESA SUPPORT: Maria Lazaro, Anna Masclans\nBarcelona Regional Project Direction: Marc Montlleó Drafting: Claudio Cattaneo, Morena Hanbury, Neus Catalan. Collaboration: Susanna Garcia, Pablo Hernández, Viktor Humpert, Daniel Lorca, Laura Martínez, Gustavo Rodríguez, and the technical and administrative team of Barcelona Regional.\nWith the support of:\nESPAI 3\nUNIVERSITAT DE BARCELONA: Daniel O'Neill, Enric Tello, Federico Demaria.\nDOUGHNUT ECONOMICS ACTION LAB: Kate Raworth, Carlota Sanz, Andrew Fanning, Erinch Sahan, Leonora Grcheva.\nDriving Core: Agenda 2030, Economic Promotion, Global Justice and International Cooperation, Social and Solidarity Economy, Barcelona Public Health Agency.\nMonitoring Committee:\nTraditional Business Associations: PIMEC, Foment del Treball, and Chamber of Commerce.\nUnions: CCOO and UGT.\nOther Business Associations: Club EMAS, Empresa i Clima Foundation, B Corporation Companies, Environmental Forum Foundation.\nEnvironmental Associations: Rezero, Depana, Ecounion, Ecologistes en Acció.\nSocial Associations: XESIS, LAFEDE (global justice), ODG - Debt in Globalization Observatory, Third Sector Table, SETEM, Food Justice, ESF.\nAcademic Experts: ICTA-UAB (environmental conflicts, climate, etc.), Institute of Marine Sciences, ISGlobal.\nCollaboration: Angels Santigosa, Annalisa Giocoli, Antonio Pasadas, Cristina Ferraté, Elena Damià, Elisenda Realp, Eva Vilaseca, Federico Dureiko, Fèlix Ortega, Giorgos Kallis, Jeremie Fosse, Jose Fernando Saz, Josep Maria Antó, Josep Maria Carrera, Laia Tresserra, Laura Diéguez, Laura Ruiz, Maria Passalacqua, Miquel Ortega, Neus Martí, Núria Carulla, Oriol Estela, Roger Carbó, Xavier Basagaña, Xavier Basora, Xavier Sabaté.\nParticipated: Barcelona Regional (Urban Development Agency)\nAcknowledgments: We thank all the people who participated in the workshops, in the transitions cycle debates, and the people interviewed throughout the whole process.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

@@ -1,0 +1,61 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "This window describes the formulation of a religious-freedom policy, including technical documentation, financial planning, and council feedback. It does not connect those activities to Doughnut Economics, so they cannot establish the institutional depth of Doughnut uptake. This finding applies only to this window.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window contains substantive evidence about religious-freedom policy but no explicit connection to Doughnut Economics. Framework-specific classifications require evidence from other corpus windows. The absence of that connection here does not establish its absence in the complete city case.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Workshops, diagnosis, strategic planning, and indicator reporting concern religious-freedom policy. No excerpt establishes that the Doughnut framework performs any of these functions.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Government bodies, a university, and religious-sector representatives participate in the policy activities described, but the window does not identify a route through which Doughnut Economics entered city governance.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.68,
+    "evidence": [
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Product Goals:\nPromote space to make visible the contributions of the religious sector in the social transformation of the territories.\nFormulate the comprehensive public policy on religious freedom."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "The substantive policy content in this window focuses on religious freedom, rights, and social participation, supporting a social-foundation orientation at the excerpt level. Its relationship to the city's Doughnut approach is unestablished, so this is a provisional contextual classification rather than a conclusion about the full case.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A space was generated with the members of the religious freedom committee of Santiago de Cali, in order to apply the 'Weaving Knowledge' (Tejiendo Saberes) Workshop of the Public Policy on religious freedom, which provided inputs for the development of the religious freedom policy in Santiago de Cali."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The policy activity described addresses religious freedom and participation within Santiago de Cali. This supports a local focus for this excerpt only. It does not establish the outward orientation of the city's Doughnut approach or rule out supply-chain or global responsibilities elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Although the window documents social-rights policy formulation and participatory activities, it does not establish that Doughnut Economics advances these activities. Assigning a Doughnut governance prototype would therefore exceed the available evidence.",
+    "secondary": null
+  }
+}

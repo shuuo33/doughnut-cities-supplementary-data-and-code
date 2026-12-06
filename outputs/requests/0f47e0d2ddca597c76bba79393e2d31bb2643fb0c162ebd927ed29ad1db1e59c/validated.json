@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The window contains substantive Nanaimo City Plan provisions, but does not explicitly connect them to Doughnut Economics. Its content also differs from the supplied C27D02 title, which refers to Greater Victoria. Codes describe the visible governance arrangements provisionally; their attribution to Doughnut uptake requires verification.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.74,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "E6.1.1 Maintain an Integrated Action Plan that brings together City-led actions for collective review and consideration."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "E6.2.1 Maintain a focused Monitoring Strategy for key indicators related to the Five City Goals."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The option to amend City Plan allows Council the flexibility to evolve in a practical manner to meet specific local needs, while still focusing on the overarching vision, goals, and policies created through the City Plan Nanaimo Relmagined process, in collaboration with the community, and approved by Council."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The visible text establishes council-approved planning, ongoing action-plan maintenance, and a monitoring strategy. These support institutional depth for City Plan, but the window does not establish that Doughnut Economics itself has this institutional status. Confidence reflects that attribution limit.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the source attribution: C27D02 is registered as A Doughnut-Shaped Recovery for Greater Victoria, while this window contains Nanaimo City Plan text. Also verify the explicit connection between these City Plan mechanisms and Doughnut Economics elsewhere in the corpus. Evidence titles and B weights follow the supplied registry; substantive classifications rely on the excerpts, not the registry.",
+  "rq1_framework_use": {
+    "confidence": 0.56,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Integrated Action Plan will be a library of actions that brings together the directions of planning efforts by all City Departments so they can be reviewed and considered together."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A Monitoring Strategy will be a separate companion document to City Plan which outlines key indicators that provide meaningful, holistic insights on progress towards our goals."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant visible use is integrated planning and coordination across departments. A substantial additional monitoring tendency includes indicators, annual checks, and five-year review. Both classifications remain provisional as modes of Doughnut use because the framework is not explicitly named in this window.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.61,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To support City Plan, we need concrete actions that the City can put in motion to make progress towards the Five City Goals."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "City Plan will be implemented through a variety of measures, including the development of new bylaws with the direct involvement of community members, landowners, and stakeholders through committees and engagement."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council, staff, and City departments hold the principal planning and implementation roles. Explicit involvement of community members and stakeholders supports a secondary collaborative tendency. These are visible governance arrangements, rather than evidence of the historical route through which Doughnut Economics entered Nanaimo.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This infrastructure is vital to supporting the economic vitality, community wellbeing, and environmental health of Nanaimo."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To ensure that new housing types and sizes support all income and accessibility groups."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To ensure new development incorporates measures for water conservation and energy efficient design that supports the actions identified in City Plan Goal 1: A Green Nanaimo."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly combines community wellbeing and environmental health, and includes both inclusive housing and resource-efficient development objectives. Ecological protection is prominent, but social objectives are sufficiently substantive to support an integrative classification within this window.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To protect property and development from the impacts of sea level rise on lands at risk of flooding, erosion, and slope failure due to sea level rise."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Financial mechanisms and community benefits include tools that help ensure that new development contributes equitably to investment in new public infrastructure so that all residents, existing and new, benefit from growth in our community."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The visible provisions focus on local resilience, development, infrastructure, ecosystems, and residents. Regional partnerships do not by themselves establish supply-chain or global responsibility. This classification is restricted to the window and does not imply that outward responsibility is absent from the complete corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.62,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The purpose is to support the City's commitment to integration and inter-departmental communication, with the goal of leveraging opportunity, investing efficiently, and maximizing community benefit through City actions."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Findings could lead to prioritization of new or existing actions in the Integrated Action Plan or completion of other studies needed to accelerate progress."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Cross-departmental coordination, action prioritization, and monitoring feedback dominate the visible governance design. Housing equity and participation are meaningful components, but do not establish a separate dominant prototype here. Attribution of this strategic governance design to Doughnut Economics remains provisional.",
+    "secondary": null
+  }
+}

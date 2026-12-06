@@ -1,0 +1,73 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "Formal planning integrates social and environmental objectives, but supplied reports establish no explicit Doughnut connection. Contextual classifications must remain distinct from verified framework uptake.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Adopt the following Multi-year Financial Planning Plan for the execution of the 2020-2023 Development Plan \"Cali, United for Life\"."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Authoritative plan provisions establish formal financing, responsibilities and evaluation. This classification describes the development plan; Doughnut institutionalisation and implementation remain unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "All supplied reports concern C34D01 without explicit Doughnut linkage. Verify framework attribution and examine registered C34D02, for which no evidence excerpts were supplied.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Across supplied reports, generic strategy, participation, budgeting and indicators lack explicit Doughnut attribution; none establishes a framework-use mode.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "with active citizen participation, and with the close collaboration of guilds and organizations, as collaborative agendas to consolidate comprehensive development."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "District-led formal planning predominates; documented collective construction supports collaboration beyond proposed partnerships. These describe governance context; Doughnut's entry route remains unverified.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "with an agroecological approach, to strengthen food security and sovereignty with a differential and gender approach."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit water, agroecology and resettlement linkages support integration; fiscal and pandemic provisions retain strong social emphasis. Doughnut-specific foundations and ceilings remain unverified.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This promotes cost savings and environmental improvement by avoiding the extraction and transport of new aggregates."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibilities centre on local and regional welfare and ecosystems. Material lifecycle benefits are acknowledged, but do not establish external-footprint accountability; international cooperation establishes no global-responsibility agenda.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Strategic administration, equity priorities and civic participation describe contextual tendencies. Without Doughnut attribution, provisional Strategic governance assignments cannot establish a framework-specific prototype.",
+    "secondary": null
+  }
+}

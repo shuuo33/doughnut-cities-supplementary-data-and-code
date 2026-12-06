@@ -1,0 +1,104 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window supports a diagnostic city portrait with explicit global responsibility, but does not establish how Doughnut Economics entered Leeds governance. Existing council strategies and partnerships are assessed by the portrait; their presence does not establish institutional adoption of the Doughnut.",
+  "city": "Leeds",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This is our first attempt to generate indicators to explore the social impact of Leeds at a global level. Through further work and conversations across the city, we will improve and expand these."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The portrait develops an initial indicator-based assessment and identifies further exploratory work. Council policies discussed in the window provide context for this assessment, but do not demonstrate that the Doughnut itself is embedded in formal strategy, implementation or recurring reporting.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Governance entry cannot be classified reliably from this window: it does not identify who initiated or governed the Doughnut portrait or establish public-authority participation in its production. The governance prototype is provisional because this window combines substantial local ecological diagnosis with an explicit global justice agenda.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We use the Environment Agency's assessment of the quality of river water as a way of creating a city snapshot."
+      },
+      {
+        "document_title": "The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Global-Social lens in this Portrait for Leeds examines the city's trade flows and supply chains, specifically mapping out its global-social footprint within these supply chains in terms of child and forced labour, air pollution, occupational safety, agricultural land appropriation and material consumption that results from the things we do and buy in Leeds."
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The framework organises city snapshots, identifies gaps in targets and performance, and estimates social and ecological impacts. Indicators principally support an initial diagnosis; the window does not establish recurring Doughnut monitoring or formal strategic incorporation.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.1,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "No excerpt establishes whether government, civic actors, collaborators or external partners introduced the Doughnut framework. References to council initiatives, university research and civic projects concern activities assessed within the portrait and cannot reliably establish the portrait's governance entry.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "High levels of waste from human activity are also a way to see negative aspects of our Doughnut approach - its impact on local biodiversity and pollution, reductions in local wellbeing, global impacts from exporting waste, and those from increasing GHG emissions."
+      },
+      {
+        "document_title": "The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "At the heart of this approach is climate justice: recognising that the people least responsible for the current climate and ecological crises are disproportionately bearing the harms and vulnerabilities from them."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The window explicitly connects ecological limits and ecosystem restoration with wellbeing, unequal access, labour conditions and climate justice. Its ecological emphasis is substantial, but the text consistently links environmental conditions to social foundations and distributional consequences.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "These global interconnections aren't usually a central area of municipal policy or strategy but are critical to honouring a city's global responsibilities."
+      },
+      {
+        "document_title": "The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Colonial legacies persist in countless ways, ranging from racialised exposure to air pollution to supply chains rooted in extractive exploitation and labour practices in countries that were previously colonised, to Leeds-based corporations who continue to support land dispossession and unfair terms of trade across the world."
+      },
+      {
+        "document_title": "The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "As with the local-ecological lens, we have adopted a consumption-based approach that explores the social implications at a global level of consumption practices in Leeds."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "The portrait explicitly assigns responsibility for colonial legacies, extractive relations, global labour harms and unequal climate impacts. Consumption and supply-chain accounting operationalise this wider justice orientation. This is strong evidence of the portrait's orientation, without establishing municipal implementation.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Our Leeds Portrait, then, intentionally takes an anti-racist and decolonising position as key objectives in creating a new safe and just space for humanity."
+      },
+      {
+        "document_title": "The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Our key aim going forward is to try and understand the totality of the global impacts of life in Leeds, as well as that which stems from its development model."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Among the predefined prototypes, global responsibility best captures the window's explicit decolonising commitments and analysis of outsourced social and ecological harms. The classification describes the portrait's proposed direction. Evidence for a corresponding implemented governance mechanism remains limited, and the extensive local ecological assessment makes this a provisional window-level judgement.",
+    "secondary": null
+  }
+}

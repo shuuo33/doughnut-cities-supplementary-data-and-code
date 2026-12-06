@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 7/8; document character range [159146, 168891).\nDocument ID: C43D03. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: West Midlands Combined Authority\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C43D01 | Inclusive Growth Framework Fundamentals | A | Other | False | True | low |\n| C43D02 | Using Doughnuts to Deliver Shared Prosperity | B | Other | False | False | high |\n| C43D03 | The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority | B | City Portrait/Report | False | False | low |\n| C43D04 | Net Zero & Environment: Community Participation Principles | B | Other | False | False | low |\n\nPolicy-text evidence:\nrkers in similar services that have the potential for insourcing can be influenced directly by policies on pay, conditions and job design.\nEE sectors that regularly supply central or local government can see steady improvement through conditions on procurement, collaboration on workforce planning, skills and productivity, and potentially sectoral forums or negotiations.\nSome EE sectors interact only sporadically with local government, e.g. at moments where they require planning approval to develop a premises to operate from, or when receiving a grant as part of an investment zone. It is vital that these opportunities for influence are used effectively, to set conditions in return for granting the use of land within the district or releasing subsidies to a company.\nSome EE sectors such as retail and hospitality are largely independent of direct public sector influence, as they do not supply local government or require regular approvals. Nonetheless, efforts can be made to influence these firms, either by offering a 'carrot' through innovation funds, sectoral forums or charters, or with the 'stick' of strong minimums in labour laws and stronger worker organising.\nRELEVANT POLICY DEVELOPMENTS\nA few important policy developments at central government level will potentially have significant effects for the EE. The instruction to the Low Pay Commission to raise the 'National Living Wage' to two-thirds of median earnings is likely to raise pay in a number of key EE sectors, as will the abolishing of the lower minimum wage rates currently applicable to 18-20 year-olds, especially in sectors like hospitality that employ a high share of the youngest employees.\nThe Employment Rights Bill (ERB) is particularly significant for the EE, containing a wide variety of potentially ambitious changes to labour laws that would affect many EE workers. This will take a few years to introduce and implement: the current timeline from the government suggests consultation in 2025, with the majority of reforms taking effect in 2026, some of these in late 2026. 155 The government's economic analysis of the potential impact of the ERB and its individual measures provides a wealth of insight into the issues the ERB aims to address. 156 We know that the impacts will be concentrated in certain sectors where job quality is currently worst, many of which are EE sectors. The provisions of the ERB would include curtailing the use of zero-hours contracts by offering people a right to guaranteed hours, reasonable notice of shifts and compensation for shift cancellation. 157 The ERB would additionally strengthen sick pay, rights to parental leave and protection against unfair dismissal, give trade unions much greater freedom to operate and establish a single enforcement body for labour laws called the Fair Work Agency.\nA further important aspect of the ERB would be its introduction of sectoral bargaining in the adult social care sector, through a Fair Pay Agreement that is expected to improve pay and conditions in that sector. This would be the first attempt by this government to introduce sectoral collective bargaining into a sector of this scale and job quality, and if successful could serve as a precedent to advocate for more sectors to be covered by future Fair Pay Agreements. There is a good case for expanding this approach into other EE sectors, 158 although the Labour Party has reduced its ambitions on this policy between 2021 and 2024. Research has proposed that sectors such as childcare, rail, construction, warehousing and cleaning are good candidates for further FPAs after adult social care. 159, 160 Sectoral agreements of this kind are a proven mechanism for raising job quality in a sector and moving firms onto a 'high road' approach to productivity, 161 as shown by the history of one of the best examples of such an agreement at present, the Joint Industry Board (JIB) for the Electrical Contracting Industry. 162 The JIB has set standards, pay and conditions in the electrical contracting industry for many years and could be a precedent to aim for in some EE sectors.\nThe combined effect of minimum wage and ERB measures will hopefully be to create an impetus for a shift towards high road approaches in EE sectors. The task for local government in this context is to be prepared to make the most of this opportunity and embed sustainable improvements to job quality.\nThere are also a range of upcoming policies to be delivered by WMCA using recently devolved powers and funding that may have potential to incorporate some aspect of support for the EE. These include: Additional flexibility in spending from the integrated settlement; Investment Zones across the WMCA aiming to catalyse major investments in frontier sectors and regeneration; Levelling Up Zones providing a funding stream through business rates retention, with various aims including making the most of new tram lines, encouraging frontier investment and regeneration, and supporting inclusive growth; An ongoing Place Pilot to make best use of public assets locally; A devolved retrofit scheme for the CA; Transport powers and an ongoing process considering options for bus franchising.\nRECOMMENDATIONS\nWe propose the following recommendations to maximise the use of available levers to better support the EE.\nCentral government level\nAdvocate for a plan for additional sectoral bargaining mechanisms to be introduced in the largest EE employer sectors or those with the lowest job quality at present. Make use of the opportunity afforded by the upcoming adult social care Fair Pay Agreement process to demonstrate the benefits of this approach. Advocate for national level tax reforms which can incentivise business to invest in their employees and programmes aimed at supporting workers with the financial and other constraints to adult education and upskilling.\nWMCA level\nUse the evidence of this report and other research to plan for which EE sectors should be targeted for sector-wide improvements in job quality and productivity (moving to a high road approach). This should consider the number of people who would benefit, the scale of the potential improvement, available policy levers and scope to incorporate interventions into existing programmes, potentially including a place-based approach in an area where a high number of workers in that EE sector are located. Develop EE economic strategies for target EE sectors, setting out the improvements in the quality of work and services that will be sought in the coming years and interventions to achieve these. These could include an assessment of the different components of job quality, service quality and productivity that need to be addressed in the sector, matched to proposals for how the CA and its member LAs will apply available policy levers over a defined timescale, with outcomes and outputs to be measured against the desired changes. The WMCA Inclusive Growth Framework is a potential foundation in which to anchor the desired impact in these sectors, in addition to the needs identified in preliminary data analysis. Explore how WMCA adult education funding can be used to give local EE employers greater security to invest in the skills of their workers, to crowd in private financing into skills funding and to alleviate the cost-of-living barrier to upskilling. Plan for how the devolved retrofit programme can be used to steadily build a local supply chain for retrofit in the city-region that delivers good quality jobs. Investigate options for creating an EE innovation fund, including by making use of or pooling proceeds from the Levelling Up Zone retained business rates. Consider how business support through Business Growth West Midlands could incorporate a focus on raising productivity and job quality in the EE. Disseminate information to teams within the WMCA on the EE, the issues affecting those working in the EE and the full range of levers available to intervene in the EE, working with them to determine opportunities for aligning their work with this focus or making greater use of levers they oversee.\nLocal authority level within WMCA\nEngage local authority planning teams to make plans to maximise the job quality benefits of upcoming property development under the Investment Zones, Levelling Up Zones and housing development, aiming to introduce conditionality in the Section 106 process to drive improvements in job quality and local spending during and after construction. Review the council-owned commercial and community properties within the LAs and the potential for these sites to be let out to EE sector firms while securing social value and job quality commitments through leases. Scope the potential for insourcing or council-owned companies to provide EE services that are currently outsourced at local authority level with higher service quality and job quality than is currently delivered.\nFurther research\nConduct a review of WMCA's investment funding streams in major economic programmes such as the Investment Zones, Levelling Up Zones and the brownfield housing funding, identifying opportunities for conditionality to improve job quality in the EE, including among EE occupations employed within frontier sector sites that will receive public subsidy. Review the opportunities and challenges that will arise from the Employment Rights Bill in key EE sectors and prepare options for how the CA will respond to support the most affected sectors to make a sustained improvement in job quality and good productivity. Conduct further research into how poor-quality work, poor-quality housing and transport options interact for people in the lowest-paid EE occupations and the areas of highest share of these jobs.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

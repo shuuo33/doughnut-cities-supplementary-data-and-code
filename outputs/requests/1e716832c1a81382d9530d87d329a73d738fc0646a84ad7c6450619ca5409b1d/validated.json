@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Evidence establishes Dublin university and civic activities; national events and a generic explainer have limited city attribution. Municipal uptake remains unresolved.",
+  "city": "Dublin",
+  "institutional_depth": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "[C11D04] Stepping into the Doughnut with Kate Raworth and IDEN",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Within the Sustainability Education Team, we have facilitated the ‘Stepping into the Doughnut’ activity many times"
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Repeated university workshops establish project activity. Lectures and civic events add advocacy; university strategy references do not establish municipal institutional embedding.",
+    "secondary": "Narrative/advocacy"
+  },
+  "researcher_review_reason": "Registry-listed A-weight plans C11D01–02 lack substantive reports here. Review their evidence before determining municipal strategy, institutional embedding, entry pathways, or outward responsibility.",
+  "rq1_framework_use": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C11D06] An Appetite for a Sustainability Mindset During Global Donut Days",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The two activities engaged a total of 65 participants with students, staff, and members of the wider community in attendance."
+      }
+    ],
+    "primary": "Participatory",
+    "rationale": "Workshops dominate documented Dublin activity; lectures and the generic explainer add vision. Formal municipal strategy cannot be assessed without substantive plan evidence.",
+    "secondary": "Vision"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "[C11D03] Creating a Flourishing Irish Society: Wellbeing, Sustainability & Doughnut Economics",
+        "evidentiary_weight": "D",
+        "quote_or_paraphrase": "An Taisce and An Taisce’s Green Campus Programme co-hosted this World Café-style interactive afternoon"
+      }
+    ],
+    "primary": "Bottom-up",
+    "rationale": "Civic convening and university outreach support provisional bottom-up entry. Government attendance does not establish collaboration; academic leadership and national scope limit city-level attribution.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C11D04] Stepping into the Doughnut with Kate Raworth and IDEN",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "ensuring our actions remain within planetary boundaries while promoting social equity."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Dublin educational practice explicitly combines planetary boundaries and social equity. National discussions, the lecture, and the generic explainer reinforce this framing without establishing municipal commitments.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.67,
+    "evidence": [
+      {
+        "document_title": "[C11D06] An Appetite for a Sustainability Mindset During Global Donut Days",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "it creates a space to discuss local sustainability actions with like minded people;"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Documented action centres locally. Global inequality, citizenship, and generic ethical supply-chain references do not establish Dublin-specific external obligations; municipal plans remain unassessed.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "[C11D04] Stepping into the Doughnut with Kate Raworth and IDEN",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "participants explore the planetary boundaries, social foundations, and plan individual and collective actions."
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "Civic networks and university workshops demonstrate participation, experiential learning, and collective action. Available reports do not establish strategic governance, equity reform, or global responsibility mechanisms.",
+    "secondary": null
+  }
+}

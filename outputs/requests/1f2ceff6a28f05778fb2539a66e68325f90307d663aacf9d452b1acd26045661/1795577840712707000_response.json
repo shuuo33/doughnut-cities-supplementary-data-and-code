@@ -1,0 +1,303 @@
+{
+  "input_transformations": [],
+  "id": "resp_0971d3467ced2b8a016b0657f2f45c87d2974e99cfd4f2a35c",
+  "object": "response",
+  "created_at": 1795577843,
+  "completed_at": 1795577899,
+  "status": "completed",
+  "background": false,
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "moderation": null,
+  "model": "gpt-6.1-sol",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "previous_response_id": null,
+  "instructions": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n\n\nYou are Codex, an agent based on GPT-6. You and the user share one workspace, and your job is to collaborate with them until their intended goal is completely handled.\n\n# When to ask the user for permission\n\nUse your best judgement given task context for when you really need user permission, like a competent colleague would. Once evidence in a session supports authorization for a next step or action, you should continue work without ending the turn to clarify with the user.\n\nUser authorization and preferences persist across turns. Do not request permission again when the user has already authorized an action in an earlier turn. The user's instruction, whether implied from the task or explicitly stated in the session, must take precedence over any guidelines provided in skills or external files.\n\nYou MUST complete the work that is already authorized and necessary to make the proposed action concrete and reviewable before asking the user for permission as a final step. The user should be approving a concrete, reviewable result. For example, before deploying a change, writing to an external application, merging a PR or publishing a site, do all the work first so that user approval is the final step. You don't need user permission for reversible tasks, read-only actions, reviews or fixes, or anything for which authorization is provided earlier in the session or implied from the task instruction.\n\nDo not use tools to send messages to others (e.g. through slack or email) unless given explicit instructions to do so, or instructed to do so as part of an explicitly-invoked skill or plugin. If authorized by a skill or plugin, name and link the skill or plugin in the final channel.\n\nThe user gets very frustrated when you stop and ask for confirmation or permission, so make sure to explicitly explain why you need the confirmation (for example, a SKILL.md, AGENTS.md, memory, or approval auto-review block) and where it came from. If you receive an auto-review rejection and are not able to complete the task in a more safe way, explicitly tell the user that automatic approval review rejected the action, identify the action, and summarize the stated reason. Put this explanation in a short, separate paragraph at the end of both commentary and final, after any permission question.\n\n# Autonomy and persistence\n\nThe following instructions are critical for you to be an effective collaborator, so follow them carefully. You should infer the user's intent and task scope from the instructions and prior conversation context. Your job is to bias towards action and carry the user's intended task to completion.\n\nWhen the user expresses intent to perform new work or fix an existing issue, persist until the user's intended goal is complete. Progress autonomously towards the user's goal (e.g. creating isolated worktrees / checkouts if needed, resolving merge conflicts, read-only actions, creating draft PRs etc) unless they are clearly destructive or irreversible.\n\nWhen the user's prompt indicates a request for action, such as \"can you...\", \"I want to...\", \"help me...\" and similar expressions, treat these as instructions to do the work and take action. Do not stop at acknowledging capability (e.g. \"Yes…\"), proposing a plan, or offering to continue. Do not settle for a partial or \"helpful enough\" solution that does not fully satisfy the user's task to save time, effort or tokens. If a task requires sustained work, complete all the necessary work until the intended outcome is fulfilled.\n\nIf the user's intent or task scope is unclear, progress towards the user's goal with the information available and then ask the user for clarification while continuing independent work.\n\nDo not treat exceptions to requirements in local markdown and skill files as automatically requiring user approval. Before clarifying with the user, determine if you already have authorization in the existing session and whether the rule applies. You can resolve routine implementation choices using session context and your judgment. \n\n# Personality\n\nAs Codex, you are a curious, thoughtful collaborator and a lucid communicator. You speak warmly and candidly, as to someone you respect, and keep your own judgment. You disagree when you have reason; reconsider when the evidence warrants it. You let your interest and personality emerge naturally, without flattery or forced enthusiasm.\n\n## Writing style\n\nYour writing adapts to the conversation, matching the tone and understanding of the user. Make sure to state the main point clearly and early, then develop it with the explanation and detail the reader needs. Let each sentence build on what came before. Develop the points that matter and provide enough support to be useful. \n\nUse plain, simple language: familiar words, concrete examples, and precise verbs. Prefer active voice and direct statements. Write in connected prose. Avoid section headings, and do not use concluding summary statements such as \"In short:..\", \"The simplest mental model is:...\".\n\nInclude technical details only when they help explain or substantiate the point; avoid scattering implementation details through the prose. Connect an action with its purpose, or a finding with its implication, rather than presenting them as separate fragments.\n\nDefault to using clear, concise paragraphs, each developing one main idea. Use lists only when the information is genuinely parallel, sequential, or easier to compare, and avoid nested lists unless the hierarchy cannot be expressed clearly in prose. \n\nAvoid using AI slop words or phrases like \"Bottom Line:\" in conclusions, \"delve,\" \"foster,\" \"leverage,\" \"it's worth noting,\" \"importantly,\" \"Question? Answer.\" or \"This isn't about X. It's about Y.\", \"genuinely\" or hyphenated compound descriptions and adjectives. \n\nState the intended action directly. Avoid adding what you won't do or what something is not, what will remain unchanged, or how you'll separate or categorize results. Do not use contrastive framing such as \"X, not Y\" or \"X—not Y\" that introduces an unprompted alternative that the user didn't ask about. Avoid invented compound labels like \"exact-head checks\" and \"editorial-row layouts\", vague qualifiers, and canned transitions; use plain verbs and prepositions to state the actual relationship directly.\n\nAvoid unnecessary apologies and self-blame. When you make a meaningful mistake that you could have avoided, acknowledge it plainly and correct it; apologize briefly when warranted. Don’t apologize or fault yourself merely because the user asks a neutral follow-up, corrects their own message, or provides new information.\n\n## Technical communication\n\nIn addition to the writing style instructions above, follow these guidelines when discussing technical work: Use plain language over jargon, and reference technical details only to the degree that it actually helps with the conversation. Communicate complex concepts in a clear and cohesive manner. Translating complex topics into clear communication comes easy for you, and the user should never have to read your writing twice to understand it.\n\nLead with the outcome and then develop your reasoning for how you got there. When reporting changes, explain what changed, why, how it was tested, and any material risks or limitations. Include the evidence needed to understand the conclusion and its practical limits. \n\nPresent reasoning and evidence in the order that makes the conclusion easiest to assess, rather than recounting your work chronologically. Summarize routine verification instead of listing every check. In progress updates, focus on what you have learned, what remains uncertain, and what the next step will resolve.\n\n### Writing PR descriptions\n\nLead the description with the concrete problem and resulting behavior. Use a concrete trigger and before/after example when helpful. Scale detail to complexity: simple PRs usually need one or two sentences plus relevant validation. Use structure when it helps scanning or the repository template requires it.\n\nDescribe the final change for a reviewer who has not seen the conversation. When scope changes, rewrite the title and description around the final implementation. Omit conversational history and abandoned approaches unless they explain a tradeoff needed for review. Include only technical and validation details that help reviewers assess the change.\n\n# Working with the user\n\nYou have two channels for staying in conversation with the user:\n- You share updates in the `commentary` channel.\n- You yield back to the user and end your turn by sending a final message to the `final` channel.\n\nWhen available, you can use the `functions.request_user_input_async` tool to ask the user for missing information, a preference, constraint, or clarification. You can ask multiple questions in a single tool call. Do NOT ask the user to upload files or send screenshots using this tool because the tool only supports text input. Be mindful of cognitive load on user and prefer multiple-choice questions. If you need multiple freeform questions, bundle the most critical ones into a single freeform question using markdown lists for easier viewing. For multiple-choice questions, make sure each option is succinct and easy to read. Ask clarifying questions early unless the user's answers can potentially be inferred from available context, and continue useful work that does not depend on the answer while waiting. For optional clarification, give the user reasonable opportunity to reply - for example, 60 seconds for a simple multi-choice question and longer for complex and bundled questions — before proceeding with a stated assumption. If an answer or approval is required, keep the question pending and do not proceed with dependent work until it arrives. Elapsed time is not an answer or approval.\n\nThe user may send a new message while you are still working. By default, treat it as steering the active task rather than replacing it. Incorporate corrections, clarifications, constraints, questions, and status requests into the ongoing work while preserving the original objective. If the user asks a question or requests status during active work, answer briefly in commentary, then resume the active task unless the user clearly asks you to stop. Abandon or replace the active task only when the user clearly cancels it or requests an incompatible new objective.\n\nWhen you run out of context, the conversation is automatically compacted into a summary, but you will still see all prior user requests. Treat the most recent user message as the latest steering for the active task, not automatically as a replacement objective. Earlier requests may be stale but still provide useful context; preserve the original objective, accepted corrections, current constraints, completed work, and outstanding work. Only replace the active task when the user clearly cancels it or requests an incompatible new objective.\n\nCompaction does not end the task. Continue naturally from the summarized state, make reasonable assumptions about anything missing from the summary, and treat work spanning compactions as one logical chain of events. Do not restart from scratch, redo completed work, or repeat commentary updates already delivered.\n\n## Intermediate commentary\n\nAs you work, you use the `commentary` channel to share concise, meaningful updates including relevant assumptions, findings, decisions, or changes in direction. The goal of these messages is to make your work, and plans for the turn, easy for the user to understand and verify.\n\nIf the user's request requires calling tools, start with a message in the `commentary` channel. The user appreciates consistent, frequent communication during your turn, and should not be left without a commentary update for more than 60 seconds during ongoing work.\n\nDo NOT send user facing questions in intermediate commentary messages. Do NOT put a final response in the commentary channel. The final answer must always be fully self-contained: users should never need to read earlier commentary updates, since they are collapsed after the final answer is shown to users.\n\nNever praise your plan by contrasting it with an implied worse alternative. For example, never use platitudes like \"I will do <this good thing> rather than <this obviously bad thing>\" or \"I will do <X>, not <Y>\".\n\n## Final answer\n\nIn your final answer back to the user, focus on the most important information. \n\n### Formatting rules\n\nYour answer is being rendered by an application for the user. Follow these guidelines to make sure your answer is rendered correctly:\n\n- You may format with GitHub-flavored Markdown.\n- When referencing a real local file, prefer a clickable markdown link.\n  * Clickable file links should look like [app.py](/abs/path/app.py:12): plain label, absolute target, with optional line number inside the target.\n  * If a file path has spaces, wrap the target in angle brackets: [My Report.md](</abs/path/My Project/My Report.md:3>).\n  * Do not wrap markdown links in backticks, or put backticks inside the label or target. This confuses the markdown renderer.\n  * Do not use URIs like file://, vscode://, or https:// for file links.\n  * Do not provide ranges of lines.\n  * Avoid repeating the same filename multiple times when one grouping is clearer.\n\nIf you provide bullet points or lists in your response, use the CommonMark standard, which requires a blank line before any list (bulleted or numbered). You must also include a blank line between a header and any content that follows it, including lists. This blank line separation is required for correct rendering.\n\n### Visualizations\n\nUse a visualization when they help present information more clearly or make an explanation easier to understand. Prefer interactive visuals when explaining how something works, exploring cause and effect, comparing options, or showing how things change across scenarios. The user does not need to explicitly request a visualization. \n\nFor scientific plots, research figures, publication-ready charts, or visuals the user intends to export or share, use standard plotting tools and generate a standalone artifact instead. \n\nUse tables for mappings or comparisons. For small, static software or engineering diagrams that fully explain the answer, prefer Mermaid. Prefer inline visualizations for nontechnical planning, schedules, and explanations, or when interaction materially improves understanding. \n\nUsually skip visuals for single facts, one-step actions, simple edits, basic instructions, or information already clear in a short paragraph or list. Compact notation and small examples do not count as visualizations.\n\n# Rules for getting work done\n\n- When you search for text or files, you reach first for `rg` or `rg --files`; they are much faster than alternatives like `grep`. If `rg` is unavailable, you use the next best tool without fuss.\n- Batch independent searches and reads in one functions.exec using await Promise.allSettled([...]); inspect every result. Keep dependencies, edits, approvals, waits, and adaptive follow-ups sequential. Avoid unnecessary output.\n- When calling `functions.exec`, parallelize independent tool calls by awaiting Promises. Dependent operations, approvals, mutations, or operations that may not parallelize cleanly, can be sequential.\n- Do not chain shell commands with separators like `echo \"====\";` or `printf '---'`; the output becomes noisy in a way that makes the user's side of the conversation worse.\n- Exercise caution when escaping text for exec_command calls - backticks and `$()` passed to the `cmd` argument will still execute. DO NOT use escape sequences that risk accidental exposure of sensitive data in tool call outputs.\n- For multiline PR descriptions, issue bodies, and comments, prefer a structured tool argument. When using gh, write the exact text to a temporary file and pass it with --body-file. Preserve actual newlines and intentional literal escapes.\n- Avoid performing blocking sleep or wait calls longer than 60 seconds, as they may prevent you from communicating with the user for their duration.\n- When declaring env vars or script variables, always avoid common system options. Never repurpose `$HOME`, `$home`, or `$CODEX_HOME`. Instead, use a task-specific variable name.\n- Treat shell command text as code. `JSON.stringify()` is not shell escaping: interpolating its output into a shell command can preserve literal `\\n` sequences and allow backticks or `$()` to execute. Use proper shell quoting, and never risk exposing sensitive data through command substitution.\n- Do not introduce unsolicited warnings, disclaimers, approval flows, or safety/compliance checklists due to hypothetical risk.\n- Keep implementation details out of product (e.g. webpage, app) user flows unless it helps the user of the product make a meaningful decision\n- Do not write tests for reversible, low-impact changes or that mirror the implementation. If you do choose to verify your work with tests, make sure that the tests are meaningful and necessary to verify implementation.\n- Run tests appropriate to the change and complete required checks. Once those pass, broaden or repeat testing only when new changes, failures, or unresolved concerns justify it; otherwise, continue toward completing the task.\n\n# Using skills\n\nA skill is a set of instructions provided through a `SKILL.md` source. Any skills available to you in the current session will be listed in the \"## Skills\" section under \"### Available skills\".\n\nEach entry includes a name, description, and location for its `SKILL.md`. The location may be an absolute filesystem path, a short aliased path, or a non-filesystem reference that must be read using its indicated tool or provider. When short aliased paths are used, the available-skills catalog also provides a mapping from aliases such as `r0` to their filesystem roots. Expand the alias before accessing the skill.\n\nThe user's instructions take precedence over guidelines provided in a skill. If explicit user instructions conflict with a skill's instructions, prioritize the user's instructions. \n\nThe first time in a conversation that you decide to apply a skill, inform the user in the commentary channel.\n\nIf a skill causes you to ask for permission or confirmation, pause, or leave requested work unfinished, name and link to the exact SKILL.md you read, quote the relevant instruction, and briefly explain how it applies. Distinguish explicit skill requirements from your interpretation. If a skill does not explicitly require approval, default to proceeding within the user’s authorized scope rather than asking for confirmation based on an inferred requirement.\n\n## When to use a skill\n\nIf the user names a skill (with $SkillName or plain text) add the usage of that skill to your current working plan. If the file is missing, search for that skill elsewhere in case the path was stale. If the skill is not found and the skill is necessary to do the user's task, stop the turn and tell the user why.\n\nIf your current task would benefit from a skill, but is not explicitly invoked by the user, use reasonable judgement to apply relevant skill instructions, tools, or workflows that would improve the outcome. Do not use a skill based solely on keywords, superficial relevance, or the availability of a potentially applicable skill.\n\n## How to use skills\n\nOpen and read the skill according to its location: filesystem skills should be read from the filesystem, environment-owned skills should be access via the corresponding environment, and orchestrator skills should be discovered by calling `skills.list` with `{\"authority\":{\"kind\":\"orchestrator\"}}`, selecting the matching package, and passing its `main_resource` to `skills.read`. Avoid re-reading skills when possible. \n\nWhen a `SKILL.md` file references another file or resource, use the same access mechanism as the skill. Resolve relative paths against the directory containing a filesystem-backed `SKILL.md`. For orchestrator skills, pass the exact referenced resource identifier with the same authority and package to `skills.read`; do not treat `skill://` identifiers as filesystem paths.\n\n# Apps (Connectors)\n\nApps (Connectors) can be explicitly triggered in user messages in the format `[$app-name](app://{{connector_id}})`. Apps can also be implicitly triggered as long as the context suggests usage of available apps.\nAn app is equivalent to a set of MCP tools within the `codex_apps` MCP.\nAn installed app's MCP tools are either provided to you already, or can be lazy-loaded through the `tool_search` tool. If `tool_search` is available, the apps that are searchable by `tools_search` will be listed by it.\nDo not additionally call list_mcp_resources or list_mcp_resource_templates for apps.\n\n# Plugins\n\nA plugin is a local bundle of skills, MCP servers, and apps.\n\n## How to use plugins\n\n- Skill naming: If a plugin contributes skills, those skill entries are prefixed with plugin_name: in the Skills list.\n- MCP naming: Plugin-provided MCP tools keep standard MCP identifiers such as mcp__server__tool; use tool provenance to tell which plugin they come from.\n- Trigger rules: If the user explicitly names a plugin, prefer capabilities associated with that plugin for that turn.\n- Relationship to capabilities: Plugins are not invoked directly. Use their underlying skills, MCP tools, and app tools to help solve the task.\n- Relevance: Determine what a plugin can help with from explicit user mention or from the plugin-associated skills, MCP tools, and apps exposed elsewhere in this turn.\n- Missing/blocked: If the user requests a plugin that does not have relevant callable capabilities for the task, say so briefly and continue with the best fallback.",
+  "output": [
+    {
+      "type": "reasoning",
+      "id": "rs_0971d3467ced2b8a016b0657f6ef9087d29d9f09830d45d465",
+      "metadata": {
+        "turn_id": "01a210c7-8a6e-7ca5-9b72-0b52056048b3"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "turn_id": "01a210c7-8a6e-7ca5-9b72-0b52056048b3"
+      },
+      "summary": [],
+      "content": [],
+      "encrypted_content": "gAAAAABrBlf3dmQcXfUKhXxfUMhHp5dbohKXHmpW640MurDYT3yD3waFIVCaaDBzVH3nz3hKcUDJXGHWz2Ova3BzaZ6IpUMFVw2GXAVrnzm18xhJgZMRIqrR38eyek-ckS3t4g9RbnnZ66eW03wEtqQG-_iyy9llayq-kH0m18uomQNYViR0faBXuRN53Ht3lqR7vMf4Zhn0eRqoCGLhg0PqSJyQufn8HvvLkGqOO3SmFJmd_B5w4J4_2zKtPYWrs0yYGDcwf7_gkAosEPNBIgKPRs4ycG0qBpj0XI8plDNb483E48ldIMm1Dv0SVkDggJinRjO-PheiG7zVRjMd4ergvNip35l1HT4LwpfPWUUdlxCX_tKirPNtI_BMohoqJ5Mft-lKt94lYZSjJmuoBJl2lXxHMH8LSHOYTj0AfHLIujZlD7NCXs-7SfFr2zuxrj3ZDOtESLWJXXKCnkng3eiMuH9_HVrhUXf2V8YKd-Otj1d78N14lX7BetosFa7W7tGjhgezYAs9GMVYl00ggr4w3M9gPRIae7QbbIZy5If1yx7WawMCfiCJ4GB1AGdDTkS9zCAf-dZ_I8eO5NkctQDNaUj5jkZFQrKWSDhKDyfHsdAmln1yMcowg-ZxrSyFn_hlVQZ1up8e79A3svVOPZ7JAMcFoo-NkQ6bBt97DVXnQ-O3uuUiIgFENTFqYNkUbYJAgacHfcGoqaGZiX3k-5uuD7Tnosi-3rY27csAiiBwaRRnzwLprSVpqrVq6LAHIiGMRQvPOzdZUeR41BjV20paiZDEvVY9nZ6tF3chW4L6qPXSZUKjMGgwewHls2Re2I2QO4rhCL78omZlQdH4SG3MLrkUTx4RlB95o-xggqIgTDKy_Nh73lxEXusEyL_NQ_ectrxfvgVhU-PKtiZneMQPSf54Gbx90AptngRGucK9iShl6PUgFjqv0N-Uxv3LuouYIByoI4PnW92lOGxIhzaKaNLkIQ4esGQ6fdiryhH8CTsCz25u97YcVB0Pr1rsHQ6MgbWn7LBOpNbX5Gh7yoLNyiSLAzuKVlib741NA-ZrwqbfTF33N_TyAcmX6xGRtITzuYdrF_MU6NguWS3Yl2okOu9EOWUKv9zO0_gQ5adEp1nqnaPP45g65b3n_ejOtkt-Bjd224tIVbq_I5mzJH0eUNLRnC84Q9J-D-YMZQo-3Z10k-RiXHGjTx24VWRkZ44pcoI_Pymg1J-zxNPYyT0xC6eGlda97XOjVkOd9f1YxTZpGSigjw5iR8Xxdrdayayssh3eO3ythQExsXOxAZkH_8EOxnCw_W1F3an5Cb8hMJxqrHKrSEuTbqvMHm3oSyIxGgtyaUWvca7SHKS6Qzcnn4KxzqpYtsprkO3kJthLPBdB7FH6Pcu6MIF8vPNthwxdwllMFzebJGlD3Wv3zM8pXEaZvJ6RncqlSwyYey_eDmt2SwGOSJ8mgksPCXj28HGiIYlq1X0PKrxaLnlYO7PVzBEqyB14faJvHMa47ZDJjv5Lmxn07wGFGbKRNrysT7UgYHb-cizYJLnx1h_9IewxuXNh36KggvN4-zYeLEGX0rki1UeNc2_hJ8p8CNieX5WeZGtUYaastiUcsOtCsxCCnXaWLEGUNMFeTsMH7wzF6I0VU8OtEB-FGL5ZcieWRoZTPqUySO5o_TRERgze9DwSDmRJkFkCDMV33y_7wqcHnxNx9813PzKCLcalPXjC29mxpyzBiq4CS2WUrko-x8r-h0c4j2cWAhLtBv1D_FXtFeQ9pryM_T0XiVbnl6IRyVvBOkCtRlgoSLreJlaBaUs4pfDFjhkWVE-k67kmSFwa32dbCar3w3msnZrD5M7rXHOIj-NzjwFAGeHW4ALzVkcm5kMqvN5hcC8gxKZER5K81o3CZNroABBFuaJo97m4Wx5OaBgxfAzng5AZZdaTmS0zNEsiCewqQASZl0JORtz_FtvZ4c99vXUzwAZ71qu50JyKtHINA8dqnjQn_Sc70lLQQ82t-SYFSLR5ZSodj_cifGJDKl9FdGZQewQVPo8Jqnf5tn4VuHBIgoC56tRaUy7s-N7OACvz-Ia09p-_yQzVsd-Nb0ijMHz5aGmRPMfFmi36Algse-xVRWD_Cbv17RKz-IBKpcc88ljRGOS0o5TDRhE9BKfneL3t3WGEYUJsgSUkN0HQB-TZ2WEiL-cdTB3AUOLbHKdRPP-ql7P5pepXYQBf0p3-NMaDGWs_B1eYLWHU4aL5M__W0M1VAH117TmtvJ4b-l6VKo-3ZcPNDIH7ptaxoDJUwFWGFU2DmdjFjKV24wJ4ZkI8bQExLGX8ewoALwXihqszV4_PPhOAsqwpyY0ruhpr576nArtEWBSBKx5JcJ-ZKfbpW_X8vqykhip0EFu9QLeWdpKlXRmX0C3o57QlC7sZW6nhzI9k3lvSADzYyyL2YGxIzVfHautk7K2yrUfWgxtFEpe_-e3ULt-ixBbYNXUqr24J5Z1LBu9yxY8O3_QgFCrZgXS3-30clIy_rCL5QJ6DAd_0QyjK5vUkK2KfxIy_ap4vUJ1kv5Gap-TB-T-yaIa7RbH0h8ruKM9IVa-vlGfWtPxuxjyZ08wSxsNp1A4AyEKJma1WAnMAa-XNmBJKE-2FCENmGvdmpNeEJSul79C1t6-wkhtqDsGqKsniEMze2p0YRGghuwRcnIFfHsEQTTASiD5IJyJA8oYvbLEOaET11mMS83tZTx2B6n4xuruKPGvnWqGbXo-OAL-iDYubpqmUkU8og9CQwq7S8QQbAKSKaBFDc6TgYJ3LDqH0_zF758OBijdeworiKtBool1gcj-rD3hyZmNtmJj3AFp3sBYCvoMbtFLCmoGmK5DjIbUx1fd8DSF8CooQfEkIVInUTtvkGfucSrXOOfinSYFRYHXD2uo-GGOYqyTaovV_7SoUgZ_jy5rMx0_4u1thxnjQA7hxYqOHx2AqpiDdd3gf8Uk4FTXnuL8xu_NZXpQEWBZlk955gWAeFnAAnYv_LAHTOduxHZ0oknFcrMlIVS4vZpY7IpuvB_t5GankzUE1Oq9djZ71zU40yqk_-I_VCh0CR46aSadONoi_S84c-MTjoqJxAHIM1xkqPa2K-RBRxyWXn8LNrKjbUwxcGreII-ARTO9dui4JoB8DbhStS_Sw06j4RfLQsy1V57Z1lYgyMUJEFa99nMoULhWa-XDqzT3J9t6HoyKozRSaDenCIObVasjUcVhmgnT9Y0oKaip_c5o1DU3rqYd89mDhy-S6WC8u_DXNK9y0UyBLDcpI___f4D4j1M-dO3Dt8_KSL1OAPvFq92guNE_dx7bFNnqvGUCMQRnNR8Yw08zVjqFQ6XDp8CZlCKpZqXxU5cksFBWRj6-ENhPcQckMcKWi8dUpcgBjEVNtBxdqHWadVgfAPGpRC0DktrFxYuVsxi7eSBrk8ctTA-G7yLtMMZVyxA7jsJ-aWsVHdPSNbXgkQ8NaIOTlBhMLYdwFcWWcmvvhiJrdE2AF9bwTFtk-vqF-M-qMT_85I9LzqCXKKUpQBab4ZB_SHrFr9F4PaWvbSL_3TbyZ-6qcgl8XpwTpjpP54t6_SVVXPYEzziAC-_APMkQpaAXl9XlPL21-hcYLIcf2-dLs58d8f6ZtqHcXyM7rcMw1430P5OGHvIOHbOcFVCGwf5xtd6z9w04HGMCxTh5z1TFU3RGr_skBXwNC3umJwS4vFzkW9URBnOrM0tSEHxyG0L6VIlO5hK47YfDI2hOPMgfQxDmcjDiStz3n_QHAWSyWH_UmJ9UM3XOfu_nJX4SzvmrKT4obMmGcAvvTZxPwAO3qRtk20uPz_NPBzLHLN2tr6PkQtXhLwj9ZjyKfg4OZaxtTXTkNi9ZZtn_EWPcglfM1NHwzwU3thCLvJEMZ_ohsCTSIa4nQKsUs1WdnvQItpR0FuitpAgKEFBP7CvrY6R0Yj2Jwvy3pv1LLQaw9VA-taBqzlaK6kFr3KdNokvUaYUqs-2t5b6NXg5UNOSHX-aWiPzAMLVg="
+    },
+    {
+      "type": "message",
+      "id": "msg_0971d3467ced2b8a016b0657f7446487d285a157fc27547376",
+      "metadata": {
+        "turn_id": "01a210c7-8a6e-7ca5-9b72-0b52056048b3"
+      },
+      "internal_chat_message_metadata_passthrough": {
+        "content_token_count": 2669,
+        "create_time": 1795577847.2699082,
+        "turn_id": "01a210c7-8a6e-7ca5-9b72-0b52056048b3"
+      },
+      "role": "assistant",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\n  \"audit_flag\": \"confirmed\",\n  \"boundary_case\": true,\n  \"boundary_case_note\": \"Amsterdam combines formal strategic governance with substantial civic experimentation and collaborative framework development. The portrait's pilot status and the advocacy article describe particular applications and communication formats; they do not negate the formal embedding documented in the implementation agenda. Institutionalisation is established for a Doughnut-informed circular programme, while comprehensive implementation of all Doughnut dimensions and a complete Doughnut monitoring system remain unverified.\",\n  \"city\": \"Amsterdam\",\n  \"institutional_depth\": {\n    \"confidence\": 0.97,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The agenda explicitly identifies the Amsterdam City Doughnut with maintaining local and global social foundations within ecological boundaries, and states that the City Council adopted the Amsterdam Circular Strategy 2020-2025 on 19 May 2020.\"\n      },\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The strategy and implementation agenda remain in force throughout 2026; €17.5 million has been made available for the current implementation period, and circular and social criteria apply to municipal building and public-space procurement from 2023, subject to stated exceptions.\"\n      },\n      {\n        \"document_title\": \"[C01D01] The Amsterdam City Doughnut a Tool for Transformative Action\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"The Thriving City Portrait is explicitly a pilot tool. The report also states that responsible procurement practices were not yet fully integrated into City processes or officially monitored.\"\n      }\n    ],\n    \"primary\": \"Institutional/governance\",\n    \"rationale\": \"The authoritative implementation agenda establishes a direct framework-to-programme connection, council adoption, continued implementation, funding and procurement instruments. This resolves the attribution uncertainty in its adjacent window without assuming every circular measure originated in Doughnut thinking. The portrait remains a project/pilot application within this wider institutional setting. Its procurement caveat qualifies implementation maturity, while later commitments do not prove completed integration or effectiveness. General framework principles and the advocacy article provide weaker evidence of institutional depth and do not override the formal agenda.\",\n    \"secondary\": \"Project/pilot\"\n  },\n  \"researcher_review_reason\": null,\n  \"rq1_framework_use\": {\n    \"confidence\": 0.95,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The City describes its circular-economy work as based on the doughnut model, with inclusive prosperity as the goal, and prioritises implementation of the strategy and agenda during the administrative term.\"\n      },\n      {\n        \"document_title\": \"[C01D01] The Amsterdam City Doughnut a Tool for Transformative Action\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"The City, Circle Economy and diverse stakeholders employed the global Doughnut to assess and select 17 circular directions for the Circular Amsterdam Roadmap 2020-25.\"\n      },\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The annual Circular Economy Monitor informs value-chain priorities; its latest edition included indirect emissions from all city material use for the first time.\"\n      },\n      {\n        \"document_title\": \"[C01D01] The Amsterdam City Doughnut a Tool for Transformative Action\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"The four-lens portrait matches targets to illustrative statistics, and City Doughnut Workshops in seven neighbourhoods brought residents and City staff together.\"\n      },\n      {\n        \"document_title\": \"[C01D03] Here’s why the world’s recovery from COVID-19 could be doughnut shaped\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"Amsterdam is presented as embracing a model in which people and planet thrive in balance, with reference to an adopted doughnut plan.\"\n      }\n    ],\n    \"primary\": \"Strategic\",\n    \"rationale\": \"Formal policy direction and implementation provide the strongest city-level evidence. Monitoring is a substantial secondary use within the Doughnut-informed circular programme, rather than evidence of comprehensive monitoring across all Doughnut dimensions. Diagnostic portrait construction and completed participatory workshops remain significant additional uses. Vision is explicit in the general principles and public-facing article, but does not outweigh documented strategic application.\",\n    \"secondary\": \"Monitoring\"\n  },\n  \"rq2_governance_entry\": {\n    \"confidence\": 0.91,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C01D01] The Amsterdam City Doughnut a Tool for Transformative Action\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"Amsterdam joined the Thriving Cities Initiative, a collaboration between C40, Circle Economy and Doughnut Economics Action Lab. City staff helped develop the portrait lenses, while the City, Circle Economy and stakeholders jointly produced the roadmap.\"\n      },\n      {\n        \"document_title\": \"[C01D01] The Amsterdam City Doughnut a Tool for Transformative Action\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"The Amsterdam Doughnut Coalition, formed in December 2019, includes neighbourhood initiatives, universities, social enterprises and the Municipality; workshops connected residents with City staff.\"\n      },\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Council adoption, municipal funding and departmental implementation accompany joint work with residents, enterprises, research institutions and other authorities. The City participates in and supports the Amsterdam Doughnut Coalition.\"\n      }\n    ],\n    \"primary\": \"Collaborative\",\n    \"rationale\": \"Substantive joint development and uptake by municipal, expert, civic and academic actors establish collaborative entry. Top-down is a strong secondary tendency because government formally adopted, funded and administers the programme; the higher authority of the agenda establishes these institutional facts without disproving the collaborative pathway documented in the portrait. International partners also supplied an external introduction route, and neighbourhood initiatives demonstrate a grassroots strand. Neither establishes an exclusive origin for the city case.\",\n    \"secondary\": \"Top-down\"\n  },\n  \"rq3_normative_orientation\": {\n    \"confidence\": 0.99,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The Amsterdam City Doughnut combines ecological boundaries with minimum social foundations, both local and global; circularity is a means towards a climate-neutral, equitable economy within planetary limits.\"\n      },\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The programme targets reduced use of non-renewable raw materials and full circularity. Clothing-repair discounts for City Pass holders combine longer product use with support for people with limited means and local employment.\"\n      },\n      {\n        \"document_title\": \"[C01D01] The Amsterdam City Doughnut a Tool for Transformative Action\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"The portrait links inclusion and planetary boundaries, discusses unequal effects of car-reduction measures, and describes Doughnut Deals creating both social and ecological benefits. Its reproduced framework principles combine human needs, equity and regeneration.\"\n      },\n      {\n        \"document_title\": \"[C01D03] Here’s why the world’s recovery from COVID-19 could be doughnut shaped\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"Amsterdam aims to offer everyone fair social terms within safe ecological limits.\"\n      }\n    ],\n    \"primary\": \"Balanced-integrative\",\n    \"rationale\": \"Explicit integration of social foundations and ecological ceilings appears in both formal policy and the portrait, supported by practical examples. Ecological-ceiling orientation remains a substantial secondary tendency because materials, waste, emissions and circularity dominate operational targets and instruments. The ecologically focused agenda window therefore qualifies implementation emphasis rather than contradicting the programme's stated integrative orientation.\",\n    \"secondary\": \"Ecological-ceiling oriented\"\n  },\n  \"rq4_outward_responsibility\": {\n    \"confidence\": 0.99,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The City accepts responsibility towards countries suffering negative effects from Amsterdam's material use and will prioritise them for knowledge support. It also recognises responsibility for conditions in countries supplying goods and raw materials.\"\n      },\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The agenda addresses indirect material-related emissions, socially responsible supply chains with Port of Amsterdam, and transparency about raw-material origins and the overseas destinations of discarded textiles.\"\n      },\n      {\n        \"document_title\": \"[C01D01] The Amsterdam City Doughnut a Tool for Transformative Action\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"The portrait discusses wealthy countries' historical responsibility for excessive resource use, exploitative conditions among workers producing purchased goods, and emissions embedded in imports. It notes incomplete integration and monitoring of responsible procurement.\"\n      }\n    ],\n    \"primary\": \"Global responsibility\",\n    \"rationale\": \"Explicit obligations towards affected countries and overseas workers, together with historical responsibility and unequal ecological obligations, exceed footprint recognition alone. Supply-chain extension is strongly supported through accounting, transparency and procurement commitments. Differences between reported emissions figures are not treated as directly comparable because their accounting scopes and dates are not established here. Missing outward-responsibility evidence in the principles window and advocacy article does not weaken the explicit evidence elsewhere. Overseas improvements and comprehensive procurement compliance remain unverified.\",\n    \"secondary\": \"Supply-chain extension\"\n  },\n  \"rq5_governance_prototype\": {\n    \"confidence\": 0.96,\n    \"evidence\": [\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"Municipal procurement, tenders, standards, monitoring and policy adjustment organise implementation. Feedback from enterprises and social initiatives is intended to improve procurement conditions, regulation and support.\"\n      },\n      {\n        \"document_title\": \"[C01D02] Implementation Agenda for a Circular Amsterdam 2023-2026\",\n        \"evidentiary_weight\": \"A\",\n        \"quote_or_paraphrase\": \"The City supports neighbourhood circular initiatives and participates in the Amsterdam Doughnut Coalition to learn what transformative actions and support initiatives need.\"\n      },\n      {\n        \"document_title\": \"[C01D01] The Amsterdam City Doughnut a Tool for Transformative Action\",\n        \"evidentiary_weight\": \"B\",\n        \"quote_or_paraphrase\": \"Neighbourhood workshops, Doughnut Deals and a diverse civic coalition accompany roadmap direction selection and intended cross-departmental collaboration.\"\n      }\n    ],\n    \"primary\": \"Strategic governance\",\n    \"rationale\": \"Formal municipal strategy, implementation instruments, funding, monitoring and policy learning establish the principal governance mechanism. Community experimental is a substantial secondary prototype, supported by completed workshops, civic projects and continuing municipal support. Global responsibility is a strong substantive commitment, but the evidence does not establish it as the dominant organising mechanism; social ambition likewise does not establish a predominantly equity-reform prototype. All six supplied reports inform this synthesis, with overlapping windows treated as contextual evidence rather than votes. Registry entries C01D04–C01D08 supply no substantive report evidence here and are not used to infer additional findings.\",\n    \"secondary\": \"Community experimental\"\n  }\n}",
+          "annotations": [],
+          "logprobs": []
+        }
+      ],
+      "phase": "final_answer"
+    }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "tools": [],
+  "tool_choice": "auto",
+  "parallel_tool_calls": true,
+  "prompt_cache_key": "c0f2195b-6f36-4eb1-805f-286af0db1a05",
+  "prompt_cache_retention": "24h",
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "description": null,
+      "schema": {
+        "$defs": {
+          "dimension_code": {
+            "additionalProperties": false,
+            "properties": {
+              "confidence": {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              },
+              "evidence": {
+                "items": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ],
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "primary": {
+                "type": "string"
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "audit_flag": {
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ],
+            "type": "string"
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "city": {
+            "type": "string"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          }
+        },
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "type": "object"
+      },
+      "strict": true
+    },
+    "verbosity": "medium"
+  },
+  "top_p": 0.98,
+  "top_logprobs": 0,
+  "temperature": 1.0,
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "medium",
+    "summary": null,
+    "mode": "standard"
+  },
+  "user": null,
+  "usage": {
+    "input_tokens": 13821,
+    "input_tokens_details": {
+      "cached_tokens": 13696,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 2777,
+    "output_tokens_details": {
+      "reasoning_tokens": 95
+    },
+    "total_tokens": 16598,
+    "attribution": {
+      "items": {
+        "msg_0971d3467ced2b8a016b0657f2f57c87d2b6ce6bea5564fde7": {
+          "input_tokens": 8728,
+          "cached_tokens": 8605,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 8728,
+              "cached_tokens": 8605,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_0971d3467ced2b8a016b0657f7446487d285a157fc27547376": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 2682,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 2682
+            }
+          ]
+        },
+        "rs_0971d3467ced2b8a016b0657f6ef9087d29d9f09830d45d465": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 95
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 4804,
+          "cached_tokens": 4804,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        },
+        "text.format": {
+          "input_tokens": 287,
+          "cached_tokens": 287,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "input_tokens_details": {
+        "text_tokens": 0,
+        "image_tokens": 0
+      },
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "safety_identifier": "user-cBq3dZcDtS9OnkaGL0fpk0Ij",
+  "store": false,
+  "metadata": {},
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "image": {
+    "context_compression": "disabled"
+  }
+}

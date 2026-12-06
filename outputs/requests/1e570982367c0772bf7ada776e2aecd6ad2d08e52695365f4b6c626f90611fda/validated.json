@@ -1,0 +1,87 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents formal municipal climate governance and civic participation but does not mention Doughnut Economics or establish its relationship to these activities. Contextual governance characteristics can be coded, while Doughnut-specific framework use, institutional depth, and governance prototype remain unascertained.",
+  "city": "Bad Nauheim",
+  "institutional_depth": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Not ascertainable",
+    "rationale": "The window establishes council adoption, planned monitoring, and recurring participation for the climate protection concept. It does not establish that Doughnut Economics is embedded in these arrangements, so a Doughnut institutional-depth classification is unsupported in this window.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review other corpus windows for an explicit connection between Doughnut Economics and the integrated climate protection concept, Climate Forum, or sustainability workshop. The contextual codes below describe the climate governance documented here and should not independently establish Doughnut uptake.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Not ascertainable",
+    "rationale": "Although the climate concept includes strategy, diagnosis, participation, and proposed monitoring, the text does not attribute any of these functions to Doughnut Economics. No framework-use code can be assigned from this window alone.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "Climate Protection in Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The concept was drawn up by the municipal climate protection manager in close cooperation with all departments of the administration, the municipal subsidiaries, the Bad Nauheim Climate Forum and an external consulting office."
+      },
+      {
+        "document_title": "Climate Protection in Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The recommendations of the Climate Forum were taken into account by the city council in its decision-making."
+      },
+      {
+        "document_title": "Climate Protection in Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In order to advise on the creation of the Integrated Climate Protection Concept (IKSK), the city of Bad Nauheim founded a climate forum in June 2023."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "The documented climate governance involves substantive joint work between municipal administration, civic actors, and external expertise, with forum recommendations informing council decisions. Municipal initiation and formal decision authority also establish a meaningful top-down tendency. These findings describe climate governance; the entry route of Doughnut Economics itself remains unverified.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Climate Protection in Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The concept shows how energy consumption and thus climate-damaging greenhouse gas emissions in Bad Nauheim can be reduced as quickly and sustainably as possible."
+      },
+      {
+        "document_title": "Climate Protection in Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In addition, it was decided that Bad Nauheim should become climate-neutral as soon as possible, by 2045 at the latest."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Energy reduction, greenhouse gas mitigation, and climate neutrality dominate this window. Participation provides a governance mechanism but does not by itself establish a social-foundation orientation. This classification concerns the supplied climate text, without implying the same balance across the complete city corpus.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Climate Protection in Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In addition to an inventory, it also contains an analysis of the potential available in the city."
+      },
+      {
+        "document_title": "Climate Protection in Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Climate Forum Bad Nauheim will continue to accompany the implementation of climate protection measures on site every six months."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The window frames analysis and implementation around municipal potential and local climate measures. It supplies no explicit evidence of supply-chain impacts or global justice responsibilities. This is a window-specific emphasis, not evidence that outward responsibility is absent elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Not ascertainable",
+    "rationale": "The climate programme has strategic and collaborative characteristics, but the window does not establish what Doughnut Economics advances within it. Assigning a Doughnut governance prototype would require an unsupported connection.",
+    "secondary": null
+  }
+}

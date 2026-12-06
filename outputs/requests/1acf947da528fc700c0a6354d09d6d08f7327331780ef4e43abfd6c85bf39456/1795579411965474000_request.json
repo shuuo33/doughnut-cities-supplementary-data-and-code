@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 19/19; document character range [202223, 208115).\nDocument ID: C34D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Santiago de Cali\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C34D01 | Cali: United for life. 2020–2023 development plan | A | Plan | False | True | high |\n| C34D02 | Informe de Gestión 2021 | B | Other | False | False | low |\n\nPolicy-text evidence:\n 54\nStrengthening in Statutory Law of Religious Freedom and Worship, Rights of Parishioners with the psychosocial team of the Secretariat of Education\n80\n22/09/21\n4173.020.14.55 71\nStrengthening in Statutory Law of religious freedom 133/1994 for the faith community International Life Mission\n25\n24/09/21\n4173.020.14.55 73\nStrengthening Central Zone coordinator of the School Coexistence Strategy of the SEM\n3\n29/09/21\n4173.020.14.55 75\nStrengthening in Statutory Law of religious freedom 133/1994 for the community El Nazareno de Pasoancho.\n19\n8/10/21\n4173.020.14.55 78\nStrengthening in the Promotion of the right to religious freedom in the coexistence manuals of the IEO REPUBLICA DE ISRAEL\n9\n11/10/21\n4173.020.14.55 80\nStrengthening in the Promotion of the right to religious freedom in the coexistence manuals of the IEO ZONA NOR ORIENTE Y ORIENTE\n11\n11/10/21\n4173.020.14.55 82\nStrengthening in Statutory Law of religious freedom 133/1994 for the IPUC El Jordán Neighborhood community.\n50\n13/10/21\n4173.020.14.55 85\nStrengthening in the Promotion of the right to religious freedom in the coexistence manuals of the CENTER AND NORTH ZONES of the CECO.\n18\n13/10/21\n4173.020.14.55 86\nStrengthening in the Promotion of the right to religious freedom Law 133/94 to the students of the Santiago de Cali University.\n92\n20/10/21\n4173.020.14.55 88\nStrengthening in the Promotion of the right to religious freedom in the coexistence manuals of the SOUTH EAST ZONE of the Secretariat of Education.\n5\n20/10/21\n4173.020.14.55 89\nStrengthening in Statutory Law of religious freedom 133/1994 for the IPUC Marroquin II Neighborhood community\n50\n2/11/21\n4173.020.14.55 91\nStrengthening in the Promotion of the right to religious freedom in the coexistence manuals of the SOUTH EAST ZONE, SOUTH, IEO 7 AGOSTO, of the Secretariat of Education.\n40\n2/11/21\n4173.020.14.55 92\nStrengthening to Activate the Comprehensive Attention Route for School Coexistence defined in Article 29 of Law 1620 of 2013 School Coexistence Committee and the definitive inclusion of the right to freedom, worship, and conscience in the school coexistence manuals of Educational Institutions. CECO South East, South Zones and IEO 7 agosto of the S.E.M.\n40\n3/11/21\n4173.020.14.55 93\nStrengthening in Statutory Law of religious freedom 133/1994 for the IPUC León XIII Neighborhood community\n50\n10/11/21\n4173.020.14.55 94\nStrengthening in Statutory Law of religious freedom 133/1994 for the IPUC Manuela Beltrán Neighborhood community.\n50\n11/11/21\n4173.020.14.55 97\nStrengthening in Statutory Law of religious freedom 133/1994 for the IPUC Nueva Base Headquarters community.\n50\n24/11/21\n4173.020.14.55 98\nStrengthening in Statutory Law of religious freedom 133/1994 for the IPUC Pasoancho Headquarters community\n50\n29/11/21\n4173.020.14.55 100\nStrengthening. Workshop #1 with the Secretariat of Peace and Citizen Culture Theme: Empathic Communication.\n74\n29/11/21\n4173.020.14.55 101\nStrengthening in Statutory Law of religious freedom 133/1994 for the Evangelical Christian Chaplains community CHAPLAINS\n50\n30/11/21\n4173.020.14.55 103\nStrengthening Workshop #2 with the Secretariat of Peace and Citizen Culture Theme: Conflict Resolution.\n65\n30/11/21\n4173.020.14.55 104\nStrengthening Community of Faith Church.\n10\n30/11/21\n4173.020.14.55 105\nStrengthening. Secretariat of Peace and Citizen Culture Theme: in legal clinics\n66\n01/12/21\n4173.020.14.55 107\nStrengthening with the chaplains.\n50\n\n\nTOTAL\n1,124\nIndicator 54030020008: Comprehensive public policy on religious freedom formulated and adopted\nResponsible: Undersecretariat of Promotion and Strengthening of Participation Project: BP-26002935 Research support for the formulation of the comprehensive public policy on religious freedom in Santiago Cali Project Goal: 1 Execution: 1 (100%)\nProduct Goals:\nPromote space to make visible the contributions of the religious sector in the social transformation of the territories.\nFormulate the comprehensive public policy on religious freedom.\nDEVELOPMENT\n1. Promote space to make visible the contributions of the religious sector in the social transformation of the territories\nA socialization space and partial delivery of characterization results of the interreligious sector was generated, with 53 attendees including students and teachers from UNICATOLICA, the University representing the educational sector before the Municipal Committee of Religious Freedom. A space was generated with the members of the religious freedom committee of Santiago de Cali, in order to apply the 'Weaving Knowledge' (Tejiendo Saberes) Workshop of the Public Policy on religious freedom, which provided inputs for the development of the religious freedom policy in Santiago de Cali.\n2. Formulate the comprehensive public policy on religious freedom\n100% of the Public Policy document: 1. The legal framework was updated. 2. The strategic plan and financial structure were articulated. 3. The conceptual framework was adjusted. 4. It has a statement of motives. 5. It has a strategic framework. It is currently in the feasibility stage.\nInterdisciplinary work was carried out to adjust the developed documents:\nIdentification and definition of the problem\nDiagnosis\nConceptual and legal framework\nObjectives\nFormulation of strategic lines\nFormulation of action plan\nFinancial aspects\nWith the above, there is a Technical Document of the Public Policy, which is in the articulation and consolidation stage as follows:\nThe legal framework was updated.\nThe strategic and financial structure plan was articulated.\nThe conceptual framework was adjusted.\nThe characterization of the sector was included.\nWithin the framework of the above; seven approach and feedback meetings have been held with Honorable District Councilors, in which they and their teams have provided recommendations regarding the draft of the strategic component of the Public Policy.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 4/14; document character range [0, 3757).\nDocument ID: C02D04. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Bad Nauheim\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C02D01 | Online Citizen Participation on Sustainability Launched (Translated) | C | Speech/Event/Workshop | True | False | low |\n| C02D02 | Sustainable Bad Nauheim - Livable and Sustainable (Translated) | B | Other | True | False | medium |\n| C02D03 | The Donut for Bad Nauheim's Future - First International Meeting | C | Speech/Event/Workshop | False | False | high |\n| C02D04 | Climate Protection in Bad Nauheim (Translated) | B | Other | True | False | medium |\n| C02D05 | Integrated Climate Protection Concept of the City of Bad Nauheim (Translated) | B | Other | True | False | medium |\n\nPolicy-text evidence:\nClimate Protection in Bad Nauheim (Translated)\nTime:\nOriginal title: Klimaschutz in Bad Nauheim\nOriginal language: German\nProvided by: Bad Nauheim Die Gesundheitsstadt\nAvailable at: https://www.bad-nauheim.de/de/lebenswert/nachhaltigkeit-klima/integriertes-klimaschutzkonzept \n\nClimate protection in Bad Nauheim – together is crucial!\nOn February 27, 2024, the Bad Nauheim city council adopted the integrated climate protection concept. In addition, it was decided that Bad Nauheim should become climate-neutral as soon as possible, by 2045 at the latest. In order to present the city's progress, climate protection monitoring is to be set up.\nCLIMATE PROTECTION IN BAD NAUHEIM – LET'S GO!\nThe first integrated climate protection concept of the city of Bad Nauheim was funded by the National Climate Initiative (NKI) of the Federal Ministry for Economic Affairs and Climate Action. The concept was drawn up by the municipal climate protection manager in close cooperation with all departments of the administration, the municipal subsidiaries, the Bad Nauheim Climate Forum and an external consulting office. The concept shows how energy consumption and thus climate-damaging greenhouse gas emissions in Bad Nauheim can be reduced as quickly and sustainably as possible. In addition to an inventory, it also contains an analysis of the potential available in the city. In addition, greenhouse gas reduction targets were defined, scenarios and action strategies were developed, and a catalogue of 42 necessary measures was compiled. The results of the \"Future Workshop: Sustainability & Climate Protection\" were also incorporated into the concept. You can download the climate protection concept below.\nNumbers | Data | Facts about the integrated climate protection concept:\nTitle \"KSI: Integrated Climate Protection Concept and Climate Protection Management in the City of Bad Nauheim – Initial Project\"\nFunding number: 67K18860\nDuration: May 2022-July 2024\nFunded by the Federal Ministry for Economic Affairs and Climate Action on the basis of a resolution of the German Bundestag. Further information on the project management agency can be found at: https://www.klimaschutz.de/kommunalrichtlinie\nClimate Forum\nBringing climate protection forward together\nIn order to advise on the creation of the Integrated Climate Protection Concept (IKSK), the city of Bad Nauheim founded a climate forum in June 2023. The participation committee is made up of key Bad Nauheim actors, which is made up of citizens, civil society actors, representatives of business and science. In a public call in mid-May 2023, interested Bad Nauheim residents were able to register for the forum.\nAt the meetings of the Climate Forum, the Bad Nauheim climate protection concept was discussed extensively and solutions to problems were worked on. The aim of the work process was to provide the city council with recommendations for the greenhouse gas reduction targets and the climate scenario. In addition, climate protection measures were developed and evaluated. These are an integral part of the integrated climate protection concept adopted by the city of Bad Nauheim. The recommendations of the Climate Forum were taken into account by the city council in its decision-making.\nThe Climate Forum Bad Nauheim will continue to accompany the implementation of climate protection measures on site every six months.\nTimeline\nMay 8, 2023\nCall for participation in the Climate Forum Bad Nauheim\nJune 5, 2023\nConstituent meeting of the Climate Forum\nJUNE 2023-JANUARY 2024\n5-6 information and working sessions to discuss the Integrated Climate Protection Concept\nFROM FEBRUARY 2024\nContinuation of the forum to accompany the implementation of climate protection measures in Bad Nauheim\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}
