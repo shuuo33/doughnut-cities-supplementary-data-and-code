@@ -1,0 +1,83 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains a general explanatory lexicon article that does not identify Dublin or describe its use of Doughnut Economics. Vision, normative orientation, and narrative depth can be characterised provisionally at the document level; they cannot establish Dublin's governance practice. Examples concerning Amsterdam, Costa Rica, and businesses are not evidence of Dublin uptake.",
+  "city": "Dublin",
+  "institutional_depth": {
+    "confidence": 0.35,
+    "evidence": [
+      {
+        "document_title": "Understanding Doughnut Economics: A Framework for Sustainable Development",
+        "evidentiary_weight": "D",
+        "quote_or_paraphrase": "Ultimately, it’s a call to action for policymakers, businesses, and individuals to join forces in building regenerative, distributive, and thriving societies and a reminder that a just future is within reach."
+      }
+    ],
+    "primary": "Narrative/advocacy",
+    "rationale": "The supplied article explains and advocates the framework. This classification describes the material in this window only. It provides no basis for determining Dublin's institutional depth, and the registry alone cannot establish formal embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The only substantive text in this window is a general framework explainer. Dublin-specific framework use, governance entry, outward responsibility, and governance prototype cannot be established. The provisional document-level codes should be reviewed against other corpus windows without treating missing evidence here as evidence of absence.",
+  "rq1_framework_use": {
+    "confidence": 0.35,
+    "evidence": [
+      {
+        "document_title": "Understanding Doughnut Economics: A Framework for Sustainable Development",
+        "evidentiary_weight": "D",
+        "quote_or_paraphrase": "Developed by economist Kate Raworth, the model challenges the pursuit of infinite growth and instead reimagines success as thriving within ecological limits while meeting societal needs."
+      },
+      {
+        "document_title": "Understanding Doughnut Economics: A Framework for Sustainable Development",
+        "evidentiary_weight": "D",
+        "quote_or_paraphrase": "It encourages policymakers, businesses, and communities to design socially fair and sustainable economies."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "The dominant use in this article is to explain a broad transformation vision and redefine economic success. References to strategy and policy applications are generic or concern other places; they do not substantiate a Strategic code for Dublin.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window does not describe how Doughnut Economics entered Dublin's governance. Addressing governments, businesses, and communities generally does not demonstrate top-down, bottom-up, collaborative, or externally introduced uptake in Dublin.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.4,
+    "evidence": [
+      {
+        "document_title": "Understanding Doughnut Economics: A Framework for Sustainable Development",
+        "evidentiary_weight": "D",
+        "quote_or_paraphrase": "The framework presents an alternative to growth-driven economics by balancing human needs with the planet’s ecological limits."
+      },
+      {
+        "document_title": "Understanding Doughnut Economics: A Framework for Sustainable Development",
+        "evidentiary_weight": "D",
+        "quote_or_paraphrase": "The space between the social foundation and ecological ceiling (the “safe and just space for humanity”) is where societies can thrive sustainably."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The article explicitly holds social needs and ecological limits together. This is clear evidence of the text's normative orientation, but only weak evidence for Dublin's orientation because no Dublin-specific priorities or actions are described.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.0,
+    "evidence": [
+      {
+        "document_title": "Understanding Doughnut Economics: A Framework for Sustainable Development",
+        "evidentiary_weight": "D",
+        "quote_or_paraphrase": "For example, companies integrate sustainable supply chain practices, reduce resource extraction, and adopt models that prioritise ethical labour and equitable wealth distribution."
+      }
+    ],
+    "primary": "Insufficient evidence",
+    "rationale": "The article discusses supply chains and ethical labour as generic corporate applications. These references are retained but do not establish Dublin's outward responsibility. Neither Supply-chain extension nor Global responsibility can be assigned to the city from this window; Local inward focus also cannot be inferred from missing city-specific evidence.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "No Dublin-specific governance activities or arrangements are described. The article's broad discussion of policy, equity, sustainability, and business applications does not establish a dominant city governance prototype.",
+    "secondary": null
+  }
+}

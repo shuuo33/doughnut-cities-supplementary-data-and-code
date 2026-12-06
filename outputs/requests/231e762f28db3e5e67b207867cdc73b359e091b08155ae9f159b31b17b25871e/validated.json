@@ -1,0 +1,73 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents a university public lecture in Dublin. It supports coding public advocacy and an integrative framing, but does not establish uptake in city governance.",
+  "city": "Dublin",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Raworth Lecture: 'Doughnut Economics - From Concept to Practice'",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Several people have asked to see a video of the public lecture she gave in UCD that day, entitled, 'Doughnut Economics - from concept to practice', and we share it here."
+      }
+    ],
+    "primary": "Narrative/advocacy",
+    "rationale": "The documented activity is a public lecture and its dissemination. The lecture title alone does not demonstrate a project, implementation mechanism, or institutional embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Evidence is limited to a university event report. Governance entry and the governance prototype cannot be established from this window, and outward responsibility is not substantively addressed. These gaps do not establish absence elsewhere in the corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Raworth Lecture: 'Doughnut Economics - From Concept to Practice'",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "In it she explains how last century's economic theories were not designed for contemporary problems like climate change - and how her doughnut economics model balances essential human needs and planetary boundaries."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "Doughnut Economics is presented as a broad alternative economic framing linking human needs and planetary boundaries. Audience attendance and online reach do not establish participatory governance or strategic application.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.25,
+    "evidence": [
+      {
+        "document_title": "Raworth Lecture: 'Doughnut Economics - From Concept to Practice'",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Almost a month has passed since University College Dublin conferred economist and Doughnut Economics author Kate Raworth(opens in a new window) with an honorary doctorate in economic sciences."
+      }
+    ],
+    "primary": "Undetermined",
+    "rationale": "The university context identifies an academic dissemination setting, but does not establish a route into city governance. A visiting speaker alone is insufficient to classify externally introduced governance uptake, and no joint work with public authorities is documented.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Raworth Lecture: 'Doughnut Economics - From Concept to Practice'",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "In it she explains how last century's economic theories were not designed for contemporary problems like climate change - and how her doughnut economics model balances essential human needs and planetary boundaries."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly describes balancing essential human needs and planetary boundaries. This supports the orientation of the lecture's framing, without establishing a corresponding municipal policy commitment.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "The window provides no substantive account of local responsibility, supply-chain impacts, or global justice. References to planetary boundaries and an international audience do not establish an outward-responsibility orientation.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "Public dissemination of the framework does not establish any of the specified governance prototypes. The window does not document strategy tools, civic experimentation, equity reform, or outward-responsibility mechanisms.",
+    "secondary": null
+  }
+}

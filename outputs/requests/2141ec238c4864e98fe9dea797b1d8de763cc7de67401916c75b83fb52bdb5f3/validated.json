@@ -1,0 +1,120 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window explicitly describes work to integrate Doughnut principles into municipal governance, but its concrete examples concern tools under development and intended school-planning use. Extensive sustainability monitoring is present, although the indicator systems are attributed to Agenda 2030 and environmental frameworks rather than explicitly to the Doughnut.",
+  "city": "Tomelilla",
+  "institutional_depth": {
+    "confidence": 0.81,
+    "evidence": [
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To become better at linking social and ecological issues more closely together, Tomelilla municipality works in various ways to integrate the Donut Model into the municipality's governance."
+      },
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Some examples are the development of tools for early planning stages where the Donut Model is to be used in the development of the new F-6 school and the development of decision support based on the principles of the Donut Model where Tomelilla collaborates with, among others, the German municipality Bad Nauheim and the British Bath and North East Somerset."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The concrete Doughnut applications are planning tools and decision support under development. The stated governance-integration effort indicates institutional ambition, but this window does not establish adoption of these tools, mandatory application, or an accountable implementation mechanism. General municipal reporting and proposed carbon-budget integration do not independently establish Doughnut institutionalisation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review the maturity of the Doughnut planning and decision-support tools against other corpus windows. This window supports strategic intent and exploratory application, but does not establish formal embedding or Doughnut-specific monitoring. The outward-responsibility classification also requires caution because procurement and cross-border safeguards appear in broader sustainability policy rather than in an explicitly Doughnut-linked application.",
+  "rq1_framework_use": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To become better at linking social and ecological issues more closely together, Tomelilla municipality works in various ways to integrate the Donut Model into the municipality's governance."
+      },
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Some examples are the development of tools for early planning stages where the Donut Model is to be used in the development of the new F-6 school and the development of decision support based on the principles of the Donut Model where Tomelilla collaborates with, among others, the German municipality Bad Nauheim and the British Bath and North East Somerset."
+      },
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "According to the Donut Model, a society is considered prosperous when the twelve social foundational conditions are met without exceeding the nine ecological boundaries."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The explicit applications concern early planning and municipal decision support, making Strategic the dominant use. Vision is a meaningful additional tendency because the model defines prosperity and frames future development priorities. The extensive indicator tables do not establish Monitoring as a Doughnut use because they are attributed to other frameworks.",
+    "secondary": "Vision"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To become better at linking social and ecological issues more closely together, Tomelilla municipality works in various ways to integrate the Donut Model into the municipality's governance."
+      },
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Some examples are the development of tools for early planning stages where the Donut Model is to be used in the development of the new F-6 school and the development of decision support based on the principles of the Donut Model where Tomelilla collaborates with, among others, the German municipality Bad Nauheim and the British Bath and North East Somerset."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The municipality is the identified actor pursuing governance integration and tool development. International municipal collaboration is explicit, but the named partners are public authorities; this alone does not establish the codebook's cross-sector Collaborative entry or show that external partners introduced the framework. The original uptake pathway remains uncertain within this window.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To achieve the Donut Model's goal of meeting all people's needs within the limits of the planet's resources, efforts are thus required that contribute to social and ecological sustainability simultaneously."
+      },
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To become better at linking social and ecological issues more closely together, Tomelilla municipality works in various ways to integrate the Donut Model into the municipality's governance."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly requires simultaneous social and ecological sustainability and identifies closer integration of these domains as the purpose of Doughnut governance work. Separate social-foundation and ecological-ceiling priorities reinforce this orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The budget reports total carbon dioxide emissions historically and visualizes the reduction in emissions required within Tomelilla's municipal geography to be in line with the Paris Agreement."
+      },
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Planning long-term and sustainably when making investments and ventures, and placing clear sustainability demands on goods and services during procurement."
+      },
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The overall goal for environmental policy is to hand over to the next generation a society where the major environmental problems have been solved, without causing increased environmental and health problems outside Sweden's borders."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Operational measures and monitoring predominantly address municipal services, residents, and territorial environmental conditions. Sustainable procurement provides a meaningful supply-chain extension. The quoted national Generational Goal acknowledges cross-border harm, but the window does not demonstrate a city-specific global justice commitment, systematic outsourcing analysis, or an operational Doughnut approach to global responsibility.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Some examples are the development of tools for early planning stages where the Donut Model is to be used in the development of the new F-6 school and the development of decision support based on the principles of the Donut Model where Tomelilla collaborates with, among others, the German municipality Bad Nauheim and the British Bath and North East Somerset."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The clearest Doughnut-specific activities advance municipal planning and decision tools. Social-policy priorities are present, but the window does not establish equity reform as a distinct dominant or additional Doughnut governance prototype. The strategic prototype describes the direction of use without implying that the tools are already institutionalised.",
+    "secondary": null
+  }
+}

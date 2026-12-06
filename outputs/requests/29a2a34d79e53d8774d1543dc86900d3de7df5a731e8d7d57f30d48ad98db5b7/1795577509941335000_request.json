@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 6/13; document character range [0, 5671).\nDocument ID: C07D04. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Brussels Capital Region\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C07D01 | Brussels Bud: Shifting the Economy Towards a Green and Just Transition | B | Other | False | False | high |\n| C07D02 | The Brussels Donut: Shifting the Economy Towards an Ecological and Fair Transition | B | Other | False | False | high |\n| C07D03 | Doughnut Portrait of the Brussels Capital Region | B | City Portrait/Report | False | False | high |\n| C07D04 | Shifting the Brussels Economy – A Doughnut Story | B | Other | False | False | high |\n| C07D05 | Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region | A | Strategy | False | True | high |\n\nPolicy-text evidence:\nShifting the Brussels Economy – A Doughnut Story\nTime: May 31, 2023\nProvided by: Barbara Trachte\nAvailable at: https://meta.eeb.org/2023/05/31/shifting-the-brussels-economy-a-doughnut-story/\nType: Magazine (Meta, European Environmental Bureau)\n\nIn response to the 2023 Beyond Growth Conference, this piece is the seventh in a weekly series that was published together on 8 May in a special issue magazine, “Imagining Europe Beyond Growth”, developed in partnership with Belgian de-growth think tank Oikos. The magazine, curated by our Senior Policy Officer for Systemic Change Nick Meynen, features 18 articles from diverse actors in the “beyond growth” sphere: from thought leaders such as Kate Raworth and Timothée Parrique to political figures and a variety of green civil society allies and EEB staff passionate about system change. Stay tuned for 1 article every week for the next eight weeks!\nA few months before the European Green Deal was published by Commission President Ursula Von der Leyen, the Brussels-Capital Region Government published its own climate roadmap, the “Brussels Green Deal,” in a way, where the Government committed to put all its public policies at the service of its ambitious climate objectives.\nAgainst this backdrop, I was honoured to become responsible for the economic portfolio and hastened to rename it the economic transition portfolio. By doing so, I wanted to signify the need for the Brussels economy to fundamentally transform itself so that it could become a partner in the coalition for ambitious climate goals rather than an obstacle.\nBut how do you do that? How do you transform a field so fundamentally entrenched with growth objectives based on exploiting environmental and human resources and embodied by the infamous Gross Domestic Product? How to make the outside world understand this willingness to change the paradigm? How do you do it appealingly? And how do we create enthusiasm and desire for transformation?\nAt approximately that time, I learned about the Doughnut Economics theory by Oxford economist Kate Raworth and became inspired. I started to dream about the potential of this concept for a territory such as the Brussels Region and how it could provide us with alternative economic instruments, which would help us embody the economic transition I knew was so desperately needed and made it tangible to Brussels economic actors.\nDespite Covid, the stars aligned as a consortium of Brussels researchers and co-creation experts, as well as Kate Raworth and her crew, teamed up to downscale the doughnut at the Brussels region level.\nWe co-created several methodologies through this experience and the participation of more than 200 regional and local public administrations, businesses, civil society, and citizens. By experimenting with these techniques, the Brussels economic operators got tools to apply the concept of Doughnut Economics at their scale, be it the public policies they draught and implemented, the products they sold, or the economic choices they made and the way they interacted with their ecosystem.\nBut the doughnut experience didn’t only help us guide the others in their transformation; it also helped us advance and deepen the economic transition of the Brussels-Capital Region. It lent us the fundamentals upon which we could draught Shifting Economy, the Brussels regional strategy for the economic transition, by demonstrating that the ecological ceilings and the social foundation—considered “negative externalities” by mainstream economists—represent the base upon which the Brussels economy could thrive. Thanks to the Doughnut experience, we decided to anchor into Shifting Economy the notion of “social and environmental exemplarity” and use it as the criteria to define whether an economic activity could be financially supported by public money.\nThis is a massive paradigm shift in economic policies—in Brussels and beyond. Should the European institutions adopt the notion of social and environmental exemplarity, many economic instruments and public policies could be reoriented to serve the European Green Deal’s objectives genuinely. Think about state aid and industrial policy, for instance: at a time when the EU is searching for a better way of helping its industry cope with external challenges and to ensure that it follows the green way, opening the aid only to the environmental and social exemplary business models would give a clear signal to which business models are needed to reach the 2050 goal of net zero. This doesn’t need a treaty change or a big revolution. This only requires the will to identify the economic activities that will be helpful in the transition and to be ambitious about them.\nAt the Brussels level, to this date, we keep unrolling the doughnut because we want to raise awareness among all the economic actors about their need to shift from doing nothing or “doing less harm” to “doing truly good” for the planet and its people. We are convinced that it is only if we can count on the action and goodwill of ALL that our impact will be sufficient to achieve the objective of thriving within a decarbonized, regenerative, circular, and inclusive economy. We will not transition with a few frontrunners. We will succeed with everybody united around a common objective. To the sceptics, we are not saying that growth is passé. We would instead emphasise what needs to be done to prosper within the “dough” of the doughnut, or, in other words, what should be done to thrive within an ecologically safe and socially just space. Working on social and environmental exemplarity is an excellent place to start. And I hope you will join us!\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

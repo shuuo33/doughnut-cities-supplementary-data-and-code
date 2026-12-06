@@ -1,0 +1,130 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window shows indicator-based monitoring linked to existing municipal targets and policies. It does not establish whether the Doughnut report itself is a formally embedded monitoring framework or an exploratory reporting project. Its extensive social-policy content also does not establish that Doughnut use caused those policies.",
+  "city": "Copenhagen",
+  "institutional_depth": {
+    "confidence": 0.57,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Note: The calculation of the proportion of renewable energy in the energy supply has been changed compared to Copenhagen's Doughnut 2023, as the method for the calculation has been adjusted."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "From the 2019 municipal plan, there is an objective that the proportion of public/social housing should make up a minimum of 20 percent of the homes in Copenhagen, a target which Copenhagen stayed above until 2018. In 2024, Copenhagen is 0.9 percentage points below the objective."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Provisionally coded as a reporting project: the window demonstrates a developed indicator exercise and continuity with a 2023 Doughnut report. References to municipal plans establish policy connections, but do not establish formal adoption, mandated recurring Doughnut reporting, or accountable implementation through the framework.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review institutional depth and governance entry against other corpus windows. This excerpt establishes monitoring activity and municipal policy connections, but provides limited evidence about who commissioned or adopted the Doughnut framework and whether reporting has formal institutional status. The governance prototype is therefore provisional.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Since 2010, the proportion of renewable energy in the energy supply has risen from 25 percent to 77 percent in 2022."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In 2022, 47 percent of Copenhageners are satisfied with the options for bicycle parking in Copenhagen, which is an increase of three percentage points since 2020. The City of Copenhagen has a target that 70 percent of Copenhageners should be satisfied with the bicycle parking options in the city by 2025. Despite the positive development, Copenhagen does not meet this target."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "[NEED FOR SOLUTIONS] Proportion of Adult Copenhageners with a Low Score on the Mental Health Scale"
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "The window predominantly tracks indicators over time, compares performance with benchmarks and municipal targets, and documents methodological changes. Explicit identification of unmet needs adds a meaningful diagnostic function.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Therefore, in the 2022-2023 carry-over agreement, it was decided that a package must be prepared for the 2024 budget with initiatives that strengthen communities and make better room for diversity to increase well-being and at the same time prevent more students from being segregated from the mainstream public school."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Source: City of Copenhagen's Child and Youth Administration and The National Well-being Survey"
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The municipality collaborates with civil society organizations to promote and support volunteer communities for the elderly."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The reporting is situated primarily within municipal administration, policy targets, and budget decisions, supporting a provisional government-led classification. Civil-society collaboration is present in service delivery, but this excerpt does not show joint introduction or governance of the Doughnut framework itself.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Decent, safe, and affordable housing. Sustainable and resilient homes are the foundation for creating thriving local communities and for reducing the risk of natural disasters and climate change."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It is a goal in the City of Copenhagen's health policy that healthy food should be available to all Copenhageners."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "According to the Climate Plan 2025, Copenhagen must have ensured an electricity production based on renewable energy that altogether exceeds the city's electricity consumption."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Housing, health, education, sanitation, food, safety, and access to community infrastructure dominate this window. Renewable energy and building energy efficiency constitute a meaningful ecological tendency, but the excerpt does not explicitly assess social foundations together with ecological ceilings sufficiently to make balanced integration dominant.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In light of the new national housing and homelessness agreement, it is important that Copenhagen succeeds in getting more homeless citizens into their own homes."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Air pollution was the cause of 440 premature deaths in 2019, corresponding to around 12 percent of all deaths in the City of Copenhagen."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The excerpt focuses on residents' needs, local services, housing conditions, and environmental health within Copenhagen. National comparisons provide benchmarks. This window supplies no substantive evidence of supply-chain responsibility or global justice; that limitation applies only to this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "79 percent of the Copenhageners who cycle in the city experience feeling safe in traffic in 2022. The City of Copenhagen's Bicycle Strategy 2011 to 2025 has a target that 90 percent should feel safe as cyclists in the city, which has not yet been achieved."
+      },
+      {
+        "document_title": "Copenhagen’s Doughnut 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Note: The calculation of the proportion of renewable energy in the energy supply has been changed compared to Copenhagen's Doughnut 2023, as the method for the calculation has been adjusted."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The strongest demonstrated governance function is performance assessment against municipal strategies and targets across policy areas. This supports a monitoring-based strategic governance prototype. Although social needs dominate the content, the excerpt does not demonstrate that Doughnut use advances a distinct equity-reform programme.",
+    "secondary": null
+  }
+}

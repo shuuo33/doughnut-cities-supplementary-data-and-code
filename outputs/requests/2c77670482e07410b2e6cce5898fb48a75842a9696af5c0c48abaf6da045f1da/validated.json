@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The unit is a National Park rather than a city. An emerging Doughnut project connects to statutory planning, but completed institutional integration remains unverified.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The doughnut is yet to be fully integrated within the sustainability appraisal methodology; however, this is an aspiration in the near term."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Explicit Doughnut evidence establishes an emerging project with intended governance embedding. The statutory management plan alone does not establish completed Doughnut institutionalisation.",
+    "secondary": "Institutional/governance"
+  },
+  "researcher_review_reason": "Verify adopted, operational Doughnut monitoring and appraisal integration, its original introduction, and whether the management plan’s global commitments directly structure Doughnut implementation.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The doughnut will help focus research and environmental monitoring and will, in the future, replace and act as the State of the Park Report."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "Monitoring and reporting are the clearest explicit Doughnut functions; existing overshoot and shortfall findings establish diagnosis. Strategic coordination is evident, while several monitoring commitments remain prospective.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "[C06D07] The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Plan is produced by the National Park Authority, however, it is developed in consultation with a range of stakeholders"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Authority-led planning and reporting provide the visible entry point. Citizen assemblies, stakeholder involvement and research partnerships support collaboration; the framework’s original introduction remains undocumented.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration of ecological ceilings and social foundations outweighs environmental-assessment emphasis. Climate, nature and ecosystem resilience remain prominent alongside housing, poverty, inequality and wellbeing.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "[C06D07] The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "our visitor economy is taking an unfair share of global carbon"
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Explicit global responsibility and unfair carbon appropriation outweigh locally focused passages. Consumption emissions and resource life cycles support supply-chain extension; operational Doughnut linkage remains uncertain.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Doughnut chiefly supports planning, assessment and monitoring coordination. Global responsibility is a substantive statutory-plan orientation, although its direct incorporation into Doughnut governance remains unverified.",
+    "secondary": "Global responsibility"
+  }
+}

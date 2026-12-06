@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 2/5; document character range [40966, 58727).\nDocument ID: C37D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Thimphu-Paro Region\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C37D01 | Thimphu Structure Plan | A | Plan | False | True | high |\n| C37D02 | Thimphu Paro Strategic Prospectus | A | Plan | False | True | low |\n\nPolicy-text evidence:\nStormwater\nPOLICY US9\nThe Stormwater policy represents a change in traditional stormwater management to contribute to a more sustainable, liveable community with thriving landscapes and healthy waterways. Management of stormwater in Thimphu will focus on the water quality of stormwater runoff, while also supporting the requirements for conveyance and flood protection.\nThe approach to stormwater will involve the principles of Water Sensitive Urban Design (WSUD). These will need to be considered on a variety of scales from individual properties through to regional catchments, and ensure they're integrated with the planning process and development policy. Through this policy, the quality of stormwater runoff will be improved, degraded waterways will return to their natural condition and water will add to the well-being, amenity and biodiversity of Thimphu.\n\nCase Study 1 At the City Centre\nChallenges at the City Core\nLand Ownership\nLand ownership in the core is a mix of public and private land. Owing to the small sized private land parcels the development has happened in a piecemeal manner.\nImpact on public realm - limited outdoor spaces for people to gather in and use\nImpact on forming a coherent and connected network of streets - lack of legibility, direct connections and accessibility\nImpact on built form - difficult to achieve a street based, urban townscape\nImpact on forming diverse character-similar point blocks with setbacks and maximum permissible height everywhere.\nChallenges at the City Core\nUnder-utilisation of land - Massing and Density\nBuildings around Norzim Lam tend to be the tallest in the city. They are typically 4-6 storeys tall.\nAreas to the east of Norzim Lam are also relatively dense with heights varying from 3-5 storeys.\nAreas to the west of Norzim Lam are of low density and height.\nChallenges at the City Core\nStreet Network\nStreets do not form continuous connections.\nHigh number of dead ends and cul-de-sacs, especially to the west of Norzim Lam.\nParking is not rationalised on a city or urban block level. Each individual building provides large areas of parking within respective compounds.\nSpace for cars take precedent over spaces for people\nThe topography provides a significant challenge to improve pedestrian linkages across the city and limit the use of cars.\nSome pedestrian EW routes exist which need to be enhanced.\nChallenges\nFailings of the existing DCR\nUnder-utilisation of land leads to lack of density, activity and vibrancy in large parts of the city core.\nWhere ownerships are fragmented and development intensified there is a lack of privacy, amenity and light for residents.\nDevelopment pattern does not form streets and spaces well - lack of enclosure and overlooking.\nLand ownership pattern combined with topography challenges form an incoherent street network, impacting accessibility through the city.\nLack of varied building typologies and no 'flex' according to specific use, context and any local character.\nLack of variety in how people can live and no 'flex' for different lifestyles and age groups.\nGeneral lack of diverse character and defined places within the city.\nLack of a pedestrian focussed public realm.\nLack of access and proximity to nature, greenspace and water.\nOpportunities\nDCR Reform\nAn urban density that provides vibrancy and diversity: that forms streets and spaces well.\nStandards for daylight, privacy and amenities for higher performance and resilience of buildings.\nA new, continuous and accessible street network that connects communities and integrates neighbourhoods with their city and its setting.\nBuilding on the existing character and activity pattern to build identity and legibility of place.\nA new public realm that prioritises people over vehicles.\nAn urban realm that promotes active travel, recreation, health and sport.\nA new Green Infrastructure that brings people closer to nature and integrates well-being, bio-diversity and resilience.\nOpportunities at the City Core\nStrategic Sites\nThere are a lot of green sites within the city core which can help deliver significant amounts of development.\nTogether these strategic sites will have a significant impact on the character, intensity and activity within the city core.\nOpportunities at the City Core\nA new living and working population\nCapacity assumptions based on Rev1 Draft TSP (issued 27th Jan)\nBringing the existing FAR at the City Core to 1.00 - 1.60.\n\nInitial areas and amounts - under ongoing review\n8,400-9,600 new jobs\nEmployment, light industrial and mixed uses(excludes non-spatial jobs)\nTotal jobs gain within City Core: \n64% office based / service sector jobs\n2% light industrial jobs\n34% retail, food & beverage jobs\nResidential uses\n6,500 - 7,500 new home: Homes gain within City Core\n20,000 - 23,000 people: Population gain within City Core\n\nRegeneration of the City Core\nA Case Study\nThe site is located west of Norzim Lam, adjacent to the Royal Boulevard and close to the Swimming Pool Complex.\nThe southern edge of the site has an urban stream running along it with an existing pedestrian pathway.\nThe site is primarily government owned with a commercial strip on the western edge that has a fragmented mix of private ownerships.\nRegeneration of the City Core\nA Case Study - the existing site\nThe site primarily has government offices within it (towards the western side) and a mixed use cluster in the east.\nThe western part of the site has low density with most of the buildings being 1-2 storeys tall.\nThe eastern part of the site under private ownership have high densities with buildings typically 4-6 storeys tall.\n\nRegeneration of the City Core\nA Case Study - the existing site\nThere is a 20m level drop across the site from west to east.\nThe vehicular movement within the site is not continuous with numerous cul de sacs and dead ends.\nThe southern edge of the site has an existing pedestrian path along the culverted water stream.\nThe site is very close to Norzim Lam with some existing east west vehicular routes.\nPublic transport links along the Royal Boulevard will greatly benefit the site, making it easily accessible from the larger city.\n\nRegeneration of the City Core - a Case Study\nExisting Gross Site Density\nLow density development\nSite area: 3.90ha (gross)\nFAR: 0.33 (gross)\nHigh density development\nSite area: 0.61ha (gross)\nFAR: 1.55 (gross)\nExisting Site Conditions\nSwimming Pool Complex\nExisting bus stops\nCulverted urban stream and pedestrian path\nExisting pedestrian crossings\nSeparate parking provisions per building\nNo frontage to the street\nHigh density mixed use\nExisting pedestrian links\nDONDRUP LAM\nJANGCHUB LAM\nDOEBUM LAM\nGENYEN LAM\nForming coherent public and private realm\nForming active frontage\nParking entrance\nMulti-level courtyards\nNew continuous tertiary network\nReal ground courtyards - big trees\nRecreation/community spaces along stream walk\nCommunity spaces within residential\nShared courtyard above decked parking\nAccommodating parking and ancillary using levels\nROYAL BOULEVARD\nDONDRUP LAM\nJANGCHUB LAM\nPreserving Bhutanese identity and culture\nStepping up the massing along the levels\nPreserving views cross and along the valley\nRoof spaces for communal use\nArticulating traditional and Bhutanese architecture\nEnclosed, green and safe shared spaces for the community\nGENYEN LAM\nDONDRUP LAM\nJANGCHUB LAM\nRetail fronatges on ground\nLight industrial along the lower ground\nOpportunity for mixed use buildings\nForming coherent character\nROYAL BOULEVARD\n\nImplementation\nCollaboration\nThere are a number of models for land ownership which could be considered.\nLandowners group – an organised forum where the landowners meet to discuss issues. Membership is voluntary and decisions are non-binding. The aim of the group is to co-ordinate interests and improve transparency.\nCollaboration agreements – a more formalised agreement where land owning parties work to a common goal. Often these agreements address issues around values (typically equalisation) across a site. A collaboration agreement is negotiated though the commitment level is relatively low.\nOptions agreements – these are agreements to buy land at a future date which is either triggered by a date or an event (such as planning permission). The option price is normally a notional sum with the landowner benefiting from land value uplift at a date in the future. For a developer, this minimises the capital at risk early in a complex project and enables them to progress.\nConsolidated ownership – This assumes full ownership by one entity. Land is pooled or acquired through negotiation or where appropriate through CPO.\n\nCase Study 2 Clock Tower Square\nScale Comparison\nClock Tower Square and Tashichho Dzong\nThe Dzong is a carefully crafted space that offers an archetype to public spaces in Thimphu.\nIt forms a well contained space with interlocking squares.\nThe lower part of clocktower square is about 68m X 40m which is comparable to the 65m X 42m space in the Dzong.\nThe clocktower square is not enclosed on all its sides.\nThe NW and SW edges can be better contained using the vacant sites there.\n\nTashichho Dzong\nSequence of Spaces\nThe inner courtyards is bounded by built form on all sides.\nThe buildings in the periphery are of lower height, thereby allowing the mountains to be visible from within the courtyards.\nThe Utse and the other taller elements have a subtle, but dynamic tension as one moves through this well contained space.\nThe views keep shifting, allowing different elements to be seen leading one through these interlocking squares.\nThe outer courtyard has a raised colonnade running around its perimeter, forming the shape of the space and a sense of enclosure.\nThis is also of a lower height of human scale, once again allowing the mountain landscape to become part of the experience.\n\nClocktower Square\nA comparison with Tashichho Dzong\nThe edges of Clocktower Square are quite loose with no sense of enclosure.\nThe sequential spaces within Tashichho Dzong have very strong enclosure and definition.\nKey views are formed and framed by buildings\nClocktower Square\nExisting condition\nClocktower Square is at a lower level with Norzim Lam raised on an upper level.\nDruk Hotel forms enclosure to the south and east.\nNorzim Lam buildings form enclosure to the west.\nThe Bank of Bhutan Building form a 'landmark' building on the Square and forms good enclosure.\nPoor ensclosure to the north and south.\nClocktower Square\nOpportunities for creating ensclosure\nThe northern and southern edges of the square need to be stronger to form a well contained and strongly defined space.\nClocktower Square\nDefining views\nThere are two key views associated with Clocktower Square\nNorzim Lam is rotated on an axis so that Wangditze is visible from within the street\nA second local view is created along Wogzin Lam, through the Square and terminating at the city gate.\nBoth views originate at the city gate.\nClocktower Square\nRetaining views\nThe lower scaled elements to the east and south of the Square allow the surrounding landscape to be a part of the experience.\nThe mountains form the backdrop and extension of the square. This has to be maintained.\nClocktower Square\nForming enclosure and threshold\nNew development and strong frontage can be introduced to the north and south of the Square.\nThis strongly defines the space on all four sides.\nNew development allows the two key views to be retained through the Square.\nThe northern development can become the 'twin' of the Bank of Bhutan Building - making an entrance/threshold into the space.\nA new building could be developed at the north of Wogzin Lam to terminate the local view.\n\nClocktower Square\nForming stronger enclosure\nA new colonnade could be introduced at upper level associated with Norzim Lam.\nCreates a public realm space at the lower level as well as a new space at upper level.\nColonnade and new southern development could incorporate vertical circulation (lifts) and grand staircases between the two levels.\nColonnade allows over views into the lower Square from Norzim Lam.\nClocktower Square\nForming a sequence of spaces\nMoving buses to Chang Lam provides the opportunity for a second public space to be created to north of Wogzin Lam.\nThese can form a 'sequence of spaces' connected by formed views and walking routes.\nNew building that terminates the local view can incorporate vertical circulation.\nStream can be daylighted, cleaned and naturalised, introducing nature into the city.\nThis second space collects people moving along the stream from east-west and forms the starting point of the north-south link to the Cultural Quarter and the Royal Parks.\nOpportunity to introduce trees into Clocktower Square at both levels - to bring additional definition, shade and nature.\nClocktower Square\nActivation at different levels\nThe multiple levels offer an opportunity to form active frontage onto Norzim Lam as well as onto Clock Tower Square at lower level.\nThis encourages more activation and makes the square a vibrant, multifunctional space.\nStorage spaces, public toilets can be accommodated behind active frontage to support events in the lower level of the Square.\n\nCase Study 3 At Kabesa/Dechencholing\nDechencholing and Kabesa\nContext\nThe two Strategic Sites identified in Dechencholing add up to 63.7 ha\nThe Kabesa LAP-1 total area is about 100 hectares (247.5 acres)\nDechencholing currently holds a significantly larger population than Kabesa:\nRev1 Draft Structure Plan\nOpportunity for a new centre at Dechencholing, creating a northern focus for local residents\nOpportunity to intensify RBG site and deliver additional housing\nDechencholing as a suburban neighbourhood creating a transition between the denser neighbourhoods to the south and the more rural neighbourhoods to the north (Kabesa)\n\nExisting (2015/2017)\nProposed Rev1 Draft TSP\nDechencholing (Source: MoWHS)\n6,490 people 1,600 homes\n+6,700 people +1,450 homes\nKabesa (Source: Kabesa SP)\n3,964 people 922 homes\n\nKabesa LAP-1 (Source: Kabesa LAP-1)\n2,600 people 600 homes\n\nDechencholing and Kabesa\nLand Ownership\nDechencholing parcels are mostly consolidated under government ownership and Crown property\nKabesa parcels are fragmented and under private ownership\nDechencholing and Kabesa\nParcel Size\nDechencholing parcels are mostly greater than 100 decimal (0.4 ha). A small area west of the RBG site within private ownership contains smaller parcels, under 50 decimals (0.2 ha).\nKabesa parcels sizes are generally smaller than 50 decimals (0.2 ha).\nDechencholing and Kabesa\nKabesa LAP-1 Constraints Mapping\nThe Kabesa LAP-1 identifies a low-hazard zone, with slopes under 17 degrees and less susceptibility to landslide and flooding hazards.\nTogether with Kamzhing plots (dry paddy fields) the low-hazard zone begins to identify land suitable for development in the LAP.\nDechencholing and Kabesa\nKabesa LAP 1 - Is this Good Growth in the Right Place?\nKabesa population projection vs. LAP-1 capacity analysis. While the Kabesa Structure Plan suggests an overall population growth of 4.1% per annum, the LAP-1 focused analysis suggests a population growth of 8.8% per annum, with a net gain of 18,873 people.\nDechencholing and Kabesa\nLand Type\nIn Kabesa, there is a greater concentration of wet paddy fields east of the river, which is an opportunity for creating riparian zones under conservation area. Dry paddy fields are interspersed with residential zones.\nLAP-1 Net Gain 18,873 people by 2040\nPopulation growth 8.8% per annum (25 years)\n\n2015\n2040\nNet Gain\nKabesa population (Kabesa SP)\n3,964 people\n10,650 people (4.1% growth per annum)\n+6,689 people\nKabesa homes (estimate)\n922 homes\n2,477 homes\n+1,555 homes\nLAP-1 population (Kabesa LAP-1)\n2,606 people\n21,479 people (8.8% growth per annum)\n+18,873 people\nLAP-1 homes (estimate)\n606 homes\n4,995 homes\n+4,389 homes\n\n\n\nUV-1 (Mixed Use) Urban Village I\n- 3 storeys max - 45% site coverage - 22% land pooling contribution\nUV-2-SUB-1 Urban Village II (Sub category 1)\n- 3 storeys max - 40% site coverage - 20% land pooling contribution\nUV-2-SUB-2 Urban Village II (Sub category 2)\n- 3 storeys max - 40% site coverage - 16% land pooling contribution\nE4 Environment 4\n- 2 storeys max - 25% site coverage - 16% land pooling contribution - Restricted development above 30% (max allowable slope 57%)\n\nDechencholing and Kabesa\nKabesa Option 1\nHigh value, low impact = higher economic potential\nCareful and compact development of up to 500 homes\nProductive/regenerative landscape\nEconomically valuable jobs\nExisting\n\nExisting (2015/2017)\nProposed Rev1 Draft TSP\nDechencholing (Source: MoWHS)\n6,490 people 1,600 homes\n+6,700 people +1,450 homes\nKabesa (Source: Kabesa SP)\n3,964 people 922 homes\n\nKabesa LAP-1 (Source: Kabesa LAP-1)\n2,600 people 600 homes\nOption 1 +2,300 people +500 homes\nDechencholing and Kabesa\nKabesa Option 2\nLower value, higher impact = lower economic potential\nComprehensive development of up to 1,000 homes\nProductive/regenerative landscape\nEconomically valuable jobs\nNew local centre, school and green/social infrastructure supporting new population of about 4,000 - 5,000 people\nExisting\n\nExisting (2015/2017)\nProposed Rev1 Draft TSP\nDechencholing (Source: MoWHS)\n6,490 people 1,600 homes\n+6,700 people +1,450 homes\nKabesa (Source: Kabesa SP)\n3,964 people 922 homes\n\nKabesa LAP-1 (Source: Kabesa LAP-1)\n2,600 people 600 homes\nOption 2 +4,600 people +1,000 homes\n\nImplementation\nKabesa\nPublic sector land acquisition\nCompulsory purchase\nDefine public benefit\nMarket value +10-20% (hope value)\nUser charges – entry fees\nThird and private sector acquisition\nPhilanthropy\nImpact investor\nCarbon sink\nPayment for Ecosystem services (flood alleviation)\nUser charges – entry fees\nTransfer Development Rights\nSending zones\nReceiving zones\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

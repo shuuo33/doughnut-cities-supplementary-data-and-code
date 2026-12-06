@@ -1,0 +1,129 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains detailed municipal climate and energy measures but no explicit reference to Doughnut Economics. It supports coding the governance context, while leaving the framework's role and institutional embedding unresolved.",
+  "city": "Bad Nauheim",
+  "institutional_depth": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The city of Bad Nauheim supports the expansion of photovoltaics with the \"100 Roofs\" solar funding program, which comprises €50,000 per year."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "So far, 75 applications have been approved and a total of €54,697 paid out."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The costs were cut during the budget deliberations for 2024 as part of consolidation."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Existing municipal funding, disbursements, assigned responsibilities, and budget decisions establish institutional depth for climate governance. Implementation remains uneven, including a biomass investment cut during budget deliberations. This classification does not establish institutionalisation of Doughnut Economics.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review against other corpus windows is needed to establish whether these climate policies explicitly implement Doughnut Economics. The present window cannot establish a framework-use mode or a definitive Doughnut governance prototype. Other codes describe the policy content visible here.",
+  "rq1_framework_use": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "No excerpt in this window explicitly identifies Doughnut Economics or connects it to the planning, participation, diagnostic, or monitoring activities described. Those activities alone cannot establish a mode of framework use.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "FB 2: Creation of KWP, provision of planning basis, adaptation of urban land-use planning, coordination."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In 2023, 17 citizens completed training as voluntary citizen solar advisors."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The training was jointly financed by the city and municipal utilities."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal departments and utilities lead planning, coordination, funding, and technical implementation. Citizen solar advice provides a meaningful collaborative tendency through an existing civic delivery role. These are governance arrangements for the climate programme; the entry route of Doughnut Economics remains unestablished.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The goal is the complete decarbonization of existing local and district heating networks by switching to renewable energy carriers (e.g., use of ambient heat, waste heat, or sector coupling)."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With the aim of making the funding accessible to all income brackets, a prospective check will be made as to whether adapting the funding guidelines is sensible and conducive."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Obligation to build photovoltaics for new and changed development plans, purchase contracts, and urban development contracts, taking social justice into account (see Measure \"Sustainable Urban Land Use Planning\")."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Decarbonisation, renewable energy, and greenhouse gas reduction dominate the window. Affordability and social justice are explicit additional considerations, supporting a secondary social orientation. The excerpts do not establish an explicit balancing of Doughnut social foundations and ecological ceilings.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The goal of the measure is to survey the biomass potential in Bad Nauheim and use it where possible. This aims in particular to increase the share of renewable heat."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To cover the potential future demand for biomass fuels, regional sources should predominantly be utilized."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The organic waste previously processed by an intermediary could remain in the Bad Nauheim municipality. The costs as well as greenhouse gases caused by transport would be eliminated."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The dominant focus is municipal and regional energy provision and emissions reduction. Biomass sourcing and transport emissions introduce a limited supply-chain consideration. Regional cooperation and sourcing do not establish global justice or systematic responsibility for outsourced impacts.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.63,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Adopting KWP results as a basis for urban land-use planning (FB 2)."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Ongoing: Monitoring total PV capacity in the city area (Dept 1)"
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The developed measures must then be incorporated into a strategic and above all economical conversion concept."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The visible policy programme centres on municipal planning, departmental responsibilities, infrastructure conversion, financing, and performance tracking. Strategic governance is therefore a provisional contextual classification. An explicit connection to Doughnut Economics is needed before confirming it as the city's Doughnut governance prototype.",
+    "secondary": null
+  }
+}

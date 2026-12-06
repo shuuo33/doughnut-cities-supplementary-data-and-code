@@ -1,0 +1,81 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains substantial municipal planning, indicators, social protection, environmental management, and participation commitments, but no explicit reference linking them to Doughnut Economics. General policy characteristics can be described; Doughnut-specific uptake, use, institutional depth, and governance prototype cannot be established from this window.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The text establishes formal municipal targets and administrative responsibilities, but provides no evidence that Doughnut Economics is embedded in those arrangements. The institutional depth of Doughnut uptake therefore remains unclassified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review other corpus windows for an explicit connection between Doughnut Economics and the development plan's indicators, administrative responsibilities, participation mechanisms, or implementation commitments. Their presence here alone does not establish framework adoption or institutionalisation.",
+  "rq1_framework_use": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Although the window contains extensive indicators, baselines, targets, and planning instruments, it does not identify these as uses of Doughnut Economics. Monitoring or Strategic framework use cannot be assigned on that basis alone.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Government responsibilities and proposed collaboration with academia and civil society describe municipal governance arrangements, but do not establish how Doughnut Economics entered city governance.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Goal Description: In the 2020-2023 period, 100% of the Flood Protection System of Eastern Cali is physically and socially improved."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "53050020014: Households with resettlement plans formulated through concertation processes and rights guarantees for households in unmitigable risk zones. (Sec. Social Housing and Habitat)"
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "53010030007: Environmental collectives of education and culture managers, with a differential and gender focus co-creating processes for environmental reconciliation and conservation of the ecological structure, operating in networks. (Admin. Dept. of Environmental Management - DAGMA)"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The visible policy content explicitly combines environmental protection and risk reduction with social improvement, housing rights, participation, and gender considerations. This supports an integrative orientation within the window, although it does not establish a Doughnut-specific normative commitment.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Goal Description: By December 2023, pollutant load discharges (BOD5) from the South and Eastern Drainage Systems into the Cauca River are reduced to 3012 tons/year."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Goal Description: In the 2020-2023 period, the solid waste recycling rate in the city of Cali will increase to 15%."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "53030010004: Participation in two (2) projects of regional impact for the promotion of sustainable water supply and environmental sanitation systems. (EMCALI)"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The visible commitments address city and regional environmental conditions and service provision. Responsible consumption, circular economy, and responsible procurement references do not explicitly establish external footprints, supply-chain impacts, or global justice obligations. This classification applies only to the window and does not imply their absence elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window demonstrates strategic municipal management alongside participation and social-environmental programmes, but does not show which governance function Doughnut Economics itself advances. Assigning a Doughnut governance prototype would require evidence from another window.",
+    "secondary": null
+  }
+}

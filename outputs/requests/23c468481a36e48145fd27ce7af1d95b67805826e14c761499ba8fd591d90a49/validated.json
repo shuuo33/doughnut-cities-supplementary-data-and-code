@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Copenhagen has an authorised and funded municipal reporting arrangement for 2023–2025, with administrative responsibilities and a route into committee consideration and budget preparation. This establishes institutional embedding within an explicitly developmental trial. Permanent adoption, comprehensive management-tool deployment, proposed secretariat arrangements, additional project-testing expenditure, and demonstrated effects on budget allocations remain unverified.",
+  "city": "Copenhagen",
+  "institutional_depth": {
+    "confidence": 0.93,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "Both supplied reports support formal municipal authorisation and recurring reporting. The second report attributes to C09D04 a 2023 budget decision allocating DKK 1.0 million annually for 2023–2025, assigned administrative responsibilities, and a committee and budget-preparation timetable. This supplies implementation evidence unavailable in the first report and resolves its uncertainty about funding for the reporting programme. It does not establish funding for a separate secretariat. The reported second annual assessment in C09D02 further supports operation of the reporting mechanism. Project/pilot remains a substantive secondary classification because the arrangement is a time-limited trial; historical proposals and broader management ambitions are not treated as implemented measures.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Both supplied aggregate coding reports were integrated, including their accounts of all four registered documents. Their overlapping coverage was not treated as independent votes. All registered sources have weight B; specific accounts of adopted decisions and operational reporting take precedence over historical proposals, while missing coverage in one report does not establish city-wide absence. Original source texts were not supplied. No quotation can therefore be verified as verbatim and contiguous, so all evidence arrays are empty. Rationales retain document-attributed summaries from the supplied reports, not verified source excerpts. Researcher review should check the original wording, particularly C09D02's global-responsibility framing and C09D04's funding, timetable, and distinction between adopted arrangements and appended proposals.",
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Monitoring",
+    "rationale": "C09D01 and C09D02 are reported to assess indicators, compare performance with targets and benchmarks, and identify social shortfalls and ecological overshoot through annual reporting. C09D04 identifies annual indicator-based status reporting as the funded implementation mechanism. Monitoring is therefore the strongest demonstrated use. Diagnostic is secondary because identifying deficits and overshoot is a substantial function of these assessments. Strategic use is also meaningful: C09D03 describes management and budgeting ambitions, and C09D04 connects reporting to potential solutions and budget notes. These links do not establish comprehensive operational use in management or actual budget allocation effects. Evolving methods and indicators qualify year-to-year comparability.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "Both reports trace uptake to political proposals, council decisions, municipal budget authorisation, and Finance Administration coordination, particularly in C09D03 and C09D04. Collaborative is secondary because development included exchanges with civic organisations, researchers, experts, DEAL, C40, and Amsterdam. The reported consultations and knowledge contributions support collaborative development, but early consultation did not jointly specify concrete indicators or thresholds, and some later expert involvement remained prospective. External advice and internal administrative coordination do not displace the documented municipal leadership of entry.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "Across C09D01–C09D04, the supplied reports describe an explicit municipal purpose of meeting social needs within planetary limits, supported by indicators and thresholds addressing both dimensions. C09D02 also reportedly discusses their interdependence and trade-offs. Detailed treatment of housing, health, inclusion, safety, and inequality supports a secondary social-foundation tendency in the assessments, without establishing social priority over ecological limits. Consultation disagreements about ecological overshoot and continuing social deficiencies qualify the implementation debate rather than overturning the integrated orientation.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.86,
+    "evidence": [],
+    "primary": "Global responsibility",
+    "rationale": "The first report attributes to C09D02 an explicit connection between affluent Copenhagen's obligations to the global community and future generations and its resource consumption's contribution to global ecological imbalance. If accurately represented, this supports Global responsibility under the codebook's transboundary-responsibility criterion. The second report's narrower Supply-chain extension classification covers C09D03 and C09D04 and does not negate the additional C09D02 evidence. Supply-chain extension is a strong secondary tendency, supported across the reports by consumption-based emissions, imports, resource use, and planetary footprints. The operational mechanism is principally external-footprint assessment; enforceable global-justice commitments or dedicated supply-chain interventions are not established. National-average proxies, uncertain planetary indicators, and evolving Copenhagen-specific accounting qualify measurement precision. The primary classification requires verification of C09D02's original wording.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.95,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "Both reports identify municipal indicator reporting, administrative coordination, committee consideration, and links to potential budget proposals as the principal governance mechanisms. C09D04's reported funded reporting trial gives institutional substance to C09D03's earlier strategic ambitions, while C09D01 and C09D02 demonstrate assessment activity. Global responsibility is a meaningful normative and diagnostic component, but the reports do not establish a distinct outward-responsibility programme. Likewise, social indicators do not establish Doughnut-led equity reform, and consultation or proposed project testing does not establish a community experimental prototype.",
+    "secondary": null
+  }
+}

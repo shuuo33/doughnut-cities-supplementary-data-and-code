@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Copenhagen.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C09D01 | Copenhagen’s Doughnut 2023 (Translated) | B | Other | True | False | high |\n| C09D02 | Copenhagen’s Doughnut 2024 (Translated) | B | Other | True | False | high |\n| C09D03 | The Doughnut Model in the City of Copenhagen (Translated) | B | Other | True | False | high |\n| C09D04 | Process for Implementing the Doughnut Model (Translated) | B | Other | True | False | high |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Copenhagen has a formally authorised municipal reporting mechanism, but the 2023–2025 annual reporting programme is explicitly a pilot. Institutionalisation is established for recurring reporting and administrative coordination; permanent adoption, funded secretariat establishment, and operational integration into budgeting or binding decisions remain unverified.\", \"city\": \"Copenhagen\", \"institutional_depth\": {\"confidence\": 0.93, \"evidence\": [], \"primary\": \"Institutional/governance\", \"rationale\": \"C09D03 reports council approval and an administrative development mandate; C09D02 reports a municipal implementation decision and a second annual report within a three-year programme. These specific accounts establish formal authorisation and recurring reporting, resolving the provisional Project/pilot classifications in windows lacking implementation context. Institutional depth remains qualified by the programme's pilot status. Approval to prepare a financing memorandum does not establish that a secretariat was funded, and ambitions for management and budgeting do not establish operational implementation.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"All four supplied reports were integrated, with overlapping windows treated as contextual evidence rather than independent votes. All registered documents have weight B; explicit accounts of decisions, mandates, and recurring reporting resolve uncertainties in narrower indicator windows. Original source texts were not supplied, and the reports label their evidence as quotations or paraphrases. Consequently, none of their passages can be verified character by character against the originals. Evidence lists are empty to avoid presenting unverified wording as exact source excerpts. Researcher review should verify source wording and any claims of implementation beyond the authorised reporting pilot.\", \"rq1_framework_use\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Monitoring\", \"rationale\": \"C09D01 and C09D02 demonstrate repeated indicator assessment, comparison with municipal targets and benchmarks, indexed shortfalls, and annual reporting. Diagnostic use is substantial through identification of unmet social needs and ecological overshoot. C09D03 additionally establishes strategic development through cross-departmental coordination and intended management and budgeting applications, but the later reporting evidence supports monitoring as the principal demonstrated use. Changes in methods and indicators limit year-to-year comparability.\", \"secondary\": \"Diagnostic\"}, \"rq2_governance_entry\": {\"confidence\": 0.97, \"evidence\": [], \"primary\": \"Top-down\", \"rationale\": \"C09D03 supplies the entry history missing from the indicator windows: political proposals, council decisions, and Finance Administration leadership established the municipal development process. C09D02 reinforces this through an implementation decision and administrative indicator selection. Collaboration with DEAL and knowledge contributions from researchers, NGOs, and civic organisations support a collaborative secondary tendency. Internal administrative collaboration and civil-society involvement in individual services do not independently establish collaborative entry.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.99, \"evidence\": [], \"primary\": \"Balanced-integrative\", \"rationale\": \"The framing in C09D01, the holistic assessment and trade-off discussion in C09D02, and the social and environmental threshold mandate in C09D03 explicitly connect social foundations with ecological ceilings. Detailed housing, health, inclusion, safety, and inequality assessments preserve a substantial social-foundation tendency. Social emphasis in particular windows does not overturn the explicit integrative orientation across the documents; indicator counts likewise do not establish normative priority.\", \"secondary\": \"Social-foundation oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.94, \"evidence\": [], \"primary\": \"Global responsibility\", \"rationale\": \"C09D02 explicitly attributes obligations toward the global community and future generations to affluent Copenhagen and connects its resource consumption to global ecological imbalance. Consumption-based emissions and planetary footprints substantiate a supply-chain extension, also present in C09D03. Local welfare and environmental-health assessments remain important, but their predominance in narrower windows does not negate explicit outward responsibility elsewhere. Earlier national-average proxies, uncertain planetary indicators, and evolving Copenhagen-specific accounting qualify measurement precision. The evidence establishes global responsibility in framing and assessment, without establishing enforceable global-justice commitments or supply-chain interventions.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.97, \"evidence\": [], \"primary\": \"Strategic governance\", \"rationale\": \"Across all supplied reports, the principal governance mechanism is municipal performance assessment against policy objectives, supported by administrative coordination and an authorised ambition to develop management and budgeting tools. C09D04 was not represented in the supplied reports, so its title alone adds no substantive evidence. Global responsibility is a meaningful normative and diagnostic component, but no dedicated outward-responsibility programme is established. Social indicators do not demonstrate Doughnut-led equity reform, and stakeholder consultation and proposed testing do not establish a community experimental prototype.\", \"secondary\": null}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Copenhagen combines formally authorised, funded annual reporting and a route into budget preparation with an explicitly developmental trial. Institutional embedding is established for the reporting process, while comprehensive use as a management tool remains unresolved. Earlier exploratory assessments and later implementation decisions describe different stages rather than mutually exclusive city-wide conditions. Proposed secretariat arrangements and project-testing expenditure must not be treated as adopted or delivered.\", \"city\": \"Copenhagen\", \"institutional_depth\": {\"confidence\": 0.94, \"evidence\": [], \"primary\": \"Institutional/governance\", \"rationale\": \"The supplied C09D03 report identifies an approved council mandate and assigned administrative responsibilities. The C09D04 implementation report provides stronger evidence of operational institutional anchoring: a 2023 budget decision, DKK 1.0 million annually for 2023–2025, annual status reporting, and a specified committee and budget-preparation timetable. These confirmed arrangements take precedence over historical proposals reproduced in the appendix. Project/pilot remains a substantive secondary classification because the funded arrangement is a trial and the 2023 model is explicitly developmental. The reports do not establish comprehensive management-tool deployment, adoption of every appended proposal, or actual effects on budget allocations.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"The original source texts were not supplied, so the reported quotations cannot be checked character by character against their sources. Evidence lists are therefore empty; the classifications integrate all three supplied coding reports, with document attribution retained in the rationales. Review should verify the original wording and distinguish the confirmed three-year reporting trial from historical two-year proposal language, proposed secretariat arrangements, and additional project-testing expenditure. C09D01 and C09D02 appear only in the registry; their substantive contents cannot be inferred from their titles.\", \"rq1_framework_use\": {\"confidence\": 0.93, \"evidence\": [], \"primary\": \"Monitoring\", \"rationale\": \"Across the reports, the initial strategic ambition develops into a more specifically authorised implementation mechanism. C09D03 and the historical material in C09D04 emphasise budgeting, management tools, and coordination across administrations, while also recording unresolved methodological barriers. The main C09D04 implementation briefing identifies annual indicator-based status reporting as the funded mechanism, making Monitoring the strongest primary classification. Strategic is secondary because reports are scheduled to inform solution proposals and budget notes. Diagnostic assessment of social shortfalls and planetary overshoot is a further substantive function within that reporting mechanism. Stakeholder interest in dialogue is retained as a qualification, but does not establish participation as the dominant framework use. The evidence establishes an authorised annual reporting arrangement rather than independently verified completion of every reporting cycle.\", \"secondary\": \"Strategic\"}, \"rq2_governance_entry\": {\"confidence\": 0.97, \"evidence\": [], \"primary\": \"Top-down\", \"rationale\": \"All three reports identify elected representatives, council decisions, the municipal budget, and Finance Administration coordination as the drivers of uptake. Collaborative is a meaningful secondary tendency because the reports document meetings with civic organisations, researchers, experts, DEAL, C40, and Amsterdam, alongside cooperation across municipal administrations. Early consultation did not include joint specification of concrete indicators or thresholds, and later expert involvement in indicator development was described prospectively. This supports consultation and collaborative development without establishing shared governing authority. External advice does not displace the documented municipal origin of the mandate.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Balanced-integrative\", \"rationale\": \"C09D03 and both C09D04 reports consistently describe an explicit effort to meet social needs within planetary limits, including development of indicators and thresholds for both dimensions. Consultation records disagreement: some participants prioritised ecological overshoot, while organisations including KVINFO and Save the Children identified continuing social deficiencies. These positions qualify the implementation debate but do not override the integrated municipal purpose or establish a dominant ecological or social secondary orientation.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.95, \"evidence\": [], \"primary\": \"Supply-chain extension\", \"rationale\": \"C09D03 explicitly connects the approach to consumption-based environmental externalities and responsibility for imports and consumption. Both C09D04 reports retain consumption-based emissions and planetary footprints. The implementation briefing qualifies their precision: planetary indicators use average-Dane proxies because Copenhagen-specific consumption inventories were considered insufficiently reliable, and the figures carry substantial uncertainty. Worldwide accountability and an expert's global perspective provide broader normative context, but the substantive mechanism remains external-footprint accounting. The supplied reports do not establish a sufficiently developed global inequality, overseas labour, extractive-relations, or global justice commitment to assign Global responsibility as a secondary code.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.96, \"evidence\": [], \"primary\": \"Strategic governance\", \"rationale\": \"The integrated case centres on municipal reporting, administrative coordination, committee consideration, and the translation of identified needs into potential budget proposals. The funded reporting trial provides institutional substance to the earlier strategic agenda while leaving comprehensive management-tool ambitions unresolved. Stakeholder dialogue, exploratory projects, social objectives, and consumption footprints are relevant components, but the reports do not establish community experimentation, equity reform, or global responsibility as a sufficiently distinct secondary governance prototype.\", \"secondary\": null}}]\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

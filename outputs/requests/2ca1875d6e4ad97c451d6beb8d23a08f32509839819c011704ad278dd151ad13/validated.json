@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Strategic use overlaps with Monitoring and Vision. The SDG-focused window provides contextual evidence; its local emphasis does not override explicit Doughnut commitments elsewhere.",
+  "city": "Amsterdam",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C01D08] City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This integrated approach fits within the broader framework of Doughnut Economics that was adopted by the city"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Explicit municipal adoption and strategic incorporation support institutional embedding. The SDG review pilot does not establish Doughnut-specific accountability, budgets or mandatory procedures.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify strategic embedding and monitoring arrangements against underlying policy texts. Both reports concern C01D08; the registry alone supplies no substantive evidence from higher-authority policies.",
+  "rq1_framework_use": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "[C01D08] City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "where the Doughnut Economy was introduced as a compass to bring material use closer to the debates on climate adaptation and energy neutrality"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Explicit strategic integration supports primacy; Doughnut-specific monitoring supports the secondary code. Collective storytelling adds Vision, while SDG indicators alone establish no additional Doughnut monitoring.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C01D08] City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "a collective effort of the city and a number of (inter)national citizen organisations"
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "Joint municipal and civic portrait preparation establishes collaboration; municipal adoption supports Top-down. Academic VLR collaboration and Raworth’s presentation provide context without establishing dominant external introduction.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C01D08] City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "an economy that provides for the basic needs of everyone, without damaging the earth beyond its ecological limits."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration of basic needs and ecological limits establishes balance. The other window’s mixed social and environmental SDGs are consistent contextual evidence.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C01D08] City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "respect the health of the whole planet and the well-being of people worldwide and not only take local interests into account."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Explicit worldwide responsibility, overseas labour conditions and consumption footprints support both codes. Local SDG review priorities do not contradict these Doughnut-specific commitments; implementation remains unverified.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "[C01D08] City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "to align our monitoring practices and also our design principles."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal strategy, monitoring and design principles establish the primary prototype. Explicit global commitments support the secondary; collaborative preparation alone does not establish community experimentation.",
+    "secondary": "Global responsibility"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The window contains detailed Nanaimo municipal policies but no explicit reference to Doughnut Economics. It supports provisional coding of policy characteristics, while their connection to Doughnut use remains unverified. The supplied document title refers to Greater Victoria although the excerpts concern Nanaimo.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.72,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.2.11 Maintain a Housing Legacy Reserve Fund for cash-in-lieu contributions negotiated with developers through rezoning and make funds available for affordable and supportive housing across all areas of the city. Review the Housing Legacy Reserve Fund Bylaw on a regular basis to ensure the funds are meeting the diverse needs of residents."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.5.1 Consider emergency management objectives, including preparedness, response, prevention, mitigation, and recovery, when developing and refining City plans, policies, bylaws, and works."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text specifies municipal funding, regulatory instruments, and integration into plans and bylaws. This supports institutional depth for the policies presented, but does not establish institutionalisation of Doughnut Economics itself or verify implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the document attribution and the connection between these municipal policies and Doughnut Economics. Framework use, governance entry, and governance prototype are provisional inferences from the policy content; this window does not explicitly document Doughnut adoption or its entry process. Findings apply only to this window.",
+  "rq1_framework_use": {
+    "confidence": 0.4,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.2.8 Use the Nanaimo Health and Housing Action Plan (2020), Affordable Housing Strategy (2018), and Housing Assessments as updated, to guide the City such that all people in Nanaimo, regardless of their background, situation, or past experiences, are able to navigate and access a full spectrum of health and housing services."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.1.6 Apply an equity and inclusion lens to assessing Crime Prevention Through Environmental Design (CPTED) and consider the needs of users from all backgrounds to prevent exclusionary and discriminatory practices when assessing and enhancing public safety and security."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant observable mode is policy direction through plans, decision lenses, and municipal instruments. Strategic is provisional because the excerpts do not explicitly identify these as uses of the Doughnut framework. Engagement references do not establish Doughnut-based participation, and survey statistics do not establish Doughnut monitoring.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.48,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.2.5 Prioritize the use of City owned land for socially beneficial uses such as affordable and supportive housing, and seek opportunities to partner with agencies and organizations that support community wellbeing."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.4.5 Continue to collaborate and partner with community organizations to support food system activities on City owned land."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "City-directed policy and control over municipal land dominate the observable governance arrangements. Continuing partnerships with community organizations support a meaningful collaborative tendency. These arrangements do not establish the historical route through which Doughnut Economics entered Nanaimo governance.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A healthy city means that all people have the opportunity to access and maintain a high standard of living - regardless of their life stage, family composition, abilities, or socio-economic status."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.4.8 Encourage the use of circular economy principles and innovations to both reduce wasted food while increasing food security."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Housing, health, safety, food access, accessibility, and inclusion dominate this window. Circular food practices provide a limited integrative element, but the excerpts do not give ecological ceilings comparable emphasis or explicitly balance them with social foundations.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Access to nourishing food for all residents, both in regular times and during emergency situations that impact people's access to food."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.2.30 Work with the Regional District of Nanaimo, neighbouring First Nations, and local governments to address regional housing needs."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibility is directed primarily toward residents and local or regional needs. Recognition of food from around the world and local Indigenous rights does not itself establish responsibility for external supply-chain impacts or global justice. This is a window-specific finding.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.59,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.2.3 Provide additional incentives to new residential development projects where a share of rental units are secured at below market rent levels, targeting low and moderate income households."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.6.11 Reduce barriers to recreation services and participation by maintaining fair and equitable fees for programs and services, and ensure recreation passes and programming are accessible to all people."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C3.2.28 Support coordination efforts to implement the Health and Housing Action Plan as updated."
+      }
+    ],
+    "primary": "Equity reform",
+    "rationale": "The dominant substantive agenda addresses affordable housing, wellbeing, and equitable access through concrete municipal policy instruments. Strategic governance is a meaningful secondary tendency through plan implementation and coordination. Attribution of this prototype to Doughnut Economics remains provisional because the framework is not named in this window.",
+    "secondary": "Strategic governance"
+  }
+}
