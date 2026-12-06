@@ -1,0 +1,2223 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Cornwall is a territorial boundary case for a city comparison: the supplied reports concern a peninsula-wide, non-metropolitan governance area.",
+  "city": "Cornwall",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "Across both supplied reports, covering C10D01–C10D07, institutional embedding is supported by Cabinet decision assessments, officer and project-manager responsibilities, senior approval, integration with impact assessment, and formal planning and reporting arrangements. The weight-A Cornwall Plan and Annual Review provide the strongest support through an outcomes framework, a Doughnut dashboard, strategic convenors and corrective-action responsibilities. C10D07 supplies evidence of an annual review beyond the earlier report's prospective reporting arrangements, resolving that earlier evidence gap. It does not establish a sustained reporting series or demonstrated policy effectiveness. Reports that the wheel sometimes entered project planning too late, and that refreshed dashboard measures included baselines, qualify implementation consistency and maturity without overturning institutional embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Both supplied integrated reports were used, together covering C10D01–C10D07. Weight-A C10D03 and C10D07 were prioritised for formal strategy, outcomes, monitoring and delivery arrangements; weight-B accounts support operational decision-tool use, while speech-based claims remain subordinate to corroborating sources. Original source texts were not supplied, so no quotation could be checked for verbatim, contiguous occurrence. All evidence arrays are therefore empty, and the classifications remain grounded in the supplied report summaries pending source verification. Review should particularly verify outward geographical responsibility, the historical entry pathway, and the consistency and maturity of implementation. Earlier statements about unavailable documents or unverified annual reporting are evidence limitations of the earlier report, not city-wide findings, and are updated using the later report.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [],
+    "primary": "Strategic",
+    "rationale": "The Development and Decision Wheel is consistently described as a tool for project design, policy appraisal, Cabinet decisions, mitigation and coordination across departments. The formal plan and its annual review establish substantial Monitoring use through indicators, outcome mapping, a dashboard and reporting linked to responsible convenors and corrective action. These higher-authority monitoring arrangements complement the operational strategic application. Diagnostic assessment of impacts, gaps and trade-offs is also present within appraisal and monitoring. Consultation and partnership activity do not establish Doughnut-organised participation as the dominant use. The 2023 review strengthens evidence of reporting, while baseline measures and prospective carbon-accounting claims do not establish long-running progress series.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.9,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "Accounts of administrative uptake locate the wheel within council climate priorities, senior leadership, Cabinet processes, staff training and assigned officer responsibilities. Collaborative is a substantive secondary tendency: the weight-A plan and annual review describe partnership leadership, joint revision of aims and metrics, and shared delivery, while other reports describe methodological and university collaboration. These sources address different stages and institutional settings. Their higher authority establishes collaborative planning and delivery without demonstrating that partners originally introduced the framework. The complete historical introduction pathway remains incompletely documented; grassroots-led or primarily external introduction is not established.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "The formal plan, annual review and operational accounts explicitly combine social foundations with ecological ceilings. Housing, inclusion, fairness, health and wellbeing sit alongside climate, resources and environmental protection, with equality assessment incorporated into decision processes. An Ecological-ceiling oriented secondary tendency is supported by the climate-emergency impetus and efforts to give environmental concerns a formal place in decisions. This is a qualified emphasis within an integrated framework; the higher-authority plan and review do not support replacing the balanced primary classification with a single-sided orientation.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.81,
+    "evidence": [],
+    "primary": "Local inward focus",
+    "rationale": "The substantive assessment and outcome arrangements described across the reports focus predominantly on Cornwall's residents, services, workforce, economy, environment and territorial emissions. The weight-A plan and annual review provide affirmative support for that territorial emphasis. References to planetary boundaries, a thriving planet, electricity consumption or local purchasing do not by themselves establish assessment of external footprints, supply-chain harms or global justice obligations. C10D06's undetermined geographical reach is not evidence of absence. No secondary outward-responsibility category is sufficiently supported by the supplied summaries, and the primary classification remains provisional pending verification of the original sources.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "The principal governance contribution is formal decision appraisal, policy coordination, strategic planning, monitoring and accountable corrective action. Equity reform is a meaningful secondary tendency supported by the formal plan's objectives concerning life chances, housing, health, education and inclusion, and by the annual review's reported cost-of-living coordination, housing security, income support and living-wage commitments. These activities support the secondary orientation without establishing that Doughnut adoption caused the reforms. Partnership working contributes to strategic delivery but does not establish community experimentation as the dominant prototype.",
+    "secondary": "Equity reform"
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "8fb6ef962d09dc8c627f504e9d4e03d693af860472e1c4a9b895571297e84e63",
+    "body_sha256": "f5002f2778d10936f9530d9a5d273aaf4f8605c16e78994000c95cc15b47da59",
+    "body_chars": 71742,
+    "covered_chars": 71742,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 7,
+    "window_count": 7,
+    "windows": [
+      {
+        "document_id": "C10D01",
+        "window": 1,
+        "start": 0,
+        "end": 3599,
+        "chars": 3599,
+        "text_sha256": "3018772bcee77be1163caa9ac21029bab3b0edc50cf110cc4b3f861cba0701cd",
+        "prompt_sha256": "9809416d2a0a4c819a689769f4434ebedec21ea1395fc1e98c810cc5648d3da6",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": false,
+          "boundary_case_note": null,
+          "city": "Cornwall",
+          "institutional_depth": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We are already using the wheel for all Cabinet decisions. We will be using it for other Council decisions soon."
+              },
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Completed wheels, like the one below, are used in reports to explain the effect of a project to help our Cabinet Members when making decisions."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The text reports current use across all Cabinet decisions and inclusion of completed wheels in decision reports. This supports embedding in an accountable decision mechanism, while extension to other Council decisions remains prospective. The classification is limited to the practice reported in this window.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The wheel helps to show us how projects and decisions will affect the environment and people. If the wheel shows that the project will have a bad effect on the climate or people, we can redesign it. We are already using the wheel for all Cabinet decisions."
+              },
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "By looking at a set of completed wheels we can see how we are changing and improving the services we provide. The completed wheels also let us know how close the Council is to becoming a carbon neutral council."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The dominant use is a decision tool that informs Cabinet choices and project redesign. Monitoring is a meaningful secondary tendency because completed wheels are also used collectively to assess service improvement and progress toward council carbon neutrality; a separate recurring reporting system is not established here.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We have introduced a new tool to help us make decisions that combat climate change and do not disadvantage the people of Cornwall."
+              },
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The decision-making wheel is introducing a new way of thinking for the Council."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The account presents uptake through Council administration and Cabinet decision-making. It does not establish the tool's wider origins or any additional governance-entry pathway in this window.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We also have a duty to consider social justice and make sure that Cornwall’s residents are not worse off. In looking after the environment, we need to make sure that we do not disadvantage anyone."
+              },
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The wheel has two parts: The inner wheel focuses on social and economic issues like wealth and homes. The outer wheel focuses on environmental issues like greenhouse gas emissions and biodiversity."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The wheel explicitly combines social and economic needs with environmental impacts, and frames climate action as subject to social-justice considerations. Although carbon neutrality motivates its introduction, the stated decision criteria deliberately integrate both dimensions.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We are working to become a carbon neutral council and combat climate change, making changes to how we work to reduce the greenhouse gases and carbon emissions that we produce."
+              },
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This is far outweighed by the huge health benefits and enjoyments of the local environment that will be gained by residents and visitors."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The substantive discussion centres on council emissions, Cornwall residents, and local project impacts. Environmental indicator names alone do not establish supply-chain analysis or global responsibility. This describes the focus of this window and does not imply that outward responsibility is absent elsewhere in the corpus.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We are already using the wheel for all Cabinet decisions."
+              },
+              {
+                "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Completed wheels, like the one below, are used in reports to explain the effect of a project to help our Cabinet Members when making decisions."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Doughnut Economics primarily advances a Council decision tool, integrating impact assessment into Cabinet reports and supporting assessment of progress. Social justice is an explicit criterion, but this window does not demonstrate a distinct programme of equity reform warranting a secondary prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C10D02",
+        "window": 2,
+        "start": 0,
+        "end": 4283,
+        "chars": 4283,
+        "text_sha256": "0bb91f1e74510ff778ecf83f5fc4e7a38462bbcb7a159810b42a74a341f582e4",
+        "prompt_sha256": "5204f3ff2e1f7c9bf80cb75447a529bfce6ee434caad8ea3db658a13a277ad27",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": false,
+          "boundary_case_note": null,
+          "city": "Cornwall",
+          "institutional_depth": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The CDDW should be used during the development stage of a project or decision to help shape and inform the work requiring a decision."
+              },
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Once completed, each CDDW is reviewed by a team of experienced officers, who provide advice, challenge and recommendations, to give as much clarity on the decision as possible for councillors and residents. The final decision wheel is then approved by a senior manager."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The window describes a prescribed decision-development tool with officer review and senior-manager approval. This supports embedding in an administrative governance mechanism, although it does not establish implementation frequency or effectiveness.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We have created a digital tool that asks staff to look at decisions through different lenses - environmental, social and equality and inclusion."
+              },
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The CDDW helps to highlight the environmental and social impacts of proposed decisions so that we can balance potential impacts – positive or negative – and work with others to identify how negative impacts can be reduced."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Doughnut Economics is operationalised as a tool for shaping decisions and coordinating consideration of impacts. Diagnostic use is a meaningful supporting function through the identification and assessment of positive and negative impacts. The impact scale does not itself establish longitudinal monitoring.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We therefore decided that we needed to respond to these challenges by changing the way we make decisions – to examine the consequences, both good and bad, so that we might minimise the negatives and maximise the positives wherever possible."
+              },
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Creating an opportunity for dialogue with the community, Members, staff and other partners."
+              },
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The final decision wheel is then approved by a senior manager."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The council account presents an internally developed administrative tool used by staff and approved through managerial authority. Dialogue with communities and partners is envisaged, but this window does not establish meaningful joint uptake sufficient for a Collaborative secondary code.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The CDDW aims to balance the needs of a thriving society with those of a thriving planet, with the goal being to find the sweet spot wherein both can flourish."
+              },
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The CDDW also ensures that we give due consideration to the Equality Act and those protected within it before the decision is taken."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The stated purpose explicitly integrates social and planetary wellbeing, supported by environmental and social assessment and a dedicated equality and inclusion wheel. Equality is substantive but remains part of the integrated decision framework.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It helps us to understand what impact a decision will have on Cornwall, our residents and our workforce."
+              },
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It helps us to understand the impact our policies and practices have on our communities and workforce."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The explicit assessment focus is Cornwall, its residents, communities and workforce. References to a thriving planet and environmental categories do not establish supply-chain accounting or global justice responsibilities. This classification applies only to the supplied window and does not imply their absence elsewhere in the corpus.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The CDDW should be used during the development stage of a project or decision to help shape and inform the work requiring a decision."
+              },
+              {
+                "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Making sure that our decision making is justified, transparent and evidenced"
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant governance function is a council decision tool with structured impact assessment, administrative review and approval. Equality considerations and opportunities for dialogue support that function; the window does not demonstrate a distinct social-policy reform or community experimentation programme.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C10D03",
+        "window": 3,
+        "start": 0,
+        "end": 22115,
+        "chars": 22115,
+        "text_sha256": "ed0bad8817c264520d085d8bb4341083ddc1d711c115283b972116a7aa070566",
+        "prompt_sha256": "82c4eca56cb74e32652adc8bd22a597b8933e3794043e8f445c2462be2985a03",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": true,
+          "boundary_case_note": "Cornwall is a territorial boundary case for a city comparison: this window describes a peninsula-wide plan and identifies Cornwall as a non-metropolitan area. The codes apply to the governance evidenced in this window.",
+          "city": "Cornwall",
+          "institutional_depth": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The framework uses Kate Raworth’s Doughnut Economics to measure our progress against the Doughnut’s planetary (greener, cleaner Cornwall) and social (fairer, more inclusive Cornwall) boundaries."
+              },
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Cornwall Doughnut offers a snapshot, reported every year in the Annual Review, of where we are in each area, using Cornwall-specific outcomes, as detailed on pages 26-31."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The substantive plan text embeds Doughnut Economics in an outcomes framework with headline indicators and specified annual reporting. This supports institutional embedding in planning and monitoring, while this window does not establish budgetary integration, enforcement, or completed reporting cycles.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This framework contains indicators of progress towards the outcomes we want, covering all aspects of equitable, sustainable living."
+              },
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The outcomes in the Cornwall Plan – and the Doughnut – are measured by key headline indicators."
+              },
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Each outcome from the Cornwall Plan has been mapped to an element of the Cornwall Council Development and Decision Wheel, and the dashboard details how our outcomes for 2050 map across to each element of the Doughnut."
+              }
+            ],
+            "primary": "Monitoring",
+            "rationale": "The most explicit operational use of Doughnut Economics is measuring outcomes through indicators, a dashboard, and annual snapshots. Mapping the plan's long-term outcomes to the Development and Decision Wheel also establishes a meaningful strategic role. Public consultation is extensive, but the window does not explicitly establish that Doughnut Economics structured those participatory activities.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "THE CORNWALL AND ISLES OF SCILLY LEADERSHIP BOARD BRINGS TOGETHER PARTNERS FROM ACROSS OUR PENINSULA, TO PROVIDE COLLECTIVE LEADERSHIP TO OUR EFFORTS TO INCREASE OUR ENVIRONMENTAL, SOCIAL AND ECONOMIC RESILIENCE. WE WILL USE OUR INDIVIDUAL AND COLLECTIVE RESOURCES TO SUPPORT THE DELIVERY OF THIS PLAN."
+              },
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Thousands of people of all ages took part in The Cornwall We Want, shared their hopes for the future on our online discussion platform, participated in our series of livestreamed events, sent letters to our postal mailbox for those who aren't online, and took part in smaller roundtables and focus groups."
+              },
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Each outcome from the Cornwall Plan has been mapped to an element of the Cornwall Council Development and Decision Wheel, and the dashboard details how our outcomes for 2050 map across to each element of the Doughnut."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "The evidenced uptake combines collective leadership and delivery commitments across partners with substantial resident input into the plan. Formal council tools and the leadership-board-led planning process provide a significant top-down component. The window supports the governance arrangement surrounding uptake more strongly than it establishes who originally introduced Doughnut Economics.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Between the social foundation and the ecological ceiling lies a doughnut-shaped space in which it is possible to meet the needs of all people within the means of the living planet."
+              },
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Delivering the Cornwall Plan with a focus on a fairer, more inclusive Cornwall, as well as a greener, cleaner Cornwall will empower us to create an ecologically safe and socially just Cornwall in which our residents, visitors and businesses can thrive."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The plan explicitly combines social foundations and ecological ceilings in its definition of desired outcomes and its measurement framework. Housing, health, inclusion, and livelihoods sit alongside climate, energy, and nature recovery.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Cornwall Doughnut offers a snapshot, reported every year in the Annual Review, of where we are in each area, using Cornwall-specific outcomes, as detailed on pages 26-31."
+              },
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "There were many calls for people to support local businesses over national chains, to cut carbon emissions and keep money in the local economy"
+              },
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "All of the electricity consumed in Cornwall now comes from renewable sources, with average per capita water and energy usage lower in 2050 than it was in 2020."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The evidenced outcomes focus on Cornwall's residents, local economy, resource use, and environment. References to planetary boundaries, consumption of electricity, and local purchasing do not establish systematic attention to external footprints, supply-chain harms, or global justice. This classification is limited to the window and does not imply their absence elsewhere in the corpus.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The outcomes framework is modelled on the Cornwall Development and Decision Wheel, which is rooted in Kate Raworth's Doughnut Economics."
+              },
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Cornwall Plan is backed by a clear outcomes framework to help us track and drive progress, which you can find on the outcomes framework page"
+              },
+              {
+                "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "TOGETHER WE CAN CREATE A FAIRER, MORE INCLUSIVE CORNWALL Where we close the gap in life chances, so everyone has space to breathe, space to grow, space to thrive."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Doughnut Economics chiefly functions as the architecture linking the formal plan, its outcomes, and progress monitoring. Equity reform is a meaningful additional tendency through the explicit commitment to close gaps in life chances and the associated housing, health, education, and inclusion aims. Participation supports the plan, but this window does not establish Doughnut-led civic experimentation as its principal governance function.",
+            "secondary": "Equity reform"
+          }
+        }
+      },
+      {
+        "document_id": "C10D04",
+        "window": 4,
+        "start": 0,
+        "end": 8339,
+        "chars": 8339,
+        "text_sha256": "af44517bab02bbfbaf7b54a27044a69c3425e1392fc0ddfd1a737c90f4975fcc",
+        "prompt_sha256": "1982c9872755ca72e2a01a2ae01fc06fd19142d182b33318e240d37fa8f721d7",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": false,
+          "boundary_case_note": null,
+          "city": "Cornwall",
+          "institutional_depth": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Since September 2019 every decision which has come to Cabinet has been through the CDDW which is based on the Doughnut Economics model pioneered by Kate Raworth."
+              },
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The CDDW has been expanded to decision-making processes throughout the council, including Overview and Scrutiny Committees, Individual Portfolio Holder decisions and it is also being used as part of all strategy, policy and project development."
+              },
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Our processes include an independent review of all completed CDDWs."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The case study reports routine use in Cabinet decisions, expansion across formal council processes, and independent review of completed assessments. These concrete governance practices support institutional depth despite the source itself being a case study rather than a formal policy document.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The CDDW has been expanded to decision-making processes throughout the council, including Overview and Scrutiny Committees, Individual Portfolio Holder decisions and it is also being used as part of all strategy, policy and project development."
+              },
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It has been used to illustrate the positive and negative impacts of the decision being proposed in an easily accessible form that draws decision-makers to key issues that may require further debate, mitigation or even cancellation."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The dominant use is a decision tool integrated into strategy, policy, and project development. Diagnostic use is also meaningful because assessments expose impacts and tensions requiring mitigation or reconsideration. Quantitative scoring and cumulative impact review do not by themselves establish ongoing monitoring of outcomes.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We established a Steering Group to guide initial application of the tool and focused on the Council’s officers in policy and project development roles."
+              },
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Buy in from the highest levels within the Council is also essential to its success. Cornwall Council’s Chief Executive is a firm proponent of the use of the CDDW and this has helped in its widespread adoption."
+              },
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We have worked with members, staff and wider partners and stakeholders to generate the methodology for the decision-making wheel."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Uptake is predominantly council-led, supported by senior leadership, officer training, and administrative structures. Joint methodology development with wider partners and stakeholders supports a secondary collaborative tendency, although their identities and influence are unspecified.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This aims to balance the boundaries of a thriving society with those of a thriving planet with the goal being to find the sweet spot wherein both can thrive, as threats to either could be potentially catastrophic."
+              },
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Most recently we incorporated our equality impact assessment into the decision wheel."
+              },
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It is embedding a new way of thinking, helping people understand the inter-connectedness of our lives with the environment in which we live by demonstrating the trade-offs between generating social, economic and environmental growth."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The text explicitly joins societal wellbeing and planetary boundaries, describes assessment of social and environmental trade-offs, and reports integration of equality assessment. Neither social nor ecological concerns clearly dominate.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.76,
+            "evidence": [
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We have worked with members, staff and wider partners and stakeholders to generate the methodology for the decision-making wheel. However, this is based on our geography, economy, community, assets, etc."
+              },
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It is focusing the resources of our decision-making structures onto the most relevant issues which now formally include the environment and our impact on it."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The window centres on council decisions and a methodology grounded in Cornwall’s geography, economy, community, and assets. General references to the planet and environmental impact do not specify supply-chain effects or global justice obligations. This classification describes the focus of this window and does not establish their absence elsewhere in the corpus.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The CDDW has been extremely successful in shaping the future direction of the Council’s work."
+              },
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It is helping to facilitate cross department working, breaking away from siloed thinking."
+              },
+              {
+                "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We have also developed a method to review the cumulative impact of multiple policy and project interventions such as the setting of mid-term financial strategies."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant prototype is council-wide strategic governance through decision assessment, policy coordination, and cumulative impact review. Equality assessment is integrated into this mechanism, but the window does not demonstrate a distinct programme of equity reform warranting a secondary prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C10D05",
+        "window": 5,
+        "start": 0,
+        "end": 7463,
+        "chars": 7463,
+        "text_sha256": "6f1754183d257ecd3432450307a282e925a7e083bed00cf4c6e9bf06d7780745",
+        "prompt_sha256": "13242819d4fa4ae56de0368163ca4841e875a35fa8063b58c38a20fad6d3148d",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": false,
+          "boundary_case_note": null,
+          "city": "Cornwall",
+          "institutional_depth": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "Lead officers complete one of these wheels during project or policy development to illustrate the positive and negative impacts of the decision being made in an easily accessible form that draws decision-makers to key issues that may require further debate, mitigation or even cancellation."
+              },
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "The Carbon Neutral Cornwall officer team are responsible for developing and embedding this tool and training all relevant staff in its use."
+              },
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "This is combined with the Council’s existing risk assessment tool for new projects and policies to create a single project planning and impact assessment tool."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The speech describes routine use during policy and project development, assigned administrative responsibility, staff training, and integration with an existing council assessment tool. These claims support institutional depth beyond an exploratory project, although this window supplies a councillor's account rather than the underlying formal requirements or implementation records.",
+            "secondary": null
+          },
+          "researcher_review_reason": "All substantive evidence in this window comes from one weight-C speech. It provides specific accounts of administrative embedding and strategy use, but these require corroboration from operative documents. Monitoring combines reported baseline work with a prospective annual carbon-accounting function; the window does not establish delivery of that reporting.",
+          "rq1_framework_use": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "In it we used the decision making wheel and UNSDGs to guide us."
+              },
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "Lead officers complete one of these wheels during project or policy development to illustrate the positive and negative impacts of the decision being made in an easily accessible form that draws decision-makers to key issues that may require further debate, mitigation or even cancellation."
+              },
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "It helps generate a more quantitative picture of our impacts as a Council through aggregating the scores it generates and will feed directly into the council’s carbon inventory to give an annual account of the decisions we are taking as well as the progress against our own carbon reduction targets."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The dominant application is a decision tool guiding strategy and project or policy development. Monitoring is a meaningful additional tendency through score aggregation, baseline measurement and intended annual carbon accounting, with the reporting function explicitly prospective.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "A key priority identified in our Climate Change Action Plan was to incorporate holistic sustainable thinking processes into the way we debate and come to making democratic decisions. To this end, we developed our decision-making wheel."
+              },
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "We did this through the Cornwall and Isles of Scilly Leadership Board, ensuring all key partners, LEP, LNP, the Health System, Chamber of Commerce, etc all shared this strategy."
+              },
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "We have been undertaking Greenhouse Gas emissions inventories for the last decade but the wheel is much broader than this, so we have worked with local universities and others to partner with us and bring forward detailed data."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The entry route is principally council-led, arising from the Climate Change Action Plan and implemented through officers and council decision processes. Shared strategy development through the Leadership Board and university partnerships on data support a secondary collaborative tendency.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "The outer wheel is related to the environment and the inner wheel relates to the social and economic. It is designed so that these sections are considered in conjunction with each other and that the wider effects of proposed initiatives are brought into the decision-making process."
+              },
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "Whilst as a Council we have promoted sustainable stewardship and investment through policies such as our Environmental Growth Strategy, environmental concerns had struggled to find a formalised place in our decision-making processes. Declaring a Climate Emergency changed all that."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The wheel explicitly requires environmental, social and economic considerations to be assessed together. A secondary ecological emphasis is evident in the climate-emergency impetus and the stated aim of bringing previously underrepresented environmental concerns into formal decisions.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "It is also a tool to prompt thought on how a project can further benefit the residents and environment in Cornwall."
+              },
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "In adopting the decision making wheel Cornwall Council are looking to enable our people and planet to thrive."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The operational emphasis in this window is on Cornwall's residents, environment and council impacts. The broader aspiration for people and planet to thrive is retained, but does not establish supply-chain accounting or explicit global justice obligations. This classification concerns the supplied window only.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "This is combined with the Council’s existing risk assessment tool for new projects and policies to create a single project planning and impact assessment tool."
+              },
+              {
+                "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "It is focusing the limited resources of our decision-making structures onto the most relevant issues which, at last, formally include the environment and our impact on it."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The central governance contribution is the integration of Doughnut principles into council strategy, policy appraisal, administrative coordination and developing monitoring functions. The window does not substantiate a separate community experimental, equity reform or global responsibility prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C10D06",
+        "window": 6,
+        "start": 0,
+        "end": 2149,
+        "chars": 2149,
+        "text_sha256": "15be2b952de50b2c362207cf50d44143d343ea3536b023f454a5740bd5705e54",
+        "prompt_sha256": "fadc5f97d3003941161d8a3476320073cc4c97c2959c58182f64a73a14a05438",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": false,
+          "boundary_case_note": null,
+          "city": "Cornwall",
+          "institutional_depth": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Used for all cabinet level decisions, broadening to all decision-making forums"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Replacing existing Comprehensive Impact Assessment System"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Responsibility of Project Managers\nTo be done at start of project or policy design – business case phase"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Not adopted early enough in project and policy planning"
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "Reported use for all cabinet decisions, replacement of an existing assessment system, and assigned project-manager responsibility support embedding in governance. The stated failure to apply the tool early enough qualifies implementation depth: an established decision process does not establish consistent application throughout policy design.",
+            "secondary": null
+          },
+          "researcher_review_reason": "This window supports the governance and framework-use classifications but does not establish outward responsibility. RQ4 requires evidence from other windows; its absence here does not establish a local inward focus.",
+          "rq1_framework_use": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Doughnut Economics - underlying theory behind decision wheel\nAdapted to a local authority decision making context and the Council’s policy priorities"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Tool to help shape project and policy design"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Broad brush – allows us to identify and drill into key issues"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Identify where more evidence or mitigation needed"
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The dominant use is a council decision tool shaping projects and policy. Diagnostic use is a meaningful additional tendency because the tool identifies impacts, key issues, and evidence or mitigation needs. Scoring proposed decisions does not by itself demonstrate recurring progress monitoring.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Climate Emergency Declaration and Plan 2019 – need to change how we make decisions"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "App built from Power BI and Web Forms available on our portal to all staff"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "A cross department effort breaking from siloed thinking"
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The account locates uptake within council priorities, staff systems, and administrative decision processes. Cross-departmental cooperation supports internal governmental uptake; it does not establish joint governance with civic, academic, or external actors. This window does not establish the framework’s full introduction history.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Formal inclusion of climate change and social justice into this process"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Encouraging discussions about how we consider wider social, environmental and economic metrics across the Council rather than just in each service"
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The text explicitly brings climate change and social justice into the same decision process and promotes consideration of social, environmental, and economic metrics together. The climate-emergency origin does not outweigh this explicit integrative orientation.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.0,
+            "evidence": [],
+            "primary": "Undetermined",
+            "rationale": "This window does not specify the geographical reach of assessed impacts or address supply chains, external footprints, global inequality, or transboundary responsibility. References to wider impacts and council priorities do not establish any of the outward-responsibility codes.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Graphic impact summary for decision makers\nUsed for all cabinet level decisions, broadening to all decision-making forums"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Tool to help shape project and policy design"
+              },
+              {
+                "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "A cross department effort breaking from siloed thinking"
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The principal governance contribution is a decision tool for cabinet processes, policy design, and cross-departmental coordination. Social justice is an explicit normative concern, but this window does not demonstrate a distinct programme of equity reform warranting a secondary prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C10D07",
+        "window": 7,
+        "start": 0,
+        "end": 23794,
+        "chars": 23794,
+        "text_sha256": "a9867378afe1bef8730bfb9f493f65d815764af37df864085cc3eee4e79f575f",
+        "prompt_sha256": "b515c3c974b03185aca54c7f5e97b9f82ea37c53fca50ee0b143031128e65dbb",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": false,
+          "boundary_case_note": null,
+          "city": "Cornwall",
+          "institutional_depth": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Since 2020, the CIOS Leadership Board has been committed to work together to deliver the Cornwall Plan and review progress each year."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "All data has been visualised in a PowerBI dashboard. The dashboard visualises both the status of the Doughnut, and gives a further, in-depth analysis of all the outcomes which inform the Cornwall Plan trajectory."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Where the direction of travel shown by the Plan's measures is in the wrong direction, the strategic convenor will seek to identify corrective, priority actions."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The Doughnut is embedded in the refreshed plan's dashboard and annual review, with designated convenors expected to identify corrective actions. This supports institutional monitoring and coordination, without establishing budgetary or procurement integration. The window establishes the revised Doughnut dashboard in 2023; it does not establish that this specific dashboard had operated since 2020.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The data has been visualised in a new Cornwall Plan Doughnut, which is modelled on Cornwall Council's Development and Decision Wheel, and rooted in Kate Raworth's Doughnut Economics."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The outcomes in the Cornwall Plan - and the Doughnut - are measured by key headline indicators."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This year's Annual Review - based on the refreshed aims, outcomes and measures - gives us a snapshot of where we currently are, rather than an assessment of progress towards delivering these refreshed aims and outcomes. Where new measures have been implemented, data is used to provide a baseline to monitor future progress."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Doughnut will support the Strategic Convenors in seeking holistic reflection on Cornwall's ambitions and drive meaningful change."
+              }
+            ],
+            "primary": "Monitoring",
+            "rationale": "Indicators, a dashboard, target status and annual reporting dominate the documented use. Strategic use is also explicit through integration with the refreshed plan and support for convenors. Monitoring remains partly baseline-setting: the report cautions against treating the snapshot and short data series as established progress trends.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Refresh brought together key partners from across Cornwall to update the aims, objectives and metrics in the Cornwall Plan."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The seven workstreams are being delivered by teams across Cornwall Council, Citizen's Advice, the Voluntary Sector Forum and Coastline Housing."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "STRATEGIC CONVENORS have been appointed by the Leadership Board as part of the refresh to galvanise our partnership working and collective delivery under the refreshed aims of the Cornwall Plan."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "The documented governance route combines joint revision of aims and metrics with delivery by public and civic partners. A meaningful top-down tendency accompanies this collaboration through Leadership Board appointments and formal coordination. This codes the arrangement visible in this window, rather than inferring the historical origin of Cornwall's adoption.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "It provides a holistic snapshot of Cornwall and shows how the Cornwall Plan is performing against the Doughnut's social (fairer, more inclusive Cornwall) and planetary (greener, cleaner Cornwall) boundaries."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Between the social foundation and the ecological ceiling lies a doughnut-shaped space in which it is possible to meet the needs of all people within the means of the living planet."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The report explicitly joins social foundations and ecological ceilings in its objectives and dashboard. Both social and environmental outcomes receive substantive assessment, supporting an integrative orientation.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Delivering the Cornwall Plan with a focus on a fairer, more inclusive Cornwall, as well as a greener, cleaner Cornwall will empower us to create an ecologically safe and socially just Cornwall in which our residents, visitors and businesses can thrive."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Despite the territorial greenhouse gas emissions from agriculture, forestry and fishing decreasing, other outcomes in this area are either slightly or significantly off target."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The substantive assessment centres on Cornwall's residents, services, economy and environment, including territorial emissions. Generic planetary language and references to export industries and critical minerals do not establish responsibility for external footprints or global justice. This classification is limited to the window and does not imply that outward responsibility is absent elsewhere in the corpus.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Doughnut will support the Strategic Convenors in seeking holistic reflection on Cornwall's ambitions and drive meaningful change."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Where the direction of travel shown by the Plan's measures is in the wrong direction, the strategic convenor will seek to identify corrective, priority actions."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This short-term priority action is focussed on promoting and facilitating a Cornwall-wide approach to alleviating the pressures of the rising cost-of-living."
+              },
+              {
+                "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Participate actively in the Cornwall Real Living Wage Place initiative and ensure own organisations are accredited."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant prototype links plan monitoring, institutional coordination and corrective action. Equity reform is a meaningful secondary tendency through coordinated cost-of-living work, housing security, income support and living-wage commitments. These are reported within the plan's delivery programme; the window does not establish that the Doughnut caused the individual reforms.",
+            "secondary": "Equity reform"
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": false,
+            "boundary_case_note": null,
+            "city": "Cornwall",
+            "institutional_depth": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We are already using the wheel for all Cabinet decisions. We will be using it for other Council decisions soon."
+                },
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Completed wheels, like the one below, are used in reports to explain the effect of a project to help our Cabinet Members when making decisions."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The text reports current use across all Cabinet decisions and inclusion of completed wheels in decision reports. This supports embedding in an accountable decision mechanism, while extension to other Council decisions remains prospective. The classification is limited to the practice reported in this window.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The wheel helps to show us how projects and decisions will affect the environment and people. If the wheel shows that the project will have a bad effect on the climate or people, we can redesign it. We are already using the wheel for all Cabinet decisions."
+                },
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "By looking at a set of completed wheels we can see how we are changing and improving the services we provide. The completed wheels also let us know how close the Council is to becoming a carbon neutral council."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The dominant use is a decision tool that informs Cabinet choices and project redesign. Monitoring is a meaningful secondary tendency because completed wheels are also used collectively to assess service improvement and progress toward council carbon neutrality; a separate recurring reporting system is not established here.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We have introduced a new tool to help us make decisions that combat climate change and do not disadvantage the people of Cornwall."
+                },
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The decision-making wheel is introducing a new way of thinking for the Council."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The account presents uptake through Council administration and Cabinet decision-making. It does not establish the tool's wider origins or any additional governance-entry pathway in this window.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We also have a duty to consider social justice and make sure that Cornwall’s residents are not worse off. In looking after the environment, we need to make sure that we do not disadvantage anyone."
+                },
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The wheel has two parts: The inner wheel focuses on social and economic issues like wealth and homes. The outer wheel focuses on environmental issues like greenhouse gas emissions and biodiversity."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The wheel explicitly combines social and economic needs with environmental impacts, and frames climate action as subject to social-justice considerations. Although carbon neutrality motivates its introduction, the stated decision criteria deliberately integrate both dimensions.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.92,
+              "evidence": [
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We are working to become a carbon neutral council and combat climate change, making changes to how we work to reduce the greenhouse gases and carbon emissions that we produce."
+                },
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This is far outweighed by the huge health benefits and enjoyments of the local environment that will be gained by residents and visitors."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The substantive discussion centres on council emissions, Cornwall residents, and local project impacts. Environmental indicator names alone do not establish supply-chain analysis or global responsibility. This describes the focus of this window and does not imply that outward responsibility is absent elsewhere in the corpus.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We are already using the wheel for all Cabinet decisions."
+                },
+                {
+                  "document_title": "[C10D01] Cornwall Decision-Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Completed wheels, like the one below, are used in reports to explain the effect of a project to help our Cabinet Members when making decisions."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Doughnut Economics primarily advances a Council decision tool, integrating impact assessment into Cabinet reports and supporting assessment of progress. Social justice is an explicit criterion, but this window does not demonstrate a distinct programme of equity reform warranting a secondary prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": false,
+            "boundary_case_note": null,
+            "city": "Cornwall",
+            "institutional_depth": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The CDDW should be used during the development stage of a project or decision to help shape and inform the work requiring a decision."
+                },
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Once completed, each CDDW is reviewed by a team of experienced officers, who provide advice, challenge and recommendations, to give as much clarity on the decision as possible for councillors and residents. The final decision wheel is then approved by a senior manager."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The window describes a prescribed decision-development tool with officer review and senior-manager approval. This supports embedding in an administrative governance mechanism, although it does not establish implementation frequency or effectiveness.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We have created a digital tool that asks staff to look at decisions through different lenses - environmental, social and equality and inclusion."
+                },
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The CDDW helps to highlight the environmental and social impacts of proposed decisions so that we can balance potential impacts – positive or negative – and work with others to identify how negative impacts can be reduced."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "Doughnut Economics is operationalised as a tool for shaping decisions and coordinating consideration of impacts. Diagnostic use is a meaningful supporting function through the identification and assessment of positive and negative impacts. The impact scale does not itself establish longitudinal monitoring.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We therefore decided that we needed to respond to these challenges by changing the way we make decisions – to examine the consequences, both good and bad, so that we might minimise the negatives and maximise the positives wherever possible."
+                },
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Creating an opportunity for dialogue with the community, Members, staff and other partners."
+                },
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The final decision wheel is then approved by a senior manager."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The council account presents an internally developed administrative tool used by staff and approved through managerial authority. Dialogue with communities and partners is envisaged, but this window does not establish meaningful joint uptake sufficient for a Collaborative secondary code.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The CDDW aims to balance the needs of a thriving society with those of a thriving planet, with the goal being to find the sweet spot wherein both can flourish."
+                },
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The CDDW also ensures that we give due consideration to the Equality Act and those protected within it before the decision is taken."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The stated purpose explicitly integrates social and planetary wellbeing, supported by environmental and social assessment and a dedicated equality and inclusion wheel. Equality is substantive but remains part of the integrated decision framework.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.89,
+              "evidence": [
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It helps us to understand what impact a decision will have on Cornwall, our residents and our workforce."
+                },
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It helps us to understand the impact our policies and practices have on our communities and workforce."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The explicit assessment focus is Cornwall, its residents, communities and workforce. References to a thriving planet and environmental categories do not establish supply-chain accounting or global justice responsibilities. This classification applies only to the supplied window and does not imply their absence elsewhere in the corpus.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The CDDW should be used during the development stage of a project or decision to help shape and inform the work requiring a decision."
+                },
+                {
+                  "document_title": "[C10D02] The Cornwall Development and Decision Wheel – A New Approach to Decision-Making",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Making sure that our decision making is justified, transparent and evidenced"
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant governance function is a council decision tool with structured impact assessment, administrative review and approval. Equality considerations and opportunities for dialogue support that function; the window does not demonstrate a distinct social-policy reform or community experimentation programme.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": true,
+            "boundary_case_note": "Cornwall is a territorial boundary case for a city comparison: this window describes a peninsula-wide plan and identifies Cornwall as a non-metropolitan area. The codes apply to the governance evidenced in this window.",
+            "city": "Cornwall",
+            "institutional_depth": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The framework uses Kate Raworth’s Doughnut Economics to measure our progress against the Doughnut’s planetary (greener, cleaner Cornwall) and social (fairer, more inclusive Cornwall) boundaries."
+                },
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Cornwall Doughnut offers a snapshot, reported every year in the Annual Review, of where we are in each area, using Cornwall-specific outcomes, as detailed on pages 26-31."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The substantive plan text embeds Doughnut Economics in an outcomes framework with headline indicators and specified annual reporting. This supports institutional embedding in planning and monitoring, while this window does not establish budgetary integration, enforcement, or completed reporting cycles.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "This framework contains indicators of progress towards the outcomes we want, covering all aspects of equitable, sustainable living."
+                },
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The outcomes in the Cornwall Plan – and the Doughnut – are measured by key headline indicators."
+                },
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Each outcome from the Cornwall Plan has been mapped to an element of the Cornwall Council Development and Decision Wheel, and the dashboard details how our outcomes for 2050 map across to each element of the Doughnut."
+                }
+              ],
+              "primary": "Monitoring",
+              "rationale": "The most explicit operational use of Doughnut Economics is measuring outcomes through indicators, a dashboard, and annual snapshots. Mapping the plan's long-term outcomes to the Development and Decision Wheel also establishes a meaningful strategic role. Public consultation is extensive, but the window does not explicitly establish that Doughnut Economics structured those participatory activities.",
+              "secondary": "Strategic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "THE CORNWALL AND ISLES OF SCILLY LEADERSHIP BOARD BRINGS TOGETHER PARTNERS FROM ACROSS OUR PENINSULA, TO PROVIDE COLLECTIVE LEADERSHIP TO OUR EFFORTS TO INCREASE OUR ENVIRONMENTAL, SOCIAL AND ECONOMIC RESILIENCE. WE WILL USE OUR INDIVIDUAL AND COLLECTIVE RESOURCES TO SUPPORT THE DELIVERY OF THIS PLAN."
+                },
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Thousands of people of all ages took part in The Cornwall We Want, shared their hopes for the future on our online discussion platform, participated in our series of livestreamed events, sent letters to our postal mailbox for those who aren't online, and took part in smaller roundtables and focus groups."
+                },
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Each outcome from the Cornwall Plan has been mapped to an element of the Cornwall Council Development and Decision Wheel, and the dashboard details how our outcomes for 2050 map across to each element of the Doughnut."
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "The evidenced uptake combines collective leadership and delivery commitments across partners with substantial resident input into the plan. Formal council tools and the leadership-board-led planning process provide a significant top-down component. The window supports the governance arrangement surrounding uptake more strongly than it establishes who originally introduced Doughnut Economics.",
+              "secondary": "Top-down"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Between the social foundation and the ecological ceiling lies a doughnut-shaped space in which it is possible to meet the needs of all people within the means of the living planet."
+                },
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Delivering the Cornwall Plan with a focus on a fairer, more inclusive Cornwall, as well as a greener, cleaner Cornwall will empower us to create an ecologically safe and socially just Cornwall in which our residents, visitors and businesses can thrive."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The plan explicitly combines social foundations and ecological ceilings in its definition of desired outcomes and its measurement framework. Housing, health, inclusion, and livelihoods sit alongside climate, energy, and nature recovery.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Cornwall Doughnut offers a snapshot, reported every year in the Annual Review, of where we are in each area, using Cornwall-specific outcomes, as detailed on pages 26-31."
+                },
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "There were many calls for people to support local businesses over national chains, to cut carbon emissions and keep money in the local economy"
+                },
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "All of the electricity consumed in Cornwall now comes from renewable sources, with average per capita water and energy usage lower in 2050 than it was in 2020."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The evidenced outcomes focus on Cornwall's residents, local economy, resource use, and environment. References to planetary boundaries, consumption of electricity, and local purchasing do not establish systematic attention to external footprints, supply-chain harms, or global justice. This classification is limited to the window and does not imply their absence elsewhere in the corpus.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The outcomes framework is modelled on the Cornwall Development and Decision Wheel, which is rooted in Kate Raworth's Doughnut Economics."
+                },
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Cornwall Plan is backed by a clear outcomes framework to help us track and drive progress, which you can find on the outcomes framework page"
+                },
+                {
+                  "document_title": "[C10D03] The Cornwall Plan 2020~2050",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "TOGETHER WE CAN CREATE A FAIRER, MORE INCLUSIVE CORNWALL Where we close the gap in life chances, so everyone has space to breathe, space to grow, space to thrive."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Doughnut Economics chiefly functions as the architecture linking the formal plan, its outcomes, and progress monitoring. Equity reform is a meaningful additional tendency through the explicit commitment to close gaps in life chances and the associated housing, health, education, and inclusion aims. Participation supports the plan, but this window does not establish Doughnut-led civic experimentation as its principal governance function.",
+              "secondary": "Equity reform"
+            }
+          },
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": false,
+            "boundary_case_note": null,
+            "city": "Cornwall",
+            "institutional_depth": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Since September 2019 every decision which has come to Cabinet has been through the CDDW which is based on the Doughnut Economics model pioneered by Kate Raworth."
+                },
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The CDDW has been expanded to decision-making processes throughout the council, including Overview and Scrutiny Committees, Individual Portfolio Holder decisions and it is also being used as part of all strategy, policy and project development."
+                },
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Our processes include an independent review of all completed CDDWs."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The case study reports routine use in Cabinet decisions, expansion across formal council processes, and independent review of completed assessments. These concrete governance practices support institutional depth despite the source itself being a case study rather than a formal policy document.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The CDDW has been expanded to decision-making processes throughout the council, including Overview and Scrutiny Committees, Individual Portfolio Holder decisions and it is also being used as part of all strategy, policy and project development."
+                },
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It has been used to illustrate the positive and negative impacts of the decision being proposed in an easily accessible form that draws decision-makers to key issues that may require further debate, mitigation or even cancellation."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The dominant use is a decision tool integrated into strategy, policy, and project development. Diagnostic use is also meaningful because assessments expose impacts and tensions requiring mitigation or reconsideration. Quantitative scoring and cumulative impact review do not by themselves establish ongoing monitoring of outcomes.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We established a Steering Group to guide initial application of the tool and focused on the Council’s officers in policy and project development roles."
+                },
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Buy in from the highest levels within the Council is also essential to its success. Cornwall Council’s Chief Executive is a firm proponent of the use of the CDDW and this has helped in its widespread adoption."
+                },
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We have worked with members, staff and wider partners and stakeholders to generate the methodology for the decision-making wheel."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "Uptake is predominantly council-led, supported by senior leadership, officer training, and administrative structures. Joint methodology development with wider partners and stakeholders supports a secondary collaborative tendency, although their identities and influence are unspecified.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This aims to balance the boundaries of a thriving society with those of a thriving planet with the goal being to find the sweet spot wherein both can thrive, as threats to either could be potentially catastrophic."
+                },
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Most recently we incorporated our equality impact assessment into the decision wheel."
+                },
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It is embedding a new way of thinking, helping people understand the inter-connectedness of our lives with the environment in which we live by demonstrating the trade-offs between generating social, economic and environmental growth."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The text explicitly joins societal wellbeing and planetary boundaries, describes assessment of social and environmental trade-offs, and reports integration of equality assessment. Neither social nor ecological concerns clearly dominate.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.76,
+              "evidence": [
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We have worked with members, staff and wider partners and stakeholders to generate the methodology for the decision-making wheel. However, this is based on our geography, economy, community, assets, etc."
+                },
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It is focusing the resources of our decision-making structures onto the most relevant issues which now formally include the environment and our impact on it."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The window centres on council decisions and a methodology grounded in Cornwall’s geography, economy, community, and assets. General references to the planet and environmental impact do not specify supply-chain effects or global justice obligations. This classification describes the focus of this window and does not establish their absence elsewhere in the corpus.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The CDDW has been extremely successful in shaping the future direction of the Council’s work."
+                },
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It is helping to facilitate cross department working, breaking away from siloed thinking."
+                },
+                {
+                  "document_title": "[C10D04] Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We have also developed a method to review the cumulative impact of multiple policy and project interventions such as the setting of mid-term financial strategies."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant prototype is council-wide strategic governance through decision assessment, policy coordination, and cumulative impact review. Equality assessment is integrated into this mechanism, but the window does not demonstrate a distinct programme of equity reform warranting a secondary prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": false,
+            "boundary_case_note": null,
+            "city": "Cornwall",
+            "institutional_depth": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "Lead officers complete one of these wheels during project or policy development to illustrate the positive and negative impacts of the decision being made in an easily accessible form that draws decision-makers to key issues that may require further debate, mitigation or even cancellation."
+                },
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "The Carbon Neutral Cornwall officer team are responsible for developing and embedding this tool and training all relevant staff in its use."
+                },
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "This is combined with the Council’s existing risk assessment tool for new projects and policies to create a single project planning and impact assessment tool."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The speech describes routine use during policy and project development, assigned administrative responsibility, staff training, and integration with an existing council assessment tool. These claims support institutional depth beyond an exploratory project, although this window supplies a councillor's account rather than the underlying formal requirements or implementation records.",
+              "secondary": null
+            },
+            "researcher_review_reason": "All substantive evidence in this window comes from one weight-C speech. It provides specific accounts of administrative embedding and strategy use, but these require corroboration from operative documents. Monitoring combines reported baseline work with a prospective annual carbon-accounting function; the window does not establish delivery of that reporting.",
+            "rq1_framework_use": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "In it we used the decision making wheel and UNSDGs to guide us."
+                },
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "Lead officers complete one of these wheels during project or policy development to illustrate the positive and negative impacts of the decision being made in an easily accessible form that draws decision-makers to key issues that may require further debate, mitigation or even cancellation."
+                },
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "It helps generate a more quantitative picture of our impacts as a Council through aggregating the scores it generates and will feed directly into the council’s carbon inventory to give an annual account of the decisions we are taking as well as the progress against our own carbon reduction targets."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The dominant application is a decision tool guiding strategy and project or policy development. Monitoring is a meaningful additional tendency through score aggregation, baseline measurement and intended annual carbon accounting, with the reporting function explicitly prospective.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.91,
+              "evidence": [
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "A key priority identified in our Climate Change Action Plan was to incorporate holistic sustainable thinking processes into the way we debate and come to making democratic decisions. To this end, we developed our decision-making wheel."
+                },
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "We did this through the Cornwall and Isles of Scilly Leadership Board, ensuring all key partners, LEP, LNP, the Health System, Chamber of Commerce, etc all shared this strategy."
+                },
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "We have been undertaking Greenhouse Gas emissions inventories for the last decade but the wheel is much broader than this, so we have worked with local universities and others to partner with us and bring forward detailed data."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The entry route is principally council-led, arising from the Climate Change Action Plan and implemented through officers and council decision processes. Shared strategy development through the Leadership Board and university partnerships on data support a secondary collaborative tendency.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "The outer wheel is related to the environment and the inner wheel relates to the social and economic. It is designed so that these sections are considered in conjunction with each other and that the wider effects of proposed initiatives are brought into the decision-making process."
+                },
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "Whilst as a Council we have promoted sustainable stewardship and investment through policies such as our Environmental Growth Strategy, environmental concerns had struggled to find a formalised place in our decision-making processes. Declaring a Climate Emergency changed all that."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The wheel explicitly requires environmental, social and economic considerations to be assessed together. A secondary ecological emphasis is evident in the climate-emergency impetus and the stated aim of bringing previously underrepresented environmental concerns into formal decisions.",
+              "secondary": "Ecological-ceiling oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.8,
+              "evidence": [
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "It is also a tool to prompt thought on how a project can further benefit the residents and environment in Cornwall."
+                },
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "In adopting the decision making wheel Cornwall Council are looking to enable our people and planet to thrive."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The operational emphasis in this window is on Cornwall's residents, environment and council impacts. The broader aspiration for people and planet to thrive is retained, but does not establish supply-chain accounting or explicit global justice obligations. This classification concerns the supplied window only.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "This is combined with the Council’s existing risk assessment tool for new projects and policies to create a single project planning and impact assessment tool."
+                },
+                {
+                  "document_title": "[C10D05] Doughnut Economics Application: Speech by Councillor Julian German",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "It is focusing the limited resources of our decision-making structures onto the most relevant issues which, at last, formally include the environment and our impact on it."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The central governance contribution is the integration of Doughnut principles into council strategy, policy appraisal, administrative coordination and developing monitoring functions. The window does not substantiate a separate community experimental, equity reform or global responsibility prototype.",
+              "secondary": null
+            }
+          }
+        ],
+        "prompt_sha256": "b431792e604d20c0de1c768402eaf5536fdb9ac58bdf6d01df0dc19114125010",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "Cornwall is a territorial boundary case for a city comparison: the supplied reports describe a peninsula-wide, non-metropolitan governance area.",
+          "city": "Cornwall",
+          "institutional_depth": {
+            "confidence": 0.98,
+            "evidence": [],
+            "primary": "Institutional/governance",
+            "rationale": "The integrated reports establish embedding through Cabinet decision assessments, officer review, senior-manager approval, expansion into scrutiny and policy development, and a formal plan with an outcomes framework and specified annual reporting. The weight-A Cornwall Plan supports institutionalisation independently of the weight-C speech. Earlier prospective expansion and later reported implementation are compatible stages of development. Actual delivery of recurring reporting, effectiveness, and comprehensive budget integration remain unverified. Evidence lists are empty because original source text was not supplied for character-by-character verification.",
+            "secondary": null
+          },
+          "researcher_review_reason": "All five supplied reports were integrated. They cover C10D01–C10D05; registry entries for C10D06 and C10D07 provide no substantive evidence and cannot establish implementation or completed annual reporting. Original source texts were not supplied, so excerpts reproduced within earlier coding reports cannot be independently checked character by character. Evidence lists are therefore empty pending source verification. The speech's core institutional claims are corroborated by higher-authority reports, resolving its original speech-only limitation, but prospective carbon-accounting claims remain qualified.",
+          "rq1_framework_use": {
+            "confidence": 0.96,
+            "evidence": [],
+            "primary": "Strategic",
+            "rationale": "The dominant operational application is the Development and Decision Wheel as a tool for project design, policy appraisal, Cabinet decisions, mitigation and cross-departmental coordination. Monitoring is a substantial secondary function, supported most authoritatively by the weight-A Cornwall Plan's indicators, dashboard, outcome mapping and specified annual snapshots. That plan's monitoring emphasis complements the decision-tool reports rather than displacing their strategic function. Diagnostic assessment of impacts and trade-offs is also established, but is principally embedded within strategic appraisal. Participation around the plan does not establish Doughnut-organised participation as a separate dominant use. Reported plans for annual carbon accounting do not establish completed reporting.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.94,
+            "evidence": [],
+            "primary": "Top-down",
+            "rationale": "Evidence specifically concerning introduction and administrative uptake identifies a council-led pathway through climate-action priorities, senior leadership, officer responsibilities, training and formal decision processes. Collaborative work is substantive: the weight-A plan establishes partnership leadership and shared delivery commitments, while other reports describe joint methodology development and university data partnerships. The plan's collaborative governance therefore qualifies the council-led entry route. Its higher authority establishes partnership governance without demonstrating that partners originally introduced the framework. Neither grassroots-led uptake nor external introduction is established.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [],
+            "primary": "Balanced-integrative",
+            "rationale": "The formal plan and operational accounts explicitly connect social foundations with ecological ceilings, combining fairness, housing, inclusion and wellbeing with climate, resources and environmental protection. Equality assessment is incorporated into the decision mechanism. An ecological secondary tendency is supported by the climate-emergency impetus and the effort to give environmental concerns a formal place in decisions, although the higher-authority plan maintains an explicitly integrated orientation.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.9,
+            "evidence": [],
+            "primary": "Local inward focus",
+            "rationale": "The substantive assessment and outcome frameworks described across the supplied reports concentrate on Cornwall's residents, workforce, economy, environment and council impacts. The weight-A plan reinforces this territorial focus. General references to planetary boundaries, electricity consumption, local purchasing and a thriving planet do not establish external-footprint assessment, supply-chain harms or global justice obligations. This classification describes the available substantive evidence; it does not establish that outward responsibility is absent from unsupplied sources.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.97,
+            "evidence": [],
+            "primary": "Strategic governance",
+            "rationale": "Doughnut Economics chiefly advances formal decision appraisal, policy coordination, strategic planning and progress measurement. Equity reform is a meaningful secondary tendency grounded in the weight-A plan's commitment to reducing gaps in life chances and its housing, health, education and inclusion objectives. This secondary classification rests on substantive plan outcomes, alongside the integration of equality assessment into administrative processes. Partnership working and consultation support strategic governance without establishing a community-experimental prototype.",
+            "secondary": "Equity reform"
+          }
+        }
+      },
+      {
+        "level": 1,
+        "group": 2,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": false,
+            "boundary_case_note": null,
+            "city": "Cornwall",
+            "institutional_depth": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Used for all cabinet level decisions, broadening to all decision-making forums"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Replacing existing Comprehensive Impact Assessment System"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Responsibility of Project Managers\nTo be done at start of project or policy design – business case phase"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Not adopted early enough in project and policy planning"
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "Reported use for all cabinet decisions, replacement of an existing assessment system, and assigned project-manager responsibility support embedding in governance. The stated failure to apply the tool early enough qualifies implementation depth: an established decision process does not establish consistent application throughout policy design.",
+              "secondary": null
+            },
+            "researcher_review_reason": "This window supports the governance and framework-use classifications but does not establish outward responsibility. RQ4 requires evidence from other windows; its absence here does not establish a local inward focus.",
+            "rq1_framework_use": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Doughnut Economics - underlying theory behind decision wheel\nAdapted to a local authority decision making context and the Council’s policy priorities"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Tool to help shape project and policy design"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Broad brush – allows us to identify and drill into key issues"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Identify where more evidence or mitigation needed"
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The dominant use is a council decision tool shaping projects and policy. Diagnostic use is a meaningful additional tendency because the tool identifies impacts, key issues, and evidence or mitigation needs. Scoring proposed decisions does not by itself demonstrate recurring progress monitoring.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Climate Emergency Declaration and Plan 2019 – need to change how we make decisions"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "App built from Power BI and Web Forms available on our portal to all staff"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "A cross department effort breaking from siloed thinking"
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The account locates uptake within council priorities, staff systems, and administrative decision processes. Cross-departmental cooperation supports internal governmental uptake; it does not establish joint governance with civic, academic, or external actors. This window does not establish the framework’s full introduction history.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Formal inclusion of climate change and social justice into this process"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Encouraging discussions about how we consider wider social, environmental and economic metrics across the Council rather than just in each service"
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The text explicitly brings climate change and social justice into the same decision process and promotes consideration of social, environmental, and economic metrics together. The climate-emergency origin does not outweigh this explicit integrative orientation.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.0,
+              "evidence": [],
+              "primary": "Undetermined",
+              "rationale": "This window does not specify the geographical reach of assessed impacts or address supply chains, external footprints, global inequality, or transboundary responsibility. References to wider impacts and council priorities do not establish any of the outward-responsibility codes.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Graphic impact summary for decision makers\nUsed for all cabinet level decisions, broadening to all decision-making forums"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Tool to help shape project and policy design"
+                },
+                {
+                  "document_title": "[C10D06] Cornwall Council Development and Decision Making Wheel",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "A cross department effort breaking from siloed thinking"
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The principal governance contribution is a decision tool for cabinet processes, policy design, and cross-departmental coordination. Social justice is an explicit normative concern, but this window does not demonstrate a distinct programme of equity reform warranting a secondary prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": false,
+            "boundary_case_note": null,
+            "city": "Cornwall",
+            "institutional_depth": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Since 2020, the CIOS Leadership Board has been committed to work together to deliver the Cornwall Plan and review progress each year."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "All data has been visualised in a PowerBI dashboard. The dashboard visualises both the status of the Doughnut, and gives a further, in-depth analysis of all the outcomes which inform the Cornwall Plan trajectory."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Where the direction of travel shown by the Plan's measures is in the wrong direction, the strategic convenor will seek to identify corrective, priority actions."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The Doughnut is embedded in the refreshed plan's dashboard and annual review, with designated convenors expected to identify corrective actions. This supports institutional monitoring and coordination, without establishing budgetary or procurement integration. The window establishes the revised Doughnut dashboard in 2023; it does not establish that this specific dashboard had operated since 2020.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The data has been visualised in a new Cornwall Plan Doughnut, which is modelled on Cornwall Council's Development and Decision Wheel, and rooted in Kate Raworth's Doughnut Economics."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The outcomes in the Cornwall Plan - and the Doughnut - are measured by key headline indicators."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "This year's Annual Review - based on the refreshed aims, outcomes and measures - gives us a snapshot of where we currently are, rather than an assessment of progress towards delivering these refreshed aims and outcomes. Where new measures have been implemented, data is used to provide a baseline to monitor future progress."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Doughnut will support the Strategic Convenors in seeking holistic reflection on Cornwall's ambitions and drive meaningful change."
+                }
+              ],
+              "primary": "Monitoring",
+              "rationale": "Indicators, a dashboard, target status and annual reporting dominate the documented use. Strategic use is also explicit through integration with the refreshed plan and support for convenors. Monitoring remains partly baseline-setting: the report cautions against treating the snapshot and short data series as established progress trends.",
+              "secondary": "Strategic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.93,
+              "evidence": [
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Refresh brought together key partners from across Cornwall to update the aims, objectives and metrics in the Cornwall Plan."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The seven workstreams are being delivered by teams across Cornwall Council, Citizen's Advice, the Voluntary Sector Forum and Coastline Housing."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "STRATEGIC CONVENORS have been appointed by the Leadership Board as part of the refresh to galvanise our partnership working and collective delivery under the refreshed aims of the Cornwall Plan."
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "The documented governance route combines joint revision of aims and metrics with delivery by public and civic partners. A meaningful top-down tendency accompanies this collaboration through Leadership Board appointments and formal coordination. This codes the arrangement visible in this window, rather than inferring the historical origin of Cornwall's adoption.",
+              "secondary": "Top-down"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "It provides a holistic snapshot of Cornwall and shows how the Cornwall Plan is performing against the Doughnut's social (fairer, more inclusive Cornwall) and planetary (greener, cleaner Cornwall) boundaries."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Between the social foundation and the ecological ceiling lies a doughnut-shaped space in which it is possible to meet the needs of all people within the means of the living planet."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The report explicitly joins social foundations and ecological ceilings in its objectives and dashboard. Both social and environmental outcomes receive substantive assessment, supporting an integrative orientation.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Delivering the Cornwall Plan with a focus on a fairer, more inclusive Cornwall, as well as a greener, cleaner Cornwall will empower us to create an ecologically safe and socially just Cornwall in which our residents, visitors and businesses can thrive."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Despite the territorial greenhouse gas emissions from agriculture, forestry and fishing decreasing, other outcomes in this area are either slightly or significantly off target."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The substantive assessment centres on Cornwall's residents, services, economy and environment, including territorial emissions. Generic planetary language and references to export industries and critical minerals do not establish responsibility for external footprints or global justice. This classification is limited to the window and does not imply that outward responsibility is absent elsewhere in the corpus.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Doughnut will support the Strategic Convenors in seeking holistic reflection on Cornwall's ambitions and drive meaningful change."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Where the direction of travel shown by the Plan's measures is in the wrong direction, the strategic convenor will seek to identify corrective, priority actions."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "This short-term priority action is focussed on promoting and facilitating a Cornwall-wide approach to alleviating the pressures of the rising cost-of-living."
+                },
+                {
+                  "document_title": "[C10D07] The Cornwall Plan Annual Review 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Participate actively in the Cornwall Real Living Wage Place initiative and ensure own organisations are accredited."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant prototype links plan monitoring, institutional coordination and corrective action. Equity reform is a meaningful secondary tendency through coordinated cost-of-living work, housing security, income support and living-wage commitments. These are reported within the plan's delivery programme; the window does not establish that the Doughnut caused the individual reforms.",
+              "secondary": "Equity reform"
+            }
+          }
+        ],
+        "prompt_sha256": "5aeb2171ed7f5de02a79e62b9d9f4806440d72423e0a7ebb446e4890d4512820",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": false,
+          "boundary_case_note": null,
+          "city": "Cornwall",
+          "institutional_depth": {
+            "confidence": 0.94,
+            "evidence": [],
+            "primary": "Institutional/governance",
+            "rationale": "Both supplied reports support institutional embedding through complementary mechanisms. The C10D06 report describes cabinet-level decision assessment, replacement of an existing impact-assessment system, and assigned project-manager responsibilities. The higher-authority C10D07 report describes formal plan reporting, a Doughnut dashboard, designated strategic convenors, and corrective-action responsibilities. Implementation remains qualified: the decision wheel was reportedly applied too late in some project planning, and the refreshed dashboard included baseline measures rather than established progress series. These qualifications limit claims about implementation consistency and demonstrated results, without overturning the institutional classification.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Both supplied reports were integrated, with the formal annual review C10D07 given greater authority for the refreshed plan and monitoring arrangements. Original source texts were not supplied, so none of the reported quotations could be checked for verbatim, contiguous occurrence in those sources. All evidence entries have therefore been omitted under the requested quotation rule; rationales summarize the supplied reports provisionally. Registry entries C10D01–C10D05 provide document metadata but no substantive source text or coding reports from which additional findings can be established. Researcher review should verify quotations and check whether those documents alter the governance-entry or outward-responsibility classifications.",
+          "rq1_framework_use": {
+            "confidence": 0.89,
+            "evidence": [],
+            "primary": "Strategic",
+            "rationale": "The C10D06 report presents the Doughnut as a council decision tool for project and policy design. The higher-authority C10D07 report establishes an additional monitoring application through headline indicators, a Power BI dashboard, and annual reporting linked to strategic convenors. Strategic use best captures the overarching connection between decision assessment, formal planning, coordination, and corrective action; Monitoring is a substantial secondary use. Diagnostic use is also reported through identifying impacts, evidence gaps, mitigation needs, and current outcome shortfalls. The 2023 monitoring application includes baseline-setting and should not be treated as proof of a long-running dashboard or demonstrated progress.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.84,
+            "evidence": [],
+            "primary": "Top-down",
+            "rationale": "The C10D06 report locates the decision wheel's uptake in council priorities, cabinet decisions, internal staff systems, and administrative responsibilities, supporting Top-down as the primary entry route. The higher-authority C10D07 report establishes meaningful collaboration in the later plan refresh and delivery arrangements, including public and civic partners jointly revising aims and metrics and delivering workstreams. Collaborative is therefore a substantive secondary tendency. These accounts concern different institutional settings and stages rather than directly contradictory origin claims; neither establishes the complete historical introduction process.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.96,
+            "evidence": [],
+            "primary": "Balanced-integrative",
+            "rationale": "The reports converge on explicit integration of social and ecological concerns. C10D06 describes climate change and social justice within the same decision process, while the higher-authority C10D07 report links social foundations and planetary boundaries through the plan's objectives and dashboard. The climate-emergency impetus and substantial social-policy commitments are compatible with this integrative orientation and do not justify replacing it with a single-sided primary code.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.73,
+            "evidence": [],
+            "primary": "Local inward focus",
+            "rationale": "The C10D07 report provides affirmative support for a predominantly Cornwall-focused assessment of residents, services, the economy, the environment, and territorial emissions. C10D06 leaves geographical reach undetermined; that silence is not evidence against outward responsibility. Across the supplied substantive reports, no verified basis establishes supply-chain extension or explicit global responsibility. Local inward focus is therefore provisional and describes the documented emphasis, without asserting that outward responsibility is absent from Cornwall's wider practice or from the registry documents whose substantive contents were not supplied.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.92,
+            "evidence": [],
+            "primary": "Strategic governance",
+            "rationale": "Both reports identify institutional decision tools, policy coordination, monitoring, and corrective action as the principal governance contribution. The higher-authority C10D07 report additionally describes cost-of-living coordination, housing security, income support, and living-wage commitments, supporting Equity reform as a secondary tendency within plan delivery. These social-policy activities do not establish that the Doughnut caused the reforms. Partnership participation supports collaborative delivery but does not establish community experimentation as the dominant prototype.",
+            "secondary": "Equity reform"
+          }
+        }
+      },
+      {
+        "level": 2,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "Cornwall is a territorial boundary case for a city comparison: the supplied reports describe a peninsula-wide, non-metropolitan governance area.",
+            "city": "Cornwall",
+            "institutional_depth": {
+              "confidence": 0.98,
+              "evidence": [],
+              "primary": "Institutional/governance",
+              "rationale": "The integrated reports establish embedding through Cabinet decision assessments, officer review, senior-manager approval, expansion into scrutiny and policy development, and a formal plan with an outcomes framework and specified annual reporting. The weight-A Cornwall Plan supports institutionalisation independently of the weight-C speech. Earlier prospective expansion and later reported implementation are compatible stages of development. Actual delivery of recurring reporting, effectiveness, and comprehensive budget integration remain unverified. Evidence lists are empty because original source text was not supplied for character-by-character verification.",
+              "secondary": null
+            },
+            "researcher_review_reason": "All five supplied reports were integrated. They cover C10D01–C10D05; registry entries for C10D06 and C10D07 provide no substantive evidence and cannot establish implementation or completed annual reporting. Original source texts were not supplied, so excerpts reproduced within earlier coding reports cannot be independently checked character by character. Evidence lists are therefore empty pending source verification. The speech's core institutional claims are corroborated by higher-authority reports, resolving its original speech-only limitation, but prospective carbon-accounting claims remain qualified.",
+            "rq1_framework_use": {
+              "confidence": 0.96,
+              "evidence": [],
+              "primary": "Strategic",
+              "rationale": "The dominant operational application is the Development and Decision Wheel as a tool for project design, policy appraisal, Cabinet decisions, mitigation and cross-departmental coordination. Monitoring is a substantial secondary function, supported most authoritatively by the weight-A Cornwall Plan's indicators, dashboard, outcome mapping and specified annual snapshots. That plan's monitoring emphasis complements the decision-tool reports rather than displacing their strategic function. Diagnostic assessment of impacts and trade-offs is also established, but is principally embedded within strategic appraisal. Participation around the plan does not establish Doughnut-organised participation as a separate dominant use. Reported plans for annual carbon accounting do not establish completed reporting.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.94,
+              "evidence": [],
+              "primary": "Top-down",
+              "rationale": "Evidence specifically concerning introduction and administrative uptake identifies a council-led pathway through climate-action priorities, senior leadership, officer responsibilities, training and formal decision processes. Collaborative work is substantive: the weight-A plan establishes partnership leadership and shared delivery commitments, while other reports describe joint methodology development and university data partnerships. The plan's collaborative governance therefore qualifies the council-led entry route. Its higher authority establishes partnership governance without demonstrating that partners originally introduced the framework. Neither grassroots-led uptake nor external introduction is established.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.98,
+              "evidence": [],
+              "primary": "Balanced-integrative",
+              "rationale": "The formal plan and operational accounts explicitly connect social foundations with ecological ceilings, combining fairness, housing, inclusion and wellbeing with climate, resources and environmental protection. Equality assessment is incorporated into the decision mechanism. An ecological secondary tendency is supported by the climate-emergency impetus and the effort to give environmental concerns a formal place in decisions, although the higher-authority plan maintains an explicitly integrated orientation.",
+              "secondary": "Ecological-ceiling oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.9,
+              "evidence": [],
+              "primary": "Local inward focus",
+              "rationale": "The substantive assessment and outcome frameworks described across the supplied reports concentrate on Cornwall's residents, workforce, economy, environment and council impacts. The weight-A plan reinforces this territorial focus. General references to planetary boundaries, electricity consumption, local purchasing and a thriving planet do not establish external-footprint assessment, supply-chain harms or global justice obligations. This classification describes the available substantive evidence; it does not establish that outward responsibility is absent from unsupplied sources.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.97,
+              "evidence": [],
+              "primary": "Strategic governance",
+              "rationale": "Doughnut Economics chiefly advances formal decision appraisal, policy coordination, strategic planning and progress measurement. Equity reform is a meaningful secondary tendency grounded in the weight-A plan's commitment to reducing gaps in life chances and its housing, health, education and inclusion objectives. This secondary classification rests on substantive plan outcomes, alongside the integration of equality assessment into administrative processes. Partnership working and consultation support strategic governance without establishing a community-experimental prototype.",
+              "secondary": "Equity reform"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": false,
+            "boundary_case_note": null,
+            "city": "Cornwall",
+            "institutional_depth": {
+              "confidence": 0.94,
+              "evidence": [],
+              "primary": "Institutional/governance",
+              "rationale": "Both supplied reports support institutional embedding through complementary mechanisms. The C10D06 report describes cabinet-level decision assessment, replacement of an existing impact-assessment system, and assigned project-manager responsibilities. The higher-authority C10D07 report describes formal plan reporting, a Doughnut dashboard, designated strategic convenors, and corrective-action responsibilities. Implementation remains qualified: the decision wheel was reportedly applied too late in some project planning, and the refreshed dashboard included baseline measures rather than established progress series. These qualifications limit claims about implementation consistency and demonstrated results, without overturning the institutional classification.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Both supplied reports were integrated, with the formal annual review C10D07 given greater authority for the refreshed plan and monitoring arrangements. Original source texts were not supplied, so none of the reported quotations could be checked for verbatim, contiguous occurrence in those sources. All evidence entries have therefore been omitted under the requested quotation rule; rationales summarize the supplied reports provisionally. Registry entries C10D01–C10D05 provide document metadata but no substantive source text or coding reports from which additional findings can be established. Researcher review should verify quotations and check whether those documents alter the governance-entry or outward-responsibility classifications.",
+            "rq1_framework_use": {
+              "confidence": 0.89,
+              "evidence": [],
+              "primary": "Strategic",
+              "rationale": "The C10D06 report presents the Doughnut as a council decision tool for project and policy design. The higher-authority C10D07 report establishes an additional monitoring application through headline indicators, a Power BI dashboard, and annual reporting linked to strategic convenors. Strategic use best captures the overarching connection between decision assessment, formal planning, coordination, and corrective action; Monitoring is a substantial secondary use. Diagnostic use is also reported through identifying impacts, evidence gaps, mitigation needs, and current outcome shortfalls. The 2023 monitoring application includes baseline-setting and should not be treated as proof of a long-running dashboard or demonstrated progress.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.84,
+              "evidence": [],
+              "primary": "Top-down",
+              "rationale": "The C10D06 report locates the decision wheel's uptake in council priorities, cabinet decisions, internal staff systems, and administrative responsibilities, supporting Top-down as the primary entry route. The higher-authority C10D07 report establishes meaningful collaboration in the later plan refresh and delivery arrangements, including public and civic partners jointly revising aims and metrics and delivering workstreams. Collaborative is therefore a substantive secondary tendency. These accounts concern different institutional settings and stages rather than directly contradictory origin claims; neither establishes the complete historical introduction process.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.96,
+              "evidence": [],
+              "primary": "Balanced-integrative",
+              "rationale": "The reports converge on explicit integration of social and ecological concerns. C10D06 describes climate change and social justice within the same decision process, while the higher-authority C10D07 report links social foundations and planetary boundaries through the plan's objectives and dashboard. The climate-emergency impetus and substantial social-policy commitments are compatible with this integrative orientation and do not justify replacing it with a single-sided primary code.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.73,
+              "evidence": [],
+              "primary": "Local inward focus",
+              "rationale": "The C10D07 report provides affirmative support for a predominantly Cornwall-focused assessment of residents, services, the economy, the environment, and territorial emissions. C10D06 leaves geographical reach undetermined; that silence is not evidence against outward responsibility. Across the supplied substantive reports, no verified basis establishes supply-chain extension or explicit global responsibility. Local inward focus is therefore provisional and describes the documented emphasis, without asserting that outward responsibility is absent from Cornwall's wider practice or from the registry documents whose substantive contents were not supplied.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.92,
+              "evidence": [],
+              "primary": "Strategic governance",
+              "rationale": "Both reports identify institutional decision tools, policy coordination, monitoring, and corrective action as the principal governance contribution. The higher-authority C10D07 report additionally describes cost-of-living coordination, housing security, income support, and living-wage commitments, supporting Equity reform as a secondary tendency within plan delivery. These social-policy activities do not establish that the Doughnut caused the reforms. Partnership participation supports collaborative delivery but does not establish community experimentation as the dominant prototype.",
+              "secondary": "Equity reform"
+            }
+          }
+        ],
+        "prompt_sha256": "9f0911a115a44a9ae6ee58bb58b713c47e569530a9ae70d48b184ade974bf444",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "Cornwall is a territorial boundary case for a city comparison: the supplied reports concern a peninsula-wide, non-metropolitan governance area.",
+          "city": "Cornwall",
+          "institutional_depth": {
+            "confidence": 0.97,
+            "evidence": [],
+            "primary": "Institutional/governance",
+            "rationale": "Across both supplied reports, covering C10D01–C10D07, institutional embedding is supported by Cabinet decision assessments, officer and project-manager responsibilities, senior approval, integration with impact assessment, and formal planning and reporting arrangements. The weight-A Cornwall Plan and Annual Review provide the strongest support through an outcomes framework, a Doughnut dashboard, strategic convenors and corrective-action responsibilities. C10D07 supplies evidence of an annual review beyond the earlier report's prospective reporting arrangements, resolving that earlier evidence gap. It does not establish a sustained reporting series or demonstrated policy effectiveness. Reports that the wheel sometimes entered project planning too late, and that refreshed dashboard measures included baselines, qualify implementation consistency and maturity without overturning institutional embedding.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Both supplied integrated reports were used, together covering C10D01–C10D07. Weight-A C10D03 and C10D07 were prioritised for formal strategy, outcomes, monitoring and delivery arrangements; weight-B accounts support operational decision-tool use, while speech-based claims remain subordinate to corroborating sources. Original source texts were not supplied, so no quotation could be checked for verbatim, contiguous occurrence. All evidence arrays are therefore empty, and the classifications remain grounded in the supplied report summaries pending source verification. Review should particularly verify outward geographical responsibility, the historical entry pathway, and the consistency and maturity of implementation. Earlier statements about unavailable documents or unverified annual reporting are evidence limitations of the earlier report, not city-wide findings, and are updated using the later report.",
+          "rq1_framework_use": {
+            "confidence": 0.95,
+            "evidence": [],
+            "primary": "Strategic",
+            "rationale": "The Development and Decision Wheel is consistently described as a tool for project design, policy appraisal, Cabinet decisions, mitigation and coordination across departments. The formal plan and its annual review establish substantial Monitoring use through indicators, outcome mapping, a dashboard and reporting linked to responsible convenors and corrective action. These higher-authority monitoring arrangements complement the operational strategic application. Diagnostic assessment of impacts, gaps and trade-offs is also present within appraisal and monitoring. Consultation and partnership activity do not establish Doughnut-organised participation as the dominant use. The 2023 review strengthens evidence of reporting, while baseline measures and prospective carbon-accounting claims do not establish long-running progress series.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.9,
+            "evidence": [],
+            "primary": "Top-down",
+            "rationale": "Accounts of administrative uptake locate the wheel within council climate priorities, senior leadership, Cabinet processes, staff training and assigned officer responsibilities. Collaborative is a substantive secondary tendency: the weight-A plan and annual review describe partnership leadership, joint revision of aims and metrics, and shared delivery, while other reports describe methodological and university collaboration. These sources address different stages and institutional settings. Their higher authority establishes collaborative planning and delivery without demonstrating that partners originally introduced the framework. The complete historical introduction pathway remains incompletely documented; grassroots-led or primarily external introduction is not established.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.97,
+            "evidence": [],
+            "primary": "Balanced-integrative",
+            "rationale": "The formal plan, annual review and operational accounts explicitly combine social foundations with ecological ceilings. Housing, inclusion, fairness, health and wellbeing sit alongside climate, resources and environmental protection, with equality assessment incorporated into decision processes. An Ecological-ceiling oriented secondary tendency is supported by the climate-emergency impetus and efforts to give environmental concerns a formal place in decisions. This is a qualified emphasis within an integrated framework; the higher-authority plan and review do not support replacing the balanced primary classification with a single-sided orientation.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.81,
+            "evidence": [],
+            "primary": "Local inward focus",
+            "rationale": "The substantive assessment and outcome arrangements described across the reports focus predominantly on Cornwall's residents, services, workforce, economy, environment and territorial emissions. The weight-A plan and annual review provide affirmative support for that territorial emphasis. References to planetary boundaries, a thriving planet, electricity consumption or local purchasing do not by themselves establish assessment of external footprints, supply-chain harms or global justice obligations. C10D06's undetermined geographical reach is not evidence of absence. No secondary outward-responsibility category is sufficiently supported by the supplied summaries, and the primary classification remains provisional pending verification of the original sources.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.96,
+            "evidence": [],
+            "primary": "Strategic governance",
+            "rationale": "The principal governance contribution is formal decision appraisal, policy coordination, strategic planning, monitoring and accountable corrective action. Equity reform is a meaningful secondary tendency supported by the formal plan's objectives concerning life chances, housing, health, education and inclusion, and by the annual review's reported cost-of-living coordination, housing security, income support and living-wage commitments. These activities support the secondary orientation without establishing that Doughnut adoption caused the reforms. Partnership working contributes to strategic delivery but does not establish community experimentation as the dominant prototype.",
+            "secondary": "Equity reform"
+          }
+        }
+      }
+    ]
+  }
+}

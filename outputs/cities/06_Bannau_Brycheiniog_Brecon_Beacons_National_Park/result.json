@@ -1,0 +1,2783 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The territorial unit is a National Park governed by a statutory authority, rather than a city municipality.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C06D04] Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal annual monitoring provisions establish institutional embedding beyond the draft’s emerging project. Project development remains relevant; completed monitoring and full appraisal integration remain unverified.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify completed annual monitoring, sustainability appraisal integration, original framework introduction, and whether global commitments operationally structure Doughnut implementation.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C06D02] Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Statutory application and mission coordination establish strategic use. Annual assessments substantiate monitoring; overshoot and shortfall diagnosis also informs priorities, despite prospective language in the draft.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C06D04] Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Indicators were identified through detailed workshop sessions with expert contributions from BBNPA officers and the National Park’s Stakeholder Reference Panel."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Authority-led statutory planning establishes the visible entry. Joint indicator development, stakeholder consultation and research partnerships substantiate collaboration; original introduction remains undocumented.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Planning explicitly integrates ecological ceilings and social foundations. Climate, nature and ecosystem resilience retain particular prominence alongside housing, poverty, inequality and wellbeing.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C06D07] The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "our visitor economy is taking an unfair share of global carbon"
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Explicit global carbon fairness qualifies the locally focused assessment. Consumption emissions and resource life cycles support supply-chain extension; direct operational Doughnut linkage remains uncertain.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Statutory planning, mission coordination and monitoring dominate. Global fairness commitments support a secondary global responsibility tendency, although their operational connection to Doughnut governance remains uncertain.",
+    "secondary": "Global responsibility"
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "f0d23c8f6bd03696f8fe34419f4491b94dc2952e1fa1bebe2f5134ab9169c193",
+    "body_sha256": "c4a5634ca6f0180798eccff6c0b5bdf9288a8803a01f2033e5cfc8f20101239a",
+    "body_chars": 114163,
+    "covered_chars": 114163,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 8,
+    "window_count": 9,
+    "windows": [
+      {
+        "document_id": "C06D01",
+        "window": 1,
+        "start": 0,
+        "end": 4990,
+        "chars": 4990,
+        "text_sha256": "e9d17ad8e027fab89b3ba8e4bbb12d9cad2b0c4d91c79035f614b6b52b54d791",
+        "prompt_sha256": "580c2b1fc81b7d04b8686227a0a4926dc3072eda807188f444d19183de457327",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The case concerns a National Park and its statutory management authority, rather than a city government. Coding is limited to this executive-summary window.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.79,
+            "evidence": [
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Its publication fulfills the National Park Authority's obligation under section 66(1) of the Environment Act 1995 to prepare and continue to review a Management Plan for the area."
+              },
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Part of the Plan's radical change is the focus placed on the National Park as a holistic system under enormous stress. Our inspiration comes from an economic model called 'The Donut\" invented by Kate Raworth, so that we can draw a clear picture of the extent to which the Park goes beyond the limits of socio-economic and environmental sustainability."
+              },
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Action plans will now be developed to achieve the missions."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The text explicitly places Doughnut-informed diagnosis within a statutory Management Plan, supporting formal strategic embedding. Implementation remains prospective in this window; operational decision rules, budgets, monitoring mechanisms, and completed actions are not established.",
+            "secondary": null
+          },
+          "researcher_review_reason": "The window supports Doughnut-informed diagnosis within a statutory plan, but evidence comes from an executive summary. Review is needed to establish the extent of operational embedding and the relative importance of governmental leadership and stakeholder collaboration. These limits concern this window only.",
+          "rq1_framework_use": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Donut model helps us to show exactly how far the needle has to move if our purposes and duties are to succeed against these complex problems."
+              },
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This picture of the current state of the Park gives us the means to identify where joint action is needed across a range of stakeholders in order for us to move from the old routine towards a sustainable future."
+              }
+            ],
+            "primary": "Diagnostic",
+            "rationale": "The clearest stated function is to reveal the Park's sustainability deficits and the scale of necessary change. A meaningful strategic tendency follows from using that diagnosis to identify priorities for joint action within the Management Plan. The mission method is separately attributed to Mariana Mazzucato, so it is not treated as independently demonstrating Doughnut implementation.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.83,
+            "evidence": [
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Its publication fulfills the National Park Authority's obligation under section 66(1) of the Environment Act 1995 to prepare and continue to review a Management Plan for the area."
+              },
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The missions, set out above, and the objectives have been developed on the basis of extensive research and collaboration with a wide range of stakeholders."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The identifiable institutional entry is the National Park Authority's statutory planning process. Reported stakeholder collaboration in developing missions and objectives supports a secondary collaborative tendency, although participants and their influence over Doughnut adoption are unspecified.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Part of the Plan's radical change is the focus placed on the National Park as a holistic system under enormous stress. Our inspiration comes from an economic model called 'The Donut\" invented by Kate Raworth, so that we can draw a clear picture of the extent to which the Park goes beyond the limits of socio-economic and environmental sustainability."
+              },
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We are too dependent on carbon; our biodiversity is declining; the water quality of some of our most beautiful rivers has been seriously compromised; visitor levels were higher than ever leading to traffic chaos in our communities; there is an unprecedented housing affordability crisis driven by the market for desirable second homes, not to mention a health and social care crisis."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The Doughnut is explicitly used to connect socio-economic and environmental sustainability. The diagnosis jointly addresses carbon, biodiversity, and water alongside housing affordability, health, and community pressures.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.85,
+            "evidence": [
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Energy transitions: moving from fossil fuels to renewable products focusing on community and local heat and power networks."
+              },
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Changes in housing provision to create more affordable options with higher sustainability standards in terms of design and operation."
+              },
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Changes in land management: moving from extractive methods with high external costs towards regenerative methods that capture and store carbon and coexist with nature restoration and resilient ecosystems."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The substantive priorities focus on the Park's communities, infrastructure, land, and ecosystems. The reference to external costs does not specify supply chains, impacts outside the Park, or global justice obligations, so it does not establish an outward-responsibility code. This describes the window's emphasis, not the complete corpus.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.83,
+            "evidence": [
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This picture of the current state of the Park gives us the means to identify where joint action is needed across a range of stakeholders in order for us to move from the old routine towards a sustainable future."
+              },
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This Plan describes five ambitious missions with the intention of stimulating operations across the National Park."
+              },
+              {
+                "document_title": "[C06D01] Executive Summary",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The missions focus on climate, water, nature, people and place. Each mission is accompanied by objectives that define success."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Doughnut diagnosis supports the direction and coordination of a statutory management strategy covering several policy domains. Social reform and coalition building are meaningful elements, but neither is sufficiently dominant or operationally specified here to warrant a secondary prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C06D02",
+        "window": 2,
+        "start": 0,
+        "end": 3218,
+        "chars": 3218,
+        "text_sha256": "7522a3f1c05e4aeb7657e6e24239483bb048bb0e1c00e699ce63decc62358688",
+        "prompt_sha256": "18a1bbff1bc0f3d7e87a446d65f3bcf65cd85884b3b85c2467cb4827f63720bb",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": true,
+          "boundary_case_note": "The territorial unit is a National Park rather than a city. The codes describe the National Park Authority’s use of Doughnut Economics in this document window only.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+              },
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The aim of Y Bannau is to eliminate all of the red from the Doughnut diagram, and the missions are in response to the biggest over-shoots."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The text explicitly connects the Doughnut to implementation of statutory purposes and duty and to the management plan’s missions. This supports embedding in formal planning, although this window does not establish budgets, accountability arrangements, or completed implementation.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "In this way, the National Park Doughnut is a framework for understanding the successful implementation of our statutory purposes and duty."
+              },
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "It is also a way of showing that any activity that we undertake towards our second purpose has to take place within social and ecological boundaries, without causing harm either way."
+              },
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Each dimension is measured against at least one key indicator. The red wedges show the extent of the shortfall or overshoot in the ideal implementation of our purposes and duty."
+              },
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "As we implement Y Bannau, the Doughnut model will help us understand the Plan’s impact in the real world."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The dominant use is to guide implementation of statutory purposes and constrain activities within social and ecological boundaries. Diagnostic use is also substantial: indicators identify current shortfalls and overshoots that inform missions. Monitoring is an additional stated prospective use, but this window does not describe a recurring reporting process.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+              },
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Y Bannau sets out how the purposes and duty of the National Park should be met working collaboratively with all partners."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The Authority presents its own application of the framework to its statutory remit. Collaboration is explicitly intended, but the window does not identify partners or demonstrate meaningful joint development or delivery sufficient for a Collaborative secondary code.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We use this model because it helps envision a world in which people and planet can thrive in balance, just like Y Bannau envisions a National Park where the environment and people work together to provide a landscape for national wellbeing."
+              },
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Between these two boundaries lies a doughnut-shaped space that is both ecologically safe and socially just."
+              },
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "For some sectors such as climate change, and housing – the shift needed to get back into the Doughnut is huge."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The document explicitly integrates ecological protection, social essentials, wellbeing, and recreation within a shared framework. Climate change and housing are both identified as major challenges.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The outer ring is the ecological ceiling. This relates to the National Park’s first purpose and our ambition to restore the environmental sustainability of the National Park."
+              },
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The inner ring is a social foundation. This relates to the National Park’s socio-economic duty and our ambition to ensure that no one living within the National Park is left without life’s essentials"
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The operational framing concerns environmental sustainability and residents’ social essentials within the National Park. The reference to national wellbeing broadens the intended beneficiaries, but does not establish supply-chain or global responsibility. Those dimensions remain unestablished in this window.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "In this way, the National Park Doughnut is a framework for understanding the successful implementation of our statutory purposes and duty."
+              },
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The aim of Y Bannau is to eliminate all of the red from the Doughnut diagram, and the missions are in response to the biggest over-shoots."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The framework links statutory responsibilities, implementation boundaries, indicator-based diagnosis, and management-plan missions. Housing and social essentials are substantive concerns, but this window does not describe a distinct social-policy reform programme that would support Equity reform as a secondary prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C06D03",
+        "window": 3,
+        "start": 0,
+        "end": 1986,
+        "chars": 1986,
+        "text_sha256": "093c0baeebe72a3c64008ba82a78f90fdfd7bdfeb32eabcdb79e491f048376ea",
+        "prompt_sha256": "624c834e899916359b5bc384e37c081ef25cd97acd3393abfe94021bfa6e0103",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": true,
+          "boundary_case_note": "The case concerns a National Park and its authority rather than a city municipality. Codes describe the governance evidenced in this window only.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "the National Park will put resource into monitoring the impacts of this plan, reporting on them, and advocating for further action where the data shows us the plan is not being effective."
+              },
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This chapter looks at each sector of the Doughnut and defines how we want to measure our progress towards the just and safe space."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The text embeds Doughnut-based measurement within the plan's monitoring and reporting arrangements and commits authority resources to this work. This supports formal governance incorporation, although actual delivery and reporting performance are not demonstrated in this window.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "For that reason it provides the most appropriate tool to help us monitor our progress in delivering this plan. We can use the key indicators of the Doughnut to measure the progress made towards lasting social and environmental sustainability for the Park."
+              },
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The plan is based on the primary goal to enable the users of the Park:"
+              },
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "To visualise this goal we use an adapted version of Kate Raworth’s Doughnut Model of planetary and social boundaries."
+              }
+            ],
+            "primary": "Monitoring",
+            "rationale": "The dominant use is explicitly indicator-based progress measurement. Strategic use is also meaningful because the adapted Doughnut expresses the plan's primary goal and guides assessment of its delivery.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "the National Park will put resource into monitoring the impacts of this plan, reporting on them, and advocating for further action where the data shows us the plan is not being effective."
+              },
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The urgency of the issues we face mean that we must ensure that we embed its delivery into everything we do, whilst working with our partners to encourage them to do the same."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "This window presents authority-led implementation and resourcing. Partners are mentioned, but their roles and contributions are insufficiently specified to establish meaningful joint governance or a Collaborative secondary code. The original route of framework introduction is not established.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "To utilise the natural resources of the Park within planetary boundaries (not use more of natural resources than the Earth can sustain for the benefit of future generations)"
+              },
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Whilst at the same time ensuring all people have enough resources to meet their basic needs (achieving the wellbeing goals) by raising living standards above the social foundation"
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The plan explicitly joins resource use within planetary boundaries with meeting basic needs and raising living standards above the social foundation.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.87,
+            "evidence": [
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The plan is based on the primary goal to enable the users of the Park:"
+              },
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We can use the key indicators of the Doughnut to measure the progress made towards lasting social and environmental sustainability for the Park."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The stated operational focus is the Park, its users, and its sustainability. Planetary boundaries supply an ecological frame, but this window does not explicitly address external footprints, supply chains, or global justice. This classification does not establish their absence elsewhere in the corpus.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "For that reason it provides the most appropriate tool to help us monitor our progress in delivering this plan."
+              },
+              {
+                "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We take a long term view on this action, and for that reason it has been necessary to develop a series of indicators along a trajectory over a period of about 50 years."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Doughnut indicators support long-term plan delivery, progress assessment, and corrective action. Social needs are part of the integrated goal, but this window does not demonstrate a distinct social-policy reform programme warranting an Equity reform secondary code.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C06D04",
+        "window": 4,
+        "start": 0,
+        "end": 2732,
+        "chars": 2732,
+        "text_sha256": "bf6ef5ceb5fa93e9e91b374ebf56773a29849ccf88aedfe9796c702a3c040d7b",
+        "prompt_sha256": "95ba6637a302a08cd625ff68af17b5069f2c712018d0b73b43a2e26b62aebce0",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The case concerns a National Park rather than a city. Coding is restricted to this monitoring document window and does not establish characteristics of the complete corpus.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+              },
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The State of the Park report is an important synthesis of all the data being gathered in relation to the doughnut.  It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The document specifies recurring Doughnut assessments and a reporting mechanism linked to management-plan review. This supports institutional embedding in monitoring and review, while leaving actual delivery and implementation outcomes unverified.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Outward responsibility cannot be confidently classified from this window: monitoring is framed around the National Park, but no substantive evidence establishes whether indicators cover external footprints or global responsibilities. Review additional windows before assigning a case-wide RQ4 code.",
+          "rq1_framework_use": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "A series of indicators have been selected as the best metrics for understanding and tracking change in the National Park in relation to the Doughnut Economics:"
+              },
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+              },
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+              }
+            ],
+            "primary": "Monitoring",
+            "rationale": "Indicator selection, tracking, annual assessment, and periodic reporting dominate the framework's use. Feeding the resulting evidence into management-plan review provides a meaningful secondary strategic function.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Indicators were identified through detailed workshop sessions with expert contributions from BBNPA officers and the National Park’s Stakeholder Reference Panel."
+              },
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Monitoring and reporting will be inclusive of all partners taking action together."
+              },
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Provided by: Bannau Brycheiniog National Park Authority"
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "Joint indicator development by authority officers and the Stakeholder Reference Panel provides concrete evidence of collaboration. Authority provision and the formal monitoring arrangements also support a secondary top-down tendency. The original route of framework adoption is not established here.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "It is therefore important to measure and report on progress towards achieving the missions, and on wider indicators of National Park sustainability – the extent to which ecological ceiling (Planetary Boundaries) and the social foundation (Sustainable Development Goals) are being breached."
+              },
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The ‘safe and just space’ in the middle of the ring which reflects ecological and human wellbeing in the unique context of Bannau Brycheiniog National Park."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The monitoring framework explicitly combines ecological ceilings, social foundations, and ecological and human wellbeing. The window does not establish a dominant emphasis on either side.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.0,
+            "evidence": [],
+            "primary": "Undetermined",
+            "rationale": "The window does not substantively address supply chains, external footprints, global inequality, or transboundary responsibility. Its territorial monitoring focus alone is insufficient to establish a local inward orientation; references to Planetary Boundaries and action beyond the Park do not establish global responsibility.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+              },
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The State of the Park report is an important synthesis of all the data being gathered in relation to the doughnut.  It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Doughnut indicators support recurring assessment, reporting, and management-plan review. Stakeholder involvement contributes to this governance process, but the window does not establish community experimentation, equity reform, or global responsibility as an additional dominant purpose.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C06D05",
+        "window": 5,
+        "start": 0,
+        "end": 8656,
+        "chars": 8656,
+        "text_sha256": "d450b1fc5443bdd7f705f6c30126cc376dfae99b80670d494cfd08b610785b4f",
+        "prompt_sha256": "14a4c5404e9a46219a528f7daf1312c4dda1fd34078c64e47991ef2398986a9d",
+        "result": {
+          "audit_flag": "insufficient evidence",
+          "boundary_case": true,
+          "boundary_case_note": "The case is a national park rather than a city. This window contains glossary definitions, including Doughnut Economics, but provides little evidence of how the framework is applied in governance. These limitations concern this window only.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.4,
+            "evidence": [
+              {
+                "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "A visual framework for sustainable development – shaped like a doughnut – combining the concepts of planetary boundaries with the UN Sustainable Development Goals."
+              }
+            ],
+            "primary": "Narrative/advocacy",
+            "rationale": "The window establishes descriptive recognition of Doughnut Economics through a glossary entry. Narrative-level inclusion is the closest provisional classification; no substantive passage establishes a Doughnut project, implementation mechanism, or institutional embedding. The document's formal status alone does not establish institutional depth.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Most substantive text consists of generic definitions. It does not establish the dominant mode of applied framework use, the route of governance entry, or a governance prototype. Definitions of targets, indicators, public bodies, and legislation cannot independently demonstrate that Doughnut Economics is operationalised through those mechanisms. Provisional classifications require corroboration from other windows.",
+          "rq1_framework_use": {
+            "confidence": 0.35,
+            "evidence": [
+              {
+                "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "A visual framework for sustainable development – shaped like a doughnut – combining the concepts of planetary boundaries with the UN Sustainable Development Goals."
+              }
+            ],
+            "primary": "Vision",
+            "rationale": "The definition presents Doughnut Economics as a broad sustainable-development framework, making Vision the closest provisional code. It does not establish actual use as a guiding vision. Despite the document title, the supplied text does not demonstrate Doughnut-based monitoring, diagnosis, participation, or strategic decision-making.",
+            "secondary": null
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.1,
+            "evidence": [],
+            "primary": "Insufficient evidence",
+            "rationale": "Authority attribution identifies the document provider, but the window does not describe who introduced or adopted Doughnut Economics. Generic definitions of public bodies and partnership duties do not establish a governance-entry pathway.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.65,
+            "evidence": [
+              {
+                "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The centre hole of the model depicts the proportion of people that lack access to life’s essentials (healthcare, education, equity and so on) while the crust represents the ecological ceilings (planetary boundaries) that life depends on and must not be overshot."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The Doughnut definition explicitly combines social essentials and ecological ceilings. This supports an integrative conceptual orientation, although it does not establish how the park balances these concerns in implemented policy. Numerous ecological glossary entries do not by themselves establish ecological dominance.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.4,
+            "evidence": [
+              {
+                "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Measures the total greenhouse gas emissions caused directly and indirectly by a person, organisation, event or product."
+              },
+              {
+                "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "An indicator of the total environmental burden that society places on the planet. It represents the area of land needed to provide raw materials, energy and food, as well as absorb pollution and waste created and is measured in global hectares."
+              }
+            ],
+            "primary": "Supply-chain extension",
+            "rationale": "Definitions of carbon and ecological footprints recognise indirect emissions and resource-related environmental burdens, supporting a provisional supply-chain extension code at the conceptual level. No passage applies these concepts to the park's external footprint or establishes responsibility for global inequality, labour conditions, or extractive relations.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.1,
+            "evidence": [],
+            "primary": "Insufficient evidence",
+            "rationale": "The window does not show what Doughnut Economics mainly advances in practice. Glossary definitions cannot establish strategic governance, community experimentation, equity reform, or global responsibility as the dominant prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C06D06",
+        "window": 6,
+        "start": 0,
+        "end": 3790,
+        "chars": 3790,
+        "text_sha256": "22a4a66dab8f553e2802244f1e07f41001d71f3962800fc509882a4e5a7098b7",
+        "prompt_sha256": "7bcc7b38e57781fba61a53dc2bcf02f6146e35b94fa3f3c35bb98b94deae0044",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": true,
+          "boundary_case_note": "The unit is a National Park and its governing authority, rather than a municipality. Coding describes the approach evidenced in this window only; it does not establish implementation across the wider corpus.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "These mission statements form our Well-being Objectives for the period 2023-2028 and demonstrate how the geographic area of the Park will contribute to the delivery of the 7 well-being goals through the five ways of working."
+              },
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "These define future activity which spans all our missions and will define a general pattern of activity for the organisation as a whole."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The text explicitly connects the Doughnut-informed missions to time-bounded organisational Well-being Objectives and future authority activity. This supports institutional embedding at the level of objectives and planning, without establishing budget allocation, completed implementation, or recurring accountability mechanisms.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "These subject areas are based on our reading of the National Park Doughnut (see above) and concentrate on the key areas where the National Park breaches safe operating limits the furthest (see Issues section)."
+              },
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To understand how our actions impact across the full range of our missions we return to our doughnut model to provide a holistic understanding."
+              },
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "These mission statements form our Well-being Objectives for the period 2023-2028"
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The Doughnut informs mission selection, organisational objectives, and consideration of impacts across missions. Diagnostic use is also explicit: breaches of safe operating limits and social foundations identify priority problems.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.84,
+            "evidence": [
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To demonstrate our commitment to the Mission approach we, as an organisation, set out what we believe our role is in helping deliver the missions."
+              },
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In accordance with our values of involvement and collaboration, the shape of each block and the contribution it makes, is for our partners to determine working with us."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The authority sets the mission framework and defines its organisational contribution. A meaningful collaborative tendency appears in the explicit provision for partners to shape projects and contributions jointly with the authority. This is a stated delivery arrangement; the window does not establish the original uptake pathway or identify the partners.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This understanding of the evidence requires concerted action in the following areas: –\nClimate\nWater\nNature"
+              },
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "And, in recognition of the significant breaches across almost the entirety of our social foundation and National Park Core, we have identified more generalised mission areas focused on:-\nPeople (visitors, residents, and business owners)\nPlace (the geographical area where impacts can be felt)"
+              },
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We want to acknowledge here that success for each mission area is actually dependent upon complex interacting systems between mission areas."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The mission framework explicitly combines ecological limits with social-foundation breaches and stresses their interdependence. Ecological urgency is prominent, but the integrated treatment of all five missions is the dominant orientation.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "People (visitors, residents, and business owners)\nPlace (the geographical area where impacts can be felt)"
+              },
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "These subject areas are based on our reading of the National Park Doughnut (see above) and concentrate on the key areas where the National Park breaches safe operating limits the furthest (see Issues section)."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The stated concerns centre on the Park's ecological limits, social foundations, people, and geographical area. This window supplies no explicit basis for supply-chain extension or global responsibility; that limitation does not establish their absence elsewhere in the corpus.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The job of Future Beacons is to define the parameters for this future activity, it is not to prescribe the exact form it should take."
+              },
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "These mission statements form our Well-being Objectives for the period 2023-2028"
+              },
+              {
+                "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To understand how our actions impact across the full range of our missions we return to our doughnut model to provide a holistic understanding."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The Doughnut advances an authority-led mission framework, formal objectives, and coordination across areas of activity. Partner involvement supports this strategic approach, but the window does not establish a distinct community experimental, equity reform, or global responsibility prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C06D07",
+        "window": 7,
+        "start": 0,
+        "end": 7972,
+        "chars": 7972,
+        "text_sha256": "0278372bf5826185e410582aa6014421ba1bec8ebd082d56d8a268920fcb2b35",
+        "prompt_sha256": "ab6cb494c335581e312fda5f681046cf91f2e2f9018f979cee298f8ea20ebb2a",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The case is a national park rather than a city. This window documents a statutory management plan and explicit global responsibility commitments, but does not explicitly mention Doughnut Economics. Codes describe the evidenced governance characteristics; their attribution to Doughnut use requires researcher review.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Management Plan forms the statutory Well-being Plan for Bannau Brycheiniog (Brecon Beacons) National Park."
+              },
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "To this end, Y Bannau: The Future, the Management Plan for Bannau Brycheiniog National Park is a plan of national significance and must be taken into consideration in the development of other statutory documents, such as Local Development Plans, Strategic Development Plans and other plans, programmes and policies which could have a bearing on the National Park and its special qualities."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The text establishes a statutory plan with a formal relationship to other planning documents. This supports institutional depth for the management plan, but does not establish that Doughnut Economics itself has been institutionalised.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Doughnut Economics is not explicitly identified in this window. Formal planning, collaborative governance, integrated objectives and global responsibility are directly evidenced, but their relationship to the framework remains unverified here. RQ1 and RQ5 are therefore provisional interpretations of the plan's functions. No inference is made about evidence elsewhere in the corpus.",
+          "rq1_framework_use": {
+            "confidence": 0.58,
+            "evidence": [
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Management Plan sets out five bold missions to shape the future of the National Park and is an invitation to other organisations and individuals to collaborate in making that future a reality."
+              },
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Management Plan is the key document that coordinates this collaborative task, to ensure that our collective action is done to deliver on our purposes and duty, and to conserve this area for the benefit of future generations."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The dominant evidenced function is setting missions and coordinating collective action through a management plan. Classification as a mode of Doughnut framework use is provisional because the framework is not explicitly named. Consultation alone does not establish a distinct participatory use of Doughnut.",
+            "secondary": null
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.82,
+            "evidence": [
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The National Park Authority is required by section 66(1) of the 1995 Environment Act to prepare and keep under review a Management Plan for their area."
+              },
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Plan is produced by the National Park Authority, however, it is developed in consultation with a range of stakeholders with the aim of defining a shared vision for the area."
+              },
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "It is a shared task to be undertaken by all those who live/work in and/or have some statutory obligation to the area."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The authority produces the plan under a statutory obligation, making formal institutional leadership dominant. Stakeholder involvement in development and a shared implementation role support a meaningful collaborative tendency. This establishes the plan's governance arrangement, rather than the historical route by which Doughnut Economics entered it.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Management Plan for Bannau Brycheiniog (Brecon Beacons) National Park – a plan for the geographic area of the National Park – is critical in galvanising the action needed to respond to the climate, nature, and well-being crises, and to maintain the National Park’s special qualities for now and future generations."
+              },
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "It is no good thinking solely about how our purposes and duty apply here in the National Park if, for example, our visitor economy is taking an unfair share of global carbon, contributing to climate change, inflating the housing market beyond local wages causing outmigration and service pressures in already deprived areas on our periphery."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The plan explicitly brings climate, nature and wellbeing together. Its visitor-economy example connects carbon impacts with housing affordability, displacement and deprivation, providing substantive evidence of integrated social and ecological concerns.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Our objective in implementing the National Park’s statutory purposes and duty is to contribute positively to this globally responsible well-being goal, and to avoid actions that could be to the detriment of the global environment, society, and economy."
+              },
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Our actions on the local level impact those systems, both directly and indirectly."
+              },
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "It is no good thinking solely about how our purposes and duty apply here in the National Park if, for example, our visitor economy is taking an unfair share of global carbon, contributing to climate change, inflating the housing market beyond local wages causing outmigration and service pressures in already deprived areas on our periphery."
+              }
+            ],
+            "primary": "Global responsibility",
+            "rationale": "Global responsibility is an explicit objective and is substantiated by attention to unfair appropriation of global carbon and adverse effects beyond the park boundary. The window establishes a normative commitment and reasoning about transboundary impacts, without demonstrating operational footprint accounting or implementation outcomes.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.67,
+            "evidence": [
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Management Plan is the key document that coordinates this collaborative task, to ensure that our collective action is done to deliver on our purposes and duty, and to conserve this area for the benefit of future generations."
+              },
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Our objective in implementing the National Park’s statutory purposes and duty is to contribute positively to this globally responsible well-being goal, and to avoid actions that could be to the detriment of the global environment, society, and economy."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant governance vehicle is a statutory strategy coordinating collective action and influencing other plans. Global responsibility is a meaningful additional orientation, explicitly attached to implementing statutory purposes and duties. Attribution of this prototype to Doughnut Economics remains provisional.",
+            "secondary": "Global responsibility"
+          }
+        }
+      },
+      {
+        "document_id": "C06D08",
+        "window": 8,
+        "start": 0,
+        "end": 45000,
+        "chars": 45000,
+        "text_sha256": "7927928592e0bd8e4b37be0b2830fd79fc868e82026a99fa60661a38ca9c5bff",
+        "prompt_sha256": "f209f644be91f0d2cee65d8c63bd40a905c7e4d2f77565cc1fb4361e6e1e1e7e",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This case concerns a National Park rather than a city. The window also captures an emerging Doughnut project within a formal draft-plan appraisal, creating a boundary between project development and institutional embedding.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.87,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The emerging concept of the National Park Doughnut is developing the State of the Park Report, its initial findings raise significant concerns and issues to be addressed."
+              },
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The doughnut is yet to be fully integrated within the sustainability appraisal methodology; however, this is an aspiration in the near term."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The Doughnut has been developed and has initial findings, but integration into appraisal remains aspirational. Its appearance in a formal draft-plan appraisal demonstrates an institutional connection without establishing an adopted, recurring Doughnut governance mechanism in this window.",
+            "secondary": null
+          },
+          "researcher_review_reason": "The evidence establishes an emerging diagnostic and monitoring project, but does not establish completed integration into appraisal or replacement of the State of the Park Report. Participation is documented for the wider management plan, while joint development of the Doughnut itself is not established. These limits apply only to this window.",
+          "rq1_framework_use": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The doughnut will help focus research and environmental monitoring and will, in the future, replace and act as the State of the Park Report."
+              },
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Figure 1: Emerging National Park Doughnut (2021). Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments."
+              }
+            ],
+            "primary": "Monitoring",
+            "rationale": "The dominant stated role is to organise indicators, focus monitoring and develop a replacement for the State of the Park Report. This monitoring function is still emerging. Diagnostic use is already evident in identifying ecological overshoot and social shortfalls.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The National Park Authority’s Senior Policy Officer has drafted the assessment, alongside the draft Habitats Regulations Assessment Screening Report and opinions on each are welcome through the consultation."
+              },
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The final draft Plan for public consultation also reflects stakeholder input including from the Citizen’s Assembly, Stakeholder Reference Panel and National Park Authority Members and Staff via ‘Policy Forum’ and the National Park Authority’s ‘Policy Programme Group’."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The visible entry point is the Authority's formal planning and appraisal process. Meaningful stakeholder input supports a collaborative secondary tendency in that surrounding process, although the window does not identify who originally introduced or jointly developed the Doughnut.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Figure 1: Emerging National Park Doughnut (2021). Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments."
+              },
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Within the National Park, wealth and social inequality is stark with second homes and investment properties such as peer to peer short term lets located in communities where some people are homeless or are in temporary accommodation, are reliant of food banks and face in-work poverty."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The Doughnut explicitly brings ecological ceilings and social foundations into one assessment and calls for action on both. The appraisal's substantial ecological emphasis coexists with explicit attention to housing, poverty and inequality.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "To help understand the ‘just and safe space’ within which the National Park can continue to provide nationally significant recreational benefits, a ‘National Park Doughnut’ has been developed."
+              },
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The National Park provides a strategic recreational resource of UK significance and is also seen as a ‘Mega Catchment’ provisioning much of South Wales’ water supply."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The operational focus is the Park's social and ecological condition, with recognition of regional water provision and national recreational benefits. Those wider benefits do not establish consumption-footprint accounting, supply-chain responsibility or global justice commitments. General references to global environmental problems do not demonstrate an outward-responsibility mechanism for the Doughnut.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The doughnut will help focus research and environmental monitoring and will, in the future, replace and act as the State of the Park Report."
+              },
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Doughnut project and the Authority’s website also offer scope for improving the assessment processes."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The proposed governance contribution is to improve the Authority's evidence, monitoring, reporting and assessment processes. The prototype is therefore strategic governance, while its institutional depth remains at the project stage. Social concerns and participation are present, but this window does not establish Doughnut-led equity reform or community experimentation as dominant functions.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C06D08",
+        "window": 9,
+        "start": 44000,
+        "end": 80819,
+        "chars": 36819,
+        "text_sha256": "805f351a084600234aaa5cb6b063d70fba31e63d2830fc8a5b2865e9a590ae6c",
+        "prompt_sha256": "a44750989e8aadd6c8c84a93db8d514c6af5416d213dc4ded87c656a4078af89",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The case is a National Park authority and landscape rather than a city government. This window concerns a draft management plan and describes several Doughnut functions prospectively; formal adoption and operational delivery cannot be established from this window.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "10.1  The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information including that on likely significant effects identified through this assessment / appraisal process."
+              },
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "10.2  The project will also bring together the National Park Research Partnerships and a wide range of monitoring mechanisms including the Welsh Government’s Well-being and ERAMMP (Environment and Rural Affairs Monitoring & Modelling Programme) (Environment and Rural Affairs Monitoring & Modelling Programme) monitoring and the National Park’s own emerging vital signs project, well-being reporting, including s6 Environment Act reporting and monitoring undertaken by partnerships."
+              },
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "A further workshop is due to be repeated before the National Park Management Plan is approved."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The draft plan assigns the Doughnut a defined role in assessment monitoring and links it to statutory reporting and established monitoring systems. This supports intended governance embedding, but the future tense and pending plan approval limit claims about realised institutionalisation.",
+            "secondary": "Project/pilot"
+          },
+          "researcher_review_reason": "Review is needed to distinguish proposed governance arrangements from adopted and operating arrangements. Governance entry is inferred from authority-led planning and research collaboration rather than an explicit account of the Doughnut’s initial introduction. Outward responsibility is supported by consumption and resource-life-cycle passages, but their operational connection to the Doughnut remains limited in this window.",
+          "rq1_framework_use": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "10.1  The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information including that on likely significant effects identified through this assessment / appraisal process."
+              },
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The current condition and sustainability of the national park are explored in the emerging National Park ‘Doughnut’ included in the draft Plan and State of the Park Report 2020."
+              }
+            ],
+            "primary": "Monitoring",
+            "rationale": "The clearest explicit function is collating and reporting monitoring information. A meaningful diagnostic function also appears in using the emerging Doughnut to explore the Park’s condition and sustainability.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.79,
+            "evidence": [
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The current condition and sustainability of the national park are explored in the emerging National Park ‘Doughnut’ included in the draft Plan and State of the Park Report 2020."
+              },
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The NPA has a research partnership with the Sustainable Places Research Institute12 and with the University of South Wales13, is an associate of the Environment Platform Wales and works closely with the University of Swansea and Reading University amongst others."
+              },
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Plan developed with involvement, including Citizen Assemblies, Stakeholder Reference Panel and Thematic Partnerships."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The visible entry point is the authority’s management plan and State of the Park reporting. Research partnerships and participatory plan development establish a substantial collaborative tendency, although this window does not establish who originally introduced the Doughnut.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "7.24  Mitigating and adapting to climate change is a key driver for the draft Plan and is inextricably linked with Nature Recovery."
+              },
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This will place ecosystem resilience at the heart of decision making."
+              },
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Healthy, active, connected communities: Deliver public health approaches for social, economic, and environmental benefits, such as safe green spaces and active transport."
+              },
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Notwithstanding this important national contribution to well-being, local wealth inequality pressures community cohesion."
+              }
+            ],
+            "primary": "Ecological-ceiling oriented",
+            "rationale": "Climate mitigation, nature recovery and ecosystem resilience dominate this assessment window. Explicit connections to health, community wellbeing and inequality support an additional integrative tendency. This judgement is limited to the window, whose environmental-assessment focus may shape the balance of evidence.",
+            "secondary": "Balanced-integrative"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.77,
+            "evidence": [
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "However, consumption drives carbon emissions globally (carbon knows no boundaries) and interventions, such as Global Carbon Pricing and Border Taxation appear necessary if emissions are to be kept to the Paris Agreement."
+              },
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Manage the life cycle of natural resources, from extraction through the design and manufacture of products, to using waste as a resource, to build a regenerative economy."
+              }
+            ],
+            "primary": "Supply-chain extension",
+            "rationale": "The text explicitly recognises consumption-driven global emissions and resource impacts across product life cycles. These extend concern beyond territorial conditions, but do not establish a developed commitment to global justice, labour conditions or accountability for outsourced impacts. International protected-area status alone does not substantiate Global responsibility.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "10.1  The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information including that on likely significant effects identified through this assessment / appraisal process."
+              },
+              {
+                "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "10.3  Over time, incorporating a spatial dimension into the National Park doughnut based upon the Landscape Character Areas and /Landscape Character Units may lead to more detailed understanding of the ‘State of the National Park’."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The Doughnut primarily provides a proposed coordinating framework for management-plan monitoring, assessment and spatial understanding. Participation and research collaboration support this function, but the window does not establish a distinct community-experimental, equity-reform or global-responsibility prototype.",
+            "secondary": null
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The case concerns a National Park and its statutory management authority, rather than a city government. Coding is limited to this executive-summary window.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.79,
+              "evidence": [
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Its publication fulfills the National Park Authority's obligation under section 66(1) of the Environment Act 1995 to prepare and continue to review a Management Plan for the area."
+                },
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Part of the Plan's radical change is the focus placed on the National Park as a holistic system under enormous stress. Our inspiration comes from an economic model called 'The Donut\" invented by Kate Raworth, so that we can draw a clear picture of the extent to which the Park goes beyond the limits of socio-economic and environmental sustainability."
+                },
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Action plans will now be developed to achieve the missions."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The text explicitly places Doughnut-informed diagnosis within a statutory Management Plan, supporting formal strategic embedding. Implementation remains prospective in this window; operational decision rules, budgets, monitoring mechanisms, and completed actions are not established.",
+              "secondary": null
+            },
+            "researcher_review_reason": "The window supports Doughnut-informed diagnosis within a statutory plan, but evidence comes from an executive summary. Review is needed to establish the extent of operational embedding and the relative importance of governmental leadership and stakeholder collaboration. These limits concern this window only.",
+            "rq1_framework_use": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Donut model helps us to show exactly how far the needle has to move if our purposes and duties are to succeed against these complex problems."
+                },
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This picture of the current state of the Park gives us the means to identify where joint action is needed across a range of stakeholders in order for us to move from the old routine towards a sustainable future."
+                }
+              ],
+              "primary": "Diagnostic",
+              "rationale": "The clearest stated function is to reveal the Park's sustainability deficits and the scale of necessary change. A meaningful strategic tendency follows from using that diagnosis to identify priorities for joint action within the Management Plan. The mission method is separately attributed to Mariana Mazzucato, so it is not treated as independently demonstrating Doughnut implementation.",
+              "secondary": "Strategic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.83,
+              "evidence": [
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Its publication fulfills the National Park Authority's obligation under section 66(1) of the Environment Act 1995 to prepare and continue to review a Management Plan for the area."
+                },
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The missions, set out above, and the objectives have been developed on the basis of extensive research and collaboration with a wide range of stakeholders."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The identifiable institutional entry is the National Park Authority's statutory planning process. Reported stakeholder collaboration in developing missions and objectives supports a secondary collaborative tendency, although participants and their influence over Doughnut adoption are unspecified.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Part of the Plan's radical change is the focus placed on the National Park as a holistic system under enormous stress. Our inspiration comes from an economic model called 'The Donut\" invented by Kate Raworth, so that we can draw a clear picture of the extent to which the Park goes beyond the limits of socio-economic and environmental sustainability."
+                },
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We are too dependent on carbon; our biodiversity is declining; the water quality of some of our most beautiful rivers has been seriously compromised; visitor levels were higher than ever leading to traffic chaos in our communities; there is an unprecedented housing affordability crisis driven by the market for desirable second homes, not to mention a health and social care crisis."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The Doughnut is explicitly used to connect socio-economic and environmental sustainability. The diagnosis jointly addresses carbon, biodiversity, and water alongside housing affordability, health, and community pressures.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.85,
+              "evidence": [
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Energy transitions: moving from fossil fuels to renewable products focusing on community and local heat and power networks."
+                },
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Changes in housing provision to create more affordable options with higher sustainability standards in terms of design and operation."
+                },
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Changes in land management: moving from extractive methods with high external costs towards regenerative methods that capture and store carbon and coexist with nature restoration and resilient ecosystems."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The substantive priorities focus on the Park's communities, infrastructure, land, and ecosystems. The reference to external costs does not specify supply chains, impacts outside the Park, or global justice obligations, so it does not establish an outward-responsibility code. This describes the window's emphasis, not the complete corpus.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.83,
+              "evidence": [
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This picture of the current state of the Park gives us the means to identify where joint action is needed across a range of stakeholders in order for us to move from the old routine towards a sustainable future."
+                },
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This Plan describes five ambitious missions with the intention of stimulating operations across the National Park."
+                },
+                {
+                  "document_title": "[C06D01] Executive Summary",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The missions focus on climate, water, nature, people and place. Each mission is accompanied by objectives that define success."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Doughnut diagnosis supports the direction and coordination of a statutory management strategy covering several policy domains. Social reform and coalition building are meaningful elements, but neither is sufficiently dominant or operationally specified here to warrant a secondary prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": true,
+            "boundary_case_note": "The territorial unit is a National Park rather than a city. The codes describe the National Park Authority’s use of Doughnut Economics in this document window only.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.92,
+              "evidence": [
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+                },
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The aim of Y Bannau is to eliminate all of the red from the Doughnut diagram, and the missions are in response to the biggest over-shoots."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The text explicitly connects the Doughnut to implementation of statutory purposes and duty and to the management plan’s missions. This supports embedding in formal planning, although this window does not establish budgets, accountability arrangements, or completed implementation.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "In this way, the National Park Doughnut is a framework for understanding the successful implementation of our statutory purposes and duty."
+                },
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "It is also a way of showing that any activity that we undertake towards our second purpose has to take place within social and ecological boundaries, without causing harm either way."
+                },
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Each dimension is measured against at least one key indicator. The red wedges show the extent of the shortfall or overshoot in the ideal implementation of our purposes and duty."
+                },
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "As we implement Y Bannau, the Doughnut model will help us understand the Plan’s impact in the real world."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The dominant use is to guide implementation of statutory purposes and constrain activities within social and ecological boundaries. Diagnostic use is also substantial: indicators identify current shortfalls and overshoots that inform missions. Monitoring is an additional stated prospective use, but this window does not describe a recurring reporting process.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+                },
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Y Bannau sets out how the purposes and duty of the National Park should be met working collaboratively with all partners."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The Authority presents its own application of the framework to its statutory remit. Collaboration is explicitly intended, but the window does not identify partners or demonstrate meaningful joint development or delivery sufficient for a Collaborative secondary code.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We use this model because it helps envision a world in which people and planet can thrive in balance, just like Y Bannau envisions a National Park where the environment and people work together to provide a landscape for national wellbeing."
+                },
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Between these two boundaries lies a doughnut-shaped space that is both ecologically safe and socially just."
+                },
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "For some sectors such as climate change, and housing – the shift needed to get back into the Doughnut is huge."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The document explicitly integrates ecological protection, social essentials, wellbeing, and recreation within a shared framework. Climate change and housing are both identified as major challenges.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The outer ring is the ecological ceiling. This relates to the National Park’s first purpose and our ambition to restore the environmental sustainability of the National Park."
+                },
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The inner ring is a social foundation. This relates to the National Park’s socio-economic duty and our ambition to ensure that no one living within the National Park is left without life’s essentials"
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The operational framing concerns environmental sustainability and residents’ social essentials within the National Park. The reference to national wellbeing broadens the intended beneficiaries, but does not establish supply-chain or global responsibility. Those dimensions remain unestablished in this window.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.93,
+              "evidence": [
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "In this way, the National Park Doughnut is a framework for understanding the successful implementation of our statutory purposes and duty."
+                },
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The aim of Y Bannau is to eliminate all of the red from the Doughnut diagram, and the missions are in response to the biggest over-shoots."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The framework links statutory responsibilities, implementation boundaries, indicator-based diagnosis, and management-plan missions. Housing and social essentials are substantive concerns, but this window does not describe a distinct social-policy reform programme that would support Equity reform as a secondary prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": true,
+            "boundary_case_note": "The case concerns a National Park and its authority rather than a city municipality. Codes describe the governance evidenced in this window only.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "the National Park will put resource into monitoring the impacts of this plan, reporting on them, and advocating for further action where the data shows us the plan is not being effective."
+                },
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "This chapter looks at each sector of the Doughnut and defines how we want to measure our progress towards the just and safe space."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The text embeds Doughnut-based measurement within the plan's monitoring and reporting arrangements and commits authority resources to this work. This supports formal governance incorporation, although actual delivery and reporting performance are not demonstrated in this window.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "For that reason it provides the most appropriate tool to help us monitor our progress in delivering this plan. We can use the key indicators of the Doughnut to measure the progress made towards lasting social and environmental sustainability for the Park."
+                },
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The plan is based on the primary goal to enable the users of the Park:"
+                },
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "To visualise this goal we use an adapted version of Kate Raworth’s Doughnut Model of planetary and social boundaries."
+                }
+              ],
+              "primary": "Monitoring",
+              "rationale": "The dominant use is explicitly indicator-based progress measurement. Strategic use is also meaningful because the adapted Doughnut expresses the plan's primary goal and guides assessment of its delivery.",
+              "secondary": "Strategic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.89,
+              "evidence": [
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "the National Park will put resource into monitoring the impacts of this plan, reporting on them, and advocating for further action where the data shows us the plan is not being effective."
+                },
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The urgency of the issues we face mean that we must ensure that we embed its delivery into everything we do, whilst working with our partners to encourage them to do the same."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "This window presents authority-led implementation and resourcing. Partners are mentioned, but their roles and contributions are insufficiently specified to establish meaningful joint governance or a Collaborative secondary code. The original route of framework introduction is not established.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "To utilise the natural resources of the Park within planetary boundaries (not use more of natural resources than the Earth can sustain for the benefit of future generations)"
+                },
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Whilst at the same time ensuring all people have enough resources to meet their basic needs (achieving the wellbeing goals) by raising living standards above the social foundation"
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The plan explicitly joins resource use within planetary boundaries with meeting basic needs and raising living standards above the social foundation.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.87,
+              "evidence": [
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The plan is based on the primary goal to enable the users of the Park:"
+                },
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We can use the key indicators of the Doughnut to measure the progress made towards lasting social and environmental sustainability for the Park."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The stated operational focus is the Park, its users, and its sustainability. Planetary boundaries supply an ecological frame, but this window does not explicitly address external footprints, supply chains, or global justice. This classification does not establish their absence elsewhere in the corpus.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "For that reason it provides the most appropriate tool to help us monitor our progress in delivering this plan."
+                },
+                {
+                  "document_title": "[C06D03] Measuring, Monitoring, Evaluating and Reportin",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We take a long term view on this action, and for that reason it has been necessary to develop a series of indicators along a trajectory over a period of about 50 years."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Doughnut indicators support long-term plan delivery, progress assessment, and corrective action. Social needs are part of the integrated goal, but this window does not demonstrate a distinct social-policy reform programme warranting an Equity reform secondary code.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The case concerns a National Park rather than a city. Coding is restricted to this monitoring document window and does not establish characteristics of the complete corpus.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+                },
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The State of the Park report is an important synthesis of all the data being gathered in relation to the doughnut.  It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The document specifies recurring Doughnut assessments and a reporting mechanism linked to management-plan review. This supports institutional embedding in monitoring and review, while leaving actual delivery and implementation outcomes unverified.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Outward responsibility cannot be confidently classified from this window: monitoring is framed around the National Park, but no substantive evidence establishes whether indicators cover external footprints or global responsibilities. Review additional windows before assigning a case-wide RQ4 code.",
+            "rq1_framework_use": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "A series of indicators have been selected as the best metrics for understanding and tracking change in the National Park in relation to the Doughnut Economics:"
+                },
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+                },
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+                }
+              ],
+              "primary": "Monitoring",
+              "rationale": "Indicator selection, tracking, annual assessment, and periodic reporting dominate the framework's use. Feeding the resulting evidence into management-plan review provides a meaningful secondary strategic function.",
+              "secondary": "Strategic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Indicators were identified through detailed workshop sessions with expert contributions from BBNPA officers and the National Park’s Stakeholder Reference Panel."
+                },
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Monitoring and reporting will be inclusive of all partners taking action together."
+                },
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Provided by: Bannau Brycheiniog National Park Authority"
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "Joint indicator development by authority officers and the Stakeholder Reference Panel provides concrete evidence of collaboration. Authority provision and the formal monitoring arrangements also support a secondary top-down tendency. The original route of framework adoption is not established here.",
+              "secondary": "Top-down"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "It is therefore important to measure and report on progress towards achieving the missions, and on wider indicators of National Park sustainability – the extent to which ecological ceiling (Planetary Boundaries) and the social foundation (Sustainable Development Goals) are being breached."
+                },
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The ‘safe and just space’ in the middle of the ring which reflects ecological and human wellbeing in the unique context of Bannau Brycheiniog National Park."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The monitoring framework explicitly combines ecological ceilings, social foundations, and ecological and human wellbeing. The window does not establish a dominant emphasis on either side.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.0,
+              "evidence": [],
+              "primary": "Undetermined",
+              "rationale": "The window does not substantively address supply chains, external footprints, global inequality, or transboundary responsibility. Its territorial monitoring focus alone is insufficient to establish a local inward orientation; references to Planetary Boundaries and action beyond the Park do not establish global responsibility.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+                },
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The State of the Park report is an important synthesis of all the data being gathered in relation to the doughnut.  It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Doughnut indicators support recurring assessment, reporting, and management-plan review. Stakeholder involvement contributes to this governance process, but the window does not establish community experimentation, equity reform, or global responsibility as an additional dominant purpose.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "insufficient evidence",
+            "boundary_case": true,
+            "boundary_case_note": "The case is a national park rather than a city. This window contains glossary definitions, including Doughnut Economics, but provides little evidence of how the framework is applied in governance. These limitations concern this window only.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.4,
+              "evidence": [
+                {
+                  "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "A visual framework for sustainable development – shaped like a doughnut – combining the concepts of planetary boundaries with the UN Sustainable Development Goals."
+                }
+              ],
+              "primary": "Narrative/advocacy",
+              "rationale": "The window establishes descriptive recognition of Doughnut Economics through a glossary entry. Narrative-level inclusion is the closest provisional classification; no substantive passage establishes a Doughnut project, implementation mechanism, or institutional embedding. The document's formal status alone does not establish institutional depth.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Most substantive text consists of generic definitions. It does not establish the dominant mode of applied framework use, the route of governance entry, or a governance prototype. Definitions of targets, indicators, public bodies, and legislation cannot independently demonstrate that Doughnut Economics is operationalised through those mechanisms. Provisional classifications require corroboration from other windows.",
+            "rq1_framework_use": {
+              "confidence": 0.35,
+              "evidence": [
+                {
+                  "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "A visual framework for sustainable development – shaped like a doughnut – combining the concepts of planetary boundaries with the UN Sustainable Development Goals."
+                }
+              ],
+              "primary": "Vision",
+              "rationale": "The definition presents Doughnut Economics as a broad sustainable-development framework, making Vision the closest provisional code. It does not establish actual use as a guiding vision. Despite the document title, the supplied text does not demonstrate Doughnut-based monitoring, diagnosis, participation, or strategic decision-making.",
+              "secondary": null
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.1,
+              "evidence": [],
+              "primary": "Insufficient evidence",
+              "rationale": "Authority attribution identifies the document provider, but the window does not describe who introduced or adopted Doughnut Economics. Generic definitions of public bodies and partnership duties do not establish a governance-entry pathway.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.65,
+              "evidence": [
+                {
+                  "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The centre hole of the model depicts the proportion of people that lack access to life’s essentials (healthcare, education, equity and so on) while the crust represents the ecological ceilings (planetary boundaries) that life depends on and must not be overshot."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The Doughnut definition explicitly combines social essentials and ecological ceilings. This supports an integrative conceptual orientation, although it does not establish how the park balances these concerns in implemented policy. Numerous ecological glossary entries do not by themselves establish ecological dominance.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.4,
+              "evidence": [
+                {
+                  "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Measures the total greenhouse gas emissions caused directly and indirectly by a person, organisation, event or product."
+                },
+                {
+                  "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "An indicator of the total environmental burden that society places on the planet. It represents the area of land needed to provide raw materials, energy and food, as well as absorb pollution and waste created and is measured in global hectares."
+                }
+              ],
+              "primary": "Supply-chain extension",
+              "rationale": "Definitions of carbon and ecological footprints recognise indirect emissions and resource-related environmental burdens, supporting a provisional supply-chain extension code at the conceptual level. No passage applies these concepts to the park's external footprint or establishes responsibility for global inequality, labour conditions, or extractive relations.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.1,
+              "evidence": [],
+              "primary": "Insufficient evidence",
+              "rationale": "The window does not show what Doughnut Economics mainly advances in practice. Glossary definitions cannot establish strategic governance, community experimentation, equity reform, or global responsibility as the dominant prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": true,
+            "boundary_case_note": "The unit is a National Park and its governing authority, rather than a municipality. Coding describes the approach evidenced in this window only; it does not establish implementation across the wider corpus.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "These mission statements form our Well-being Objectives for the period 2023-2028 and demonstrate how the geographic area of the Park will contribute to the delivery of the 7 well-being goals through the five ways of working."
+                },
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "These define future activity which spans all our missions and will define a general pattern of activity for the organisation as a whole."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The text explicitly connects the Doughnut-informed missions to time-bounded organisational Well-being Objectives and future authority activity. This supports institutional embedding at the level of objectives and planning, without establishing budget allocation, completed implementation, or recurring accountability mechanisms.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "These subject areas are based on our reading of the National Park Doughnut (see above) and concentrate on the key areas where the National Park breaches safe operating limits the furthest (see Issues section)."
+                },
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To understand how our actions impact across the full range of our missions we return to our doughnut model to provide a holistic understanding."
+                },
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "These mission statements form our Well-being Objectives for the period 2023-2028"
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The Doughnut informs mission selection, organisational objectives, and consideration of impacts across missions. Diagnostic use is also explicit: breaches of safe operating limits and social foundations identify priority problems.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.84,
+              "evidence": [
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To demonstrate our commitment to the Mission approach we, as an organisation, set out what we believe our role is in helping deliver the missions."
+                },
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In accordance with our values of involvement and collaboration, the shape of each block and the contribution it makes, is for our partners to determine working with us."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The authority sets the mission framework and defines its organisational contribution. A meaningful collaborative tendency appears in the explicit provision for partners to shape projects and contributions jointly with the authority. This is a stated delivery arrangement; the window does not establish the original uptake pathway or identify the partners.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This understanding of the evidence requires concerted action in the following areas: –\nClimate\nWater\nNature"
+                },
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "And, in recognition of the significant breaches across almost the entirety of our social foundation and National Park Core, we have identified more generalised mission areas focused on:-\nPeople (visitors, residents, and business owners)\nPlace (the geographical area where impacts can be felt)"
+                },
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We want to acknowledge here that success for each mission area is actually dependent upon complex interacting systems between mission areas."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The mission framework explicitly combines ecological limits with social-foundation breaches and stresses their interdependence. Ecological urgency is prominent, but the integrated treatment of all five missions is the dominant orientation.",
+              "secondary": "Ecological-ceiling oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "People (visitors, residents, and business owners)\nPlace (the geographical area where impacts can be felt)"
+                },
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "These subject areas are based on our reading of the National Park Doughnut (see above) and concentrate on the key areas where the National Park breaches safe operating limits the furthest (see Issues section)."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The stated concerns centre on the Park's ecological limits, social foundations, people, and geographical area. This window supplies no explicit basis for supply-chain extension or global responsibility; that limitation does not establish their absence elsewhere in the corpus.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The job of Future Beacons is to define the parameters for this future activity, it is not to prescribe the exact form it should take."
+                },
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "These mission statements form our Well-being Objectives for the period 2023-2028"
+                },
+                {
+                  "document_title": "[C06D06] C06D06 — Mission Led Approach",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To understand how our actions impact across the full range of our missions we return to our doughnut model to provide a holistic understanding."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The Doughnut advances an authority-led mission framework, formal objectives, and coordination across areas of activity. Partner involvement supports this strategic approach, but the window does not establish a distinct community experimental, equity reform, or global responsibility prototype.",
+              "secondary": null
+            }
+          }
+        ],
+        "prompt_sha256": "0a4896bcec1b0fd7c0dd0dc5771beda4afeef2c4fda15d183803317b9ef60c12",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The territorial unit is a National Park governed by a statutory authority, rather than a city municipality.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "Statutory planning, organisational objectives, annual assessments, and reporting establish institutional embedding. Glossary-only evidence does not negate substantive provisions; completed implementation remains unverified.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Supply-chain recognition remains glossary-level; operational external-footprint coverage and completed monitoring require verification. Registry documents C06D07–C06D08 have no supplied coding reports.",
+          "rq1_framework_use": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Doughnut structures statutory implementation and mission priorities, with explicit recurring monitoring. Diagnosis identifies overshoots and informs strategy; glossary definitions provide only conceptual vision evidence.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Indicators were identified through detailed workshop sessions with expert contributions from BBNPA officers and the National Park’s Stakeholder Reference Panel."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Authority-led statutory planning establishes institutional entry. Joint indicator development and partner-shaped delivery substantiate collaboration; collaborative monitoring complements authority leadership. Original introduction remains undocumented.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Between these two boundaries lies a doughnut-shaped space that is both ecologically safe and socially just."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "Formal planning and monitoring explicitly integrate ecological ceilings and social foundations. Climate, water, and nature missions establish ecological urgency alongside housing, wellbeing, and social needs.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.83,
+            "evidence": [
+              {
+                "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Measures the total greenhouse gas emissions caused directly and indirectly by a person, organisation, event or product."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "Applied priorities concern Park residents, users, and ecosystems. Footprint definitions recognise indirect impacts, supporting a conceptual supply-chain tendency; operational extension and global justice responsibilities remain unestablished.",
+            "secondary": "Supply-chain extension"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Doughnut links statutory purposes, mission selection, organisational objectives, monitoring, and plan review. Participation and social priorities support this architecture without establishing another governance prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "level": 1,
+        "group": 2,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The case is a national park rather than a city. This window documents a statutory management plan and explicit global responsibility commitments, but does not explicitly mention Doughnut Economics. Codes describe the evidenced governance characteristics; their attribution to Doughnut use requires researcher review.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Management Plan forms the statutory Well-being Plan for Bannau Brycheiniog (Brecon Beacons) National Park."
+                },
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "To this end, Y Bannau: The Future, the Management Plan for Bannau Brycheiniog National Park is a plan of national significance and must be taken into consideration in the development of other statutory documents, such as Local Development Plans, Strategic Development Plans and other plans, programmes and policies which could have a bearing on the National Park and its special qualities."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The text establishes a statutory plan with a formal relationship to other planning documents. This supports institutional depth for the management plan, but does not establish that Doughnut Economics itself has been institutionalised.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Doughnut Economics is not explicitly identified in this window. Formal planning, collaborative governance, integrated objectives and global responsibility are directly evidenced, but their relationship to the framework remains unverified here. RQ1 and RQ5 are therefore provisional interpretations of the plan's functions. No inference is made about evidence elsewhere in the corpus.",
+            "rq1_framework_use": {
+              "confidence": 0.58,
+              "evidence": [
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Management Plan sets out five bold missions to shape the future of the National Park and is an invitation to other organisations and individuals to collaborate in making that future a reality."
+                },
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Management Plan is the key document that coordinates this collaborative task, to ensure that our collective action is done to deliver on our purposes and duty, and to conserve this area for the benefit of future generations."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The dominant evidenced function is setting missions and coordinating collective action through a management plan. Classification as a mode of Doughnut framework use is provisional because the framework is not explicitly named. Consultation alone does not establish a distinct participatory use of Doughnut.",
+              "secondary": null
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.82,
+              "evidence": [
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The National Park Authority is required by section 66(1) of the 1995 Environment Act to prepare and keep under review a Management Plan for their area."
+                },
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Plan is produced by the National Park Authority, however, it is developed in consultation with a range of stakeholders with the aim of defining a shared vision for the area."
+                },
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "It is a shared task to be undertaken by all those who live/work in and/or have some statutory obligation to the area."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The authority produces the plan under a statutory obligation, making formal institutional leadership dominant. Stakeholder involvement in development and a shared implementation role support a meaningful collaborative tendency. This establishes the plan's governance arrangement, rather than the historical route by which Doughnut Economics entered it.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Management Plan for Bannau Brycheiniog (Brecon Beacons) National Park – a plan for the geographic area of the National Park – is critical in galvanising the action needed to respond to the climate, nature, and well-being crises, and to maintain the National Park’s special qualities for now and future generations."
+                },
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "It is no good thinking solely about how our purposes and duty apply here in the National Park if, for example, our visitor economy is taking an unfair share of global carbon, contributing to climate change, inflating the housing market beyond local wages causing outmigration and service pressures in already deprived areas on our periphery."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The plan explicitly brings climate, nature and wellbeing together. Its visitor-economy example connects carbon impacts with housing affordability, displacement and deprivation, providing substantive evidence of integrated social and ecological concerns.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Our objective in implementing the National Park’s statutory purposes and duty is to contribute positively to this globally responsible well-being goal, and to avoid actions that could be to the detriment of the global environment, society, and economy."
+                },
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Our actions on the local level impact those systems, both directly and indirectly."
+                },
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "It is no good thinking solely about how our purposes and duty apply here in the National Park if, for example, our visitor economy is taking an unfair share of global carbon, contributing to climate change, inflating the housing market beyond local wages causing outmigration and service pressures in already deprived areas on our periphery."
+                }
+              ],
+              "primary": "Global responsibility",
+              "rationale": "Global responsibility is an explicit objective and is substantiated by attention to unfair appropriation of global carbon and adverse effects beyond the park boundary. The window establishes a normative commitment and reasoning about transboundary impacts, without demonstrating operational footprint accounting or implementation outcomes.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.67,
+              "evidence": [
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Management Plan is the key document that coordinates this collaborative task, to ensure that our collective action is done to deliver on our purposes and duty, and to conserve this area for the benefit of future generations."
+                },
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Our objective in implementing the National Park’s statutory purposes and duty is to contribute positively to this globally responsible well-being goal, and to avoid actions that could be to the detriment of the global environment, society, and economy."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant governance vehicle is a statutory strategy coordinating collective action and influencing other plans. Global responsibility is a meaningful additional orientation, explicitly attached to implementing statutory purposes and duties. Attribution of this prototype to Doughnut Economics remains provisional.",
+              "secondary": "Global responsibility"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This case concerns a National Park rather than a city. The window also captures an emerging Doughnut project within a formal draft-plan appraisal, creating a boundary between project development and institutional embedding.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.87,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The emerging concept of the National Park Doughnut is developing the State of the Park Report, its initial findings raise significant concerns and issues to be addressed."
+                },
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The doughnut is yet to be fully integrated within the sustainability appraisal methodology; however, this is an aspiration in the near term."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The Doughnut has been developed and has initial findings, but integration into appraisal remains aspirational. Its appearance in a formal draft-plan appraisal demonstrates an institutional connection without establishing an adopted, recurring Doughnut governance mechanism in this window.",
+              "secondary": null
+            },
+            "researcher_review_reason": "The evidence establishes an emerging diagnostic and monitoring project, but does not establish completed integration into appraisal or replacement of the State of the Park Report. Participation is documented for the wider management plan, while joint development of the Doughnut itself is not established. These limits apply only to this window.",
+            "rq1_framework_use": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The doughnut will help focus research and environmental monitoring and will, in the future, replace and act as the State of the Park Report."
+                },
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Figure 1: Emerging National Park Doughnut (2021). Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments."
+                }
+              ],
+              "primary": "Monitoring",
+              "rationale": "The dominant stated role is to organise indicators, focus monitoring and develop a replacement for the State of the Park Report. This monitoring function is still emerging. Diagnostic use is already evident in identifying ecological overshoot and social shortfalls.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.8,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The National Park Authority’s Senior Policy Officer has drafted the assessment, alongside the draft Habitats Regulations Assessment Screening Report and opinions on each are welcome through the consultation."
+                },
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The final draft Plan for public consultation also reflects stakeholder input including from the Citizen’s Assembly, Stakeholder Reference Panel and National Park Authority Members and Staff via ‘Policy Forum’ and the National Park Authority’s ‘Policy Programme Group’."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The visible entry point is the Authority's formal planning and appraisal process. Meaningful stakeholder input supports a collaborative secondary tendency in that surrounding process, although the window does not identify who originally introduced or jointly developed the Doughnut.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Figure 1: Emerging National Park Doughnut (2021). Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments."
+                },
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Within the National Park, wealth and social inequality is stark with second homes and investment properties such as peer to peer short term lets located in communities where some people are homeless or are in temporary accommodation, are reliant of food banks and face in-work poverty."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The Doughnut explicitly brings ecological ceilings and social foundations into one assessment and calls for action on both. The appraisal's substantial ecological emphasis coexists with explicit attention to housing, poverty and inequality.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.89,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "To help understand the ‘just and safe space’ within which the National Park can continue to provide nationally significant recreational benefits, a ‘National Park Doughnut’ has been developed."
+                },
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The National Park provides a strategic recreational resource of UK significance and is also seen as a ‘Mega Catchment’ provisioning much of South Wales’ water supply."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The operational focus is the Park's social and ecological condition, with recognition of regional water provision and national recreational benefits. Those wider benefits do not establish consumption-footprint accounting, supply-chain responsibility or global justice commitments. General references to global environmental problems do not demonstrate an outward-responsibility mechanism for the Doughnut.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The doughnut will help focus research and environmental monitoring and will, in the future, replace and act as the State of the Park Report."
+                },
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Doughnut project and the Authority’s website also offer scope for improving the assessment processes."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The proposed governance contribution is to improve the Authority's evidence, monitoring, reporting and assessment processes. The prototype is therefore strategic governance, while its institutional depth remains at the project stage. Social concerns and participation are present, but this window does not establish Doughnut-led equity reform or community experimentation as dominant functions.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The case is a National Park authority and landscape rather than a city government. This window concerns a draft management plan and describes several Doughnut functions prospectively; formal adoption and operational delivery cannot be established from this window.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.8,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "10.1  The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information including that on likely significant effects identified through this assessment / appraisal process."
+                },
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "10.2  The project will also bring together the National Park Research Partnerships and a wide range of monitoring mechanisms including the Welsh Government’s Well-being and ERAMMP (Environment and Rural Affairs Monitoring & Modelling Programme) (Environment and Rural Affairs Monitoring & Modelling Programme) monitoring and the National Park’s own emerging vital signs project, well-being reporting, including s6 Environment Act reporting and monitoring undertaken by partnerships."
+                },
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "A further workshop is due to be repeated before the National Park Management Plan is approved."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The draft plan assigns the Doughnut a defined role in assessment monitoring and links it to statutory reporting and established monitoring systems. This supports intended governance embedding, but the future tense and pending plan approval limit claims about realised institutionalisation.",
+              "secondary": "Project/pilot"
+            },
+            "researcher_review_reason": "Review is needed to distinguish proposed governance arrangements from adopted and operating arrangements. Governance entry is inferred from authority-led planning and research collaboration rather than an explicit account of the Doughnut’s initial introduction. Outward responsibility is supported by consumption and resource-life-cycle passages, but their operational connection to the Doughnut remains limited in this window.",
+            "rq1_framework_use": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "10.1  The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information including that on likely significant effects identified through this assessment / appraisal process."
+                },
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The current condition and sustainability of the national park are explored in the emerging National Park ‘Doughnut’ included in the draft Plan and State of the Park Report 2020."
+                }
+              ],
+              "primary": "Monitoring",
+              "rationale": "The clearest explicit function is collating and reporting monitoring information. A meaningful diagnostic function also appears in using the emerging Doughnut to explore the Park’s condition and sustainability.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.79,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The current condition and sustainability of the national park are explored in the emerging National Park ‘Doughnut’ included in the draft Plan and State of the Park Report 2020."
+                },
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The NPA has a research partnership with the Sustainable Places Research Institute12 and with the University of South Wales13, is an associate of the Environment Platform Wales and works closely with the University of Swansea and Reading University amongst others."
+                },
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Plan developed with involvement, including Citizen Assemblies, Stakeholder Reference Panel and Thematic Partnerships."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The visible entry point is the authority’s management plan and State of the Park reporting. Research partnerships and participatory plan development establish a substantial collaborative tendency, although this window does not establish who originally introduced the Doughnut.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "7.24  Mitigating and adapting to climate change is a key driver for the draft Plan and is inextricably linked with Nature Recovery."
+                },
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "This will place ecosystem resilience at the heart of decision making."
+                },
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Healthy, active, connected communities: Deliver public health approaches for social, economic, and environmental benefits, such as safe green spaces and active transport."
+                },
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Notwithstanding this important national contribution to well-being, local wealth inequality pressures community cohesion."
+                }
+              ],
+              "primary": "Ecological-ceiling oriented",
+              "rationale": "Climate mitigation, nature recovery and ecosystem resilience dominate this assessment window. Explicit connections to health, community wellbeing and inequality support an additional integrative tendency. This judgement is limited to the window, whose environmental-assessment focus may shape the balance of evidence.",
+              "secondary": "Balanced-integrative"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.77,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "However, consumption drives carbon emissions globally (carbon knows no boundaries) and interventions, such as Global Carbon Pricing and Border Taxation appear necessary if emissions are to be kept to the Paris Agreement."
+                },
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Manage the life cycle of natural resources, from extraction through the design and manufacture of products, to using waste as a resource, to build a regenerative economy."
+                }
+              ],
+              "primary": "Supply-chain extension",
+              "rationale": "The text explicitly recognises consumption-driven global emissions and resource impacts across product life cycles. These extend concern beyond territorial conditions, but do not establish a developed commitment to global justice, labour conditions or accountability for outsourced impacts. International protected-area status alone does not substantiate Global responsibility.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "10.1  The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information including that on likely significant effects identified through this assessment / appraisal process."
+                },
+                {
+                  "document_title": "[C06D08] C06D08 — Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "10.3  Over time, incorporating a spatial dimension into the National Park doughnut based upon the Landscape Character Areas and /Landscape Character Units may lead to more detailed understanding of the ‘State of the National Park’."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The Doughnut primarily provides a proposed coordinating framework for management-plan monitoring, assessment and spatial understanding. Participation and research collaboration support this function, but the window does not establish a distinct community-experimental, equity-reform or global-responsibility prototype.",
+              "secondary": null
+            }
+          }
+        ],
+        "prompt_sha256": "d8b2e3e42dc7111166d5b344a0a5673e4cead097991c56e4e686811f1d945d16",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The unit is a National Park rather than a city. An emerging Doughnut project connects to statutory planning, but completed institutional integration remains unverified.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The doughnut is yet to be fully integrated within the sustainability appraisal methodology; however, this is an aspiration in the near term."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "Explicit Doughnut evidence establishes an emerging project with intended governance embedding. The statutory management plan alone does not establish completed Doughnut institutionalisation.",
+            "secondary": "Institutional/governance"
+          },
+          "researcher_review_reason": "Verify adopted, operational Doughnut monitoring and appraisal integration, its original introduction, and whether the management plan’s global commitments directly structure Doughnut implementation.",
+          "rq1_framework_use": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The doughnut will help focus research and environmental monitoring and will, in the future, replace and act as the State of the Park Report."
+              }
+            ],
+            "primary": "Monitoring",
+            "rationale": "Monitoring and reporting are the clearest explicit Doughnut functions; existing overshoot and shortfall findings establish diagnosis. Strategic coordination is evident, while several monitoring commitments remain prospective.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.83,
+            "evidence": [
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Plan is produced by the National Park Authority, however, it is developed in consultation with a range of stakeholders"
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Authority-led planning and reporting provide the visible entry point. Citizen assemblies, stakeholder involvement and research partnerships support collaboration; the framework’s original introduction remains undocumented.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "Explicit integration of ecological ceilings and social foundations outweighs environmental-assessment emphasis. Climate, nature and ecosystem resilience remain prominent alongside housing, poverty, inequality and wellbeing.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "our visitor economy is taking an unfair share of global carbon"
+              }
+            ],
+            "primary": "Global responsibility",
+            "rationale": "Explicit global responsibility and unfair carbon appropriation outweigh locally focused passages. Consumption emissions and resource life cycles support supply-chain extension; operational Doughnut linkage remains uncertain.",
+            "secondary": "Supply-chain extension"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information"
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Doughnut chiefly supports planning, assessment and monitoring coordination. Global responsibility is a substantive statutory-plan orientation, although its direct incorporation into Doughnut governance remains unverified.",
+            "secondary": "Global responsibility"
+          }
+        }
+      },
+      {
+        "level": 2,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The territorial unit is a National Park governed by a statutory authority, rather than a city municipality.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "Statutory planning, organisational objectives, annual assessments, and reporting establish institutional embedding. Glossary-only evidence does not negate substantive provisions; completed implementation remains unverified.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Supply-chain recognition remains glossary-level; operational external-footprint coverage and completed monitoring require verification. Registry documents C06D07–C06D08 have no supplied coding reports.",
+            "rq1_framework_use": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "Doughnut structures statutory implementation and mission priorities, with explicit recurring monitoring. Diagnosis identifies overshoots and informs strategy; glossary definitions provide only conceptual vision evidence.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Indicators were identified through detailed workshop sessions with expert contributions from BBNPA officers and the National Park’s Stakeholder Reference Panel."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "Authority-led statutory planning establishes institutional entry. Joint indicator development and partner-shaped delivery substantiate collaboration; collaborative monitoring complements authority leadership. Original introduction remains undocumented.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C06D02] Understanding the Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Between these two boundaries lies a doughnut-shaped space that is both ecologically safe and socially just."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "Formal planning and monitoring explicitly integrate ecological ceilings and social foundations. Climate, water, and nature missions establish ecological urgency alongside housing, wellbeing, and social needs.",
+              "secondary": "Ecological-ceiling oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.83,
+              "evidence": [
+                {
+                  "document_title": "[C06D05] Monitoring and reporting actions by all partners",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Measures the total greenhouse gas emissions caused directly and indirectly by a person, organisation, event or product."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "Applied priorities concern Park residents, users, and ecosystems. Footprint definitions recognise indirect impacts, supporting a conceptual supply-chain tendency; operational extension and global justice responsibilities remain unestablished.",
+              "secondary": "Supply-chain extension"
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C06D04] Monitoring",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Doughnut links statutory purposes, mission selection, organisational objectives, monitoring, and plan review. Participation and social priorities support this architecture without establishing another governance prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The unit is a National Park rather than a city. An emerging Doughnut project connects to statutory planning, but completed institutional integration remains unverified.",
+            "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+            "institutional_depth": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The doughnut is yet to be fully integrated within the sustainability appraisal methodology; however, this is an aspiration in the near term."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "Explicit Doughnut evidence establishes an emerging project with intended governance embedding. The statutory management plan alone does not establish completed Doughnut institutionalisation.",
+              "secondary": "Institutional/governance"
+            },
+            "researcher_review_reason": "Verify adopted, operational Doughnut monitoring and appraisal integration, its original introduction, and whether the management plan’s global commitments directly structure Doughnut implementation.",
+            "rq1_framework_use": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The doughnut will help focus research and environmental monitoring and will, in the future, replace and act as the State of the Park Report."
+                }
+              ],
+              "primary": "Monitoring",
+              "rationale": "Monitoring and reporting are the clearest explicit Doughnut functions; existing overshoot and shortfall findings establish diagnosis. Strategic coordination is evident, while several monitoring commitments remain prospective.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.83,
+              "evidence": [
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Plan is produced by the National Park Authority, however, it is developed in consultation with a range of stakeholders"
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "Authority-led planning and reporting provide the visible entry point. Citizen assemblies, stakeholder involvement and research partnerships support collaboration; the framework’s original introduction remains undocumented.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "Explicit integration of ecological ceilings and social foundations outweighs environmental-assessment emphasis. Climate, nature and ecosystem resilience remain prominent alongside housing, poverty, inequality and wellbeing.",
+              "secondary": "Ecological-ceiling oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.91,
+              "evidence": [
+                {
+                  "document_title": "[C06D07] The Management Plan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "our visitor economy is taking an unfair share of global carbon"
+                }
+              ],
+              "primary": "Global responsibility",
+              "rationale": "Explicit global responsibility and unfair carbon appropriation outweigh locally focused passages. Consumption emissions and resource life cycles support supply-chain extension; operational Doughnut linkage remains uncertain.",
+              "secondary": "Supply-chain extension"
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.92,
+              "evidence": [
+                {
+                  "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information"
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Doughnut chiefly supports planning, assessment and monitoring coordination. Global responsibility is a substantive statutory-plan orientation, although its direct incorporation into Doughnut governance remains unverified.",
+              "secondary": "Global responsibility"
+            }
+          }
+        ],
+        "prompt_sha256": "401ccd0106f846f0779714808490ff5816a398f1481c5d6900fc6cc4f21010dd",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The territorial unit is a National Park governed by a statutory authority, rather than a city municipality.",
+          "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+          "institutional_depth": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "Formal annual monitoring provisions establish institutional embedding beyond the draft’s emerging project. Project development remains relevant; completed monitoring and full appraisal integration remain unverified.",
+            "secondary": "Project/pilot"
+          },
+          "researcher_review_reason": "Verify completed annual monitoring, sustainability appraisal integration, original framework introduction, and whether global commitments operationally structure Doughnut implementation.",
+          "rq1_framework_use": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C06D02] Understanding the Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Statutory application and mission coordination establish strategic use. Annual assessments substantiate monitoring; overshoot and shortfall diagnosis also informs priorities, despite prospective language in the draft.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C06D04] Monitoring",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Indicators were identified through detailed workshop sessions with expert contributions from BBNPA officers and the National Park’s Stakeholder Reference Panel."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Authority-led statutory planning establishes the visible entry. Joint indicator development, stakeholder consultation and research partnerships substantiate collaboration; original introduction remains undocumented.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "Planning explicitly integrates ecological ceilings and social foundations. Climate, nature and ecosystem resilience retain particular prominence alongside housing, poverty, inequality and wellbeing.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C06D07] The Management Plan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "our visitor economy is taking an unfair share of global carbon"
+              }
+            ],
+            "primary": "Global responsibility",
+            "rationale": "Explicit global carbon fairness qualifies the locally focused assessment. Consumption emissions and resource life cycles support supply-chain extension; direct operational Doughnut linkage remains uncertain.",
+            "secondary": "Supply-chain extension"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information"
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Statutory planning, mission coordination and monitoring dominate. Global fairness commitments support a secondary global responsibility tendency, although their operational connection to Doughnut governance remains uncertain.",
+            "secondary": "Global responsibility"
+          }
+        }
+      }
+    ]
+  }
+}

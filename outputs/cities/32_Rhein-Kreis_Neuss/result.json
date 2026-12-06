@@ -1,0 +1,722 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "District-level case combining an implemented assessment with participatory strategy development. Formal adoption, recurring monitoring, and implementation remain unverified, placing it between project activity and institutional governance.",
+  "city": "Rhein-Kreis Neuss",
+  "institutional_depth": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C32D01] Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The sustainability strategy is expected to be adopted by the district council in November 2025."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "An implemented assessment and ongoing strategy process establish project depth. Anticipated council adoption and implementation do not establish completed institutional embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify formal strategy adoption, implementation, and recurring monitoring. Global responsibility is explicitly recognised, but data gaps limit assessment of its operational significance.",
+  "rq1_framework_use": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C32D01] Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This strategy will be based on the United Nations' 17 Global Sustainable Development Goals and Kate Raworth's doughnut economics."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Strategy development provides the overarching purpose; the implemented diagnostic assessment supports it. Participation shapes goals and measures; indicator-based monitoring remains a secondary tendency without demonstrated recurring tracking.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To answer this question, the district administration, in collaboration with various partner organizations, is applying the so-called donut model."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "District administration, expert partners, and a multisector advisory board jointly develop the approach. Administrative leadership supports Top-down entry; federal funding alone does not establish external introduction.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "How can the Rhein-Kreis Neuss enable a good life for everyone within planetary boundaries?"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Both sources integrate social wellbeing, ecological limits, and economic dimensions. The district model explicitly combines a social foundation with an ecological ceiling.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Share of outstanding measures in the “Sustainable Procurement” index"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "District conditions dominate. Procurement and fair trade substantiate supply-chain extension; Global South partnerships signal global responsibility, whose operational significance remains uncertain given acknowledged data gaps.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The results of this assessment reveal the strengths and weaknesses of sustainable development in the district, providing valuable guidance for an ambitious sustainability strategy."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Assessment, benchmarking, administrative coordination, and participatory goal development serve district strategy. Political decision support remains prospective; participation does not establish a separate community-experimental prototype.",
+    "secondary": null
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "6ace3bbecd93c67d37dc6a83b9e3dcca6645fdefdef2fe67f905dcffd6970020",
+    "body_sha256": "99a9972558fbf23746f5ac8efc955ed19d91075b21f8dcd78c227a9c7b403869",
+    "body_chars": 12910,
+    "covered_chars": 12910,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 2,
+    "window_count": 2,
+    "windows": [
+      {
+        "document_id": "C32D01",
+        "window": 1,
+        "start": 0,
+        "end": 2851,
+        "chars": 2851,
+        "text_sha256": "4b0dc39e99724d7ec1c4347bb4c110a29b231853e7f6387280dbb8f3ca8bd2e4",
+        "prompt_sha256": "b755fddc7f2717ac000183018fdc3a0d2ad2660c31f2e72135026c94042087ad",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "Rhein-Kreis Neuss is a district-level case. This window documents a Doughnut-informed sustainability strategy under development, with public consultation and administrative coordination, but council adoption and implementation remain prospective. The case lies between a project process and institutional governance.",
+          "city": "Rhein-Kreis Neuss",
+          "institutional_depth": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Rhein-Kreis district is currently developing a sustainability strategy."
+              },
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The sustainability strategy is expected to be adopted by the district council in November 2025. A follow-up project is planned to implement the proposed measures."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The documented activity is a strategy-development and consultation process. Planned council adoption and a planned implementation project indicate an institutional trajectory, but this window does not establish completed adoption, implementation, or accountable monitoring.",
+            "secondary": null
+          },
+          "researcher_review_reason": "This is window 1 of 2. The available report establishes an ongoing strategy process but leaves formal adoption and implementation prospective. Outward responsibility is only weakly specified. These judgements require review against additional substantive evidence; missing evidence in this window does not establish absence in the complete corpus.",
+          "rq1_framework_use": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The responses submitted during the public consultation will be incorporated into the process of developing the sustainability strategy. This strategy will be based on the United Nations' 17 Global Sustainable Development Goals and Kate Raworth's doughnut economics."
+              },
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Key steps in developing the sustainability strategy include an inventory, a selection of topic areas, and the development of guidelines, strategic and operational goals, and concrete measures."
+              },
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In the online survey, they can prioritize and supplement the strategic goals developed so far and suggest their own ideas for measures."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Doughnut Economics is explicitly identified as a basis for a sustainability strategy involving goals and measures. Participation is a meaningful additional mode because residents can shape those goals and propose measures. The evidence concerns an ongoing process rather than an already adopted strategy.",
+            "secondary": "Participatory"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In addition to a core team within the administration and across departments, this also involves an advisory board with representatives from the district and its municipalities, the business and agricultural sectors, clubs and associations, and the education and cultural sectors."
+              },
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The transdisciplinary strategy process is funded by the Federal Ministry for the Environment (BMUV) within the framework of the project \"KoMoNa - Municipal Model Projects for the Implementation of Ecological Sustainability Goals in Regions of Structural Change\" and envisages broad participation by administration, business, non-governmental organizations, educational and cultural institutions and the public."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "The administrative core team and multisector advisory board provide evidence of joint strategy work involving public authorities and non-governmental actors. Top-down entry is also meaningful because the district administration anchors the process. Federal project funding is documented, but it does not establish that external actors introduced Doughnut Economics.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We need a sustainability strategy that addresses social, ecological, and economic aspects equally and considers the perspectives of various stakeholders in the district."
+              },
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In the so-called “doughnut economy model,” the economy is not viewed in isolation, but as part of a larger system that is embedded in the environment and society."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The text explicitly gives equal emphasis to social, ecological, and economic aspects and describes the economy as embedded in society and the environment. This supports an integrative orientation, although specific social thresholds and ecological limits are not detailed here.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.68,
+            "evidence": [
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In a public consultation, running from now until April 1, residents of the Rhein-Kreis district are invited to contribute their ideas for a good life in a healthy environment in the Rhein-Kreis district and beyond."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The consultation centres on residents and conditions in the district. The phrase 'and beyond' signals an unspecified wider concern, which is retained as uncertainty. It does not substantiate supply-chain extension or global responsibility. Reference to the UN Sustainable Development Goals alone does not establish either orientation.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The responses submitted during the public consultation will be incorporated into the process of developing the sustainability strategy. This strategy will be based on the United Nations' 17 Global Sustainable Development Goals and Kate Raworth's doughnut economics."
+              },
+              {
+                "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Key steps in developing the sustainability strategy include an inventory, a selection of topic areas, and the development of guidelines, strategic and operational goals, and concrete measures."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant purpose is to develop district strategy, policy goals, measures, and administrative coordination. Public participation supports this strategy process; the window does not establish a distinct community experimentation, equity reform, or global responsibility prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C32D02",
+        "window": 2,
+        "start": 0,
+        "end": 10059,
+        "chars": 10059,
+        "text_sha256": "a58138f5c640cc15c0d25a1f572f174b0c6e9980b9b1b3711c8f7dc48243603f",
+        "prompt_sha256": "ed4052d1fe0216f1fa316f9f98596b252f78143b87ee4c143d697347f18e4779",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window documents an implemented indicator-based district assessment intended to inform a sustainability strategy. Repeated monitoring, use in political decisions, and formal strategy embedding are not established: longitudinal comparison and decision support are described as future possibilities. Global responsibility appears in fields of action and indicators, but the text acknowledges data gaps.",
+          "city": "Rhein-Kreis Neuss",
+          "institutional_depth": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It was developed collaboratively by the Rhein-Kreis Neuss district, the German Institute of Urban Affairs (Difu), and the NELA.Next Economy Lab and implemented with funding from the Federal Ministry for the Environment (BMUV) in the project \"KoMoNa – Municipal Model Projects for the Implementation of Ecological Sustainability Goals in Regions of Structural Change.\""
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The results of this assessment reveal the strengths and weaknesses of sustainable development in the district, providing valuable guidance for an ambitious sustainability strategy."
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In the future, the Rhein-Kreis Neuss could, for example, set quantitative targets in the individual fields of action and compare them with itself over time."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The district has implemented a locally specific assessment through a funded municipal project. Its connection to strategy development is explicit, but this window does not establish formal adoption, recurring reporting, or an accountable decision mechanism. Prospective uses do not establish institutional embedding.",
+            "secondary": null
+          },
+          "researcher_review_reason": "The diagnostic assessment overlaps with indicator-based monitoring and strategic planning, but this window does not establish recurring monitoring or formal strategy embedding. Outward responsibility also requires cautious interpretation: procurement, fair trade, and Global South partnerships are included, while global-responsibility data gaps are explicitly acknowledged. These uncertainties concern this window only.",
+          "rq1_framework_use": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The results of this assessment reveal the strengths and weaknesses of sustainable development in the district, providing valuable guidance for an ambitious sustainability strategy."
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "A total of 44 indicators were defined for the 15 different fields of action. These indicators describe the individual fields of action as representatively as possible and can provide high-quality data on the respective status."
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Particularly negative conditions are shown in the areas of climate protection and climate adaptation (indicators: greenhouse gas emissions per inhabitant, energy consumption and watercourse quality) as well as the sustainable procurement of the district administration."
+              }
+            ],
+            "primary": "Diagnostic",
+            "rationale": "The dominant implemented use is to assess current conditions, identify weaknesses, and benchmark district performance. Monitoring is a meaningful secondary tendency because indicators assess status against comparators and targets, although repeated progress tracking remains prospective.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To answer this question, the district administration, in collaboration with various partner organizations, is applying the so-called donut model."
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It was developed collaboratively by the Rhein-Kreis Neuss district, the German Institute of Urban Affairs (Difu), and the NELA.Next Economy Lab and implemented with funding from the Federal Ministry for the Environment (BMUV) in the project \"KoMoNa – Municipal Model Projects for the Implementation of Ecological Sustainability Goals in Regions of Structural Change.\""
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "Joint development by district government and expert organizations is explicit. Governmental uptake is also substantive because the district administration applies the model. External funding supports the project, but does not establish that external actors primarily introduced it.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "How can the Rhein-Kreis Neuss enable a good life for everyone within planetary boundaries?"
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Rhein-Kreis Neuss doughnut model is comprised of a total of 15 ecological, social, and economic dimensions, which collectively reflect all relevant and influenceable areas of municipal sustainability for the Rhein-Kreis Neuss district and its district administration."
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The doughnut, as the core symbol of the doughnut economy, is therefore composed of an ecological ceiling, whose planetary boundaries should not be exceeded, and a social foundation, whose human needs should not go unmet."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The district-specific model explicitly combines social, economic, and ecological dimensions under the aim of meeting human needs within planetary boundaries. Ecological weaknesses receive attention, but do not displace the integrated orientation.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.76,
+            "evidence": [
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Rhein-Kreis Neuss doughnut model is comprised of a total of 15 ecological, social, and economic dimensions, which collectively reflect all relevant and influenceable areas of municipal sustainability for the Rhein-Kreis Neuss district and its district administration."
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Schools without proof of fair trade (so-called Fairtrade Schools)\nProject partnerships in countries of the Global South"
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Share of outstanding measures in the “Sustainable Procurement” index(Sources: Rhein-Kreis Neuss, German Institute for Urban Affairs - Difu; comparison with the target value of “zero percent outstanding measures in the area of sustainable procurement”; reference year 2025)"
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "At the same time, data gaps still exist, particularly in the areas of “Global Responsibility and One World” and “Lifelong Learning and Culture”, which is why it is difficult to make well-founded statements in this area."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The assessment predominantly addresses district conditions and administrative performance. Sustainable procurement and fair-trade indicators support a secondary supply-chain extension. Global South partnerships and a global-responsibility field indicate an outward concern, but do not establish a developed account of global inequality, outsourced impacts, or transboundary responsibility; acknowledged data gaps further limit that inference.",
+            "secondary": "Supply-chain extension"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "For the development of the sustainability strategy, it was of particular interest how the Rhein-Kreis Neuss compares to other comparable districts of the so-called K2.1 municipal type (urban, growing), and how it is achieving targets set by the state of North Rhine-Westphalia or higher levels."
+              },
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It would also be possible to use the doughnut model as a decision-making aid for political decisions by transparently uncovering potential conflicts of objectives (see Cornwall Council’s Development and Decision Making Wheel)."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The model primarily supplies government with diagnostic indicators and benchmarking to inform sustainability strategy. This supports the strategic-governance prototype at project depth; political decision support is explicitly a possible future use. The window does not substantiate a competing community-experimental, equity-reform, or global-responsibility prototype.",
+            "secondary": null
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "Rhein-Kreis Neuss is a district-level case. This window documents a Doughnut-informed sustainability strategy under development, with public consultation and administrative coordination, but council adoption and implementation remain prospective. The case lies between a project process and institutional governance.",
+            "city": "Rhein-Kreis Neuss",
+            "institutional_depth": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Rhein-Kreis district is currently developing a sustainability strategy."
+                },
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The sustainability strategy is expected to be adopted by the district council in November 2025. A follow-up project is planned to implement the proposed measures."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The documented activity is a strategy-development and consultation process. Planned council adoption and a planned implementation project indicate an institutional trajectory, but this window does not establish completed adoption, implementation, or accountable monitoring.",
+              "secondary": null
+            },
+            "researcher_review_reason": "This is window 1 of 2. The available report establishes an ongoing strategy process but leaves formal adoption and implementation prospective. Outward responsibility is only weakly specified. These judgements require review against additional substantive evidence; missing evidence in this window does not establish absence in the complete corpus.",
+            "rq1_framework_use": {
+              "confidence": 0.93,
+              "evidence": [
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The responses submitted during the public consultation will be incorporated into the process of developing the sustainability strategy. This strategy will be based on the United Nations' 17 Global Sustainable Development Goals and Kate Raworth's doughnut economics."
+                },
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Key steps in developing the sustainability strategy include an inventory, a selection of topic areas, and the development of guidelines, strategic and operational goals, and concrete measures."
+                },
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In the online survey, they can prioritize and supplement the strategic goals developed so far and suggest their own ideas for measures."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "Doughnut Economics is explicitly identified as a basis for a sustainability strategy involving goals and measures. Participation is a meaningful additional mode because residents can shape those goals and propose measures. The evidence concerns an ongoing process rather than an already adopted strategy.",
+              "secondary": "Participatory"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.89,
+              "evidence": [
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In addition to a core team within the administration and across departments, this also involves an advisory board with representatives from the district and its municipalities, the business and agricultural sectors, clubs and associations, and the education and cultural sectors."
+                },
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The transdisciplinary strategy process is funded by the Federal Ministry for the Environment (BMUV) within the framework of the project \"KoMoNa - Municipal Model Projects for the Implementation of Ecological Sustainability Goals in Regions of Structural Change\" and envisages broad participation by administration, business, non-governmental organizations, educational and cultural institutions and the public."
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "The administrative core team and multisector advisory board provide evidence of joint strategy work involving public authorities and non-governmental actors. Top-down entry is also meaningful because the district administration anchors the process. Federal project funding is documented, but it does not establish that external actors introduced Doughnut Economics.",
+              "secondary": "Top-down"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We need a sustainability strategy that addresses social, ecological, and economic aspects equally and considers the perspectives of various stakeholders in the district."
+                },
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In the so-called “doughnut economy model,” the economy is not viewed in isolation, but as part of a larger system that is embedded in the environment and society."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The text explicitly gives equal emphasis to social, ecological, and economic aspects and describes the economy as embedded in society and the environment. This supports an integrative orientation, although specific social thresholds and ecological limits are not detailed here.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.68,
+              "evidence": [
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In a public consultation, running from now until April 1, residents of the Rhein-Kreis district are invited to contribute their ideas for a good life in a healthy environment in the Rhein-Kreis district and beyond."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The consultation centres on residents and conditions in the district. The phrase 'and beyond' signals an unspecified wider concern, which is retained as uncertainty. It does not substantiate supply-chain extension or global responsibility. Reference to the UN Sustainable Development Goals alone does not establish either orientation.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.91,
+              "evidence": [
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The responses submitted during the public consultation will be incorporated into the process of developing the sustainability strategy. This strategy will be based on the United Nations' 17 Global Sustainable Development Goals and Kate Raworth's doughnut economics."
+                },
+                {
+                  "document_title": "[C32D01] C32D01 — Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Key steps in developing the sustainability strategy include an inventory, a selection of topic areas, and the development of guidelines, strategic and operational goals, and concrete measures."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant purpose is to develop district strategy, policy goals, measures, and administrative coordination. Public participation supports this strategy process; the window does not establish a distinct community experimentation, equity reform, or global responsibility prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window documents an implemented indicator-based district assessment intended to inform a sustainability strategy. Repeated monitoring, use in political decisions, and formal strategy embedding are not established: longitudinal comparison and decision support are described as future possibilities. Global responsibility appears in fields of action and indicators, but the text acknowledges data gaps.",
+            "city": "Rhein-Kreis Neuss",
+            "institutional_depth": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It was developed collaboratively by the Rhein-Kreis Neuss district, the German Institute of Urban Affairs (Difu), and the NELA.Next Economy Lab and implemented with funding from the Federal Ministry for the Environment (BMUV) in the project \"KoMoNa – Municipal Model Projects for the Implementation of Ecological Sustainability Goals in Regions of Structural Change.\""
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The results of this assessment reveal the strengths and weaknesses of sustainable development in the district, providing valuable guidance for an ambitious sustainability strategy."
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In the future, the Rhein-Kreis Neuss could, for example, set quantitative targets in the individual fields of action and compare them with itself over time."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The district has implemented a locally specific assessment through a funded municipal project. Its connection to strategy development is explicit, but this window does not establish formal adoption, recurring reporting, or an accountable decision mechanism. Prospective uses do not establish institutional embedding.",
+              "secondary": null
+            },
+            "researcher_review_reason": "The diagnostic assessment overlaps with indicator-based monitoring and strategic planning, but this window does not establish recurring monitoring or formal strategy embedding. Outward responsibility also requires cautious interpretation: procurement, fair trade, and Global South partnerships are included, while global-responsibility data gaps are explicitly acknowledged. These uncertainties concern this window only.",
+            "rq1_framework_use": {
+              "confidence": 0.92,
+              "evidence": [
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The results of this assessment reveal the strengths and weaknesses of sustainable development in the district, providing valuable guidance for an ambitious sustainability strategy."
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "A total of 44 indicators were defined for the 15 different fields of action. These indicators describe the individual fields of action as representatively as possible and can provide high-quality data on the respective status."
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Particularly negative conditions are shown in the areas of climate protection and climate adaptation (indicators: greenhouse gas emissions per inhabitant, energy consumption and watercourse quality) as well as the sustainable procurement of the district administration."
+                }
+              ],
+              "primary": "Diagnostic",
+              "rationale": "The dominant implemented use is to assess current conditions, identify weaknesses, and benchmark district performance. Monitoring is a meaningful secondary tendency because indicators assess status against comparators and targets, although repeated progress tracking remains prospective.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To answer this question, the district administration, in collaboration with various partner organizations, is applying the so-called donut model."
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It was developed collaboratively by the Rhein-Kreis Neuss district, the German Institute of Urban Affairs (Difu), and the NELA.Next Economy Lab and implemented with funding from the Federal Ministry for the Environment (BMUV) in the project \"KoMoNa – Municipal Model Projects for the Implementation of Ecological Sustainability Goals in Regions of Structural Change.\""
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "Joint development by district government and expert organizations is explicit. Governmental uptake is also substantive because the district administration applies the model. External funding supports the project, but does not establish that external actors primarily introduced it.",
+              "secondary": "Top-down"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "How can the Rhein-Kreis Neuss enable a good life for everyone within planetary boundaries?"
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Rhein-Kreis Neuss doughnut model is comprised of a total of 15 ecological, social, and economic dimensions, which collectively reflect all relevant and influenceable areas of municipal sustainability for the Rhein-Kreis Neuss district and its district administration."
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The doughnut, as the core symbol of the doughnut economy, is therefore composed of an ecological ceiling, whose planetary boundaries should not be exceeded, and a social foundation, whose human needs should not go unmet."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The district-specific model explicitly combines social, economic, and ecological dimensions under the aim of meeting human needs within planetary boundaries. Ecological weaknesses receive attention, but do not displace the integrated orientation.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.76,
+              "evidence": [
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Rhein-Kreis Neuss doughnut model is comprised of a total of 15 ecological, social, and economic dimensions, which collectively reflect all relevant and influenceable areas of municipal sustainability for the Rhein-Kreis Neuss district and its district administration."
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Schools without proof of fair trade (so-called Fairtrade Schools)\nProject partnerships in countries of the Global South"
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Share of outstanding measures in the “Sustainable Procurement” index(Sources: Rhein-Kreis Neuss, German Institute for Urban Affairs - Difu; comparison with the target value of “zero percent outstanding measures in the area of sustainable procurement”; reference year 2025)"
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "At the same time, data gaps still exist, particularly in the areas of “Global Responsibility and One World” and “Lifelong Learning and Culture”, which is why it is difficult to make well-founded statements in this area."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The assessment predominantly addresses district conditions and administrative performance. Sustainable procurement and fair-trade indicators support a secondary supply-chain extension. Global South partnerships and a global-responsibility field indicate an outward concern, but do not establish a developed account of global inequality, outsourced impacts, or transboundary responsibility; acknowledged data gaps further limit that inference.",
+              "secondary": "Supply-chain extension"
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "For the development of the sustainability strategy, it was of particular interest how the Rhein-Kreis Neuss compares to other comparable districts of the so-called K2.1 municipal type (urban, growing), and how it is achieving targets set by the state of North Rhine-Westphalia or higher levels."
+                },
+                {
+                  "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It would also be possible to use the doughnut model as a decision-making aid for political decisions by transparently uncovering potential conflicts of objectives (see Cornwall Council’s Development and Decision Making Wheel)."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The model primarily supplies government with diagnostic indicators and benchmarking to inform sustainability strategy. This supports the strategic-governance prototype at project depth; political decision support is explicitly a possible future use. The window does not substantiate a competing community-experimental, equity-reform, or global-responsibility prototype.",
+              "secondary": null
+            }
+          }
+        ],
+        "prompt_sha256": "20929c08b2141fbf4186c3aa06a9c9a6f7dc8ab13ad8b183b31ffa331bfab139",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "District-level case combining an implemented assessment with participatory strategy development. Formal adoption, recurring monitoring, and implementation remain unverified, placing it between project activity and institutional governance.",
+          "city": "Rhein-Kreis Neuss",
+          "institutional_depth": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C32D01] Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The sustainability strategy is expected to be adopted by the district council in November 2025."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "An implemented assessment and ongoing strategy process establish project depth. Anticipated council adoption and implementation do not establish completed institutional embedding.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Verify formal strategy adoption, implementation, and recurring monitoring. Global responsibility is explicitly recognised, but data gaps limit assessment of its operational significance.",
+          "rq1_framework_use": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C32D01] Online survey on sustainability in the Rhein-Kreis... like a donut! (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This strategy will be based on the United Nations' 17 Global Sustainable Development Goals and Kate Raworth's doughnut economics."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Strategy development provides the overarching purpose; the implemented diagnostic assessment supports it. Participation shapes goals and measures; indicator-based monitoring remains a secondary tendency without demonstrated recurring tracking.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To answer this question, the district administration, in collaboration with various partner organizations, is applying the so-called donut model."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "District administration, expert partners, and a multisector advisory board jointly develop the approach. Administrative leadership supports Top-down entry; federal funding alone does not establish external introduction.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "How can the Rhein-Kreis Neuss enable a good life for everyone within planetary boundaries?"
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "Both sources integrate social wellbeing, ecological limits, and economic dimensions. The district model explicitly combines a social foundation with an ecological ceiling.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.78,
+            "evidence": [
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Share of outstanding measures in the “Sustainable Procurement” index"
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "District conditions dominate. Procurement and fair trade substantiate supply-chain extension; Global South partnerships signal global responsibility, whose operational significance remains uncertain given acknowledged data gaps.",
+            "secondary": "Supply-chain extension"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C32D02] A Donut for the Rhein-Kreis-Neuss (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The results of this assessment reveal the strengths and weaknesses of sustainable development in the district, providing valuable guidance for an ambitious sustainability strategy."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Assessment, benchmarking, administrative coordination, and participatory goal development serve district strategy. Political decision support remains prospective; participation does not establish a separate community-experimental prototype.",
+            "secondary": null
+          }
+        }
+      }
+    ]
+  }
+}

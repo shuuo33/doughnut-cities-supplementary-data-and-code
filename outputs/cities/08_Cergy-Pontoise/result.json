@@ -1,0 +1,181 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The source describes preparation of a Doughnut governance tool within an action-research project. This supports an emerging strategic use, but does not establish operational use or formal institutional embedding.",
+  "city": "Cergy-Pontoise",
+  "institutional_depth": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C08D01] Recherche Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "La Chaire Transition de l’ESSEC mentionne une recherche-action réalisée en 2025 avec la Communauté d’agglomération de Cergy-Pontoise pour développer l’approche Doughnut sur le territoire."
+      },
+      {
+        "document_title": "[C08D01] Recherche Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Parmi les sujets traités figure la préfiguration d’un outil Doughnut destiné au pilotage de l’agglomération."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Action research and preparation of a governance tool establish project-level activity. The excerpt provides no evidence of formal adoption, implementation, recurring reporting, or an accountable governance mechanism.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The brief summary supports a collaborative project with a strategic ambition, but does not establish the tool’s implementation, the relative prominence of this activity within the project, its normative orientation, or its geographical scope of responsibility.",
+  "rq1_framework_use": {
+    "confidence": 0.73,
+    "evidence": [
+      {
+        "document_title": "[C08D01] Recherche Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Parmi les sujets traités figure la préfiguration d’un outil Doughnut destiné au pilotage de l’agglomération."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The intended use is a tool for steering the agglomeration. Strategic use is the only specific framework application described, although it remains preparatory and is identified as one of several project topics.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C08D01] Recherche Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "La Chaire Transition de l’ESSEC mentionne une recherche-action réalisée en 2025 avec la Communauté d’agglomération de Cergy-Pontoise pour développer l’approche Doughnut sur le territoire."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "The action research explicitly involves an academic chair working with the agglomeration authority. The excerpt does not identify who initiated the uptake, so an externally introduced secondary code is not warranted.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The excerpt does not specify social priorities, ecological priorities, or an explicit integration of the two. Mentioning Doughnut alone does not establish a balanced-integrative orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "A territorial project setting does not establish an inward responsibility orientation. The excerpt provides no substantive account of local impacts, supply chains, external footprints, or global responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "[C08D01] Recherche Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Parmi les sujets traités figure la préfiguration d’un outil Doughnut destiné au pilotage de l’agglomération."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The proposed governance tool points toward strategic steering by the agglomeration. This is a provisional prototype classification based on intended function; operational governance integration is not demonstrated.",
+    "secondary": null
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "5053890e4acafb69b761b5a6fd6b9dfb6617095a350d7fcd85abac53750ee83c",
+    "body_sha256": "34c699c8185420db5467c57d3fa3f178a440a22c830584697e34b6565c80d9d5",
+    "body_chars": 558,
+    "covered_chars": 558,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 1,
+    "window_count": 1,
+    "windows": [
+      {
+        "document_id": "C08D01",
+        "window": 1,
+        "start": 0,
+        "end": 558,
+        "chars": 558,
+        "text_sha256": "34c699c8185420db5467c57d3fa3f178a440a22c830584697e34b6565c80d9d5",
+        "prompt_sha256": "1b601ae2910ca7b452ffbeffd741dbbf1c4c3a739126fcf108525bf7b2c2370e",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The source describes preparation of a Doughnut governance tool within an action-research project. This supports an emerging strategic use, but does not establish operational use or formal institutional embedding.",
+          "city": "Cergy-Pontoise",
+          "institutional_depth": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C08D01] Recherche Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "La Chaire Transition de l’ESSEC mentionne une recherche-action réalisée en 2025 avec la Communauté d’agglomération de Cergy-Pontoise pour développer l’approche Doughnut sur le territoire."
+              },
+              {
+                "document_title": "[C08D01] Recherche Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Parmi les sujets traités figure la préfiguration d’un outil Doughnut destiné au pilotage de l’agglomération."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "Action research and preparation of a governance tool establish project-level activity. The excerpt provides no evidence of formal adoption, implementation, recurring reporting, or an accountable governance mechanism.",
+            "secondary": null
+          },
+          "researcher_review_reason": "The brief summary supports a collaborative project with a strategic ambition, but does not establish the tool’s implementation, the relative prominence of this activity within the project, its normative orientation, or its geographical scope of responsibility.",
+          "rq1_framework_use": {
+            "confidence": 0.73,
+            "evidence": [
+              {
+                "document_title": "[C08D01] Recherche Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Parmi les sujets traités figure la préfiguration d’un outil Doughnut destiné au pilotage de l’agglomération."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The intended use is a tool for steering the agglomeration. Strategic use is the only specific framework application described, although it remains preparatory and is identified as one of several project topics.",
+            "secondary": null
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C08D01] Recherche Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "La Chaire Transition de l’ESSEC mentionne une recherche-action réalisée en 2025 avec la Communauté d’agglomération de Cergy-Pontoise pour développer l’approche Doughnut sur le territoire."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "The action research explicitly involves an academic chair working with the agglomeration authority. The excerpt does not identify who initiated the uptake, so an externally introduced secondary code is not warranted.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.0,
+            "evidence": [],
+            "primary": "Insufficient evidence",
+            "rationale": "The excerpt does not specify social priorities, ecological priorities, or an explicit integration of the two. Mentioning Doughnut alone does not establish a balanced-integrative orientation.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.0,
+            "evidence": [],
+            "primary": "Insufficient evidence",
+            "rationale": "A territorial project setting does not establish an inward responsibility orientation. The excerpt provides no substantive account of local impacts, supply chains, external footprints, or global responsibility.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.7,
+            "evidence": [
+              {
+                "document_title": "[C08D01] Recherche Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Parmi les sujets traités figure la préfiguration d’un outil Doughnut destiné au pilotage de l’agglomération."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The proposed governance tool points toward strategic steering by the agglomeration. This is a provisional prototype classification based on intended function; operational governance integration is not demonstrated.",
+            "secondary": null
+          }
+        }
+      }
+    ],
+    "synthesis_steps": []
+  }
+}

@@ -1,0 +1,941 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal strategic exploration developed into a documented diagnostic pilot. Established climate governance provides context, but its implementation and reporting mechanisms cannot automatically be attributed to Doughnut Economics.",
+  "city": "Frome",
+  "institutional_depth": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We used this model and the tools available to help us kickstart some internal conversations."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The documented Doughnut exercise advances beyond strategic advocacy into workshops and framework development. Formal climate implementation mechanisms lack an explicit Doughnut connection.",
+    "secondary": "Narrative/advocacy"
+  },
+  "researcher_review_reason": "Verify whether the diagnostic pilot informed adopted decisions, recurring monitoring, or completed community testing, and whether consumption accounting and collaborative climate governance explicitly connect to Doughnut use.",
+  "rq1_framework_use": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality."
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "Actual use maps local knowledge; formal strategy establishes strategic intent. Workshops add participatory tendencies, while climate reporting does not establish Doughnut monitoring.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council strategy and internal workshops establish governmental uptake. Collaborative climate partnerships provide a secondary contextual tendency; their Doughnut connection and the initial referral remain unverified.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "thrive (a ‘social foundation’: based on the UN sustainable development goals) but without ‘overshooting’ the resources that are available to them (the ‘planetary boundaries’)."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit Doughnut framing joins social foundations and planetary boundaries. Authoritative climate strategies retain a strong ecological emphasis, with wellbeing, housing benefits and community resilience.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This is the total amount of emissions associated with the things we buy."
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Authoritative consumption accounting extends responsibility beyond local emissions. Local resilience and portrait development remain substantial; the supply-chain extension is not explicitly attributed to Doughnut.",
+    "secondary": "Local inward focus"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.66,
+    "evidence": [
+      {
+        "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Formal strategic intent supports the primary prototype provisionally. Subsequent diagnostic workshops and intended community testing add experimentation; established climate governance does not prove Doughnut institutionalisation.",
+    "secondary": "Community experimental"
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "e5eed6acfcfaf358f0bb3ae2df644396c336fa1ece9865a1a83e7bbea9bed5c4",
+    "body_sha256": "f36b4cbeada0af1017f6fa09c986679aefc2927b2b0bd279efbeb65bcedbca52",
+    "body_chars": 22396,
+    "covered_chars": 22396,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 3,
+    "window_count": 3,
+    "windows": [
+      {
+        "document_id": "C14D01",
+        "window": 1,
+        "start": 0,
+        "end": 6129,
+        "chars": 6129,
+        "text_sha256": "e7990a5cffc75887fdd7df02868d8b7f50edcff73d429a7578d6de459a3c10ec",
+        "prompt_sha256": "b75d6c19cc31d1cd2c39f0cc98ac0cc8bc285fc8414d1a03d637a1239a7518ec",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "Doughnut Economics is named as one possible approach for future exploration within a council strategy. This supports prospective strategic use, but does not establish adoption or implementation. The surrounding environmental governance arrangements cannot automatically be attributed to Doughnut Economics.",
+          "city": "Frome",
+          "institutional_depth": {
+            "confidence": 0.72,
+            "evidence": [
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics, to ensure a truly sustainable and resilient future."
+              }
+            ],
+            "primary": "Narrative/advocacy",
+            "rationale": "The evidenced commitment specific to Doughnut Economics is exploratory recognition in a formal strategy. This window does not demonstrate an actual Doughnut project, adopted decision tool, or accountable implementation mechanism. The strategy's institutional status gives the reference significance, but does not itself establish institutionalisation of the framework.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Review subsequent windows for evidence that the proposed exploration became a project or an institutional mechanism. Current classifications distinguish the explicit but prospective Doughnut reference from the council's broader environmental strategy, participation arrangements, and monitoring commitments.",
+          "rq1_framework_use": {
+            "confidence": 0.71,
+            "evidence": [
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics, to ensure a truly sustainable and resilient future."
+              },
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "5.24 The Council has resolved to establish an Environmental Resilience Framework (ERF) that: a) provides an overarching and cross-cutting framework for the Council’s work addressing climate change and environmental issues, targeting CO2 emission reduction, mitigation, adaptation, biodiversity and ecological concerns;"
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Doughnut Economics enters as a prospective approach to community modelling within the council's strategic environmental framework. Its stated contribution to a sustainable and resilient future also has a visionary character. No actual Doughnut diagnosis, participatory process, or monitoring application is evidenced.",
+            "secondary": "Vision"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "5.24 The Council has resolved to establish an Environmental Resilience Framework (ERF)"
+              },
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics, to ensure a truly sustainable and resilient future."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The evidenced entry point is the council's own strategy and commitment to explore the framework. Community partnerships and Climate Panels are present in the wider environmental programme, but this window does not connect them specifically to joint introduction or use of Doughnut Economics.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "provides an overarching and cross-cutting framework for the Council’s work addressing climate change and environmental issues, targeting CO2 emission reduction, mitigation, adaptation, biodiversity and ecological concerns;"
+              },
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "5.26 Embedded within our commitment to an Environmental Resilience Framework (ERF), the plan will focus on projects that not only reduce emissions but also maximise benefits to the local community, as exemplified by participating in the Green and Healthy Futures Programme. These benefits include reducing air pollution, improving health and wellbeing, sharing resources, and making homes easier to heat."
+              }
+            ],
+            "primary": "Ecological-ceiling oriented",
+            "rationale": "The environmental framework containing the Doughnut reference centres climate, emissions, biodiversity, energy, and resources. The explicit pairing of emissions reduction with health, wellbeing, and household benefits provides a meaningful integrative tendency, although social foundations are not developed as an equally comprehensive framework in this window.",
+            "secondary": "Balanced-integrative"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.87,
+            "evidence": [
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "In December 2018, the Council declared a climate emergency and pledged to make Frome carbon neutral by 2030."
+              },
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The plan will also explore resilience in the face of strains on food supplies due to weather extremes, both locally and further afield."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The dominant concern is Frome's carbon neutrality, community benefits, and resilience. Food-supply disruption further afield recognises external dependencies, but does not establish responsibility for impacts caused by the town through supply chains, consumption, or global inequalities.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.74,
+            "evidence": [
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "ensures that environmental resilience is taken into account in everything that we do as a Council;"
+              },
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics, to ensure a truly sustainable and resilient future."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The prospective role assigned to Doughnut Economics is to inform a council-wide environmental strategy. This supports a strategic governance prototype at the level of intended direction. The window does not demonstrate that Doughnut Economics already structures policy coordination or decision-making, and broader community activity is not explicitly attributed to it.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C14D02",
+        "window": 2,
+        "start": 0,
+        "end": 14431,
+        "chars": 14431,
+        "text_sha256": "52f896c21346067a66d1b4d075b8ac35c6b54d713264de793c0142c1abd7afb7",
+        "prompt_sha256": "c3a81c2ad8c3b4e0ea791f155b473c7165b31d1b26a6bc1736eb2f5e4f008651",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window documents a council climate and ecological strategy with community participation, implementation and reporting, but contains no explicit reference to Doughnut Economics. Governance characteristics can be coded provisionally; their attribution to Doughnut use remains unverified.",
+          "city": "Frome",
+          "institutional_depth": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Frome Town Council has adopted Climate Emergency Planning Guidance setting out what we would like to see from new housing and non-residential developments in Frome."
+              },
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Frome Town Council will work with the community through the Climate Action Group to report back against the actions set out in the Matrix each year and set out priorities for the year ahead."
+              },
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "As Mendip District Council is the Planning Authority, we can only set guidance rather than binding targets, but we will be using this document to engage with the Planning Authority and developers of new housing schemes to push for higher standards."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The climate and ecological agenda has adopted planning guidance, an implementation matrix and a commitment to annual reporting. Institutional authority is limited: the council explicitly distinguishes its guidance from binding planning targets, and the updated actions remain subject to consultation. This establishes institutional depth for the documented agenda, but does not establish institutionalisation of Doughnut Economics.",
+            "secondary": null
+          },
+          "researcher_review_reason": "No explicit Doughnut reference appears in this window. RQ1 and RQ5 are provisional classifications of the documented governance approach, and RQ2 identifies entry into the climate and ecological agenda rather than verified entry of Doughnut Economics. Other corpus windows would be needed to establish that connection.",
+          "rq1_framework_use": {
+            "confidence": 0.4,
+            "evidence": [
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "In March 2020 Frome Town Council published a Climate Emergency Strategy and a matrix of actions, produced using the recommendations of three community panels made up of 150 Frome residents and feedback from 290 schoolchildren."
+              },
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Frome Town Council will work with the community through the Climate Action Group to report back against the actions set out in the Matrix each year and set out priorities for the year ahead."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Strategy, planning guidance and an action matrix dominate the documented approach, with annual reporting providing a meaningful monitoring tendency. These are provisional descriptions of climate governance: the excerpts do not identify Doughnut as the framework being used.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.82,
+            "evidence": [
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "In March 2020 Frome Town Council published a Climate Emergency Strategy and a matrix of actions, produced using the recommendations of three community panels made up of 150 Frome residents and feedback from 290 schoolchildren."
+              },
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We have worked with Frome Renewable Energy Co-operative (FRECO) and Mendip District Council to commission a feasibility study exploring the potential for a community owned microgrid and zero carbon heat network for the development site at Saxonvale."
+              },
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We are also setting up a Climate Action Group that will meet quarterly to provide space for members of the public to speak to the Council’s Resilience team and work together on the actions set out in our plan."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "Residents contributed to strategy formation, and public authorities and community actors jointly develop projects and prospective implementation arrangements. Council publication, adoption and administration also establish a substantial top-down tendency. The evidence concerns climate governance; Doughnut-specific entry is unverified.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "In July 2021 Frome Town Council declared an Ecological Emergency and will address the Climate and Ecological Emergency as one going forward."
+              },
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Therefore, adapting to a changing world, and continuing to build local resilience, need to be prioritised alongside reducing emissions. This includes ensuring we can produce more of what we need ourselves; building community cohesion and supporting personal resilience and mental health."
+              }
+            ],
+            "primary": "Ecological-ceiling oriented",
+            "rationale": "Emissions reduction, energy, transport, resource use and biodiversity structure the agenda. Community cohesion, mental health and resilience provide a meaningful social tendency, but the window does not explicitly give social foundations and ecological ceilings equal organising status.",
+            "secondary": "Social-foundation oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This chart above shows the “consumption” emissions per household in Frome. This is the total amount of emissions associated with the things we buy."
+              },
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We can all take steps to reduce our consumption emissions through sharing more, wasting less and making more sustainable choices where possible."
+              }
+            ],
+            "primary": "Supply-chain extension",
+            "rationale": "The document explicitly extends carbon accounting to household consumption and connects those emissions to action. References to global climate impacts do not establish responsibility for global inequality, labour conditions or extractive relations. Global responsibility is therefore not supported in this window.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.58,
+            "evidence": [
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "View the Climate Action Matrix for updates on the High Priority actions in the Plan."
+              },
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We work with existing groups, such as Sustainable Frome and Future Shed and support community projects through the Town Council’s community grants schemes."
+              },
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The layout of the scheme is flexible and is being co-designed with the community."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Council strategy, planning guidance, implementation priorities and reporting provide the dominant governance architecture. Community projects, grants and co-designed trials support a secondary community experimental tendency. This prototype describes the approach visible in the window; its connection to Doughnut Economics remains unverified.",
+            "secondary": "Community experimental"
+          }
+        }
+      },
+      {
+        "document_id": "C14D03",
+        "window": 3,
+        "start": 0,
+        "end": 1836,
+        "chars": 1836,
+        "text_sha256": "159675405e56fce2385f07be14b5a7bf8c3bf9be6320274d80f34a885c4d06f1",
+        "prompt_sha256": "2298faad9e4b7fe0b151a293aa394717044028837b53c95ad25ed848ab0d9d8b",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window shows a council-led diagnostic exercise with participatory methods and intended community testing. It supports an exploratory project classification, while the balance between community experimentation and strategic governance remains provisional.",
+          "city": "Frome",
+          "institutional_depth": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We used this model and the tools available to help us kickstart some internal conversations."
+              },
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The documented activity is an exploratory framework-development and workshop exercise. Council involvement is explicit, but this window does not establish formal adoption, implementation obligations, budgeting, or recurring monitoring.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Coding is restricted to this window. The governance prototype is provisional because the documented Doughnut workshops involved staff and councillors, while community testing is described as an intended next step. The source of the referral to Doughnut Economics is unspecified. This window cannot establish the extent of institutional embedding elsewhere in the corpus.",
+          "rq1_framework_use": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Various examples of good practice and models were helpful when shaping options for a framework on which to hang the engagement data."
+              },
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It is increasingly used by towns and cities all over the world as a starting point for creating community and data portraits – recognising that you can’t decide where you want to go if you don’t know where you are."
+              },
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality. This brought out the first set of emerging themes to go out and test with the community."
+              }
+            ],
+            "primary": "Diagnostic",
+            "rationale": "The model structures engagement data and maps existing knowledge to develop a local picture. Participatory use is a meaningful secondary tendency because workshops actively shape the framework and generate themes for community testing; completed public deliberation is not demonstrated here.",
+            "secondary": "Participatory"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.85,
+            "evidence": [
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The approach to community development at Frome Town Council has been developed over the years to be as participatory and strengths based as possible."
+              },
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In the process of our research, we were directed to the Doughnut Economicsii model, which has been used by governments and organisations all over the world in various ways."
+              },
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The identifiable uptake occurs through council research and workshops with staff and councillors. Participatory intentions do not by themselves establish collaborative entry. The unspecified referral to the model leaves its initial introduction uncertain and does not substantiate an externally introduced secondary code.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The ‘Doughnut’ offers suggestions for establishing what communities need to provide for residents so that they can thrive (a ‘social foundation’: based on the UN sustainable development goals) but without ‘overshooting’ the resources that are available to them (the ‘planetary boundaries’)."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The framework is explicitly presented as connecting residents' ability to thrive with resource limits and planetary boundaries. This supports an integrative framing, although the excerpt does not show how that balance is implemented in specific policies.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.79,
+            "evidence": [
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality."
+              },
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The ‘Doughnut’ offers suggestions for establishing what communities need to provide for residents so that they can thrive (a ‘social foundation’: based on the UN sustainable development goals) but without ‘overshooting’ the resources that are available to them (the ‘planetary boundaries’)."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The documented application focuses on residents and tailoring a framework to the locality. References to planetary boundaries, international examples, and the UN sustainable development goals do not establish responsibility for supply chains or global inequalities. This classification concerns only the focus visible in this window.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.69,
+            "evidence": [
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This means that, where we can, we work to empower residents to take action themselves, doing things alongside people rather than ‘to’ them."
+              },
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality. This brought out the first set of emerging themes to go out and test with the community."
+              }
+            ],
+            "primary": "Community experimental",
+            "rationale": "The closest prototype is an exploratory local exercise that adapts the framework through workshops and prepares themes for community testing, within an explicitly participatory community-development approach. Confidence is limited because the completed Doughnut workshops are internal to the council and the window does not demonstrate completed community testing or a formal strategic decision mechanism.",
+            "secondary": null
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "Doughnut Economics is named as one possible approach for future exploration within a council strategy. This supports prospective strategic use, but does not establish adoption or implementation. The surrounding environmental governance arrangements cannot automatically be attributed to Doughnut Economics.",
+            "city": "Frome",
+            "institutional_depth": {
+              "confidence": 0.72,
+              "evidence": [
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics, to ensure a truly sustainable and resilient future."
+                }
+              ],
+              "primary": "Narrative/advocacy",
+              "rationale": "The evidenced commitment specific to Doughnut Economics is exploratory recognition in a formal strategy. This window does not demonstrate an actual Doughnut project, adopted decision tool, or accountable implementation mechanism. The strategy's institutional status gives the reference significance, but does not itself establish institutionalisation of the framework.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Review subsequent windows for evidence that the proposed exploration became a project or an institutional mechanism. Current classifications distinguish the explicit but prospective Doughnut reference from the council's broader environmental strategy, participation arrangements, and monitoring commitments.",
+            "rq1_framework_use": {
+              "confidence": 0.71,
+              "evidence": [
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics, to ensure a truly sustainable and resilient future."
+                },
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "5.24 The Council has resolved to establish an Environmental Resilience Framework (ERF) that: a) provides an overarching and cross-cutting framework for the Council’s work addressing climate change and environmental issues, targeting CO2 emission reduction, mitigation, adaptation, biodiversity and ecological concerns;"
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "Doughnut Economics enters as a prospective approach to community modelling within the council's strategic environmental framework. Its stated contribution to a sustainable and resilient future also has a visionary character. No actual Doughnut diagnosis, participatory process, or monitoring application is evidenced.",
+              "secondary": "Vision"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.89,
+              "evidence": [
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "5.24 The Council has resolved to establish an Environmental Resilience Framework (ERF)"
+                },
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics, to ensure a truly sustainable and resilient future."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The evidenced entry point is the council's own strategy and commitment to explore the framework. Community partnerships and Climate Panels are present in the wider environmental programme, but this window does not connect them specifically to joint introduction or use of Doughnut Economics.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "provides an overarching and cross-cutting framework for the Council’s work addressing climate change and environmental issues, targeting CO2 emission reduction, mitigation, adaptation, biodiversity and ecological concerns;"
+                },
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "5.26 Embedded within our commitment to an Environmental Resilience Framework (ERF), the plan will focus on projects that not only reduce emissions but also maximise benefits to the local community, as exemplified by participating in the Green and Healthy Futures Programme. These benefits include reducing air pollution, improving health and wellbeing, sharing resources, and making homes easier to heat."
+                }
+              ],
+              "primary": "Ecological-ceiling oriented",
+              "rationale": "The environmental framework containing the Doughnut reference centres climate, emissions, biodiversity, energy, and resources. The explicit pairing of emissions reduction with health, wellbeing, and household benefits provides a meaningful integrative tendency, although social foundations are not developed as an equally comprehensive framework in this window.",
+              "secondary": "Balanced-integrative"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.87,
+              "evidence": [
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "In December 2018, the Council declared a climate emergency and pledged to make Frome carbon neutral by 2030."
+                },
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The plan will also explore resilience in the face of strains on food supplies due to weather extremes, both locally and further afield."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The dominant concern is Frome's carbon neutrality, community benefits, and resilience. Food-supply disruption further afield recognises external dependencies, but does not establish responsibility for impacts caused by the town through supply chains, consumption, or global inequalities.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.74,
+              "evidence": [
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "ensures that environmental resilience is taken into account in everything that we do as a Council;"
+                },
+                {
+                  "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics, to ensure a truly sustainable and resilient future."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The prospective role assigned to Doughnut Economics is to inform a council-wide environmental strategy. This supports a strategic governance prototype at the level of intended direction. The window does not demonstrate that Doughnut Economics already structures policy coordination or decision-making, and broader community activity is not explicitly attributed to it.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window documents a council climate and ecological strategy with community participation, implementation and reporting, but contains no explicit reference to Doughnut Economics. Governance characteristics can be coded provisionally; their attribution to Doughnut use remains unverified.",
+            "city": "Frome",
+            "institutional_depth": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Frome Town Council has adopted Climate Emergency Planning Guidance setting out what we would like to see from new housing and non-residential developments in Frome."
+                },
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Frome Town Council will work with the community through the Climate Action Group to report back against the actions set out in the Matrix each year and set out priorities for the year ahead."
+                },
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "As Mendip District Council is the Planning Authority, we can only set guidance rather than binding targets, but we will be using this document to engage with the Planning Authority and developers of new housing schemes to push for higher standards."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The climate and ecological agenda has adopted planning guidance, an implementation matrix and a commitment to annual reporting. Institutional authority is limited: the council explicitly distinguishes its guidance from binding planning targets, and the updated actions remain subject to consultation. This establishes institutional depth for the documented agenda, but does not establish institutionalisation of Doughnut Economics.",
+              "secondary": null
+            },
+            "researcher_review_reason": "No explicit Doughnut reference appears in this window. RQ1 and RQ5 are provisional classifications of the documented governance approach, and RQ2 identifies entry into the climate and ecological agenda rather than verified entry of Doughnut Economics. Other corpus windows would be needed to establish that connection.",
+            "rq1_framework_use": {
+              "confidence": 0.4,
+              "evidence": [
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "In March 2020 Frome Town Council published a Climate Emergency Strategy and a matrix of actions, produced using the recommendations of three community panels made up of 150 Frome residents and feedback from 290 schoolchildren."
+                },
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Frome Town Council will work with the community through the Climate Action Group to report back against the actions set out in the Matrix each year and set out priorities for the year ahead."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "Strategy, planning guidance and an action matrix dominate the documented approach, with annual reporting providing a meaningful monitoring tendency. These are provisional descriptions of climate governance: the excerpts do not identify Doughnut as the framework being used.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.82,
+              "evidence": [
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "In March 2020 Frome Town Council published a Climate Emergency Strategy and a matrix of actions, produced using the recommendations of three community panels made up of 150 Frome residents and feedback from 290 schoolchildren."
+                },
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We have worked with Frome Renewable Energy Co-operative (FRECO) and Mendip District Council to commission a feasibility study exploring the potential for a community owned microgrid and zero carbon heat network for the development site at Saxonvale."
+                },
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We are also setting up a Climate Action Group that will meet quarterly to provide space for members of the public to speak to the Council’s Resilience team and work together on the actions set out in our plan."
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "Residents contributed to strategy formation, and public authorities and community actors jointly develop projects and prospective implementation arrangements. Council publication, adoption and administration also establish a substantial top-down tendency. The evidence concerns climate governance; Doughnut-specific entry is unverified.",
+              "secondary": "Top-down"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "In July 2021 Frome Town Council declared an Ecological Emergency and will address the Climate and Ecological Emergency as one going forward."
+                },
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Therefore, adapting to a changing world, and continuing to build local resilience, need to be prioritised alongside reducing emissions. This includes ensuring we can produce more of what we need ourselves; building community cohesion and supporting personal resilience and mental health."
+                }
+              ],
+              "primary": "Ecological-ceiling oriented",
+              "rationale": "Emissions reduction, energy, transport, resource use and biodiversity structure the agenda. Community cohesion, mental health and resilience provide a meaningful social tendency, but the window does not explicitly give social foundations and ecological ceilings equal organising status.",
+              "secondary": "Social-foundation oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "This chart above shows the “consumption” emissions per household in Frome. This is the total amount of emissions associated with the things we buy."
+                },
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We can all take steps to reduce our consumption emissions through sharing more, wasting less and making more sustainable choices where possible."
+                }
+              ],
+              "primary": "Supply-chain extension",
+              "rationale": "The document explicitly extends carbon accounting to household consumption and connects those emissions to action. References to global climate impacts do not establish responsibility for global inequality, labour conditions or extractive relations. Global responsibility is therefore not supported in this window.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.58,
+              "evidence": [
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "View the Climate Action Matrix for updates on the High Priority actions in the Plan."
+                },
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "We work with existing groups, such as Sustainable Frome and Future Shed and support community projects through the Town Council’s community grants schemes."
+                },
+                {
+                  "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The layout of the scheme is flexible and is being co-designed with the community."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Council strategy, planning guidance, implementation priorities and reporting provide the dominant governance architecture. Community projects, grants and co-designed trials support a secondary community experimental tendency. This prototype describes the approach visible in the window; its connection to Doughnut Economics remains unverified.",
+              "secondary": "Community experimental"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window shows a council-led diagnostic exercise with participatory methods and intended community testing. It supports an exploratory project classification, while the balance between community experimentation and strategic governance remains provisional.",
+            "city": "Frome",
+            "institutional_depth": {
+              "confidence": 0.92,
+              "evidence": [
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We used this model and the tools available to help us kickstart some internal conversations."
+                },
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The documented activity is an exploratory framework-development and workshop exercise. Council involvement is explicit, but this window does not establish formal adoption, implementation obligations, budgeting, or recurring monitoring.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Coding is restricted to this window. The governance prototype is provisional because the documented Doughnut workshops involved staff and councillors, while community testing is described as an intended next step. The source of the referral to Doughnut Economics is unspecified. This window cannot establish the extent of institutional embedding elsewhere in the corpus.",
+            "rq1_framework_use": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Various examples of good practice and models were helpful when shaping options for a framework on which to hang the engagement data."
+                },
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It is increasingly used by towns and cities all over the world as a starting point for creating community and data portraits – recognising that you can’t decide where you want to go if you don’t know where you are."
+                },
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality. This brought out the first set of emerging themes to go out and test with the community."
+                }
+              ],
+              "primary": "Diagnostic",
+              "rationale": "The model structures engagement data and maps existing knowledge to develop a local picture. Participatory use is a meaningful secondary tendency because workshops actively shape the framework and generate themes for community testing; completed public deliberation is not demonstrated here.",
+              "secondary": "Participatory"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.85,
+              "evidence": [
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The approach to community development at Frome Town Council has been developed over the years to be as participatory and strengths based as possible."
+                },
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In the process of our research, we were directed to the Doughnut Economicsii model, which has been used by governments and organisations all over the world in various ways."
+                },
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The identifiable uptake occurs through council research and workshops with staff and councillors. Participatory intentions do not by themselves establish collaborative entry. The unspecified referral to the model leaves its initial introduction uncertain and does not substantiate an externally introduced secondary code.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The ‘Doughnut’ offers suggestions for establishing what communities need to provide for residents so that they can thrive (a ‘social foundation’: based on the UN sustainable development goals) but without ‘overshooting’ the resources that are available to them (the ‘planetary boundaries’)."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The framework is explicitly presented as connecting residents' ability to thrive with resource limits and planetary boundaries. This supports an integrative framing, although the excerpt does not show how that balance is implemented in specific policies.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.79,
+              "evidence": [
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality."
+                },
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The ‘Doughnut’ offers suggestions for establishing what communities need to provide for residents so that they can thrive (a ‘social foundation’: based on the UN sustainable development goals) but without ‘overshooting’ the resources that are available to them (the ‘planetary boundaries’)."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The documented application focuses on residents and tailoring a framework to the locality. References to planetary boundaries, international examples, and the UN sustainable development goals do not establish responsibility for supply chains or global inequalities. This classification concerns only the focus visible in this window.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.69,
+              "evidence": [
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This means that, where we can, we work to empower residents to take action themselves, doing things alongside people rather than ‘to’ them."
+                },
+                {
+                  "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality. This brought out the first set of emerging themes to go out and test with the community."
+                }
+              ],
+              "primary": "Community experimental",
+              "rationale": "The closest prototype is an exploratory local exercise that adapts the framework through workshops and prepares themes for community testing, within an explicitly participatory community-development approach. Confidence is limited because the completed Doughnut workshops are internal to the council and the window does not demonstrate completed community testing or a formal strategic decision mechanism.",
+              "secondary": null
+            }
+          }
+        ],
+        "prompt_sha256": "763ab2fb0147299c848f6dcd04eaeefccf24875700f7bd4c119483892b7f6b39",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "Formal strategic exploration developed into a documented diagnostic pilot. Established climate governance provides context, but its implementation and reporting mechanisms cannot automatically be attributed to Doughnut Economics.",
+          "city": "Frome",
+          "institutional_depth": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We used this model and the tools available to help us kickstart some internal conversations."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The documented Doughnut exercise advances beyond strategic advocacy into workshops and framework development. Formal climate implementation mechanisms lack an explicit Doughnut connection.",
+            "secondary": "Narrative/advocacy"
+          },
+          "researcher_review_reason": "Verify whether the diagnostic pilot informed adopted decisions, recurring monitoring, or completed community testing, and whether consumption accounting and collaborative climate governance explicitly connect to Doughnut use.",
+          "rq1_framework_use": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality."
+              }
+            ],
+            "primary": "Diagnostic",
+            "rationale": "Actual use maps local knowledge; formal strategy establishes strategic intent. Workshops add participatory tendencies, while climate reporting does not establish Doughnut monitoring.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We hosted three workshops with staff and councillors to map what we know collectively and refine the framework to suit our specific locality."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Council strategy and internal workshops establish governmental uptake. Collaborative climate partnerships provide a secondary contextual tendency; their Doughnut connection and the initial referral remain unverified.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.87,
+            "evidence": [
+              {
+                "document_title": "[C14D03] Building a Picture of Frome Report 2024",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "thrive (a ‘social foundation’: based on the UN sustainable development goals) but without ‘overshooting’ the resources that are available to them (the ‘planetary boundaries’)."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "Explicit Doughnut framing joins social foundations and planetary boundaries. Authoritative climate strategies retain a strong ecological emphasis, with wellbeing, housing benefits and community resilience.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C14D02] FTC CEE Strategy & Action Plan Update 2021/2",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This is the total amount of emissions associated with the things we buy."
+              }
+            ],
+            "primary": "Supply-chain extension",
+            "rationale": "Authoritative consumption accounting extends responsibility beyond local emissions. Local resilience and portrait development remain substantial; the supply-chain extension is not explicitly attributed to Doughnut.",
+            "secondary": "Local inward focus"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.66,
+            "evidence": [
+              {
+                "document_title": "[C14D01] Frome Town Council Strategy 2019 - 2023",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "We will explore possibilities inherent within comprehensive community modelling, such as in the One Planet Living Framework, or Doughnut Economics"
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Formal strategic intent supports the primary prototype provisionally. Subsequent diagnostic workshops and intended community testing add experimentation; established climate governance does not prove Doughnut institutionalisation.",
+            "secondary": "Community experimental"
+          }
+        }
+      }
+    ]
+  }
+}

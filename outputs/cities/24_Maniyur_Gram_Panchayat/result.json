@@ -1,0 +1,1001 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Maniyur is a rural Gram Panchayat. Reported budget adoption coexists with a prospective compass action plan; formal uptake and operational implementation require distinction.",
+  "city": "Maniyur Gram Panchayat",
+  "institutional_depth": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Doughnut Economics Based Budget in Maniyur GP",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "an operational framework embedded within budgeting, implementation, and monitoring systems."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "C24D01's explicit budget embedding supports institutional uptake; C24D03's prospective compass remains project-stage. C24D02 adds narrative advocacy. Operational implementation remains unverified.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify budget provisions, compass adoption, actual participation and recurring reporting. Distinguish C24D01's reported institutional embedding from C24D03's proposed operational mechanisms.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "SO EVERY POLICY, PROJECT, OR BUDGET DECISION IS CHECKED AGAINST THESE TWO RINGS."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Budget integration and proposed decision tools establish Strategic use. Detailed proposed annual indicators support Monitoring secondarily; participatory planning and vision remain additional tendencies.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "Doughnut Economics Based Budget in Maniyur GP",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Panchayat has also received voluntary technical and conceptual support from a team led by Dr. Jos Chathukulam"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Government leadership and budget adoption establish entry. Expert support, academic partners and joint action-plan authorship substantiate collaboration; external initiation and completed grassroots participation remain unestablished.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Planning within Ecological Limits while ensuring Social Well-Being"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "All documents explicitly combine social wellbeing and ecological limits; the action plan translates both into joint project-assessment criteria.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "DEFINE WHAT MANIYUR MUST NOT EXCEED:"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Across the corpus, substantive objectives concern residents and local ecosystems. Planetary framing and international comparisons establish neither supply-chain responsibility nor global justice commitments.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "FROM TOP-DOWN PLANNING → TO COMMUNITY-DRIVEN SUSTAINABILITY"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Budgeting, planning and proposed evaluation dominate. Ward validation, participatory mapping and community-driven ambitions support a proposed Community experimental tendency; specific equity reforms remain undocumented.",
+    "secondary": "Community experimental"
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "89b943928c0c0c330688ee37cb707d7252a15da9c8765a4ea6621c3a3f9ad8a5",
+    "body_sha256": "ab891e0eb438613be4b899f19a0933f914f6c72e4923f14392df0f41b5290c40",
+    "body_chars": 13982,
+    "covered_chars": 13982,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 3,
+    "window_count": 3,
+    "windows": [
+      {
+        "document_id": "C24D01",
+        "window": 1,
+        "start": 0,
+        "end": 4549,
+        "chars": 4549,
+        "text_sha256": "079e7b241b45711f259658d2ad6525a05c7e135793a2145eb3a9012fa059bbf1",
+        "prompt_sha256": "cd639bad3238a8c89dbaa9d64bddb966f6a4ec95b0c56f49db74a08c6ff547b2",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": true,
+          "boundary_case_note": "Maniyur is a rural Gram Panchayat rather than an urban municipality. The framework is applied here to local governance, with findings restricted to this document window. Formal embedding is explicitly reported, but the underlying budget, implementation records, and monitoring instruments are not reproduced.",
+          "city": "Maniyur Gram Panchayat",
+          "institutional_depth": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Maniyur Gram Panchayat in Kozhikode district from Kerala presented its Annual Budget for 2026–27 on 2nd March 2026 with a pioneering policy shift toward Doughnut Economics–based planning, marking a significant milestone in decentralized governance in India."
+              },
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This strong internal governance structure ensures that the Doughnut model is not merely a conceptual adoption but an operational framework embedded within budgeting, implementation, and monitoring systems."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The document explicitly reports incorporation into an annual budget and an internal planning structure. This supports formal governance embedding as reported by the source, without establishing the extent of implementation, budget allocations, or recurring monitoring in practice.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The initiative positions the Panchayat as the first local government institution in the country to formally adopt the Doughnut framework as the basis for its development planning."
+              },
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Under the vice-chairmanship of Mr. Ashraf Chalil, the Committee provides strategic direction, institutional coherence, and technical oversight to the planning process."
+              },
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "By embedding Doughnut Economics within its annual budgetary framework, Maniyur Gram Panchayat demonstrates how a global sustainability theory can be localized through participatory governance mechanisms."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Development planning, budgeting, and committee oversight dominate the account. Participatory governance is an explicit additional tendency, although the window does not describe specific Doughnut workshops or deliberative procedures. Monitoring is mentioned but lacks sufficient operational detail to displace participation as the secondary code.",
+            "secondary": "Participatory"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The President, Ms. Dinsha K, a postgraduate in Economics, has demonstrated informed vision and sustained commitment in steering the Panchayat toward a theoretically grounded and practically viable planning model."
+              },
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The elected functionaries and officials of the Panchayat have collectively exhibited remarkable dynamism and administrative vibrancy, ensuring that the transition toward Doughnut-based planning is institutionally robust and participatory in spirit."
+              },
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Panchayat has also received voluntary technical and conceptual support from a team led by Dr. Jos Chathukulam of the Centre for Rural Management (CRM), whose engagement has contributed to contextualizing Doughnut Economics within the institutional and socio-ecological realities of a rural local governments in Kerala."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The account attributes leadership and formal uptake primarily to elected officials and the Panchayat administration. Substantive technical and conceptual support from CRM provides a collaborative secondary tendency. The window does not establish that external actors initiated adoption.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Reducing ecological overshoot, particularly at the level of local ecosystems, and\nFulfilling the felt needs of the community, thereby strengthening social equity and human well-being."
+              },
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "In essence, the 2026–27 budget represents not merely a fiscal document, but a transformative planning manifesto—redefining development as the pursuit of collective well-being within ecological limits."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The stated planning objectives explicitly combine meeting community needs and advancing social equity with reducing ecological overshoot. Neither component is presented as subordinate.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Reducing ecological overshoot, particularly at the level of local ecosystems, and\nFulfilling the felt needs of the community, thereby strengthening social equity and human well-being."
+              },
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The overarching objective is to expand the “safe and just space for humanity” within the Panchayat—ensuring that development outcomes neither fall short of social necessities nor transgress environmental limits that reflects a paradigm shift from conventional growth-centric planning to a sustainability-centered, equity-driven local governance model."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The substantive objectives focus on community needs and ecosystems within the Panchayat. References to global theory and planetary limits do not establish responsibility for supply chains, external footprints, or global inequalities. This classification applies only to the supplied window.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Panchayat has constituted a competent and forward-looking Planning Committee to steer this exercise."
+              },
+              {
+                "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This strong internal governance structure ensures that the Doughnut model is not merely a conceptual adoption but an operational framework embedded within budgeting, implementation, and monitoring systems."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The principal governance mechanism is integration into government planning, budgeting, and oversight. Participation and equity are explicit commitments, but this window does not detail civic experimentation or specific social-policy reforms sufficient to establish another governance prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C24D02",
+        "window": 2,
+        "start": 0,
+        "end": 5902,
+        "chars": 5902,
+        "text_sha256": "40c47cdc33556bf9d0a277ca59187781a40f8f72ed567a05f23a7b5c8d0fe699",
+        "prompt_sha256": "7f923833de2bc95bb877a58b89286d8746c5ca843a549b4c78db6f92781db933",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window combines a reported budget-level policy shift with conceptual discussion of integrating Doughnut Economics into participatory planning. It supports provisional institutional uptake, but does not establish the operational extent of budget integration or actual community participation in Doughnut-specific decisions.",
+          "city": "Maniyur Gram Panchayat",
+          "institutional_depth": {
+            "confidence": 0.76,
+            "evidence": [
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Maniyur Gram Panchayat in Kozhikode district from Kerala presented its Annual Budget for 2026–27 on 2nd March 2026 with a pioneering policy shift toward Doughnut Economics–based planning, marking a significant milestone in decentralized governance in India."
+              },
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It may be relatively easy to integrate Doughnut Economics into the People’s Planning framework in Maniyur Gram Panchayat."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The explicit report of incorporation into an annual budget supports provisional institutional depth. However, the conclusion still frames integration as a possibility, and this window supplies no budget provisions, implementation responsibilities, or recurring accountability mechanisms. The extent of embedding therefore requires verification.",
+            "secondary": "Narrative/advocacy"
+          },
+          "researcher_review_reason": "Verify the reported budget integration against substantive budget evidence in the wider corpus. This window is a weight-B account that combines a claim of formal uptake with prospective language about integration. The governance role of external supporters and actual Doughnut-specific participation also remain uncertain.",
+          "rq1_framework_use": {
+            "confidence": 0.83,
+            "evidence": [
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Maniyur Gram Panchayat Introduces Doughnut Economics–Based Planning in its 2026–27 Annual Budget"
+              },
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Doughnut Economics proposes an Economic Mindset that's fit for our times. It's not a set of policies and institutions, but rather a way of thinking to bring about the Regenerative and Distributive dynamics that this century calls for."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The strongest case-specific claim places Doughnut Economics in annual budget planning. A meaningful additional use is as a broad regenerative and distributive compass. Discussion of participatory planning and indicators is largely conceptual and does not establish implemented Doughnut workshops or monitoring.",
+            "secondary": "Vision"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.78,
+            "evidence": [
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Maniyur Gram Panchayat in Kozhikode district from Kerala presented its Annual Budget for 2026–27 on 2nd March 2026 with a pioneering policy shift toward Doughnut Economics–based planning, marking a significant milestone in decentralized governance in India."
+              },
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Support from the DEAL for Constructing ‘Maniyur Doughnut’"
+              },
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Support for Constructing ‘Maniyur Doughnut’\n1. Prof. John S Moolakkattu, M G University, Kottayam\n2. Prof. A M Jose, Amity University, Haryana"
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The concrete entry point is the Panchayat's annual budget. Named academic supporters and DEAL support for constructing the local Doughnut indicate a collaborative tendency, although their responsibilities and influence are unspecified. Kerala's general grassroots planning tradition does not establish bottom-up introduction of this particular initiative.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Planning within Ecological Limits while ensuring Social Well-Being"
+              },
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Balance Human Needs with Planetary Boundaries"
+              },
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This makes Kerala a “Live Case” where balancing Human Well-Being and Ecological Limits is Urgent."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The document explicitly joins social wellbeing and ecological limits, presents both Doughnut rings, and links both to Panchayat responsibilities. Neither dimension clearly dominates.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.7,
+            "evidence": [
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "These 12 items and its details can be seen in 29 Subjects under Panchayats"
+              },
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "These 9 items and its details can be seen in 29 Subjects under Panchayats"
+              },
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Kerala is highly exposed to:\nSea-Level Rise\nExtreme Rainfall\nLandslides"
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The substantive application centres on Panchayat responsibilities and regional social and ecological conditions. References to planetary boundaries and global-to-local scale do not establish responsibility for external footprints, supply chains, or global inequality. This classification is limited to this window.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.82,
+            "evidence": [
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Maniyur Gram Panchayat Introduces Doughnut Economics–Based Planning in its 2026–27 Annual Budget"
+              },
+              {
+                "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It may be relatively easy to integrate Doughnut Economics into the People’s Planning framework in Maniyur Gram Panchayat."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant case-specific application concerns government budgeting and integration into an existing planning framework. General discussion of civic participation does not yet establish a community experimental prototype, and the window does not document specific equity reforms or outward responsibility mechanisms.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C24D03",
+        "window": 3,
+        "start": 0,
+        "end": 3531,
+        "chars": 3531,
+        "text_sha256": "0ef9af4b1841d45b77f20f73fc40be4e19c45bcbd302a8676e28544be44f3718",
+        "prompt_sha256": "b6b7b92f0ca977c8cd81328be6a0c379a2b2a53af852450b035c8822d23e4607",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The action plan proposes integration into annual planning, budgets, project evaluation and recurring reporting, but this window does not establish formal adoption or implementation. It therefore sits at the boundary between Project/pilot and Institutional/governance.",
+          "city": "Maniyur Gram Panchayat",
+          "institutional_depth": {
+            "confidence": 0.85,
+            "evidence": [
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Time: April 16, 2026 (workshop context)"
+              },
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• USE THE DOUGHNUT COMPASS IN:\n• ANNUAL PLANS (GRAM PANCHAYAT DEVELOPMENT PLAN)\n• BUDGET PRIORITISATION\n• PROJECT EVALUATION"
+              },
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• WHAT WE’RE PROPOSING IS NOT JUST A TOOL—IT’S A SHIFT IN GOVERNANCE PHILOSOPHY :"
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The workshop action plan specifies construction of a local compass and a pathway toward governance integration. Its explicitly prospective language supports an exploratory project classification; proposed planning and reporting mechanisms do not establish institutional embedding.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Confirm whether the proposed compass, planning integration and annual reporting were formally adopted or implemented. Collaborative entry is supported by the joint academic and planning-committee attribution, but the extent of operational collaboration remains uncertain within this window.",
+          "rq1_framework_use": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• A DOUGHNUT COMPASS IS ESSENTIALLY A DECISION-MAKING TOOL THAT HELPS THE PANCHAYAT ANSWER:"
+              },
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• SO EVERY POLICY, PROJECT, OR BUDGET DECISION IS CHECKED AGAINST THESE TWO RINGS."
+              },
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "MONITOR AND UPDATE ANNUALLY\n• UPDATE INDICATORS EVERY YEAR\n• TRACK IMPROVEMENTS OR REGRESSIONS\n• PUBLISH A “STATE OF MANIYUR DOUGHNUT REPORT”"
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The dominant proposed use is a decision tool for policies, projects, annual plans and budget priorities. Indicator updates and an annual report constitute a substantial secondary monitoring tendency, although implementation is not demonstrated.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.76,
+            "evidence": [
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Provided by: Jos Chathukulam, Centre for Rural Management; John S. Moolakkattu, Mahatma Gandhi University; Ashraf Chalil, Vice Chairman, Maniyur Planning Committee"
+              },
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• CONDUCT WARD SABHAS TO VALIDATE INDICATORS\n• ENGAGE KUDUMBASHREE NETWORKS\n• INCLUDE FARMERS, YOUTH, AND MARGINALISED GROUPS"
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "Joint attribution to academic or expert actors and the planning committee supports collaborative formulation. Proposed ward-level validation and civic involvement reinforce that orientation, but do not establish completed participation or the original route of uptake.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• ARE WE MEETING PEOPLE’S BASIC NEEDS ? (SOCIAL FOUNDATION)\n• ARE WE STAYING WITHIN ENVIRONMENTAL LIMITS ? (ECOLOGICAL CEILING)\n• SO EVERY POLICY, PROJECT, OR BUDGET DECISION IS CHECKED AGAINST THESE TWO RINGS."
+              },
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• EXAMPLE: BEFORE APPROVING A ROAD PROJECT → CHECK:\n• DOES IT HARM WETLANDS? (ECOLOGICAL CEILING)\n• DOES IT IMPROVE ACCESS FOR UNDERSERVED AREAS? (SOCIAL FOUNDATION)"
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The plan explicitly combines basic needs and environmental limits in the same decision framework and illustrates their joint application to a road project.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "A. SOCIAL FOUNDATION (LOCAL INDICATORS)\n• IDENTIFY MINIMUM STANDARDS FOR RESIDENTS."
+              },
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• B. ECOLOGICAL CEILING (LOCAL ENVIRONMENTAL INDICATORS)\n• DEFINE WHAT MANIYUR MUST NOT EXCEED:\n• GROUNDWATER DEPLETION LEVELS\n• WASTE GENERATION VS PROCESSING CAPACITY\n• WETLAND AND PADDY LAND LOSS"
+              },
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• WE CAN POSITION MANIYUR ALONGSIDE CITIES LIKE AMSTERDAM THAT HAVE APPLIED DOUGHNUT THINKING"
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The substantive indicators concern residents and local ecological conditions. The Amsterdam reference concerns international comparison and model diffusion; it does not establish responsibility for external footprints, supply chains or global inequality. This classification applies only to this window.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "INTEGRATE INTO PANCHAYAT PLANNING\n• USE THE DOUGHNUT COMPASS IN:\n• ANNUAL PLANS (GRAM PANCHAYAT DEVELOPMENT PLAN)\n• BUDGET PRIORITISATION\n• PROJECT EVALUATION"
+              },
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• USE PARTICIPATORY MAPPING (ESPECIALLY FOR LAND & WATER) THIS ALIGNS WITH THE SPIRIT OF DECENTRALISATION."
+              },
+              {
+                "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "• FROM TOP-DOWN PLANNING → TO COMMUNITY-DRIVEN SUSTAINABILITY"
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The proposed compass primarily advances government planning, budget decisions, project evaluation and monitoring. Ward participation, participatory mapping and the stated community-driven ambition support a secondary Community experimental tendency. These are proposed governance arrangements.",
+            "secondary": "Community experimental"
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": true,
+            "boundary_case_note": "Maniyur is a rural Gram Panchayat rather than an urban municipality. The framework is applied here to local governance, with findings restricted to this document window. Formal embedding is explicitly reported, but the underlying budget, implementation records, and monitoring instruments are not reproduced.",
+            "city": "Maniyur Gram Panchayat",
+            "institutional_depth": {
+              "confidence": 0.89,
+              "evidence": [
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Maniyur Gram Panchayat in Kozhikode district from Kerala presented its Annual Budget for 2026–27 on 2nd March 2026 with a pioneering policy shift toward Doughnut Economics–based planning, marking a significant milestone in decentralized governance in India."
+                },
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "This strong internal governance structure ensures that the Doughnut model is not merely a conceptual adoption but an operational framework embedded within budgeting, implementation, and monitoring systems."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The document explicitly reports incorporation into an annual budget and an internal planning structure. This supports formal governance embedding as reported by the source, without establishing the extent of implementation, budget allocations, or recurring monitoring in practice.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The initiative positions the Panchayat as the first local government institution in the country to formally adopt the Doughnut framework as the basis for its development planning."
+                },
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Under the vice-chairmanship of Mr. Ashraf Chalil, the Committee provides strategic direction, institutional coherence, and technical oversight to the planning process."
+                },
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "By embedding Doughnut Economics within its annual budgetary framework, Maniyur Gram Panchayat demonstrates how a global sustainability theory can be localized through participatory governance mechanisms."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "Development planning, budgeting, and committee oversight dominate the account. Participatory governance is an explicit additional tendency, although the window does not describe specific Doughnut workshops or deliberative procedures. Monitoring is mentioned but lacks sufficient operational detail to displace participation as the secondary code.",
+              "secondary": "Participatory"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.92,
+              "evidence": [
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The President, Ms. Dinsha K, a postgraduate in Economics, has demonstrated informed vision and sustained commitment in steering the Panchayat toward a theoretically grounded and practically viable planning model."
+                },
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The elected functionaries and officials of the Panchayat have collectively exhibited remarkable dynamism and administrative vibrancy, ensuring that the transition toward Doughnut-based planning is institutionally robust and participatory in spirit."
+                },
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Panchayat has also received voluntary technical and conceptual support from a team led by Dr. Jos Chathukulam of the Centre for Rural Management (CRM), whose engagement has contributed to contextualizing Doughnut Economics within the institutional and socio-ecological realities of a rural local governments in Kerala."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The account attributes leadership and formal uptake primarily to elected officials and the Panchayat administration. Substantive technical and conceptual support from CRM provides a collaborative secondary tendency. The window does not establish that external actors initiated adoption.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Reducing ecological overshoot, particularly at the level of local ecosystems, and\nFulfilling the felt needs of the community, thereby strengthening social equity and human well-being."
+                },
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "In essence, the 2026–27 budget represents not merely a fiscal document, but a transformative planning manifesto—redefining development as the pursuit of collective well-being within ecological limits."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The stated planning objectives explicitly combine meeting community needs and advancing social equity with reducing ecological overshoot. Neither component is presented as subordinate.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Reducing ecological overshoot, particularly at the level of local ecosystems, and\nFulfilling the felt needs of the community, thereby strengthening social equity and human well-being."
+                },
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The overarching objective is to expand the “safe and just space for humanity” within the Panchayat—ensuring that development outcomes neither fall short of social necessities nor transgress environmental limits that reflects a paradigm shift from conventional growth-centric planning to a sustainability-centered, equity-driven local governance model."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The substantive objectives focus on community needs and ecosystems within the Panchayat. References to global theory and planetary limits do not establish responsibility for supply chains, external footprints, or global inequalities. This classification applies only to the supplied window.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Panchayat has constituted a competent and forward-looking Planning Committee to steer this exercise."
+                },
+                {
+                  "document_title": "[C24D01] Doughnut Economics Based Budget in Maniyur GP",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "This strong internal governance structure ensures that the Doughnut model is not merely a conceptual adoption but an operational framework embedded within budgeting, implementation, and monitoring systems."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The principal governance mechanism is integration into government planning, budgeting, and oversight. Participation and equity are explicit commitments, but this window does not detail civic experimentation or specific social-policy reforms sufficient to establish another governance prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window combines a reported budget-level policy shift with conceptual discussion of integrating Doughnut Economics into participatory planning. It supports provisional institutional uptake, but does not establish the operational extent of budget integration or actual community participation in Doughnut-specific decisions.",
+            "city": "Maniyur Gram Panchayat",
+            "institutional_depth": {
+              "confidence": 0.76,
+              "evidence": [
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Maniyur Gram Panchayat in Kozhikode district from Kerala presented its Annual Budget for 2026–27 on 2nd March 2026 with a pioneering policy shift toward Doughnut Economics–based planning, marking a significant milestone in decentralized governance in India."
+                },
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It may be relatively easy to integrate Doughnut Economics into the People’s Planning framework in Maniyur Gram Panchayat."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The explicit report of incorporation into an annual budget supports provisional institutional depth. However, the conclusion still frames integration as a possibility, and this window supplies no budget provisions, implementation responsibilities, or recurring accountability mechanisms. The extent of embedding therefore requires verification.",
+              "secondary": "Narrative/advocacy"
+            },
+            "researcher_review_reason": "Verify the reported budget integration against substantive budget evidence in the wider corpus. This window is a weight-B account that combines a claim of formal uptake with prospective language about integration. The governance role of external supporters and actual Doughnut-specific participation also remain uncertain.",
+            "rq1_framework_use": {
+              "confidence": 0.83,
+              "evidence": [
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Maniyur Gram Panchayat Introduces Doughnut Economics–Based Planning in its 2026–27 Annual Budget"
+                },
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Doughnut Economics proposes an Economic Mindset that's fit for our times. It's not a set of policies and institutions, but rather a way of thinking to bring about the Regenerative and Distributive dynamics that this century calls for."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The strongest case-specific claim places Doughnut Economics in annual budget planning. A meaningful additional use is as a broad regenerative and distributive compass. Discussion of participatory planning and indicators is largely conceptual and does not establish implemented Doughnut workshops or monitoring.",
+              "secondary": "Vision"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.78,
+              "evidence": [
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Maniyur Gram Panchayat in Kozhikode district from Kerala presented its Annual Budget for 2026–27 on 2nd March 2026 with a pioneering policy shift toward Doughnut Economics–based planning, marking a significant milestone in decentralized governance in India."
+                },
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Support from the DEAL for Constructing ‘Maniyur Doughnut’"
+                },
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Support for Constructing ‘Maniyur Doughnut’\n1. Prof. John S Moolakkattu, M G University, Kottayam\n2. Prof. A M Jose, Amity University, Haryana"
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The concrete entry point is the Panchayat's annual budget. Named academic supporters and DEAL support for constructing the local Doughnut indicate a collaborative tendency, although their responsibilities and influence are unspecified. Kerala's general grassroots planning tradition does not establish bottom-up introduction of this particular initiative.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Planning within Ecological Limits while ensuring Social Well-Being"
+                },
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Balance Human Needs with Planetary Boundaries"
+                },
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This makes Kerala a “Live Case” where balancing Human Well-Being and Ecological Limits is Urgent."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The document explicitly joins social wellbeing and ecological limits, presents both Doughnut rings, and links both to Panchayat responsibilities. Neither dimension clearly dominates.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.7,
+              "evidence": [
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "These 12 items and its details can be seen in 29 Subjects under Panchayats"
+                },
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "These 9 items and its details can be seen in 29 Subjects under Panchayats"
+                },
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Kerala is highly exposed to:\nSea-Level Rise\nExtreme Rainfall\nLandslides"
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The substantive application centres on Panchayat responsibilities and regional social and ecological conditions. References to planetary boundaries and global-to-local scale do not establish responsibility for external footprints, supply chains, or global inequality. This classification is limited to this window.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.82,
+              "evidence": [
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Maniyur Gram Panchayat Introduces Doughnut Economics–Based Planning in its 2026–27 Annual Budget"
+                },
+                {
+                  "document_title": "[C24D02] Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It may be relatively easy to integrate Doughnut Economics into the People’s Planning framework in Maniyur Gram Panchayat."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant case-specific application concerns government budgeting and integration into an existing planning framework. General discussion of civic participation does not yet establish a community experimental prototype, and the window does not document specific equity reforms or outward responsibility mechanisms.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The action plan proposes integration into annual planning, budgets, project evaluation and recurring reporting, but this window does not establish formal adoption or implementation. It therefore sits at the boundary between Project/pilot and Institutional/governance.",
+            "city": "Maniyur Gram Panchayat",
+            "institutional_depth": {
+              "confidence": 0.85,
+              "evidence": [
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Time: April 16, 2026 (workshop context)"
+                },
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• USE THE DOUGHNUT COMPASS IN:\n• ANNUAL PLANS (GRAM PANCHAYAT DEVELOPMENT PLAN)\n• BUDGET PRIORITISATION\n• PROJECT EVALUATION"
+                },
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• WHAT WE’RE PROPOSING IS NOT JUST A TOOL—IT’S A SHIFT IN GOVERNANCE PHILOSOPHY :"
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The workshop action plan specifies construction of a local compass and a pathway toward governance integration. Its explicitly prospective language supports an exploratory project classification; proposed planning and reporting mechanisms do not establish institutional embedding.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Confirm whether the proposed compass, planning integration and annual reporting were formally adopted or implemented. Collaborative entry is supported by the joint academic and planning-committee attribution, but the extent of operational collaboration remains uncertain within this window.",
+            "rq1_framework_use": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• A DOUGHNUT COMPASS IS ESSENTIALLY A DECISION-MAKING TOOL THAT HELPS THE PANCHAYAT ANSWER:"
+                },
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• SO EVERY POLICY, PROJECT, OR BUDGET DECISION IS CHECKED AGAINST THESE TWO RINGS."
+                },
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "MONITOR AND UPDATE ANNUALLY\n• UPDATE INDICATORS EVERY YEAR\n• TRACK IMPROVEMENTS OR REGRESSIONS\n• PUBLISH A “STATE OF MANIYUR DOUGHNUT REPORT”"
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The dominant proposed use is a decision tool for policies, projects, annual plans and budget priorities. Indicator updates and an annual report constitute a substantial secondary monitoring tendency, although implementation is not demonstrated.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.76,
+              "evidence": [
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Provided by: Jos Chathukulam, Centre for Rural Management; John S. Moolakkattu, Mahatma Gandhi University; Ashraf Chalil, Vice Chairman, Maniyur Planning Committee"
+                },
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• CONDUCT WARD SABHAS TO VALIDATE INDICATORS\n• ENGAGE KUDUMBASHREE NETWORKS\n• INCLUDE FARMERS, YOUTH, AND MARGINALISED GROUPS"
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "Joint attribution to academic or expert actors and the planning committee supports collaborative formulation. Proposed ward-level validation and civic involvement reinforce that orientation, but do not establish completed participation or the original route of uptake.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• ARE WE MEETING PEOPLE’S BASIC NEEDS ? (SOCIAL FOUNDATION)\n• ARE WE STAYING WITHIN ENVIRONMENTAL LIMITS ? (ECOLOGICAL CEILING)\n• SO EVERY POLICY, PROJECT, OR BUDGET DECISION IS CHECKED AGAINST THESE TWO RINGS."
+                },
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• EXAMPLE: BEFORE APPROVING A ROAD PROJECT → CHECK:\n• DOES IT HARM WETLANDS? (ECOLOGICAL CEILING)\n• DOES IT IMPROVE ACCESS FOR UNDERSERVED AREAS? (SOCIAL FOUNDATION)"
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The plan explicitly combines basic needs and environmental limits in the same decision framework and illustrates their joint application to a road project.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "A. SOCIAL FOUNDATION (LOCAL INDICATORS)\n• IDENTIFY MINIMUM STANDARDS FOR RESIDENTS."
+                },
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• B. ECOLOGICAL CEILING (LOCAL ENVIRONMENTAL INDICATORS)\n• DEFINE WHAT MANIYUR MUST NOT EXCEED:\n• GROUNDWATER DEPLETION LEVELS\n• WASTE GENERATION VS PROCESSING CAPACITY\n• WETLAND AND PADDY LAND LOSS"
+                },
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• WE CAN POSITION MANIYUR ALONGSIDE CITIES LIKE AMSTERDAM THAT HAVE APPLIED DOUGHNUT THINKING"
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The substantive indicators concern residents and local ecological conditions. The Amsterdam reference concerns international comparison and model diffusion; it does not establish responsibility for external footprints, supply chains or global inequality. This classification applies only to this window.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "INTEGRATE INTO PANCHAYAT PLANNING\n• USE THE DOUGHNUT COMPASS IN:\n• ANNUAL PLANS (GRAM PANCHAYAT DEVELOPMENT PLAN)\n• BUDGET PRIORITISATION\n• PROJECT EVALUATION"
+                },
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• USE PARTICIPATORY MAPPING (ESPECIALLY FOR LAND & WATER) THIS ALIGNS WITH THE SPIRIT OF DECENTRALISATION."
+                },
+                {
+                  "document_title": "[C24D03] CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "• FROM TOP-DOWN PLANNING → TO COMMUNITY-DRIVEN SUSTAINABILITY"
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The proposed compass primarily advances government planning, budget decisions, project evaluation and monitoring. Ward participation, participatory mapping and the stated community-driven ambition support a secondary Community experimental tendency. These are proposed governance arrangements.",
+              "secondary": "Community experimental"
+            }
+          }
+        ],
+        "prompt_sha256": "56eff385bc22876aaa40060c28bb434809d8053d1a09d5124b404e76559e4f2a",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "Maniyur is a rural Gram Panchayat. Reported budget adoption coexists with a prospective compass action plan; formal uptake and operational implementation require distinction.",
+          "city": "Maniyur Gram Panchayat",
+          "institutional_depth": {
+            "confidence": 0.85,
+            "evidence": [
+              {
+                "document_title": "Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "an operational framework embedded within budgeting, implementation, and monitoring systems."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "C24D01's explicit budget embedding supports institutional uptake; C24D03's prospective compass remains project-stage. C24D02 adds narrative advocacy. Operational implementation remains unverified.",
+            "secondary": "Project/pilot"
+          },
+          "researcher_review_reason": "Verify budget provisions, compass adoption, actual participation and recurring reporting. Distinguish C24D01's reported institutional embedding from C24D03's proposed operational mechanisms.",
+          "rq1_framework_use": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "SO EVERY POLICY, PROJECT, OR BUDGET DECISION IS CHECKED AGAINST THESE TWO RINGS."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Budget integration and proposed decision tools establish Strategic use. Detailed proposed annual indicators support Monitoring secondarily; participatory planning and vision remain additional tendencies.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "Doughnut Economics Based Budget in Maniyur GP",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Panchayat has also received voluntary technical and conceptual support from a team led by Dr. Jos Chathukulam"
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Government leadership and budget adoption establish entry. Expert support, academic partners and joint action-plan authorship substantiate collaboration; external initiation and completed grassroots participation remain unestablished.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "Integrating Doughnut Economics in to People’s Planning — A Sustainable Development Paradigm in Kerala — Case for Maniyur Gram Panchayat",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Planning within Ecological Limits while ensuring Social Well-Being"
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "All documents explicitly combine social wellbeing and ecological limits; the action plan translates both into joint project-assessment criteria.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "DEFINE WHAT MANIYUR MUST NOT EXCEED:"
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "Across the corpus, substantive objectives concern residents and local ecosystems. Planetary framing and international comparisons establish neither supply-chain responsibility nor global justice commitments.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "CONSTRUCTION OF “DOUGHNUT COMPASS” FOR MANIYUR GP : AN ACTION PLAN",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "FROM TOP-DOWN PLANNING → TO COMMUNITY-DRIVEN SUSTAINABILITY"
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Budgeting, planning and proposed evaluation dominate. Ward validation, participatory mapping and community-driven ambitions support a proposed Community experimental tendency; specific equity reforms remain undocumented.",
+            "secondary": "Community experimental"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1310 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": true,
+  "boundary_case_note": "Formal bureau planning coexists with participatory experimentation. Global responsibility and equity shape strategy, but completed implementation, recurring monitoring and accountability mechanisms remain unestablished.",
+  "city": "Portland",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The strategies are intended to be long term, transformational and associated with discrete actions to be completed over the next two fiscal years."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The authoritative workplan establishes planning-level embedding beyond earlier pilots. Workshops remain substantive; community vetting and prospective actions limit claims about implementation or recurring accountability.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The SC&PR methodology utilized the Doughnut Economics framework to develop solutions that separately target both overshoot and shortfall consumers"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Formal intervention design outweighs workshop format. Participation remains substantial across earlier reports, alongside diagnostic portraits and vision-making; proposed indicators do not establish monitoring.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The purpose of the SC&PR is to articulate how Portland’s Bureau of Planning and Sustainability (BPS) will prioritize efforts"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal hosting and bureau planning establish government-led uptake. Stakeholder diagnosis supports collaboration; C40, Raworth and partner funding provide an external pathway without proving external initiation.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Shortfall consumers are “short” on their consumption and need to consume more of the basic necessities to satisfy their well-being."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "All reports integrate wellbeing and ecological limits. Differentiated consumption interventions substantiate integration, while racial equity, housing and basic needs establish a strong social-foundation tendency.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "global inequality, including unfair and dangerous working conditions in less developed countries."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "The authoritative report extends earlier footprint analysis to global inequality and labour conditions. Lifecycle impacts and consumption emissions remain substantive; specific overseas labour remedies are unestablished.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "prioritize efforts to reduce global carbon emissions that result from the consumption of goods and services locally."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Bureau strategy and targeted interventions carry greatest institutional weight. Global consumption impacts organise the workplan; earlier community experimentation and continuing equity-reform ambitions remain relevant tendencies.",
+    "secondary": "Global responsibility"
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "f1ceaff8c56c5e78aaa2c4298a1cfdcf1f1e5d9a19c69cc12d4ca6fa53c76820",
+    "body_sha256": "87341e0a33ec0c9a2fc8d1e149e5ef55d6c1240717df6c48941b75b0c7fee2ea",
+    "body_chars": 44635,
+    "covered_chars": 44635,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 4,
+    "window_count": 4,
+    "windows": [
+      {
+        "document_id": "C31D01",
+        "window": 1,
+        "start": 0,
+        "end": 6056,
+        "chars": 6056,
+        "text_sha256": "88f0940835785d59c9b15ea1707f97d5832d1dbed69d8f66d4516c2183e145ee",
+        "prompt_sha256": "de9b85e5bf44f44c27e94c37a14dd3a2c1b0cd0b4d0bb6d112b5288d1f61e68c",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window shows a participatory pilot with diagnostic work and emerging integration into bureau recovery strategies. It also explicitly states global responsibility, but provides little detail on how that responsibility is operationalised. These classifications apply only to this window.",
+          "city": "Portland",
+          "institutional_depth": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "Portland, Philadelphia, and Amsterdam are participating in a 2-year pilot program, which began in 2019."
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "BRINGING THE PORTRAIT TO BUREAUS City bureaus continue to integrate the concepts and tools of TCI into their recovery strategies"
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "In 2021, Portland is exploring partnership with TCI to advance the City of Portland/Prosper Portland Economic Recovery Strategy."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The document explicitly describes a pilot, completed workshops, and exploratory partnership work. Bureau integration suggests emerging institutional uptake, but this window does not establish formal adoption, recurring accountability, or an embedded implementation mechanism.",
+            "secondary": null
+          },
+          "researcher_review_reason": "The substantive evidence in this window comes from one weight-C project introduction. Review should resolve the extent of strategy integration and the operational meaning of global responsibility using subsequent windows; the document registry alone does not establish either.",
+          "rq1_framework_use": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "TCI hosts a workshop for stakeholders to examine the city through the four lenses of the City Portrait: social, ecological, local, and global impacts."
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "The first Thriving Cities Workshop with Kate Raworth was held on Thursday, Sept. 26, 2019, and explored Portland's City Portrait, identifying the deep drivers and starting to form a thriving vision for Portland."
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "BRINGING THE PORTRAIT TO BUREAUS City bureaus continue to integrate the concepts and tools of TCI into their recovery strategies"
+              }
+            ],
+            "primary": "Participatory",
+            "rationale": "Workshops, stakeholder engagement, and co-creation organise the framework's use. Diagnosis through the City Portrait and identification of systemic drivers are substantial additional functions. Strategy integration is reported, but remains less developed in this account than participation and diagnosis.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "The Thriving Cities Initiative (TCI) is a city-led collaboration with C40, Doughnut Economics Action Lab, and Circle Economy."
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "C40 has secured additional funding to extend the pilot program for two more years."
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "City staff follow up with workshop participants and stakeholders to better understand the drivers discovered in Phase A."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "The city leads a collaboration with expert and international organisations, with staff and stakeholders involved in the process. The international partner programme and C40-secured funding provide a meaningful external entry channel, although the document does not establish that external actors originally initiated Portland's uptake.",
+            "secondary": "Externally introduced"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "\"How can our city be a home to thriving people, in a thriving place, while respecting the wellbeing of all people, and the health of the whole planet?\""
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "During these challenging times, the holistic approach of the City Portrait can support cross-bureau discussions around a green and just recovery."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The project explicitly combines human wellbeing and planetary health, and applies that combination to a green and just recovery. Neither social nor ecological concerns clearly dominate this window.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.76,
+            "evidence": [
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "In our increasingly globalized, connected, and urban world, cities hold a unique role and responsibility to ensure that people and nature alike can thrive, both locally and globally."
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "The Thriving Cities Initiative (TCI) is a journey for cities to explore and embrace a vision for a thriving city that appreciates what makes cities unique while understanding its global influence and responsibility."
+              }
+            ],
+            "primary": "Global responsibility",
+            "rationale": "The text explicitly assigns cities responsibility for wellbeing beyond their boundaries and connects this to their global influence. This supports a global-responsibility orientation at the narrative level. The window does not specify supply-chain mechanisms, global labour conditions, or measures addressing outsourced impacts.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "Portland will continue to convene and engage city changemakers to build a movement that can adopt the tools and concepts from the TCI program to make Portland a more resilient, sustainable, equitable and prosperous place to live."
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "ACTION PATHWAYS: Co-create action plans to implement strategies with stakeholders"
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "COVID-RECOVERY WORKSHOP Online session between city bureaus to discuss actions towards a thriving recovery from COVID-19"
+              },
+              {
+                "document_title": "[C31D01] About the TCI Pilot Project",
+                "evidentiary_weight": "C",
+                "quote_or_paraphrase": "BRINGING THE PORTRAIT TO BUREAUS City bureaus continue to integrate the concepts and tools of TCI into their recovery strategies"
+              }
+            ],
+            "primary": "Community experimental",
+            "rationale": "The pilot centres on workshops, engagement, movement building, and proposed stakeholder action coalitions. Cross-bureau recovery discussions and reported integration into recovery strategies support a secondary strategic-governance tendency. Planned action pathways should not be read as completed implementation.",
+            "secondary": "Strategic governance"
+          }
+        }
+      },
+      {
+        "document_id": "C31D02",
+        "window": 2,
+        "start": 0,
+        "end": 7766,
+        "chars": 7766,
+        "text_sha256": "66ba2ee8c017ee3d9e898afb42ef503a8409aa6671324df136137c7ed3b9e736",
+        "prompt_sha256": "604755ecdcbdc0a3293f20376ffc6093903e79ff205562da06a8156ec39b2b92",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window documents a participatory workshop conducted primarily within city government, with strategic and equity-reform ambitions. It supports exploratory strategic governance but does not establish formal adoption of the workshop proposals, indicators, or recovery-policy changes.",
+          "city": "Portland",
+          "institutional_depth": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To sustain the TCI momentum during the pandemic, the City of Portland hosted an interactive online workshop on Sept. 17, 2020, to explore how Portland could integrate the Doughnut Economics framework and become a thriving city in the wake of current crises."
+              },
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Ideas, values and practical actions were shared, which will inform the City’s recovery efforts and who it needs to work with."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The documented activity is an exploratory workshop within a pilot process. Its proposed contribution to recovery efforts does not establish formal strategy adoption, recurring monitoring, or an accountable implementation mechanism in this window.",
+            "secondary": null
+          },
+          "researcher_review_reason": "The classifications are provisional and limited to this window. Researcher review should assess whether other corpus windows establish formal uptake of the workshop's strategic proposals and performance measures. This window alone leaves the governance prototype less certain than the workshop format and pilot depth.",
+          "rq1_framework_use": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To sustain the TCI momentum during the pandemic, the City of Portland hosted an interactive online workshop on Sept. 17, 2020, to explore how Portland could integrate the Doughnut Economics framework and become a thriving city in the wake of current crises."
+              },
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Participants were introduced to the City Portrait and used it to consider how the City can re-think and reform its economic recovery strategy and policy development to ensure they improve equity and foster sustainable living for all."
+              }
+            ],
+            "primary": "Participatory",
+            "rationale": "The principal documented use is to structure an interactive workshop and group deliberation. Strategic use is a meaningful secondary tendency because participants applied the portrait to recovery strategy and policy development. Suggested indicators remain proposals rather than evidence of operational monitoring.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Representatives from a variety of City bureaus gathered together to strengthen mutual connections, reflect on the impacts of the current crises, and envision the way forward."
+              },
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "City staff are working with businesses and industry groups to understand their needs and develop long-term recovery strategies."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The documented Doughnut activity was hosted by the city and centred on representatives of municipal bureaus. Joint work with businesses is reported in the broader recovery process, but its connection to introducing or jointly governing the Doughnut framework is insufficient to assign a secondary Collaborative entry code.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Conversations highlighted possible tensions between the pursuit of green practices (which could potentially be more expensive in the short term) and the affordability and quality of housing units in Portland."
+              },
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Yet, there is an opportunity to support the creation of more affordable, smaller rental units, which use less material and energy than larger units."
+              },
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Targeted support for BIPOC communities through the recovery strategy was emphasized as a crucial component of a green and just recovery."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The workshop explicitly connects social needs and ecological impacts, including tensions and potential synergies between housing affordability and resource use. Racial equity, vulnerable communities, household stability, and food insecurity give the integrative approach a substantial social-foundation emphasis.",
+            "secondary": "Social-foundation oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Green local businesses to boost the local economy, while reducing environmental damage created by globalized supply chains."
+              },
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The group noted the importance of supporting the local economy while reducing consumption-based carbon emissions."
+              }
+            ],
+            "primary": "Supply-chain extension",
+            "rationale": "Explicit attention to globalized supply-chain damage and consumption-based emissions extends responsibility beyond territorial impacts. Local recovery and community wellbeing remain a meaningful accompanying focus. References to global lenses do not establish an explicit commitment to global inequality, overseas labour conditions, or global justice.",
+            "secondary": "Local inward focus"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Cross-bureau collaboration as a key to tackling citywide challenges."
+              },
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "What’s more, designing a limited number of targeted performance indicators with community input can communicate progress on community priorities and help decision-makers create thriving recovery strategies."
+              },
+              {
+                "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "And to ensure benefits are equitable, it's important to provide support for smaller landlords and developers to increase the pool of BIPOC landlords in Portland."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The workshop principally channels Doughnut thinking into municipal recovery strategy, coordination across bureaus, and proposed performance measures. Equity reform is a meaningful secondary tendency through targeted support and housing-related proposals. These are exploratory governance directions; the window does not demonstrate their implementation.",
+            "secondary": "Equity reform"
+          }
+        }
+      },
+      {
+        "document_id": "C31D03",
+        "window": 3,
+        "start": 0,
+        "end": 15625,
+        "chars": 15625,
+        "text_sha256": "ea3c184e16d5f429a3912d45a2dcb5e3620a688162beed549c66604697197456",
+        "prompt_sha256": "6679b3119511df21942f4a3fbecc9e349c31f94ca00278a4e392b2f28dcab765",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window documents a government-hosted, participatory City Portrait exercise with substantial diagnostic content. Existing targets and performance data do not by themselves establish a recurring Doughnut monitoring system or formal institutional embedding. External environmental impacts are explicit, but the boundary between supply-chain extension and global responsibility remains interpretive.",
+          "city": "Portland",
+          "institutional_depth": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "On Sept. 26, 2019, the City of Portland hosted the first of three Thriving City Initiative (TCI) workshops with a diverse group of stakeholders."
+              },
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The group then examined Portland's City Portrait, which brings together existing city targets and recent data on city performance for each of the four lenses."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The documented activity is a workshop programme using an exploratory City Portrait. Government hosting and the inclusion of existing policy targets support public-sector involvement, but this window does not establish formal adoption, implementation responsibilities, dedicated budgets, or recurring reporting for the framework.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Review the provisional distinction between participatory diagnosis and institutional monitoring, and between supply-chain extension and global responsibility. The window explicitly identifies outsourced environmental impacts but provides limited evidence of an accompanying global responsibility commitment. The City Portrait is described through TCI and its four lenses without explicitly naming Doughnut Economics in this window. No substantive claims are drawn from the other documents' registry entries.",
+          "rq1_framework_use": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Working in small groups, participants used Portland's City Portrait to explore the stories of everyday objects to unveil the rich interconnections between the four lenses and understand the dynamics and impacts of the city better."
+              },
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "With this new perspective, participants then uncovered the underlying forces that drive the city's current consumption-intensive behavior and lifestyle patterns (called \"drivers\")."
+              },
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The group then examined Portland's City Portrait, which brings together existing city targets and recent data on city performance for each of the four lenses."
+              }
+            ],
+            "primary": "Participatory",
+            "rationale": "The dominant documented use is to organise stakeholder workshops, small-group exploration, and collective vision-making. Diagnostic use is also substantial: participants compare targets and current conditions and identify underlying drivers. The presence of performance data alone does not establish ongoing monitoring.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.85,
+            "evidence": [
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "On Sept. 26, 2019, the City of Portland hosted the first of three Thriving City Initiative (TCI) workshops with a diverse group of stakeholders."
+              },
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Participants were introduced to TCI's City Portrait model and its four different lenses (social, ecological, local and global), which allow local government, community leaders, and stakeholders to examine the current state of a city and create a vision for a thriving place."
+              },
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "They created the following first expression of a vision for a Thriving Portland for each of the Deep Drivers (words are theirs):"
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "Stakeholders undertake substantive joint diagnosis and vision creation within a city-hosted process. Top-down entry is a meaningful additional tendency because the municipal government convenes the workshops and multiple public departments participate. The window does not establish who originally introduced the framework or demonstrate external control of the process.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Participants were introduced to TCI's City Portrait model and its four different lenses (social, ecological, local and global), which allow local government, community leaders, and stakeholders to examine the current state of a city and create a vision for a thriving place."
+              },
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This results in innovations in finance, like the creation of a Portland “P-Corp” Program (a localized B-Corps program), in everybody having their fundamental basic needs met and having a deeper connection to the environment."
+              },
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The tree canopy covers the whole city of Portland, not just some neighborhoods, and there is connectivity between our green areas, with green belts running through the city."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The four-lens structure explicitly integrates social and ecological concerns. Workshop visions connect basic needs, equity, environmental quality, and equitable access to nature. Social equity receives substantial attention within this integrated orientation.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "50-60% of China's air pollution is associated with products and services that are exported to other countries including the US."
+              },
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Land is cleared worldwide to produce food that is consumed in the US. Beef production requires more than 50 times more land than plant-based foods."
+              },
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "CITY TARGET/2030 Reduce consumption-related emissions by encouraging sustainable consumption"
+              }
+            ],
+            "primary": "Supply-chain extension",
+            "rationale": "The portrait explicitly recognises environmental impacts embodied in imports, food consumption, and consumption-related emissions. These support an outward extension beyond territorial impacts. The international examples concern US consumption generally; this window provides a less explicit account of Portland's own responsibility for systematic outsourcing, global inequality, or labour conditions, so Global responsibility is not assigned.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.87,
+            "evidence": [
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Working in small groups, participants used Portland's City Portrait to explore the stories of everyday objects to unveil the rich interconnections between the four lenses and understand the dynamics and impacts of the city better."
+              },
+              {
+                "document_title": "[C31D03] Exploring Portland's City Portrait",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Participants were then invited to imagine alternative, thriving visions for their city by considering the following prompt: “Imagine that you wake up in a Thriving Portland in 2025, and this Deep Driver has been transformed. What is city life like now?\""
+              }
+            ],
+            "primary": "Community experimental",
+            "rationale": "The demonstrated governance activity centres on stakeholder participation, exploratory diagnosis, and collective experimentation with possible futures. Equity reforms and policy instruments appear in participants' visions, but this window does not establish their implementation or incorporation into government strategy. The prototype classification applies to the documented workshop process and does not imply grassroots initiation.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C31D04",
+        "window": 4,
+        "start": 0,
+        "end": 15188,
+        "chars": 15188,
+        "text_sha256": "45e819811e41c314890dccd6203cc4de45d918fae55e1273e7f817c717ca9237",
+        "prompt_sha256": "39409e04fca54dab569acfae06d1978a39b4e8768b9de90cb197d9837e402e68",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": true,
+          "boundary_case_note": "Strategic governance is the primary prototype because Doughnut informs a municipal report, strategy methodology and two-year action horizon. Global responsibility is a meaningful secondary prototype because the work centres on consumption-related global impacts. Equity reform is also explicit in the differentiated treatment of overshoot and shortfall consumers. These judgements apply only to this window; implementation and recurring accountability are not established here.",
+          "city": "Portland",
+          "institutional_depth": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Portland used the Doughnut Economics framework to develop this Report and is participating in a project with Raworth through C40’s Thriving Cities Initiative, described in the Report Appendix."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The strategies are intended to be long term, transformational and associated with discrete actions to be completed over the next two fiscal years."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "While the SC&PR makes recommendations for strategies and actions, these must be vetted and further developed by affected communities through continued stakeholder engagement."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "Doughnut is explicitly incorporated into a bureau strategy document with an action horizon, supporting institutional embedding at the planning level. The requirement for further community vetting limits claims about settled implementation. This window does not establish completed actions, dedicated budgets or recurring accountability mechanisms.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The SC&PR methodology utilized the Doughnut Economics framework to develop solutions that separately target both overshoot and shortfall consumers (see Methodology in Report Appendix)."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Using the Doughnut Economics framework, the City should center work on improving quality of life and well-being for Black and Indigenous communities because they have the most to benefit from those investments."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The framework helps the SC&PR account for the broader environmental and social impacts and outline a powerful new vision for achieving sustainable consumption — what Raworth calls “the safe and just space for humanity.”"
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The framework directly shapes strategy development, intervention design and priorities for municipal action. Vision is a meaningful secondary use through its explicit role in redefining prosperity and sustainable consumption. Discussion of better indicators remains prospective and does not establish operational monitoring.",
+            "secondary": "Vision"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The purpose of the SC&PR is to articulate how Portland’s Bureau of Planning and Sustainability (BPS) will prioritize efforts to reduce global carbon emissions that result from the consumption of goods and services locally."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Portland used the Doughnut Economics framework to develop this Report and is participating in a project with Raworth through C40’s Thriving Cities Initiative, described in the Report Appendix."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The documented uptake is led by a municipal bureau through its policy workplan. Participation in a project with Raworth through C40 supplies a meaningful external-network pathway, although this window does not establish that the network originated Portland’s uptake. Community collaboration is largely described as intended or requiring further development.",
+            "secondary": "Externally introduced"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The SC&PR seeks to identify and create opportunities for the City to partner with thecommunity, increase well-being and help all Portlanders and local businesses to thrive within the limitations and boundaries of the planet."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Overshoot consumers are exceeding local and global ecological targets and need to reduce their consumption and adopt lower carbon practices such as investing in renewable energy to power their homes; walking, biking or riding mass transit to get around the city; and sharing, reusing and repairing goods instead of buying new items."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Shortfall consumers are “short” on their consumption and need to consume more of the basic necessities to satisfy their well-being. These consumers need to increase consumption and thereby may produce more carbon emissions than they currently do today."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The report explicitly combines planetary limits with wellbeing and distributive equity. Its differentiated interventions recognise that excessive consumption should fall while consumption necessary to meet basic needs may rise, even with associated emissions. This is substantive integration despite the report’s strong climate-policy entry point.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The purpose of the SC&PR is to articulate how Portland’s Bureau of Planning and Sustainability (BPS) will prioritize efforts to reduce global carbon emissions that result from the consumption of goods and services locally."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "There are many other environmental and social impacts of consumption that extend beyond climate change, such as product toxicity, air and water pollution, loss of biodiversity, and global inequality, including unfair and dangerous working conditions in less developed countries."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "It is aligned with the State of Oregon Materials Management 2050 vision because it focuses upstream to reduce environmental impacts across the entire lifecycle of materials."
+              }
+            ],
+            "primary": "Global responsibility",
+            "rationale": "The report links local consumption to global emissions and explicitly recognises global inequality and harmful labour conditions abroad. This supports global responsibility beyond a technical external-footprint framing. Supply-chain extension is also substantive through lifecycle impacts and consumption-based emissions, while specific overseas labour remedies are not established in this window.",
+            "secondary": "Supply-chain extension"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.87,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The SC&PR methodology utilized the Doughnut Economics framework to develop solutions that separately target both overshoot and shortfall consumers (see Methodology in Report Appendix)."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "These strategies and associated actions are a starting point for BPS, with the goal that over the next two years the work with expand across City bureaus and build in collaboration with the community and businesses."
+              },
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The purpose of the SC&PR is to articulate how Portland’s Bureau of Planning and Sustainability (BPS) will prioritize efforts to reduce global carbon emissions that result from the consumption of goods and services locally."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Doughnut principally functions as a framework for bureau strategy, targeted interventions and intended coordination across city government. Global responsibility is the strongest secondary prototype because addressing the global impacts of local consumption is the report’s organising purpose. Explicit priorities for disadvantaged communities also create an equity-reform tendency, making the prototype boundary meaningful.",
+            "secondary": "Global responsibility"
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window shows a participatory pilot with diagnostic work and emerging integration into bureau recovery strategies. It also explicitly states global responsibility, but provides little detail on how that responsibility is operationalised. These classifications apply only to this window.",
+            "city": "Portland",
+            "institutional_depth": {
+              "confidence": 0.92,
+              "evidence": [
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "Portland, Philadelphia, and Amsterdam are participating in a 2-year pilot program, which began in 2019."
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "BRINGING THE PORTRAIT TO BUREAUS City bureaus continue to integrate the concepts and tools of TCI into their recovery strategies"
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "In 2021, Portland is exploring partnership with TCI to advance the City of Portland/Prosper Portland Economic Recovery Strategy."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The document explicitly describes a pilot, completed workshops, and exploratory partnership work. Bureau integration suggests emerging institutional uptake, but this window does not establish formal adoption, recurring accountability, or an embedded implementation mechanism.",
+              "secondary": null
+            },
+            "researcher_review_reason": "The substantive evidence in this window comes from one weight-C project introduction. Review should resolve the extent of strategy integration and the operational meaning of global responsibility using subsequent windows; the document registry alone does not establish either.",
+            "rq1_framework_use": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "TCI hosts a workshop for stakeholders to examine the city through the four lenses of the City Portrait: social, ecological, local, and global impacts."
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "The first Thriving Cities Workshop with Kate Raworth was held on Thursday, Sept. 26, 2019, and explored Portland's City Portrait, identifying the deep drivers and starting to form a thriving vision for Portland."
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "BRINGING THE PORTRAIT TO BUREAUS City bureaus continue to integrate the concepts and tools of TCI into their recovery strategies"
+                }
+              ],
+              "primary": "Participatory",
+              "rationale": "Workshops, stakeholder engagement, and co-creation organise the framework's use. Diagnosis through the City Portrait and identification of systemic drivers are substantial additional functions. Strategy integration is reported, but remains less developed in this account than participation and diagnosis.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.91,
+              "evidence": [
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "The Thriving Cities Initiative (TCI) is a city-led collaboration with C40, Doughnut Economics Action Lab, and Circle Economy."
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "C40 has secured additional funding to extend the pilot program for two more years."
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "City staff follow up with workshop participants and stakeholders to better understand the drivers discovered in Phase A."
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "The city leads a collaboration with expert and international organisations, with staff and stakeholders involved in the process. The international partner programme and C40-secured funding provide a meaningful external entry channel, although the document does not establish that external actors originally initiated Portland's uptake.",
+              "secondary": "Externally introduced"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "\"How can our city be a home to thriving people, in a thriving place, while respecting the wellbeing of all people, and the health of the whole planet?\""
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "During these challenging times, the holistic approach of the City Portrait can support cross-bureau discussions around a green and just recovery."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The project explicitly combines human wellbeing and planetary health, and applies that combination to a green and just recovery. Neither social nor ecological concerns clearly dominate this window.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.76,
+              "evidence": [
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "In our increasingly globalized, connected, and urban world, cities hold a unique role and responsibility to ensure that people and nature alike can thrive, both locally and globally."
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "The Thriving Cities Initiative (TCI) is a journey for cities to explore and embrace a vision for a thriving city that appreciates what makes cities unique while understanding its global influence and responsibility."
+                }
+              ],
+              "primary": "Global responsibility",
+              "rationale": "The text explicitly assigns cities responsibility for wellbeing beyond their boundaries and connects this to their global influence. This supports a global-responsibility orientation at the narrative level. The window does not specify supply-chain mechanisms, global labour conditions, or measures addressing outsourced impacts.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.8,
+              "evidence": [
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "Portland will continue to convene and engage city changemakers to build a movement that can adopt the tools and concepts from the TCI program to make Portland a more resilient, sustainable, equitable and prosperous place to live."
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "ACTION PATHWAYS: Co-create action plans to implement strategies with stakeholders"
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "COVID-RECOVERY WORKSHOP Online session between city bureaus to discuss actions towards a thriving recovery from COVID-19"
+                },
+                {
+                  "document_title": "[C31D01] About the TCI Pilot Project",
+                  "evidentiary_weight": "C",
+                  "quote_or_paraphrase": "BRINGING THE PORTRAIT TO BUREAUS City bureaus continue to integrate the concepts and tools of TCI into their recovery strategies"
+                }
+              ],
+              "primary": "Community experimental",
+              "rationale": "The pilot centres on workshops, engagement, movement building, and proposed stakeholder action coalitions. Cross-bureau recovery discussions and reported integration into recovery strategies support a secondary strategic-governance tendency. Planned action pathways should not be read as completed implementation.",
+              "secondary": "Strategic governance"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window documents a participatory workshop conducted primarily within city government, with strategic and equity-reform ambitions. It supports exploratory strategic governance but does not establish formal adoption of the workshop proposals, indicators, or recovery-policy changes.",
+            "city": "Portland",
+            "institutional_depth": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To sustain the TCI momentum during the pandemic, the City of Portland hosted an interactive online workshop on Sept. 17, 2020, to explore how Portland could integrate the Doughnut Economics framework and become a thriving city in the wake of current crises."
+                },
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Ideas, values and practical actions were shared, which will inform the City’s recovery efforts and who it needs to work with."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The documented activity is an exploratory workshop within a pilot process. Its proposed contribution to recovery efforts does not establish formal strategy adoption, recurring monitoring, or an accountable implementation mechanism in this window.",
+              "secondary": null
+            },
+            "researcher_review_reason": "The classifications are provisional and limited to this window. Researcher review should assess whether other corpus windows establish formal uptake of the workshop's strategic proposals and performance measures. This window alone leaves the governance prototype less certain than the workshop format and pilot depth.",
+            "rq1_framework_use": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To sustain the TCI momentum during the pandemic, the City of Portland hosted an interactive online workshop on Sept. 17, 2020, to explore how Portland could integrate the Doughnut Economics framework and become a thriving city in the wake of current crises."
+                },
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Participants were introduced to the City Portrait and used it to consider how the City can re-think and reform its economic recovery strategy and policy development to ensure they improve equity and foster sustainable living for all."
+                }
+              ],
+              "primary": "Participatory",
+              "rationale": "The principal documented use is to structure an interactive workshop and group deliberation. Strategic use is a meaningful secondary tendency because participants applied the portrait to recovery strategy and policy development. Suggested indicators remain proposals rather than evidence of operational monitoring.",
+              "secondary": "Strategic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.93,
+              "evidence": [
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Representatives from a variety of City bureaus gathered together to strengthen mutual connections, reflect on the impacts of the current crises, and envision the way forward."
+                },
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "City staff are working with businesses and industry groups to understand their needs and develop long-term recovery strategies."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The documented Doughnut activity was hosted by the city and centred on representatives of municipal bureaus. Joint work with businesses is reported in the broader recovery process, but its connection to introducing or jointly governing the Doughnut framework is insufficient to assign a secondary Collaborative entry code.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Conversations highlighted possible tensions between the pursuit of green practices (which could potentially be more expensive in the short term) and the affordability and quality of housing units in Portland."
+                },
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Yet, there is an opportunity to support the creation of more affordable, smaller rental units, which use less material and energy than larger units."
+                },
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Targeted support for BIPOC communities through the recovery strategy was emphasized as a crucial component of a green and just recovery."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The workshop explicitly connects social needs and ecological impacts, including tensions and potential synergies between housing affordability and resource use. Racial equity, vulnerable communities, household stability, and food insecurity give the integrative approach a substantial social-foundation emphasis.",
+              "secondary": "Social-foundation oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Green local businesses to boost the local economy, while reducing environmental damage created by globalized supply chains."
+                },
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The group noted the importance of supporting the local economy while reducing consumption-based carbon emissions."
+                }
+              ],
+              "primary": "Supply-chain extension",
+              "rationale": "Explicit attention to globalized supply-chain damage and consumption-based emissions extends responsibility beyond territorial impacts. Local recovery and community wellbeing remain a meaningful accompanying focus. References to global lenses do not establish an explicit commitment to global inequality, overseas labour conditions, or global justice.",
+              "secondary": "Local inward focus"
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.8,
+              "evidence": [
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Cross-bureau collaboration as a key to tackling citywide challenges."
+                },
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "What’s more, designing a limited number of targeted performance indicators with community input can communicate progress on community priorities and help decision-makers create thriving recovery strategies."
+                },
+                {
+                  "document_title": "[C31D02] How Can Portland Work Toward a Thriving Recovery from COVID-19?",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "And to ensure benefits are equitable, it's important to provide support for smaller landlords and developers to increase the pool of BIPOC landlords in Portland."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The workshop principally channels Doughnut thinking into municipal recovery strategy, coordination across bureaus, and proposed performance measures. Equity reform is a meaningful secondary tendency through targeted support and housing-related proposals. These are exploratory governance directions; the window does not demonstrate their implementation.",
+              "secondary": "Equity reform"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window documents a government-hosted, participatory City Portrait exercise with substantial diagnostic content. Existing targets and performance data do not by themselves establish a recurring Doughnut monitoring system or formal institutional embedding. External environmental impacts are explicit, but the boundary between supply-chain extension and global responsibility remains interpretive.",
+            "city": "Portland",
+            "institutional_depth": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "On Sept. 26, 2019, the City of Portland hosted the first of three Thriving City Initiative (TCI) workshops with a diverse group of stakeholders."
+                },
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The group then examined Portland's City Portrait, which brings together existing city targets and recent data on city performance for each of the four lenses."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The documented activity is a workshop programme using an exploratory City Portrait. Government hosting and the inclusion of existing policy targets support public-sector involvement, but this window does not establish formal adoption, implementation responsibilities, dedicated budgets, or recurring reporting for the framework.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Review the provisional distinction between participatory diagnosis and institutional monitoring, and between supply-chain extension and global responsibility. The window explicitly identifies outsourced environmental impacts but provides limited evidence of an accompanying global responsibility commitment. The City Portrait is described through TCI and its four lenses without explicitly naming Doughnut Economics in this window. No substantive claims are drawn from the other documents' registry entries.",
+            "rq1_framework_use": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Working in small groups, participants used Portland's City Portrait to explore the stories of everyday objects to unveil the rich interconnections between the four lenses and understand the dynamics and impacts of the city better."
+                },
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "With this new perspective, participants then uncovered the underlying forces that drive the city's current consumption-intensive behavior and lifestyle patterns (called \"drivers\")."
+                },
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The group then examined Portland's City Portrait, which brings together existing city targets and recent data on city performance for each of the four lenses."
+                }
+              ],
+              "primary": "Participatory",
+              "rationale": "The dominant documented use is to organise stakeholder workshops, small-group exploration, and collective vision-making. Diagnostic use is also substantial: participants compare targets and current conditions and identify underlying drivers. The presence of performance data alone does not establish ongoing monitoring.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.85,
+              "evidence": [
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "On Sept. 26, 2019, the City of Portland hosted the first of three Thriving City Initiative (TCI) workshops with a diverse group of stakeholders."
+                },
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Participants were introduced to TCI's City Portrait model and its four different lenses (social, ecological, local and global), which allow local government, community leaders, and stakeholders to examine the current state of a city and create a vision for a thriving place."
+                },
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "They created the following first expression of a vision for a Thriving Portland for each of the Deep Drivers (words are theirs):"
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "Stakeholders undertake substantive joint diagnosis and vision creation within a city-hosted process. Top-down entry is a meaningful additional tendency because the municipal government convenes the workshops and multiple public departments participate. The window does not establish who originally introduced the framework or demonstrate external control of the process.",
+              "secondary": "Top-down"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Participants were introduced to TCI's City Portrait model and its four different lenses (social, ecological, local and global), which allow local government, community leaders, and stakeholders to examine the current state of a city and create a vision for a thriving place."
+                },
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This results in innovations in finance, like the creation of a Portland “P-Corp” Program (a localized B-Corps program), in everybody having their fundamental basic needs met and having a deeper connection to the environment."
+                },
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The tree canopy covers the whole city of Portland, not just some neighborhoods, and there is connectivity between our green areas, with green belts running through the city."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The four-lens structure explicitly integrates social and ecological concerns. Workshop visions connect basic needs, equity, environmental quality, and equitable access to nature. Social equity receives substantial attention within this integrated orientation.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "50-60% of China's air pollution is associated with products and services that are exported to other countries including the US."
+                },
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Land is cleared worldwide to produce food that is consumed in the US. Beef production requires more than 50 times more land than plant-based foods."
+                },
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "CITY TARGET/2030 Reduce consumption-related emissions by encouraging sustainable consumption"
+                }
+              ],
+              "primary": "Supply-chain extension",
+              "rationale": "The portrait explicitly recognises environmental impacts embodied in imports, food consumption, and consumption-related emissions. These support an outward extension beyond territorial impacts. The international examples concern US consumption generally; this window provides a less explicit account of Portland's own responsibility for systematic outsourcing, global inequality, or labour conditions, so Global responsibility is not assigned.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.87,
+              "evidence": [
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Working in small groups, participants used Portland's City Portrait to explore the stories of everyday objects to unveil the rich interconnections between the four lenses and understand the dynamics and impacts of the city better."
+                },
+                {
+                  "document_title": "[C31D03] Exploring Portland's City Portrait",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Participants were then invited to imagine alternative, thriving visions for their city by considering the following prompt: “Imagine that you wake up in a Thriving Portland in 2025, and this Deep Driver has been transformed. What is city life like now?\""
+                }
+              ],
+              "primary": "Community experimental",
+              "rationale": "The demonstrated governance activity centres on stakeholder participation, exploratory diagnosis, and collective experimentation with possible futures. Equity reforms and policy instruments appear in participants' visions, but this window does not establish their implementation or incorporation into government strategy. The prototype classification applies to the documented workshop process and does not imply grassroots initiation.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": true,
+            "boundary_case_note": "Strategic governance is the primary prototype because Doughnut informs a municipal report, strategy methodology and two-year action horizon. Global responsibility is a meaningful secondary prototype because the work centres on consumption-related global impacts. Equity reform is also explicit in the differentiated treatment of overshoot and shortfall consumers. These judgements apply only to this window; implementation and recurring accountability are not established here.",
+            "city": "Portland",
+            "institutional_depth": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Portland used the Doughnut Economics framework to develop this Report and is participating in a project with Raworth through C40’s Thriving Cities Initiative, described in the Report Appendix."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The strategies are intended to be long term, transformational and associated with discrete actions to be completed over the next two fiscal years."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "While the SC&PR makes recommendations for strategies and actions, these must be vetted and further developed by affected communities through continued stakeholder engagement."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "Doughnut is explicitly incorporated into a bureau strategy document with an action horizon, supporting institutional embedding at the planning level. The requirement for further community vetting limits claims about settled implementation. This window does not establish completed actions, dedicated budgets or recurring accountability mechanisms.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The SC&PR methodology utilized the Doughnut Economics framework to develop solutions that separately target both overshoot and shortfall consumers (see Methodology in Report Appendix)."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Using the Doughnut Economics framework, the City should center work on improving quality of life and well-being for Black and Indigenous communities because they have the most to benefit from those investments."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The framework helps the SC&PR account for the broader environmental and social impacts and outline a powerful new vision for achieving sustainable consumption — what Raworth calls “the safe and just space for humanity.”"
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The framework directly shapes strategy development, intervention design and priorities for municipal action. Vision is a meaningful secondary use through its explicit role in redefining prosperity and sustainable consumption. Discussion of better indicators remains prospective and does not establish operational monitoring.",
+              "secondary": "Vision"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The purpose of the SC&PR is to articulate how Portland’s Bureau of Planning and Sustainability (BPS) will prioritize efforts to reduce global carbon emissions that result from the consumption of goods and services locally."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Portland used the Doughnut Economics framework to develop this Report and is participating in a project with Raworth through C40’s Thriving Cities Initiative, described in the Report Appendix."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The documented uptake is led by a municipal bureau through its policy workplan. Participation in a project with Raworth through C40 supplies a meaningful external-network pathway, although this window does not establish that the network originated Portland’s uptake. Community collaboration is largely described as intended or requiring further development.",
+              "secondary": "Externally introduced"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The SC&PR seeks to identify and create opportunities for the City to partner with thecommunity, increase well-being and help all Portlanders and local businesses to thrive within the limitations and boundaries of the planet."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Overshoot consumers are exceeding local and global ecological targets and need to reduce their consumption and adopt lower carbon practices such as investing in renewable energy to power their homes; walking, biking or riding mass transit to get around the city; and sharing, reusing and repairing goods instead of buying new items."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Shortfall consumers are “short” on their consumption and need to consume more of the basic necessities to satisfy their well-being. These consumers need to increase consumption and thereby may produce more carbon emissions than they currently do today."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The report explicitly combines planetary limits with wellbeing and distributive equity. Its differentiated interventions recognise that excessive consumption should fall while consumption necessary to meet basic needs may rise, even with associated emissions. This is substantive integration despite the report’s strong climate-policy entry point.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The purpose of the SC&PR is to articulate how Portland’s Bureau of Planning and Sustainability (BPS) will prioritize efforts to reduce global carbon emissions that result from the consumption of goods and services locally."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "There are many other environmental and social impacts of consumption that extend beyond climate change, such as product toxicity, air and water pollution, loss of biodiversity, and global inequality, including unfair and dangerous working conditions in less developed countries."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "It is aligned with the State of Oregon Materials Management 2050 vision because it focuses upstream to reduce environmental impacts across the entire lifecycle of materials."
+                }
+              ],
+              "primary": "Global responsibility",
+              "rationale": "The report links local consumption to global emissions and explicitly recognises global inequality and harmful labour conditions abroad. This supports global responsibility beyond a technical external-footprint framing. Supply-chain extension is also substantive through lifecycle impacts and consumption-based emissions, while specific overseas labour remedies are not established in this window.",
+              "secondary": "Supply-chain extension"
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.87,
+              "evidence": [
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The SC&PR methodology utilized the Doughnut Economics framework to develop solutions that separately target both overshoot and shortfall consumers (see Methodology in Report Appendix)."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "These strategies and associated actions are a starting point for BPS, with the goal that over the next two years the work with expand across City bureaus and build in collaboration with the community and businesses."
+                },
+                {
+                  "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The purpose of the SC&PR is to articulate how Portland’s Bureau of Planning and Sustainability (BPS) will prioritize efforts to reduce global carbon emissions that result from the consumption of goods and services locally."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Doughnut principally functions as a framework for bureau strategy, targeted interventions and intended coordination across city government. Global responsibility is the strongest secondary prototype because addressing the global impacts of local consumption is the report’s organising purpose. Explicit priorities for disadvantaged communities also create an equity-reform tendency, making the prototype boundary meaningful.",
+              "secondary": "Global responsibility"
+            }
+          }
+        ],
+        "prompt_sha256": "0e5c8de66dd9954f0bba13abe2055da1b60a229156d874fa9b44bc891618d5b3",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": true,
+          "boundary_case_note": "Formal bureau planning coexists with participatory experimentation. Global responsibility and equity shape strategy, but completed implementation, recurring monitoring and accountability mechanisms remain unestablished.",
+          "city": "Portland",
+          "institutional_depth": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The strategies are intended to be long term, transformational and associated with discrete actions to be completed over the next two fiscal years."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The authoritative workplan establishes planning-level embedding beyond earlier pilots. Workshops remain substantive; community vetting and prospective actions limit claims about implementation or recurring accountability.",
+            "secondary": "Project/pilot"
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The SC&PR methodology utilized the Doughnut Economics framework to develop solutions that separately target both overshoot and shortfall consumers"
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Formal intervention design outweighs workshop format. Participation remains substantial across earlier reports, alongside diagnostic portraits and vision-making; proposed indicators do not establish monitoring.",
+            "secondary": "Participatory"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The purpose of the SC&PR is to articulate how Portland’s Bureau of Planning and Sustainability (BPS) will prioritize efforts"
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Municipal hosting and bureau planning establish government-led uptake. Stakeholder diagnosis supports collaboration; C40, Raworth and partner funding provide an external pathway without proving external initiation.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Shortfall consumers are “short” on their consumption and need to consume more of the basic necessities to satisfy their well-being."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "All reports integrate wellbeing and ecological limits. Differentiated consumption interventions substantiate integration, while racial equity, housing and basic needs establish a strong social-foundation tendency.",
+            "secondary": "Social-foundation oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "global inequality, including unfair and dangerous working conditions in less developed countries."
+              }
+            ],
+            "primary": "Global responsibility",
+            "rationale": "The authoritative report extends earlier footprint analysis to global inequality and labour conditions. Lifecycle impacts and consumption emissions remain substantive; specific overseas labour remedies are unestablished.",
+            "secondary": "Supply-chain extension"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C31D04] Sustainable Consumption and Production Report and Two-year Workplan",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "prioritize efforts to reduce global carbon emissions that result from the consumption of goods and services locally."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Bureau strategy and targeted interventions carry greatest institutional weight. Global consumption impacts organise the workplan; earlier community experimentation and continuing equity-reform ambitions remain relevant tendencies.",
+            "secondary": "Global responsibility"
+          }
+        }
+      }
+    ]
+  }
+}

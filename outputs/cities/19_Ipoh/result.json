@@ -1,0 +1,1081 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "State-plan incorporation and municipal structures coexist with early demonstrators and uncertain final action-plan adoption. Government-led entry includes substantive collaboration; monitoring remains developmental.",
+  "city": "Ipoh",
+  "institutional_depth": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Presently, the Ipoh Doughnut Economic Centre is directly under the Mayor's purview."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Reported state-plan adoption, a municipal centre and steering arrangements establish institutional embedding. Demonstrators retain pilot characteristics; final action-plan adoption and recurring city reporting remain unverified.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify underlying state-plan authority, final mayoral adoption, centre responsibilities and operational city monitoring. Resolve inconsistent ocean-acidification treatment without inferring outward responsibility.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "the Ipoh Doughnut Economics Action Plan is designed to bring together existing action plans and strategies in a collaborative manner"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Across both documents, policy alignment and action planning dominate. Indicators and proposed tracking support emerging monitoring; workshops and portrait development contribute without displacing strategic use.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "a combination of top-down approach led by the local councils themselves similar to Ipoh"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Explicit council-led entry and earlier state adoption resolve the collaborative-first interpretation. Joint preparation, workshops and steering leadership establish collaboration; grant support does not establish external introduction.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "enhance the social wellbeing of the people of Ipoh while ensuring that the city's development remains within its ecological boundaries."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Both documents explicitly integrate social wellbeing and ecological limits through the local model, paired project impacts, inclusion, livelihoods, resilience and environmental protection.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Ipoh City Doughnut was designed to reflect the city's specific social needs and environmental conditions."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "City-specific commitments prioritise residents and local ecosystems. General global-responsibility methodology and climate contributions lack substantive supply-chain, outsourced-impact or global-justice commitments across the supplied reports.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In Ipoh, seven demonstrator projects have been approved through a consultative process involving MBI and key stakeholders."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Government planning, coordination and implementation arrangements dominate. Consultative demonstrators and community projects sustain experimentation; inclusion goals do not establish equity reform as the principal mechanism.",
+    "secondary": "Community experimental"
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "ad038a7a2a22d049da1e8ea3df093d3dfda71717fdb0e48b31ce1bfabf030bc0",
+    "body_sha256": "b0b3147605f9bfce9f53f8d0d4dad5c1c595fa67590726e1c6b47705995dd352",
+    "body_chars": 99501,
+    "covered_chars": 99501,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 2,
+    "window_count": 3,
+    "windows": [
+      {
+        "document_id": "C19D01",
+        "window": 1,
+        "start": 0,
+        "end": 10568,
+        "chars": 10568,
+        "text_sha256": "5e1d9be7851aedd08cf57c60e99bf299e2bdd679a959c93ddd671879f1611c62",
+        "prompt_sha256": "7d957ff11b5409774440c914bf8c3ebba9639aafaf9e868253efe67f60a4df5b",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The window documents incorporation into a state plan and the establishment of an organisational structure, alongside workshops and city-portrait development. Several implementation milestones are presented as a timeline, leaving the operational status of the action plan and indicators uncertain.",
+          "city": "Ipoh",
+          "institutional_depth": {
+            "confidence": 0.82,
+            "evidence": [
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In June 2022, the Donut Economy (DE) was chosen as Main Project 15 in the Perak Prosperity Plan 2030, with Ipoh as the pioneer city—the first in Malaysia and in Southeast Asia."
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Establishment of the Ipoh Donut Economy Center (IDEC) led by Tpr. Dr. Zulqarnain Mohamad"
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Development of Ipoh Doughnut City Portrait in Action 2024-2030 March - June 2024\nInitial draft preparation"
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "Selection as a named project in the Perak Prosperity Plan provides substantive evidence of formal strategic incorporation. Establishment of IDEC adds organisational depth. The portrait, capacity building, and draft preparation also show a substantial project-development component; this window does not establish routine reporting, budget integration, or completed implementation.",
+            "secondary": "Project/pilot"
+          },
+          "researcher_review_reason": "Verify the implementation status of the action plan and indicators, and the operational responsibilities of IDEC. Formal plan incorporation supports institutional depth, but the translated timeline does not consistently distinguish completed activities from scheduled milestones.",
+          "rq1_framework_use": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In June 2022, the Donut Economy (DE) was chosen as Main Project 15 in the Perak Prosperity Plan 2030, with Ipoh as the pioneer city—the first in Malaysia and in Southeast Asia."
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Implementation of the Action Plan theme and main demonstrator projects, along with timelines\nTechnical Focus Group Discussion (FGD)\nImplementation of indicators"
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "SOCIAL BASIC INDICATOR\nFOOD\nAccess to food"
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Climate Change Mitigation\nGreenhouse Gas Emissions\nCarbon Capture & Storage\nCarbon Sequestration"
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Doughnut Economics structures a named planning initiative, an action-plan process, and demonstrator projects. Indicator development is a meaningful additional use, supported by social and ecological indicator lists. Monitoring is coded as an emerging function; the window does not demonstrate repeated measurement or operational progress reporting.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "A series of workshops funded by the Hasanah Foundation were jointly organized by SCPH, MBI, and IDR."
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Sunway University was awarded a grant by the Hasanah Foundation to document and build capacity towards implementing the Donut Economy model in Ipoh."
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In June 2022, the Donut Economy (DE) was chosen as Main Project 15 in the Perak Prosperity Plan 2030, with Ipoh as the pioneer city—the first in Malaysia and in Southeast Asia."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "Joint workshop organisation and university-supported capacity building demonstrate substantive collaboration with the city council. Formal state-plan selection provides a strong top-down component. External funding supports the process, but the documented state-plan selection precedes the university grant, so external introduction is not established as the principal entry route.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "MBI is determined to create a sustainable environment that ensures ecological balance and community well-being."
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "- Ecological Impact: Improves the quality and management of the environment while minimizing industrial pollution from key sectors.\n- Social Impact: Reduces community vulnerability, strengthens infrastructure, and provides cost savings, resulting in a safer and more resilient community."
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Projects that focus on identifying Ipoh's identity and promoting social cohesion through food and creative industries to increase community resilience and reduce inequality."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The text explicitly combines ecological balance with community wellbeing and assesses projects through paired ecological and social impacts. Environmental restoration, resource efficiency, resilience, livelihoods, and inequality are integrated across the programme.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This green space initiative aims to restore all degraded areas, while preserving and increasing biodiversity. The development of these areas will create economic opportunities in line with the sector's development, providing added value to the existing ones."
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "One of the main components of this vision is the Ipoh Food Trails project, which showcases local culinary culture and promotes the use of local ingredients."
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "A conservation project that utilizes the potential of limestone hills, which are identified as important for reducing and capturing carbon, has been established to increase carbon absorption in Ipoh, in line with the Ipoh Carbon Neutral City Council's efforts."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "Responsibility is framed around Ipoh's ecosystems, local carbon absorption, community resilience, and local livelihoods. International leadership aspirations and general planetary-health language do not establish responsibility for external footprints, overseas labour, or global inequality. This classification applies only to the supplied window.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In June 2022, the Donut Economy (DE) was chosen as Main Project 15 in the Perak Prosperity Plan 2030, with Ipoh as the pioneer city—the first in Malaysia and in Southeast Asia."
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Implementation of the Action Plan theme and main demonstrator projects, along with timelines"
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This initiative aligns with Ipoh's vision to enhance creative potential while embedding the principles of the Donut Economy into the community."
+              },
+              {
+                "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Objective: To enhance coordination between MBI and communities exposed to risks through effective CBDRM."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant prototype links government planning, organisational capacity, an action plan, and demonstrator projects. Community-oriented food, music, and risk-preparedness initiatives provide a meaningful experimental component. Equity goals are present, but this window does not establish social-policy reform as the dominant governance mechanism.",
+            "secondary": "Community experimental"
+          }
+        }
+      },
+      {
+        "document_id": "C19D02",
+        "window": 2,
+        "start": 0,
+        "end": 45000,
+        "chars": 45000,
+        "text_sha256": "7ac29046415d72f0cefbcc81a569d31b4a2069d7dad51c33b9e55dce8ebd9f9e",
+        "prompt_sha256": "d74cb7249b4aaa1f85bc5ffb4a22d81028896eb7f3b2398c104843904ac655f9",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "Government leadership and formal state-plan alignment coexist with substantial joint work involving a university knowledge partner and other actors. Institutional embedding is reported in this city portrait, but the underlying formal instruments are not supplied in this window. Annual monitoring is explicitly described at state-plan level; its operational application to Ipoh remains uncertain.",
+          "city": "Ipoh",
+          "institutional_depth": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Ipoh Doughnut Economics: A City Portrait in Action is a documented action plan to assist Ipoh to achieve our goal to be a doughnut economic city, established under Flagship 15 of the Perak Sejahtera 2030 Plan."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "DE serves as a guiding overarching framework, recognised and mandated by the Perak Sejahtera Plan 2030, that provides the incentives for institutional coordination and streamlining of processes within Ipoh to be grounded upon planetary health for sustainable development."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Thus, the adoption of Doughnut Economics within the Perak Sejahtera Plan 2030 and with it, the designation of Ipoh as the first city in Malaysia to pilot its implementation is an apt move that brings forth clearer alignment to the city's existing local action plans and strategies."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The substantive text reports incorporation into a named state flagship programme and an implementation action plan with a coordination mandate. This supports institutional depth beyond advocacy, while the explicit pilot designation retains an exploratory dimension. The window does not establish budgets, binding decision rules, or completed recurring city reporting.",
+            "secondary": "Project/pilot"
+          },
+          "researcher_review_reason": "Verify the reported formal mandate against the underlying state plan and establish whether annual Doughnut monitoring extends to an operational Ipoh reporting mechanism. These uncertainties concern institutional implementation and monitoring scope; they do not negate the clear strategic and integrative orientation evidenced in this window.",
+          "rq1_framework_use": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "As a newly introduced initiative under the Perak Sejahtera Plan 2030, the Ipoh Doughnut Economics Action Plan therefore aims to be the overarching guiding framework to the other strategic benchmarks that Ipoh aspires to be by 2030."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The plan uses Doughnut Economics (DE) as a tool to track progress each year. Results will be mapped using the Doughnut model, which shows how well the state is balancing social, economic, political, and environmental priorities."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "adoption of DE in Ipoh provides an incentive to strengthen the collection methods and integration of data across MBI departments to produce a robust data management system that is necessary to accurately assess the city's progress within the Doughnut framework."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Doughnut is predominantly an overarching framework for policy alignment, planning, and institutional coordination. Monitoring is a meaningful additional tendency: annual tracking is described for the state plan, while improved city data integration and assessment are proposed. This does not demonstrate an already functioning city dashboard or reporting cycle.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Under the astute leadership of the Perak State Government, Ipoh City Council with Institut Darul Ridzuan and Sunway Centre for Planetary Health, Sunway University have embarked on this challenging journey since 2023."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It is the work of many months of dedicated work and collaboration between Sunway Centre for Planetary Health, Institut Darul Ridzuan and Ipoh City Council. Numerous other agencies have also provided valuable input and contributed relevant data to support this initiative."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "State leadership, council implementation, and incorporation into the state development agenda establish government-led entry. Substantive joint preparation with the university knowledge partner and state think tank supports Collaborative as a secondary code. Grant support and external expertise do not establish primarily external introduction.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The plan is designed to enhance the social wellbeing of the people of Ipoh while ensuring that the city's development remains within its ecological boundaries."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "These efforts are mapped out in the \"Ipoh Doughnut model\" (Figure 3.5) which includes 12 social goals and 9 environmental limits."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The plan explicitly combines social wellbeing and ecological limits and describes a locally adapted model containing both social goals and environmental limits. Environmental projects receive considerable attention, but the stated policy orientation consistently integrates both dimensions.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "By preserving its natural heritage, Ipoh not only improves residents' quality of life today but also protects the environment and resources that future generations will depend on."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It looks at local hopes and global responsibilities—both social and environmental—through four key angles."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The city-specific proposals focus on residents, local ecosystems, local economic transition, and intergenerational protection. The window acknowledges global responsibilities when explaining DEAL's general methodology, but does not translate this into explicit Ipoh supply-chain, consumption-footprint, labour, or global-justice commitments. This classification concerns the supplied window only.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This includes aligning existing and potential policies, regulations, programmes, and initiatives to facilitate a green and regenerative economy against environmentally harmful practices and promote social inclusion."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "From regenerative tourism at Tasik Cermin to community-driven engagements across key themes like health, waste, and eco-tourism, we are witnessing a groundswell of energy and commitment."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Our approach builds on deep community engagements, honest reflections, and the collective desire to do better."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant prototype is government strategy and coordination through an overarching action plan. Reported community engagements and local demonstrator activity provide a meaningful Community experimental tendency. Social inclusion is integrated into the programme, but this window does not establish a dominant programme of specific equity reforms.",
+            "secondary": "Community experimental"
+          }
+        }
+      },
+      {
+        "document_id": "C19D02",
+        "window": 3,
+        "start": 44000,
+        "end": 88933,
+        "chars": 44933,
+        "text_sha256": "66f4fd912df610d0856c664cb3f251a3475197a0407f5567b85349d180f1f3cf",
+        "prompt_sha256": "25c85af5df8e64d85c80698e1e4a772b1aa66f6949beb8344b5f27776ceb3b25",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window supports institutional uptake through the state plan, a dedicated municipal centre and a steering committee, alongside an explicitly early demonstrator phase. The timeline records departmental approval but places mayoral adoption and final publication in 2025, without establishing their completion. Top-down entry also coexists with meaningful collaborative governance. These findings apply only to this window.",
+          "city": "Ipoh",
+          "institutional_depth": {
+            "confidence": 0.87,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "June 2022\nAdoption of Doughnut Economics in Perak Sejahtera 2030 Plan\n• Flagship Project 15: Ipoh as a Doughnut Economics City"
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Presently, the Ipoh Doughnut Economic Centre is directly under the Mayor's purview."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "These demonstrator projects are a first step in a long-term journey to make DE part of how Ipoh is planned and managed."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "June - August 2025\nTabling and adoption of the Action Plan to the Mayor\nSeptember 2025 (tentative)\nPublication of Final Action Plan"
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "Reported state-plan adoption and a dedicated centre within the mayor's administrative remit support institutional depth. Project/pilot remains a substantial additional tendency because practical application centres on demonstrators and the document acknowledges an early implementation stage. The window does not establish completed final adoption of the Action Plan or enacted regulatory changes.",
+            "secondary": "Project/pilot"
+          },
+          "researcher_review_reason": "Verify the Action Plan's adoption and implementation status: the timeline records final departmental approval in September 2024 but lists mayoral adoption and publication in 2025 without confirming completion. The ecological scope is also internally inconsistent: ocean acidification is described as immaterial to Ipoh but appears in the component table and project mappings. This inconsistency should not be interpreted as evidence of operational global responsibility.",
+          "rq1_framework_use": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Drawing inspiration from this, the Ipoh Doughnut Economics Action Plan is designed to bring together existing action plans and strategies in a collaborative manner, emphasising the strategic benchmarks that Ipoh has outlined in its Strategic Master plan towards advancing a low-carbon, community-oriented, and resilient city."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The development of the Ipoh Doughnut is thus based upon existing indicators from other local action plans and strategies such as those by the Malaysian Urban Indicators Network (MURNInets) and within the Ipoh Smart City Action Plan 2030, to demonstrate that it is possible for a small, developing city to embrace Doughnut Economics while also streamlining use of existing indicators and providing incentives for advancement in data collection methods and analysis."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Measure impact by collecting data to track results and see what works well and what can be scaled up."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The dominant use is to align existing plans, guide municipal policy and organise an implementation programme. Monitoring is a meaningful secondary tendency through indicator selection and proposed impact tracking, although the window does not demonstrate an operating dashboard or completed reporting cycle. Consultations also support development of the strategy.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Many cities and municipalities globally are beginning to explore adopting and implementing elements and principles of Doughnut Economics (DE) within their area, through a combination of top-down approach led by the local councils themselves similar to Ipoh or more grassroots initiatives."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Since then Majlis Bandaraya Ipoh, supported by Institut Darul Ridzuan and the Sunway Centre for Planetary Health (SCPH) at Sunway University, has held townhalls, workshops, peer exchanges, and mentoring sessions."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Co-Chair: Tan Sri Jemilah Mahmood (Executive Director, Sunway Centre for Planetary Health)\nCo-Chair: Mr Zamakhshari Hanipah (Ipoh City Mayor, Ipoh City Council)"
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Entry is explicitly described as council-led and originates in a state development plan. University support, joint activities and shared steering-committee leadership establish meaningful collaboration beyond consultation alone. External support does not establish that external actors primarily introduced the framework.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To position Ipoh as a leading example of 21st-century urban development that is fair and sustainable, where economic growth respects environmental limits and social wellbeing is improved through a community-focused approach."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Ecological: Sanitary and proper waste management ensure that the disposal of waste does not degrade the environment.\nSocial: More SME inclusive policies support a more distributive economy for Ipoh. Improving SMEs access to resources and building their competitiveness, whilst ensuring a clean and healthy city and improving the community's health and wellbeing."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The vision explicitly combines environmental limits with social wellbeing, and project descriptions connect ecological protection to livelihoods, inclusion and health. This integration is sufficiently clear that a separate social or ecological secondary code is unnecessary.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.87,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Ipoh City Doughnut was designed to reflect the city's specific social needs and environmental conditions."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The study will assess the potential carbon credit value of these natural formations, ensuring their protection as part of Ipoh's heritage while continuing to provide environmental benefits and ecosystem services for the city's residents."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Regeneration theme of the Ipoh Doughnut Economics Action Plan is inspired by Glasgow's comprehensive climate action plans, and is therefore similarly motivated to use DE as a tool to reduce greenhouse gas emissions, promote renewable energy, and improve energy efficiency – all towards contributing to global efforts on addressing climate change."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "Operational priorities address local ecosystems, services, enterprises and residents. The text recognises a contribution to global climate efforts, but this does not establish responsibility for outsourced impacts, supply chains or global inequality. No substantive evidence in this window supports either outward-responsibility code; this is not a finding about the complete corpus.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Council can use these updated laws more effectively to support Doughnut Economics in the city's development decisions."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In Ipoh, seven demonstrator projects have been approved through a consultative process involving MBI and key stakeholders."
+              },
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To actively involve local communities—including marginalised and at-risk groups—in identifying risks, planning interventions, and implementing disaster management activities, ensuring that solutions are locally relevant and sustainable."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Municipal planning, policy alignment, administrative coordination and proposed regulatory tools dominate the governance model. Community experimental is secondary because the programme also uses demonstrators and participatory community projects. These experiments remain substantially council-led; proposed legal measures are not evidence of completed regulatory reform.",
+            "secondary": "Community experimental"
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The window documents incorporation into a state plan and the establishment of an organisational structure, alongside workshops and city-portrait development. Several implementation milestones are presented as a timeline, leaving the operational status of the action plan and indicators uncertain.",
+            "city": "Ipoh",
+            "institutional_depth": {
+              "confidence": 0.82,
+              "evidence": [
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In June 2022, the Donut Economy (DE) was chosen as Main Project 15 in the Perak Prosperity Plan 2030, with Ipoh as the pioneer city—the first in Malaysia and in Southeast Asia."
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Establishment of the Ipoh Donut Economy Center (IDEC) led by Tpr. Dr. Zulqarnain Mohamad"
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Development of Ipoh Doughnut City Portrait in Action 2024-2030 March - June 2024\nInitial draft preparation"
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "Selection as a named project in the Perak Prosperity Plan provides substantive evidence of formal strategic incorporation. Establishment of IDEC adds organisational depth. The portrait, capacity building, and draft preparation also show a substantial project-development component; this window does not establish routine reporting, budget integration, or completed implementation.",
+              "secondary": "Project/pilot"
+            },
+            "researcher_review_reason": "Verify the implementation status of the action plan and indicators, and the operational responsibilities of IDEC. Formal plan incorporation supports institutional depth, but the translated timeline does not consistently distinguish completed activities from scheduled milestones.",
+            "rq1_framework_use": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In June 2022, the Donut Economy (DE) was chosen as Main Project 15 in the Perak Prosperity Plan 2030, with Ipoh as the pioneer city—the first in Malaysia and in Southeast Asia."
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Implementation of the Action Plan theme and main demonstrator projects, along with timelines\nTechnical Focus Group Discussion (FGD)\nImplementation of indicators"
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "SOCIAL BASIC INDICATOR\nFOOD\nAccess to food"
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Climate Change Mitigation\nGreenhouse Gas Emissions\nCarbon Capture & Storage\nCarbon Sequestration"
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "Doughnut Economics structures a named planning initiative, an action-plan process, and demonstrator projects. Indicator development is a meaningful additional use, supported by social and ecological indicator lists. Monitoring is coded as an emerging function; the window does not demonstrate repeated measurement or operational progress reporting.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.89,
+              "evidence": [
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "A series of workshops funded by the Hasanah Foundation were jointly organized by SCPH, MBI, and IDR."
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Sunway University was awarded a grant by the Hasanah Foundation to document and build capacity towards implementing the Donut Economy model in Ipoh."
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In June 2022, the Donut Economy (DE) was chosen as Main Project 15 in the Perak Prosperity Plan 2030, with Ipoh as the pioneer city—the first in Malaysia and in Southeast Asia."
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "Joint workshop organisation and university-supported capacity building demonstrate substantive collaboration with the city council. Formal state-plan selection provides a strong top-down component. External funding supports the process, but the documented state-plan selection precedes the university grant, so external introduction is not established as the principal entry route.",
+              "secondary": "Top-down"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "MBI is determined to create a sustainable environment that ensures ecological balance and community well-being."
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "- Ecological Impact: Improves the quality and management of the environment while minimizing industrial pollution from key sectors.\n- Social Impact: Reduces community vulnerability, strengthens infrastructure, and provides cost savings, resulting in a safer and more resilient community."
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Projects that focus on identifying Ipoh's identity and promoting social cohesion through food and creative industries to increase community resilience and reduce inequality."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The text explicitly combines ecological balance with community wellbeing and assesses projects through paired ecological and social impacts. Environmental restoration, resource efficiency, resilience, livelihoods, and inequality are integrated across the programme.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.91,
+              "evidence": [
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This green space initiative aims to restore all degraded areas, while preserving and increasing biodiversity. The development of these areas will create economic opportunities in line with the sector's development, providing added value to the existing ones."
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "One of the main components of this vision is the Ipoh Food Trails project, which showcases local culinary culture and promotes the use of local ingredients."
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "A conservation project that utilizes the potential of limestone hills, which are identified as important for reducing and capturing carbon, has been established to increase carbon absorption in Ipoh, in line with the Ipoh Carbon Neutral City Council's efforts."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "Responsibility is framed around Ipoh's ecosystems, local carbon absorption, community resilience, and local livelihoods. International leadership aspirations and general planetary-health language do not establish responsibility for external footprints, overseas labour, or global inequality. This classification applies only to the supplied window.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.89,
+              "evidence": [
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In June 2022, the Donut Economy (DE) was chosen as Main Project 15 in the Perak Prosperity Plan 2030, with Ipoh as the pioneer city—the first in Malaysia and in Southeast Asia."
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Implementation of the Action Plan theme and main demonstrator projects, along with timelines"
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This initiative aligns with Ipoh's vision to enhance creative potential while embedding the principles of the Donut Economy into the community."
+                },
+                {
+                  "document_title": "[C19D01] Ipoh Doughnut Economics in Bahasa (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Objective: To enhance coordination between MBI and communities exposed to risks through effective CBDRM."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant prototype links government planning, organisational capacity, an action plan, and demonstrator projects. Community-oriented food, music, and risk-preparedness initiatives provide a meaningful experimental component. Equity goals are present, but this window does not establish social-policy reform as the dominant governance mechanism.",
+              "secondary": "Community experimental"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "Government leadership and formal state-plan alignment coexist with substantial joint work involving a university knowledge partner and other actors. Institutional embedding is reported in this city portrait, but the underlying formal instruments are not supplied in this window. Annual monitoring is explicitly described at state-plan level; its operational application to Ipoh remains uncertain.",
+            "city": "Ipoh",
+            "institutional_depth": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Ipoh Doughnut Economics: A City Portrait in Action is a documented action plan to assist Ipoh to achieve our goal to be a doughnut economic city, established under Flagship 15 of the Perak Sejahtera 2030 Plan."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "DE serves as a guiding overarching framework, recognised and mandated by the Perak Sejahtera Plan 2030, that provides the incentives for institutional coordination and streamlining of processes within Ipoh to be grounded upon planetary health for sustainable development."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Thus, the adoption of Doughnut Economics within the Perak Sejahtera Plan 2030 and with it, the designation of Ipoh as the first city in Malaysia to pilot its implementation is an apt move that brings forth clearer alignment to the city's existing local action plans and strategies."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The substantive text reports incorporation into a named state flagship programme and an implementation action plan with a coordination mandate. This supports institutional depth beyond advocacy, while the explicit pilot designation retains an exploratory dimension. The window does not establish budgets, binding decision rules, or completed recurring city reporting.",
+              "secondary": "Project/pilot"
+            },
+            "researcher_review_reason": "Verify the reported formal mandate against the underlying state plan and establish whether annual Doughnut monitoring extends to an operational Ipoh reporting mechanism. These uncertainties concern institutional implementation and monitoring scope; they do not negate the clear strategic and integrative orientation evidenced in this window.",
+            "rq1_framework_use": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "As a newly introduced initiative under the Perak Sejahtera Plan 2030, the Ipoh Doughnut Economics Action Plan therefore aims to be the overarching guiding framework to the other strategic benchmarks that Ipoh aspires to be by 2030."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The plan uses Doughnut Economics (DE) as a tool to track progress each year. Results will be mapped using the Doughnut model, which shows how well the state is balancing social, economic, political, and environmental priorities."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "adoption of DE in Ipoh provides an incentive to strengthen the collection methods and integration of data across MBI departments to produce a robust data management system that is necessary to accurately assess the city's progress within the Doughnut framework."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "Doughnut is predominantly an overarching framework for policy alignment, planning, and institutional coordination. Monitoring is a meaningful additional tendency: annual tracking is described for the state plan, while improved city data integration and assessment are proposed. This does not demonstrate an already functioning city dashboard or reporting cycle.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.93,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Under the astute leadership of the Perak State Government, Ipoh City Council with Institut Darul Ridzuan and Sunway Centre for Planetary Health, Sunway University have embarked on this challenging journey since 2023."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It is the work of many months of dedicated work and collaboration between Sunway Centre for Planetary Health, Institut Darul Ridzuan and Ipoh City Council. Numerous other agencies have also provided valuable input and contributed relevant data to support this initiative."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "State leadership, council implementation, and incorporation into the state development agenda establish government-led entry. Substantive joint preparation with the university knowledge partner and state think tank supports Collaborative as a secondary code. Grant support and external expertise do not establish primarily external introduction.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.98,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The plan is designed to enhance the social wellbeing of the people of Ipoh while ensuring that the city's development remains within its ecological boundaries."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "These efforts are mapped out in the \"Ipoh Doughnut model\" (Figure 3.5) which includes 12 social goals and 9 environmental limits."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The plan explicitly combines social wellbeing and ecological limits and describes a locally adapted model containing both social goals and environmental limits. Environmental projects receive considerable attention, but the stated policy orientation consistently integrates both dimensions.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "By preserving its natural heritage, Ipoh not only improves residents' quality of life today but also protects the environment and resources that future generations will depend on."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It looks at local hopes and global responsibilities—both social and environmental—through four key angles."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The city-specific proposals focus on residents, local ecosystems, local economic transition, and intergenerational protection. The window acknowledges global responsibilities when explaining DEAL's general methodology, but does not translate this into explicit Ipoh supply-chain, consumption-footprint, labour, or global-justice commitments. This classification concerns the supplied window only.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.92,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This includes aligning existing and potential policies, regulations, programmes, and initiatives to facilitate a green and regenerative economy against environmentally harmful practices and promote social inclusion."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "From regenerative tourism at Tasik Cermin to community-driven engagements across key themes like health, waste, and eco-tourism, we are witnessing a groundswell of energy and commitment."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Our approach builds on deep community engagements, honest reflections, and the collective desire to do better."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant prototype is government strategy and coordination through an overarching action plan. Reported community engagements and local demonstrator activity provide a meaningful Community experimental tendency. Social inclusion is integrated into the programme, but this window does not establish a dominant programme of specific equity reforms.",
+              "secondary": "Community experimental"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window supports institutional uptake through the state plan, a dedicated municipal centre and a steering committee, alongside an explicitly early demonstrator phase. The timeline records departmental approval but places mayoral adoption and final publication in 2025, without establishing their completion. Top-down entry also coexists with meaningful collaborative governance. These findings apply only to this window.",
+            "city": "Ipoh",
+            "institutional_depth": {
+              "confidence": 0.87,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "June 2022\nAdoption of Doughnut Economics in Perak Sejahtera 2030 Plan\n• Flagship Project 15: Ipoh as a Doughnut Economics City"
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Presently, the Ipoh Doughnut Economic Centre is directly under the Mayor's purview."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "These demonstrator projects are a first step in a long-term journey to make DE part of how Ipoh is planned and managed."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "June - August 2025\nTabling and adoption of the Action Plan to the Mayor\nSeptember 2025 (tentative)\nPublication of Final Action Plan"
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "Reported state-plan adoption and a dedicated centre within the mayor's administrative remit support institutional depth. Project/pilot remains a substantial additional tendency because practical application centres on demonstrators and the document acknowledges an early implementation stage. The window does not establish completed final adoption of the Action Plan or enacted regulatory changes.",
+              "secondary": "Project/pilot"
+            },
+            "researcher_review_reason": "Verify the Action Plan's adoption and implementation status: the timeline records final departmental approval in September 2024 but lists mayoral adoption and publication in 2025 without confirming completion. The ecological scope is also internally inconsistent: ocean acidification is described as immaterial to Ipoh but appears in the component table and project mappings. This inconsistency should not be interpreted as evidence of operational global responsibility.",
+            "rq1_framework_use": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Drawing inspiration from this, the Ipoh Doughnut Economics Action Plan is designed to bring together existing action plans and strategies in a collaborative manner, emphasising the strategic benchmarks that Ipoh has outlined in its Strategic Master plan towards advancing a low-carbon, community-oriented, and resilient city."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The development of the Ipoh Doughnut is thus based upon existing indicators from other local action plans and strategies such as those by the Malaysian Urban Indicators Network (MURNInets) and within the Ipoh Smart City Action Plan 2030, to demonstrate that it is possible for a small, developing city to embrace Doughnut Economics while also streamlining use of existing indicators and providing incentives for advancement in data collection methods and analysis."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Measure impact by collecting data to track results and see what works well and what can be scaled up."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The dominant use is to align existing plans, guide municipal policy and organise an implementation programme. Monitoring is a meaningful secondary tendency through indicator selection and proposed impact tracking, although the window does not demonstrate an operating dashboard or completed reporting cycle. Consultations also support development of the strategy.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Many cities and municipalities globally are beginning to explore adopting and implementing elements and principles of Doughnut Economics (DE) within their area, through a combination of top-down approach led by the local councils themselves similar to Ipoh or more grassroots initiatives."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Since then Majlis Bandaraya Ipoh, supported by Institut Darul Ridzuan and the Sunway Centre for Planetary Health (SCPH) at Sunway University, has held townhalls, workshops, peer exchanges, and mentoring sessions."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Co-Chair: Tan Sri Jemilah Mahmood (Executive Director, Sunway Centre for Planetary Health)\nCo-Chair: Mr Zamakhshari Hanipah (Ipoh City Mayor, Ipoh City Council)"
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "Entry is explicitly described as council-led and originates in a state development plan. University support, joint activities and shared steering-committee leadership establish meaningful collaboration beyond consultation alone. External support does not establish that external actors primarily introduced the framework.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To position Ipoh as a leading example of 21st-century urban development that is fair and sustainable, where economic growth respects environmental limits and social wellbeing is improved through a community-focused approach."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Ecological: Sanitary and proper waste management ensure that the disposal of waste does not degrade the environment.\nSocial: More SME inclusive policies support a more distributive economy for Ipoh. Improving SMEs access to resources and building their competitiveness, whilst ensuring a clean and healthy city and improving the community's health and wellbeing."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The vision explicitly combines environmental limits with social wellbeing, and project descriptions connect ecological protection to livelihoods, inclusion and health. This integration is sufficiently clear that a separate social or ecological secondary code is unnecessary.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.87,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Ipoh City Doughnut was designed to reflect the city's specific social needs and environmental conditions."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The study will assess the potential carbon credit value of these natural formations, ensuring their protection as part of Ipoh's heritage while continuing to provide environmental benefits and ecosystem services for the city's residents."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Regeneration theme of the Ipoh Doughnut Economics Action Plan is inspired by Glasgow's comprehensive climate action plans, and is therefore similarly motivated to use DE as a tool to reduce greenhouse gas emissions, promote renewable energy, and improve energy efficiency – all towards contributing to global efforts on addressing climate change."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "Operational priorities address local ecosystems, services, enterprises and residents. The text recognises a contribution to global climate efforts, but this does not establish responsibility for outsourced impacts, supply chains or global inequality. No substantive evidence in this window supports either outward-responsibility code; this is not a finding about the complete corpus.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.91,
+              "evidence": [
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Council can use these updated laws more effectively to support Doughnut Economics in the city's development decisions."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In Ipoh, seven demonstrator projects have been approved through a consultative process involving MBI and key stakeholders."
+                },
+                {
+                  "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To actively involve local communities—including marginalised and at-risk groups—in identifying risks, planning interventions, and implementing disaster management activities, ensuring that solutions are locally relevant and sustainable."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Municipal planning, policy alignment, administrative coordination and proposed regulatory tools dominate the governance model. Community experimental is secondary because the programme also uses demonstrators and participatory community projects. These experiments remain substantially council-led; proposed legal measures are not evidence of completed regulatory reform.",
+              "secondary": "Community experimental"
+            }
+          }
+        ],
+        "prompt_sha256": "68bb4024cba1ca2220591f0159a9bb6eab07ca5b9206fc86d0545b9316f87240",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "State-plan incorporation and municipal structures coexist with early demonstrators and uncertain final action-plan adoption. Government-led entry includes substantive collaboration; monitoring remains developmental.",
+          "city": "Ipoh",
+          "institutional_depth": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Presently, the Ipoh Doughnut Economic Centre is directly under the Mayor's purview."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "Reported state-plan adoption, a municipal centre and steering arrangements establish institutional embedding. Demonstrators retain pilot characteristics; final action-plan adoption and recurring city reporting remain unverified.",
+            "secondary": "Project/pilot"
+          },
+          "researcher_review_reason": "Verify underlying state-plan authority, final mayoral adoption, centre responsibilities and operational city monitoring. Resolve inconsistent ocean-acidification treatment without inferring outward responsibility.",
+          "rq1_framework_use": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "the Ipoh Doughnut Economics Action Plan is designed to bring together existing action plans and strategies in a collaborative manner"
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Across both documents, policy alignment and action planning dominate. Indicators and proposed tracking support emerging monitoring; workshops and portrait development contribute without displacing strategic use.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "a combination of top-down approach led by the local councils themselves similar to Ipoh"
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Explicit council-led entry and earlier state adoption resolve the collaborative-first interpretation. Joint preparation, workshops and steering leadership establish collaboration; grant support does not establish external introduction.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "enhance the social wellbeing of the people of Ipoh while ensuring that the city's development remains within its ecological boundaries."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "Both documents explicitly integrate social wellbeing and ecological limits through the local model, paired project impacts, inclusion, livelihoods, resilience and environmental protection.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Ipoh City Doughnut was designed to reflect the city's specific social needs and environmental conditions."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "City-specific commitments prioritise residents and local ecosystems. General global-responsibility methodology and climate contributions lack substantive supply-chain, outsourced-impact or global-justice commitments across the supplied reports.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C19D02] Ipoh Doughnut Economy - A City Portrait in Action",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In Ipoh, seven demonstrator projects have been approved through a consultative process involving MBI and key stakeholders."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Government planning, coordination and implementation arrangements dominate. Consultative demonstrators and community projects sustain experimentation; inclusion goals do not establish equity reform as the principal mechanism.",
+            "secondary": "Community experimental"
+          }
+        }
+      }
+    ]
+  }
+}

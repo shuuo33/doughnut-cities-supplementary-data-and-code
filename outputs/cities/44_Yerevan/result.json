@@ -1,0 +1,1061 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "A municipally connected pilot combines diagnostic work with strategic ambitions. Mandatory strategic reference, permanent advisory arrangements, and operational global responsibility remain unverified.",
+  "city": "Yerevan",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Yerevan City Portrait becomes mandatory reference point for all municipal strategies"
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Portrait development and funded project arrangements support pilot depth. Mandatory strategic reference and permanent advisory structures remain prospective; neither source verifies durable municipal embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify municipal adoption, implementation of advisory arrangements, and operational global responsibilities; distinguish Doughnut-specific integration from broader disaster risk management and service reforms.",
+  "rq1_framework_use": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Identification and selection of the ‘tipping points’ along the City\nPortrait dimensions"
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The portrait diagnoses conditions and intervention points. Strategic decision support is substantial but largely intended; participation supports diagnosis, while indicators do not establish recurring city monitoring.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Project will be implemented by UNDP in Direct Implementation Modality (DIM)"
+      }
+    ],
+    "primary": "Externally introduced",
+    "rationale": "Explicit UNDP implementation and proposed DEAL/C40 methodology clarify external entry. Municipal partnership, board participation, and stakeholder co-design establish a substantial collaborative tendency.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "examining the extent to which the needs of people are met without overshooting Earth’s ecological ceiling."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Both sources explicitly integrate social needs and ecological limits. Gender, inclusion, and service activities support a social secondary tendency; detailed local environmental targets remain significant.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Through combining local aspirations with global responsibility - both social and ecological"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Detailed portrait applications and interventions prioritise local conditions. Explicit global responsibility framing warrants secondary coding, but external footprints, supply chains, and global justice measures remain unspecified.",
+    "secondary": "Global responsibility"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "ensuring that City Portrait is fully embraced and used as a tool for informed policymaking and more networked city development."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The portrait primarily informs municipal policy and recovery planning. Gender-responsive service reform supports equity reform; participatory experimentation contributes without dominating. Institutional realization remains unverified.",
+    "secondary": "Equity reform"
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "f3b87dda43ce047bf01d5f928e9fc74e22ea7ca9fab733ac13a1929dfce887d9",
+    "body_sha256": "bd67cc47402288f0b5dfab39cdce7c64145ece597e9568ebaa2c6ba3f3e03fbe",
+    "body_chars": 73114,
+    "covered_chars": 73114,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 2,
+    "window_count": 3,
+    "windows": [
+      {
+        "document_id": "C44D01",
+        "window": 1,
+        "start": 0,
+        "end": 9689,
+        "chars": 9689,
+        "text_sha256": "d3aefa3bddf15b8a710d4a63d6e2f8a333d5c7a4d72a147db5d760eef1d05128",
+        "prompt_sha256": "4ad6a37bb4ac28fa5a093a9e2e59802fc987b19659509f55a100c697d4094b75",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window documents a city portrait and participatory diagnosis alongside a stated ambition to make the portrait mandatory for municipal strategies. It does not establish whether that requirement has been formally adopted or implemented. Reported institutional integration of disaster risk management cannot automatically be attributed to Doughnut adoption.",
+          "city": "Yerevan",
+          "institutional_depth": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Step 2. Yerevan City Portrait \nCo-designing with key stakeholders, defining city targets & highlighting success measurement indicators"
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Step 3. Anchoring Yerevan’s development on Yerevan City Portrait \nCapacity building for Municipality staff \nYerevan City Portrait becomes mandatory reference point for all municipal strategies"
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The city portrait, stakeholder co-design and exploratory targets support project-level uptake. The Step 3 wording indicates intended institutional embedding, but this window supplies no adoption instrument or implementation evidence confirming a mandatory requirement. Institutional/governance depth therefore remains unresolved.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Assess subsequent windows for formal adoption and implementation of the City Portrait as a mandatory strategic reference, and for evidence distinguishing Doughnut-specific governance integration from the accompanying disaster risk management programme. These codes apply only to the supplied window.",
+          "rq1_framework_use": {
+            "confidence": 0.85,
+            "evidence": [
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Downscaling the Doughnut on Yerevan: City Portrait"
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "City snapshot: As of 2017, the situation of green spaces in Yerevan is represented by the typical ratio per inhabitant, which is currently 7.6 m2 and is lower than the minimum value recommended by the World Health Organization, which is 9 m2."
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Step 3. Anchoring Yerevan’s development on Yerevan City Portrait \nCapacity building for Municipality staff \nYerevan City Portrait becomes mandatory reference point for all municipal strategies"
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Citizen engagement: “Where would you like to see Yerevan in 5-10 years?”"
+              }
+            ],
+            "primary": "Diagnostic",
+            "rationale": "The most developed application is a city portrait identifying local conditions, shortfalls and targets through city snapshots. Strategic use is a meaningful additional tendency because the portrait is linked to municipal development and a proposed mandatory role across strategies. Citizen engagement contributes to the diagnosis. Indicators and baseline measurements alone do not establish recurring monitoring.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.85,
+            "evidence": [
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Co-designing with key stakeholders, defining city targets & highlighting success measurement indicators"
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Building on Municipality’s 5-year strategic development plan"
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "UNDP initiated a dialogue with the Yerevan municipality and relevant city stakeholders and Urban Risk Management and Resilience Strategy was presented and the directions for its localization and mainstreaming agreed."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "Stakeholder co-design, citizen engagement and connections to municipal planning support collaborative entry. UNDP's initiating role in the associated resilience work supports an externally introduced tendency, although the window does not explicitly establish that UNDP alone introduced the Doughnut framework.",
+            "secondary": "Externally introduced"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Between these two sets of boundaries lies a doughnut-shaped space that is both ecologically safe and socially just: a space in which humanity can thrive."
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Inclusive City for Everyone\nConvenient for the elderly\nChild-friendly\nAccessible for people with physical and mental disabilities\nTourist-friendly"
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "City target: The air in Yerevan is clean, does not exceed pollution limit level."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The framework explicitly combines social justice and ecological safety, and its city-level application includes inclusion, health, housing and equity alongside environmental targets. The detailed ecological lens gives ecological concerns additional prominence in this window without displacing the integrative orientation.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Lens 2: Local Ecological What would it mean for Yerevan to thrive within its natural habitat?"
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To work like nature: Yerevan can provide collection and management of secondary materials, which absorb the nutrients from the local materials and bring them back to industrial use or local ecosystem."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The substantive city evidence concerns residents, local services, local ecosystems and local material management. General planetary-boundary language and sustainable consumption targets do not establish attention to external footprints, supply-chain impacts or global justice. This judgement is restricted to the window.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.81,
+            "evidence": [
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Step 1. Yerevan City Selfie\nBuilding on Municipality’s 5-year strategic development plan"
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Yerevan City Portrait becomes mandatory reference point for all municipal strategies"
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Citizen engagement: “Where would you like to see Yerevan in 5-10 years?”"
+              },
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Co-designing with key stakeholders, defining city targets & highlighting success measurement indicators"
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The proposed governance role centres on connecting a diagnostic portrait to municipal development, targets and cross-strategy direction. Participatory visioning and stakeholder co-design provide a meaningful community experimental tendency. This prototype describes the documented direction of use and does not imply confirmed institutional embedding.",
+            "secondary": "Community experimental"
+          }
+        }
+      },
+      {
+        "document_id": "C44D02",
+        "window": 2,
+        "start": 0,
+        "end": 44832,
+        "chars": 44832,
+        "text_sha256": "74d966bb8b35a0e73380aba559d293e458f92ad44a1070ef93083e56c182faad",
+        "prompt_sha256": "ad3f0b16c98f7ae3e9b80d1bf3b50b46992a831a35a8e1af50fd9f0124414ab0",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window documents a prospective UNDP project linking a City Portrait to municipal policymaking and service redesign. It supports intended strategic use and explicit global responsibility framing, but does not establish completed municipal endorsement, durable institutional embedding, or operational measures addressing impacts beyond Yerevan.",
+          "city": "Yerevan",
+          "institutional_depth": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "South-South cooperation with other countries in the region and beyond will be explored around the pilot application/downscaling of Doughnut economics model at city level and emerging results and impact for COVID-19 recovery at city level."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The project will establish cooperation with Doughnut Economics Action Lab and C40 Cities as part of the Thriving Cities Initiative (TCI) to downscale the doughnut at Yerevan city level as a new economic model for more systemic urban development."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Advisory Council adjunct to the Yerevan municipality, which will become a permanent advisory body."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The substantive evidence establishes a planned City Portrait pilot with implementation activities and anticipated governance links. Municipal endorsement and a permanent advisory body are prospective commitments; this window does not verify their realization or the embedding of Doughnut Economics in recurring municipal governance.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Review is needed to distinguish planned uptake from achieved institutionalization and to assess whether explicit global responsibility language becomes operational. These uncertainties concern this window only; missing implementation evidence does not establish absence elsewhere in the corpus.",
+          "rq1_framework_use": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Downscaling the doughnut model to the city level means translating it into a tool for city-level holistic thinking and decision-making, while recognizing cities' very diverse realities."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The methodology will look at urban development through the underlying dimensions of the doughnut, highlighting how those issues show up in the city; what kinds of policies or actions could help tackle the issue; and how is the given dimension interrelated with others."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The project will thus dive deeper along the selected lines to co-design solutions and services by building therein the insights gained from the policy design process, thus translating them into more data-driven and systemic policy approaches for city recovery."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The dominant intended use is to guide municipal decisions, recovery policy, and service redesign. Diagnostic use is a substantial additional tendency: the City Portrait identifies interconnected issues and intervention points. These are planned uses, rather than demonstrated completed applications. Project output indicators do not establish Doughnut-based monitoring of city performance.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Project will be implemented by UNDP in Direct Implementation Modality (DIM): the Country Office will be responsible for the overall project implementation and will provide progress updates to the Rapid Financing Facility, as required."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The project will establish new partnerships with Doughnut Economics Action Lab and C40 Cities as part of the Thriving Cities Initiative to design and implement the City portrait methodology for Yerevan city, thus establishing ties with the 'C40 cities and mayors' initiative."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The project will build upon the established successful cooperation with the Yerevan Municipality as the primary partner and beneficiary of the project in its role as the local government and administration responsible for the overall city development, including immediate, mid-term and long-term urban planning and service delivery. The municipality will be part of the Project Board."
+              }
+            ],
+            "primary": "Externally introduced",
+            "rationale": "UNDP implementation and the proposed introduction of DEAL/C40 methodology make external introduction dominant. Collaborative entry is also meaningful because the municipality is a substantive implementation partner with a Project Board role, alongside external expert organizations.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Doughnut Economics Model of social and planetary boundaries has come to play an important role in this regard by examining the extent to which the needs of people are met without overshooting Earth’s ecological ceiling."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Based on the City Portrait findings, the project will identify the 'tipping points' which could have triggering effect on the transformation of the system as a whole once re-designed, towards a greener and more inclusive recovery."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To address this, the project will work with the Yerevan municipality to establish gender analysis system for sex-age disaggregated data collection that will advise the municipality in development of more gender sensitive projects and services."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The Doughnut framing explicitly integrates meeting social needs with ecological limits, and the intervention seeks both greener and more inclusive recovery. A meaningful additional social-foundation emphasis appears in gender analysis, vulnerable groups, and equitable municipal services.",
+            "secondary": "Social-foundation oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.82,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Through combining local aspirations with global responsibility - both social and ecological, the City Portrait methodology objective is to give policymakers a holistic perspective and direct towards a networked economic model for city development."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The City Portrait methodology will be used putting at the core the question of \"How can the city be a home to thriving people, in a thriving place, whilst respecting the wellbeing of all people, and the health of the whole planet?\"."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "With the City Portrait analysis and identification of the 'tipping points' for more catalytic change, the project will further focus on redesigning services in those targeted dimensions to strengthen the resilience and ensure uninterrupted service delivery during crisis and in post-COVID-19 period."
+              }
+            ],
+            "primary": "Global responsibility",
+            "rationale": "The proposed city methodology explicitly connects local aspirations to global social and ecological responsibility. This supports a framing-level code, with limited confidence about operational depth: the window specifies no concrete global justice, labour, procurement, or outsourced-impact measures. Local service resilience remains a substantial parallel focus.",
+            "secondary": "Local inward focus"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It will capitalise on the strong partnership with the Yerevan Municipality established particularly in the fields of sustainable urban development, green urban lighting, energy efficiency, smart city interventions and other innovative city solutions for citizen engagement and improved service delivery, thus maximizing the impact of suggested interventions and ensuring that City Portrait is fully embraced and used as a tool for informed policymaking and more networked city development."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To ensure inclusion of the perspectives and participation of groups underrepresented in local decision-making, the Project will support the formation and capacity development of an Advisory Council adjunct to the Yerevan municipality to dwell on aspects related to gender equality, women and youth issues, vulnerable groups and others."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The proposed Doughnut application primarily supports municipal policy direction, decision tools, and coordinated service transformation. Equity reform is a meaningful secondary tendency through gender-responsive services and institutional channels for underrepresented groups. Global responsibility is explicit in the framing but does not dominate the specified governance interventions.",
+            "secondary": "Equity reform"
+          }
+        }
+      },
+      {
+        "document_id": "C44D02",
+        "window": 3,
+        "start": 44590,
+        "end": 63425,
+        "chars": 18835,
+        "text_sha256": "c945c3ee691690ae0e2a03ca9824295b2dbcc6cdebb7000379f59e879020d064",
+        "prompt_sha256": "06402516952ac89d31fe874d3b8246727cda322b79d0ea15c3716146cf3b1daf",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window documents a funded, municipally connected UNDP project with planned governance arrangements. It supports project-level application of Doughnut Economics, but does not establish completed municipal endorsement or durable institutional embedding. Results-framework entries describe targets and should not be treated as verified achievements.",
+          "city": "Yerevan",
+          "institutional_depth": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "1.1 Adaptation and application of City Portrait methodology based on\nDoughnut economics"
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The project will be managed by the Project Board at the highest level, composed of representatives from the key national beneficiaries, including the Yerevan Municipality and MTAI, representatives of the Project Executive (UNDP) and Project Supplier (UNDP)."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Risk: lack of motivation at  the Municipality to form an Advisory Council"
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The work plan explicitly funds a City Portrait application within a time-bounded project, supported by project management and a proposed municipal advisory mechanism. These arrangements demonstrate organised project activity, while future-tense commitments and the stated municipal-motivation risk limit claims of established institutional uptake. Project budgeting and reporting do not by themselves demonstrate incorporation into recurring municipal governance.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Coding is restricted to window 3/3. Municipal endorsement and advisory structures appear as planned results rather than verified accomplishments. The link between the Doughnut component and wider service reforms is plausible within the project but incompletely specified. Ecological content and outward responsibility receive little substantive elaboration in this window.",
+          "rq1_framework_use": {
+            "confidence": 0.79,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "1.1 Adaptation and application of City Portrait methodology based on\nDoughnut economics"
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "1.2 Identification and selection of the ‘tipping points’ along the City\nPortrait dimensions"
+              }
+            ],
+            "primary": "Diagnostic",
+            "rationale": "The clearest direct use of Doughnut Economics is preparation of a City Portrait and identification of intervention points across its dimensions. Selecting tipping points for city recovery adds a strategic tendency, but the window does not demonstrate adoption of a Doughnut-based municipal strategy or decision rule. Generic project monitoring is not evidence of Doughnut-based city performance monitoring.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This project will be implemented by UNDP (“Implementing Partner”)"
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "1.2. Number of partnerships established for  downscaling the Doughnut Economic Model (DEAL, C40 cities, Yerevan municipality)"
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The project will be managed by the Project Board at the highest level, composed of representatives from the key national beneficiaries, including the Yerevan Municipality and MTAI, representatives of the Project Executive (UNDP) and Project Supplier (UNDP)."
+              }
+            ],
+            "primary": "Externally introduced",
+            "rationale": "UNDP implementation, external partnerships for downscaling the model, and the externally organised project structure support externally introduced uptake. Joint municipal and UNDP representation on the planned project board supports a meaningful collaborative tendency, although implementation of the proposed partnerships is not verified here.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "1.3. Advisory Council on gender equality,\nwomen & youth issues established adjunct to the Municipality"
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "2.3 Establishment of gender analysis    system at the Yerevan Municipality"
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "3.2.      User research on gender-\ndifferentiated potential impact of planned services"
+              }
+            ],
+            "primary": "Social-foundation oriented",
+            "rationale": "The substantive activities emphasise gender equality, women and youth, differentiated service impacts, and municipal service improvement. These support a social-foundation orientation for this window. References to green recovery and generic social and environmental safeguards do not sufficiently establish an explicit integration of social foundations with ecological ceilings.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.72,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "2.3 Establishment of gender analysis    system at the Yerevan Municipality"
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "3.3.      Optimization and redesign of\nthe selected two municipal services, incl. capacity development"
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The specified interventions concern municipal services, local administrative capacity, and gender inclusion in Yerevan. This supports a local focus within the supplied window. International partners and contractual safeguards do not establish responsibility for external footprints, supply chains, or global inequality. This finding does not imply that such responsibilities are absent elsewhere in the corpus.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.73,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "1.2 Identification and selection of the ‘tipping points’ along the City\nPortrait dimensions"
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The project Board will convene at least once a year and be responsible for decision making on proposals and recommendations coming from any of its members."
+              },
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The WEGE Programme Management will provide advisory support, oversight and quality assurance on gender dimension of the project."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The planned portrait-to-intervention process and municipal involvement in project decision making position Doughnut Economics as an input to recovery planning and policy coordination. Gender-focused advisory arrangements and service reform add an equity-reform tendency. These classifications describe the intended project direction; the window does not establish a mature strategic governance system or prove that all service reforms derive directly from the Doughnut framework.",
+            "secondary": "Equity reform"
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window documents a city portrait and participatory diagnosis alongside a stated ambition to make the portrait mandatory for municipal strategies. It does not establish whether that requirement has been formally adopted or implemented. Reported institutional integration of disaster risk management cannot automatically be attributed to Doughnut adoption.",
+            "city": "Yerevan",
+            "institutional_depth": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Step 2. Yerevan City Portrait \nCo-designing with key stakeholders, defining city targets & highlighting success measurement indicators"
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Step 3. Anchoring Yerevan’s development on Yerevan City Portrait \nCapacity building for Municipality staff \nYerevan City Portrait becomes mandatory reference point for all municipal strategies"
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The city portrait, stakeholder co-design and exploratory targets support project-level uptake. The Step 3 wording indicates intended institutional embedding, but this window supplies no adoption instrument or implementation evidence confirming a mandatory requirement. Institutional/governance depth therefore remains unresolved.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Assess subsequent windows for formal adoption and implementation of the City Portrait as a mandatory strategic reference, and for evidence distinguishing Doughnut-specific governance integration from the accompanying disaster risk management programme. These codes apply only to the supplied window.",
+            "rq1_framework_use": {
+              "confidence": 0.85,
+              "evidence": [
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Downscaling the Doughnut on Yerevan: City Portrait"
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "City snapshot: As of 2017, the situation of green spaces in Yerevan is represented by the typical ratio per inhabitant, which is currently 7.6 m2 and is lower than the minimum value recommended by the World Health Organization, which is 9 m2."
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Step 3. Anchoring Yerevan’s development on Yerevan City Portrait \nCapacity building for Municipality staff \nYerevan City Portrait becomes mandatory reference point for all municipal strategies"
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Citizen engagement: “Where would you like to see Yerevan in 5-10 years?”"
+                }
+              ],
+              "primary": "Diagnostic",
+              "rationale": "The most developed application is a city portrait identifying local conditions, shortfalls and targets through city snapshots. Strategic use is a meaningful additional tendency because the portrait is linked to municipal development and a proposed mandatory role across strategies. Citizen engagement contributes to the diagnosis. Indicators and baseline measurements alone do not establish recurring monitoring.",
+              "secondary": "Strategic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.85,
+              "evidence": [
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Co-designing with key stakeholders, defining city targets & highlighting success measurement indicators"
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Building on Municipality’s 5-year strategic development plan"
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "UNDP initiated a dialogue with the Yerevan municipality and relevant city stakeholders and Urban Risk Management and Resilience Strategy was presented and the directions for its localization and mainstreaming agreed."
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "Stakeholder co-design, citizen engagement and connections to municipal planning support collaborative entry. UNDP's initiating role in the associated resilience work supports an externally introduced tendency, although the window does not explicitly establish that UNDP alone introduced the Doughnut framework.",
+              "secondary": "Externally introduced"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Between these two sets of boundaries lies a doughnut-shaped space that is both ecologically safe and socially just: a space in which humanity can thrive."
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Inclusive City for Everyone\nConvenient for the elderly\nChild-friendly\nAccessible for people with physical and mental disabilities\nTourist-friendly"
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "City target: The air in Yerevan is clean, does not exceed pollution limit level."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The framework explicitly combines social justice and ecological safety, and its city-level application includes inclusion, health, housing and equity alongside environmental targets. The detailed ecological lens gives ecological concerns additional prominence in this window without displacing the integrative orientation.",
+              "secondary": "Ecological-ceiling oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.91,
+              "evidence": [
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Lens 2: Local Ecological What would it mean for Yerevan to thrive within its natural habitat?"
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To work like nature: Yerevan can provide collection and management of secondary materials, which absorb the nutrients from the local materials and bring them back to industrial use or local ecosystem."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The substantive city evidence concerns residents, local services, local ecosystems and local material management. General planetary-boundary language and sustainable consumption targets do not establish attention to external footprints, supply-chain impacts or global justice. This judgement is restricted to the window.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.81,
+              "evidence": [
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Step 1. Yerevan City Selfie\nBuilding on Municipality’s 5-year strategic development plan"
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Yerevan City Portrait becomes mandatory reference point for all municipal strategies"
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Citizen engagement: “Where would you like to see Yerevan in 5-10 years?”"
+                },
+                {
+                  "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Co-designing with key stakeholders, defining city targets & highlighting success measurement indicators"
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The proposed governance role centres on connecting a diagnostic portrait to municipal development, targets and cross-strategy direction. Participatory visioning and stakeholder co-design provide a meaningful community experimental tendency. This prototype describes the documented direction of use and does not imply confirmed institutional embedding.",
+              "secondary": "Community experimental"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window documents a prospective UNDP project linking a City Portrait to municipal policymaking and service redesign. It supports intended strategic use and explicit global responsibility framing, but does not establish completed municipal endorsement, durable institutional embedding, or operational measures addressing impacts beyond Yerevan.",
+            "city": "Yerevan",
+            "institutional_depth": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "South-South cooperation with other countries in the region and beyond will be explored around the pilot application/downscaling of Doughnut economics model at city level and emerging results and impact for COVID-19 recovery at city level."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The project will establish cooperation with Doughnut Economics Action Lab and C40 Cities as part of the Thriving Cities Initiative (TCI) to downscale the doughnut at Yerevan city level as a new economic model for more systemic urban development."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Advisory Council adjunct to the Yerevan municipality, which will become a permanent advisory body."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The substantive evidence establishes a planned City Portrait pilot with implementation activities and anticipated governance links. Municipal endorsement and a permanent advisory body are prospective commitments; this window does not verify their realization or the embedding of Doughnut Economics in recurring municipal governance.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Review is needed to distinguish planned uptake from achieved institutionalization and to assess whether explicit global responsibility language becomes operational. These uncertainties concern this window only; missing implementation evidence does not establish absence elsewhere in the corpus.",
+            "rq1_framework_use": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Downscaling the doughnut model to the city level means translating it into a tool for city-level holistic thinking and decision-making, while recognizing cities' very diverse realities."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The methodology will look at urban development through the underlying dimensions of the doughnut, highlighting how those issues show up in the city; what kinds of policies or actions could help tackle the issue; and how is the given dimension interrelated with others."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The project will thus dive deeper along the selected lines to co-design solutions and services by building therein the insights gained from the policy design process, thus translating them into more data-driven and systemic policy approaches for city recovery."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The dominant intended use is to guide municipal decisions, recovery policy, and service redesign. Diagnostic use is a substantial additional tendency: the City Portrait identifies interconnected issues and intervention points. These are planned uses, rather than demonstrated completed applications. Project output indicators do not establish Doughnut-based monitoring of city performance.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Project will be implemented by UNDP in Direct Implementation Modality (DIM): the Country Office will be responsible for the overall project implementation and will provide progress updates to the Rapid Financing Facility, as required."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The project will establish new partnerships with Doughnut Economics Action Lab and C40 Cities as part of the Thriving Cities Initiative to design and implement the City portrait methodology for Yerevan city, thus establishing ties with the 'C40 cities and mayors' initiative."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The project will build upon the established successful cooperation with the Yerevan Municipality as the primary partner and beneficiary of the project in its role as the local government and administration responsible for the overall city development, including immediate, mid-term and long-term urban planning and service delivery. The municipality will be part of the Project Board."
+                }
+              ],
+              "primary": "Externally introduced",
+              "rationale": "UNDP implementation and the proposed introduction of DEAL/C40 methodology make external introduction dominant. Collaborative entry is also meaningful because the municipality is a substantive implementation partner with a Project Board role, alongside external expert organizations.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Doughnut Economics Model of social and planetary boundaries has come to play an important role in this regard by examining the extent to which the needs of people are met without overshooting Earth’s ecological ceiling."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Based on the City Portrait findings, the project will identify the 'tipping points' which could have triggering effect on the transformation of the system as a whole once re-designed, towards a greener and more inclusive recovery."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To address this, the project will work with the Yerevan municipality to establish gender analysis system for sex-age disaggregated data collection that will advise the municipality in development of more gender sensitive projects and services."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The Doughnut framing explicitly integrates meeting social needs with ecological limits, and the intervention seeks both greener and more inclusive recovery. A meaningful additional social-foundation emphasis appears in gender analysis, vulnerable groups, and equitable municipal services.",
+              "secondary": "Social-foundation oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.82,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Through combining local aspirations with global responsibility - both social and ecological, the City Portrait methodology objective is to give policymakers a holistic perspective and direct towards a networked economic model for city development."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The City Portrait methodology will be used putting at the core the question of \"How can the city be a home to thriving people, in a thriving place, whilst respecting the wellbeing of all people, and the health of the whole planet?\"."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "With the City Portrait analysis and identification of the 'tipping points' for more catalytic change, the project will further focus on redesigning services in those targeted dimensions to strengthen the resilience and ensure uninterrupted service delivery during crisis and in post-COVID-19 period."
+                }
+              ],
+              "primary": "Global responsibility",
+              "rationale": "The proposed city methodology explicitly connects local aspirations to global social and ecological responsibility. This supports a framing-level code, with limited confidence about operational depth: the window specifies no concrete global justice, labour, procurement, or outsourced-impact measures. Local service resilience remains a substantial parallel focus.",
+              "secondary": "Local inward focus"
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It will capitalise on the strong partnership with the Yerevan Municipality established particularly in the fields of sustainable urban development, green urban lighting, energy efficiency, smart city interventions and other innovative city solutions for citizen engagement and improved service delivery, thus maximizing the impact of suggested interventions and ensuring that City Portrait is fully embraced and used as a tool for informed policymaking and more networked city development."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To ensure inclusion of the perspectives and participation of groups underrepresented in local decision-making, the Project will support the formation and capacity development of an Advisory Council adjunct to the Yerevan municipality to dwell on aspects related to gender equality, women and youth issues, vulnerable groups and others."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The proposed Doughnut application primarily supports municipal policy direction, decision tools, and coordinated service transformation. Equity reform is a meaningful secondary tendency through gender-responsive services and institutional channels for underrepresented groups. Global responsibility is explicit in the framing but does not dominate the specified governance interventions.",
+              "secondary": "Equity reform"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window documents a funded, municipally connected UNDP project with planned governance arrangements. It supports project-level application of Doughnut Economics, but does not establish completed municipal endorsement or durable institutional embedding. Results-framework entries describe targets and should not be treated as verified achievements.",
+            "city": "Yerevan",
+            "institutional_depth": {
+              "confidence": 0.91,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "1.1 Adaptation and application of City Portrait methodology based on\nDoughnut economics"
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The project will be managed by the Project Board at the highest level, composed of representatives from the key national beneficiaries, including the Yerevan Municipality and MTAI, representatives of the Project Executive (UNDP) and Project Supplier (UNDP)."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Risk: lack of motivation at  the Municipality to form an Advisory Council"
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The work plan explicitly funds a City Portrait application within a time-bounded project, supported by project management and a proposed municipal advisory mechanism. These arrangements demonstrate organised project activity, while future-tense commitments and the stated municipal-motivation risk limit claims of established institutional uptake. Project budgeting and reporting do not by themselves demonstrate incorporation into recurring municipal governance.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Coding is restricted to window 3/3. Municipal endorsement and advisory structures appear as planned results rather than verified accomplishments. The link between the Doughnut component and wider service reforms is plausible within the project but incompletely specified. Ecological content and outward responsibility receive little substantive elaboration in this window.",
+            "rq1_framework_use": {
+              "confidence": 0.79,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "1.1 Adaptation and application of City Portrait methodology based on\nDoughnut economics"
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "1.2 Identification and selection of the ‘tipping points’ along the City\nPortrait dimensions"
+                }
+              ],
+              "primary": "Diagnostic",
+              "rationale": "The clearest direct use of Doughnut Economics is preparation of a City Portrait and identification of intervention points across its dimensions. Selecting tipping points for city recovery adds a strategic tendency, but the window does not demonstrate adoption of a Doughnut-based municipal strategy or decision rule. Generic project monitoring is not evidence of Doughnut-based city performance monitoring.",
+              "secondary": "Strategic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.93,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This project will be implemented by UNDP (“Implementing Partner”)"
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "1.2. Number of partnerships established for  downscaling the Doughnut Economic Model (DEAL, C40 cities, Yerevan municipality)"
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The project will be managed by the Project Board at the highest level, composed of representatives from the key national beneficiaries, including the Yerevan Municipality and MTAI, representatives of the Project Executive (UNDP) and Project Supplier (UNDP)."
+                }
+              ],
+              "primary": "Externally introduced",
+              "rationale": "UNDP implementation, external partnerships for downscaling the model, and the externally organised project structure support externally introduced uptake. Joint municipal and UNDP representation on the planned project board supports a meaningful collaborative tendency, although implementation of the proposed partnerships is not verified here.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.8,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "1.3. Advisory Council on gender equality,\nwomen & youth issues established adjunct to the Municipality"
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "2.3 Establishment of gender analysis    system at the Yerevan Municipality"
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "3.2.      User research on gender-\ndifferentiated potential impact of planned services"
+                }
+              ],
+              "primary": "Social-foundation oriented",
+              "rationale": "The substantive activities emphasise gender equality, women and youth, differentiated service impacts, and municipal service improvement. These support a social-foundation orientation for this window. References to green recovery and generic social and environmental safeguards do not sufficiently establish an explicit integration of social foundations with ecological ceilings.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.72,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "2.3 Establishment of gender analysis    system at the Yerevan Municipality"
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "3.3.      Optimization and redesign of\nthe selected two municipal services, incl. capacity development"
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The specified interventions concern municipal services, local administrative capacity, and gender inclusion in Yerevan. This supports a local focus within the supplied window. International partners and contractual safeguards do not establish responsibility for external footprints, supply chains, or global inequality. This finding does not imply that such responsibilities are absent elsewhere in the corpus.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.73,
+              "evidence": [
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "1.2 Identification and selection of the ‘tipping points’ along the City\nPortrait dimensions"
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The project Board will convene at least once a year and be responsible for decision making on proposals and recommendations coming from any of its members."
+                },
+                {
+                  "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The WEGE Programme Management will provide advisory support, oversight and quality assurance on gender dimension of the project."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The planned portrait-to-intervention process and municipal involvement in project decision making position Doughnut Economics as an input to recovery planning and policy coordination. Gender-focused advisory arrangements and service reform add an equity-reform tendency. These classifications describe the intended project direction; the window does not establish a mature strategic governance system or prove that all service reforms derive directly from the Doughnut framework.",
+              "secondary": "Equity reform"
+            }
+          }
+        ],
+        "prompt_sha256": "10f506028d2dee3d3ab6c1aa0dd6177d6d4338f928744fee1ef5da02bee0a87d",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "A municipally connected pilot combines diagnostic work with strategic ambitions. Mandatory strategic reference, permanent advisory arrangements, and operational global responsibility remain unverified.",
+          "city": "Yerevan",
+          "institutional_depth": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C44D01] Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Yerevan City Portrait becomes mandatory reference point for all municipal strategies"
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "Portrait development and funded project arrangements support pilot depth. Mandatory strategic reference and permanent advisory structures remain prospective; neither source verifies durable municipal embedding.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Verify municipal adoption, implementation of advisory arrangements, and operational global responsibilities; distinguish Doughnut-specific integration from broader disaster risk management and service reforms.",
+          "rq1_framework_use": {
+            "confidence": 0.87,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Identification and selection of the ‘tipping points’ along the City\nPortrait dimensions"
+              }
+            ],
+            "primary": "Diagnostic",
+            "rationale": "The portrait diagnoses conditions and intervention points. Strategic decision support is substantial but largely intended; participation supports diagnosis, while indicators do not establish recurring city monitoring.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Project will be implemented by UNDP in Direct Implementation Modality (DIM)"
+              }
+            ],
+            "primary": "Externally introduced",
+            "rationale": "Explicit UNDP implementation and proposed DEAL/C40 methodology clarify external entry. Municipal partnership, board participation, and stakeholder co-design establish a substantial collaborative tendency.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "examining the extent to which the needs of people are met without overshooting Earth’s ecological ceiling."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "Both sources explicitly integrate social needs and ecological limits. Gender, inclusion, and service activities support a social secondary tendency; detailed local environmental targets remain significant.",
+            "secondary": "Social-foundation oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Through combining local aspirations with global responsibility - both social and ecological"
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "Detailed portrait applications and interventions prioritise local conditions. Explicit global responsibility framing warrants secondary coding, but external footprints, supply chains, and global justice measures remain unspecified.",
+            "secondary": "Global responsibility"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C44D02] Yerevan 2.0: Towards More Inclusive and Greener Recovery",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "ensuring that City Portrait is fully embraced and used as a tool for informed policymaking and more networked city development."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The portrait primarily informs municipal policy and recovery planning. Gender-responsive service reform supports equity reform; participatory experimentation contributes without dominating. Institutional realization remains unverified.",
+            "secondary": "Equity reform"
+          }
+        }
+      }
+    ]
+  }
+}

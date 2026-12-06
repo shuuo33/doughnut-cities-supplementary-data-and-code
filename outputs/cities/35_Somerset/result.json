@@ -1,0 +1,215 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The document treats circular and Doughnut economics as interchangeable within a roads decarbonisation pilot. It supports provisional coding of sector-specific use, but does not establish a distinct Doughnut methodology or citywide uptake.",
+  "city": "Somerset",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We’re working with Cornwall and Hampshire County councils as part of the ‘Wessex Net Zero Corridors Live Lab’ partnership to deliver an innovative project that seeks to decarbonise the maintenance of local roads."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The evidenced activity is a named Live Lab project. The post provides no evidence of embedding Doughnut economics in formal strategy, budgets, procurement rules, or recurring accountability mechanisms.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The only source is a brief, low-relevance government post. Its conflation of circular and Doughnut economics and limited description of implementation leave the framework-use and governance-prototype classifications provisional.",
+  "rq1_framework_use": {
+    "confidence": 0.66,
+    "evidence": [
+      {
+        "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Known as ‘Wessex Live Labs 2’, the project aims to create the UK’s first net-zero emission roads and integral to these aims is the use of circular or ‘doughnut’ economics to carefully balance the impact on our environment and communities."
+      },
+      {
+        "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This includes transforming the materials and products we use, plants we use, how we deliver services and where and when we deliver them to have the best impact on our world around us."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The framework is presented as guiding changes in road maintenance materials and service delivery. This supports a provisional strategic-use code at project level, although no specific decision tool or formal planning process is described.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We’re working with Cornwall and Hampshire County councils as part of the ‘Wessex Net Zero Corridors Live Lab’ partnership to deliver an innovative project that seeks to decarbonise the maintenance of local roads."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The documented entry is through Somerset Council and an inter-council project. Cooperation between public authorities alone does not establish the codebook’s collaborative mode involving civic, academic, social, or expert actors.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We’re working with Cornwall and Hampshire County councils as part of the ‘Wessex Net Zero Corridors Live Lab’ partnership to deliver an innovative project that seeks to decarbonise the maintenance of local roads."
+      },
+      {
+        "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Known as ‘Wessex Live Labs 2’, the project aims to create the UK’s first net-zero emission roads and integral to these aims is the use of circular or ‘doughnut’ economics to carefully balance the impact on our environment and communities."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Decarbonisation and net-zero roads dominate the stated objectives. The explicit balancing of environmental and community impacts supplies a meaningful integrative tendency, although social needs and outcomes are not specified.",
+    "secondary": "Balanced-integrative"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.74,
+    "evidence": [
+      {
+        "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We’re working with Cornwall and Hampshire County councils as part of the ‘Wessex Net Zero Corridors Live Lab’ partnership to deliver an innovative project that seeks to decarbonise the maintenance of local roads."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The stated focus is local road maintenance and environmental and community impacts within the participating areas. References to changing materials do not explicitly establish external footprints, supply-chain responsibility, or global justice.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This includes transforming the materials and products we use, plants we use, how we deliver services and where and when we deliver them to have the best impact on our world around us."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The closest prototype is strategic governance because the framework is linked to council service-delivery choices and operational direction. This classification is confined to a sectoral pilot; the source does not demonstrate broader strategic institutionalisation.",
+    "secondary": null
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "0c7a564d4c67548ef77a920c11cae7dc3b24c380eaab541312cb0861d8b39b17",
+    "body_sha256": "818205b2cb4ef76572ccf7a936ea2f2534312c08f7b6a081da56a0da104e60e3",
+    "body_chars": 1370,
+    "covered_chars": 1370,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 1,
+    "window_count": 1,
+    "windows": [
+      {
+        "document_id": "C35D01",
+        "window": 1,
+        "start": 0,
+        "end": 1370,
+        "chars": 1370,
+        "text_sha256": "818205b2cb4ef76572ccf7a936ea2f2534312c08f7b6a081da56a0da104e60e3",
+        "prompt_sha256": "4da10629b0be4ca14df1aed02fc24cb7041dd67be3add5d83534e9f6cbf7d877",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The document treats circular and Doughnut economics as interchangeable within a roads decarbonisation pilot. It supports provisional coding of sector-specific use, but does not establish a distinct Doughnut methodology or citywide uptake.",
+          "city": "Somerset",
+          "institutional_depth": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We’re working with Cornwall and Hampshire County councils as part of the ‘Wessex Net Zero Corridors Live Lab’ partnership to deliver an innovative project that seeks to decarbonise the maintenance of local roads."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The evidenced activity is a named Live Lab project. The post provides no evidence of embedding Doughnut economics in formal strategy, budgets, procurement rules, or recurring accountability mechanisms.",
+            "secondary": null
+          },
+          "researcher_review_reason": "The only source is a brief, low-relevance government post. Its conflation of circular and Doughnut economics and limited description of implementation leave the framework-use and governance-prototype classifications provisional.",
+          "rq1_framework_use": {
+            "confidence": 0.66,
+            "evidence": [
+              {
+                "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Known as ‘Wessex Live Labs 2’, the project aims to create the UK’s first net-zero emission roads and integral to these aims is the use of circular or ‘doughnut’ economics to carefully balance the impact on our environment and communities."
+              },
+              {
+                "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This includes transforming the materials and products we use, plants we use, how we deliver services and where and when we deliver them to have the best impact on our world around us."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The framework is presented as guiding changes in road maintenance materials and service delivery. This supports a provisional strategic-use code at project level, although no specific decision tool or formal planning process is described.",
+            "secondary": null
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We’re working with Cornwall and Hampshire County councils as part of the ‘Wessex Net Zero Corridors Live Lab’ partnership to deliver an innovative project that seeks to decarbonise the maintenance of local roads."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The documented entry is through Somerset Council and an inter-council project. Cooperation between public authorities alone does not establish the codebook’s collaborative mode involving civic, academic, social, or expert actors.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We’re working with Cornwall and Hampshire County councils as part of the ‘Wessex Net Zero Corridors Live Lab’ partnership to deliver an innovative project that seeks to decarbonise the maintenance of local roads."
+              },
+              {
+                "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Known as ‘Wessex Live Labs 2’, the project aims to create the UK’s first net-zero emission roads and integral to these aims is the use of circular or ‘doughnut’ economics to carefully balance the impact on our environment and communities."
+              }
+            ],
+            "primary": "Ecological-ceiling oriented",
+            "rationale": "Decarbonisation and net-zero roads dominate the stated objectives. The explicit balancing of environmental and community impacts supplies a meaningful integrative tendency, although social needs and outcomes are not specified.",
+            "secondary": "Balanced-integrative"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.74,
+            "evidence": [
+              {
+                "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We’re working with Cornwall and Hampshire County councils as part of the ‘Wessex Net Zero Corridors Live Lab’ partnership to deliver an innovative project that seeks to decarbonise the maintenance of local roads."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The stated focus is local road maintenance and environmental and community impacts within the participating areas. References to changing materials do not explicitly establish external footprints, supply-chain responsibility, or global justice.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.65,
+            "evidence": [
+              {
+                "document_title": "[C35D01] Circular economics and Wessex Live Labs 2",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This includes transforming the materials and products we use, plants we use, how we deliver services and where and when we deliver them to have the best impact on our world around us."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The closest prototype is strategic governance because the framework is linked to council service-delivery choices and operational direction. This classification is confined to a sectoral pilot; the source does not demonstrate broader strategic institutionalisation.",
+            "secondary": null
+          }
+        }
+      }
+    ],
+    "synthesis_steps": []
+  }
+}

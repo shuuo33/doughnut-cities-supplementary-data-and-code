@@ -1,0 +1,1031 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal strategic incorporation coexists with an unfinished monitoring pilot. Government leadership, external incubation and collaboration describe different aspects of uptake; operational implementation remains uncertain.",
+  "city": "Valence Romans Agglo",
+  "institutional_depth": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The territory project was unanimously adopted."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The adopted territorial project and prospective budget commitment establish strategic embedding. The unfinished central-kitchen experiment supports secondary pilot depth; operational expenditure criteria and recurring accountability remain unverified.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Clarify Fab.t’s role in initial uptake and whether planned indicators, budget incorporation and pilot expansion became operational. Available evidence establishes strategic adoption and experimental evaluation.",
+  "rq1_framework_use": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C39D02] The Territorialized Donut (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "to make it a tool for monitoring the Agglo's territorial project with a measure of its progress from one year to the next."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut frames the adopted territorial strategy and intended policy investment. Indicator development and annual assessment establish substantial secondary Monitoring use, although the evaluation experiment remains unfinished.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "[C39D02] The Territorialized Donut (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The EPL fab.t proposes to Valence Romans Agglo to install an innovative evaluation method inspired by the Doughnut theory"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Elected authorities lead strategic adoption. Citizen input and Agglo–Fab.t work support Collaborative secondary entry; Fab.t’s external incubation proposal specifically characterises the evaluation pilot, leaving initial uptake uncertain.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Between these two boundaries, there is a \"safe\" environmental space and a \"just\" social space in which humanity can prosper"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit environmental ceilings and social foundations anchor the territorial framework; the catering experiment likewise integrates social solidarity, affordability and environmental impacts.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C39D02] The Territorialized Donut (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "to make a common service facility a lever for local economic development."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Strategy and pilot emphasise territorial wellbeing, resources and services. Planetary language, local sourcing and purchasing references do not establish external footprint assessment or global distributive responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C39D02] The Territorialized Donut (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The donut will be a decision-making aid for elected officials and a tool for legibility and communication for users."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Across strategy and pilot, Doughnut advances government planning, evaluation and decision support. Consultation and social objectives do not establish separate community experimental or equity reform prototypes.",
+    "secondary": null
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "0c16ffb1286dd1a720a8eb50991f6415ed9c6621953a121b8565dc764b2c545f",
+    "body_sha256": "aa6df0ddf49e398c892bcaa06ef0cb1b0c4a35c1409a3c5e480b7450655e8ca4",
+    "body_chars": 88973,
+    "covered_chars": 88973,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 2,
+    "window_count": 3,
+    "windows": [
+      {
+        "document_id": "C39D01",
+        "window": 1,
+        "start": 0,
+        "end": 45000,
+        "chars": 45000,
+        "text_sha256": "094b379326b20345a670092e86699bca3b2b8e174879075eaca27c810a5b6ee1",
+        "prompt_sha256": "46d2d426d1eb38fea2e9a0d87b639815d44317391531bd2c4c042ff2618cc8a4",
+        "result": {
+          "audit_flag": "confirmed",
+          "boundary_case": true,
+          "boundary_case_note": "The window supports strategic incorporation into an adopted territorial project. Monitoring is a meaningful secondary tendency, but annual indicators are still being defined; an operational Doughnut monitoring system is not demonstrated. Global sustainability language does not establish responsibility for impacts outside the territory. All classifications apply only to this window.",
+          "city": "Valence Romans Agglo",
+          "institutional_depth": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "MARCH 2021 > VOTE ON THE TERRITORY PROJECT IN THE COMMUNITY COUNCIL\nThe territory project was unanimously adopted."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "FEB. 2021 > BUDGETARY ORIENTATION DEBATE\nIt allows to validate the financial commitments of the territory project."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Doughnut Valence Romans Agglo has worked based on the Doughnut model or \"doughnut economy\" approach to offer a global vision of the actions undertaken, with two essential objectives:"
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The substantive text explicitly places Doughnut within a territorial project adopted unanimously by the community council and linked to a budgetary orientation process. This supports formal strategic embedding, while leaving the extent of operational implementation and recurring accountability uncertain.",
+            "secondary": null
+          },
+          "researcher_review_reason": null,
+          "rq1_framework_use": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The desire to base the territorial project on a medium-term vision, beyond the end of the current mandate: to align with 2030 objectives, to offer an unprecedented territorial interpretation of the sustainable development goals."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Doughnut Valence Romans Agglo has worked based on the Doughnut model or \"doughnut economy\" approach to offer a global vision of the actions undertaken, with two essential objectives:"
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Annual monitoring indicators are being defined. They will quantify the progress of the territorial project in relation to the sustainable development goals."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Doughnut supplies an overarching framework for the adopted 2020–2030 territorial project and its policy direction. The text also explicitly connects the framework to planned annual progress indicators, supporting Monitoring as a secondary tendency. Those indicators are prospective, and the window does not demonstrate an operating monitoring system.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.89,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "SEPT. 2020 > CONSULTATION OF ELECTED OFFICIALS\n9 meetings of elected officials in several communes of the territory.\nNearly 1000 community and municipal elected officials participated."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "More than 3,000 people expressed their opinion, taken into account in the territory project."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It is the result of collaborative work between community elected officials, municipal elected officials, and, of course, citizen consultation."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "MARCH 2021 > VOTE ON THE TERRITORY PROJECT IN THE COMMUNITY COUNCIL\nThe territory project was unanimously adopted."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Government and elected officials led preparation, prioritisation, and formal adoption of the project incorporating Doughnut. Citizen consultation demonstrably informed the project, supporting a secondary collaborative tendency. The evidence concerns the wider project process rather than citizen co-development of the Doughnut framework itself. Consultant participation does not establish external introduction of Doughnut.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To preserve our resources by not consuming more than our planet can offer, which the Doughnut calls the \"environmental ceiling\";\nTo work for ever greater social justice, which the Doughnut calls the \"social foundation.\""
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Between these two boundaries, there is a \"safe\" environmental space and a \"just\" social space in which humanity can prosper and economic activity must take place."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The document explicitly holds resource limits and social justice together as the two essential objectives of its Doughnut approach and situates economic activity within both boundaries.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We have made the very strong choice to anchor ourselves in environmental, social, and economic issues which are, of course, global issues, but which we want to be implemented locally through our actions, for the benefit of all inhabitants."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Because our natural resources are exhaustible, their preservation is essential for the future of our territory, the planet, and humanity. At the scale of our territory, it is essential to preserve these resources, to ensure that human activity does not exceed the planet's capacity to respond sustainably."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The objective, by 2050, is food autonomy to meet the essential needs of all with healthy and sufficient food, based on an environmentally respectful economy."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The dominant operational focus is territorial wellbeing, resources, services, and food autonomy. References to planetary limits, humanity, and global Sustainable Development Goals retain an outward ethical horizon, but this window does not explicitly address external footprints, outsourced impacts, labour conditions, or global distributive responsibility. Local food sourcing alone does not establish a supply-chain extension code.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Doughnut Valence Romans Agglo has worked based on the Doughnut model or \"doughnut economy\" approach to offer a global vision of the actions undertaken, with two essential objectives:"
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Annual monitoring indicators are being defined. They will quantify the progress of the territorial project in relation to the sustainable development goals."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "MARCH 2021 > VOTE ON THE TERRITORY PROJECT IN THE COMMUNITY COUNCIL\nThe territory project was unanimously adopted."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Doughnut chiefly advances a government-led territorial strategy with planned progress assessment. Social justice and participation are substantive components, but this window does not establish a distinct Doughnut-led equity reform programme or community experimental governance as an additional prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C39D01",
+        "window": 2,
+        "start": 44000,
+        "end": 75455,
+        "chars": 31455,
+        "text_sha256": "fce0862f79f0db0d4bebd915fd87a3cc3e98934710e7629e50807ac0f4316f9c",
+        "prompt_sha256": "288328e8549bb3388b88fa61b016002f1bd1f0d8d26f6b446f2cad4fd371145c",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window explicitly links Doughnut Economics to a planned €150 million public-policy investment envelope. The surrounding territorial project provides substantial governance and policy context, but does not explicitly connect its participation, impact monitoring, or individual policy measures to the Doughnut. Coding therefore distinguishes intended strategic and budgetary incorporation from demonstrated implementation.",
+          "city": "Valence Romans Agglo",
+          "institutional_depth": {
+            "confidence": 0.73,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "€150 M on public policies to be included in the Doughnut economy"
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Administration Project Defined by the elected officials, the territorial project will be deployed on the ground by the Agglomeration's teams through the \"Administration Project.\""
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The explicit allocation of a substantial public-policy investment envelope to prospective Doughnut incorporation supports institutional/governance coding at the level of stated budgetary and strategic intent. The administration project establishes an implementation pathway for the wider territorial project. However, the future-oriented wording does not establish that Doughnut criteria already govern expenditure, administrative decisions, or accountability.",
+            "secondary": null
+          },
+          "researcher_review_reason": "The sole explicit Doughnut reference in this window concerns public policies 'to be included' in the framework. Review is needed to establish the operational meaning and implementation status of that commitment. Balanced objectives, citizen participation, and proposed impact monitoring are evidenced for the territorial project, but their specific relationship to Doughnut use remains uncertain within this window.",
+          "rq1_framework_use": {
+            "confidence": 0.78,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "A significant investment level\n€150 M on public policies to be included in the Doughnut economy"
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The explicit Doughnut reference concerns incorporating public policies within an investment programme, supporting strategic use. The window also proposes general impact monitoring and citizen participation, but does not explicitly identify either as a Doughnut application; these therefore do not justify secondary Monitoring or Participatory codes.",
+            "secondary": null
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.73,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "€150 M on public policies to be included in the Doughnut economy"
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It will involve effectively implementing the proposals of the elected officials and providing quality service to citizens."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "In the development of this new territorial project, more than 3,000 responded to the consultation organized to identify their priorities and understand their vision for the territory's development."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The visible entry point is an elected-authority territorial project and its public-policy investment commitments. Citizen consultation provides a meaningful participatory context, but the window does not establish joint development or governance of the Doughnut application itself. The historical origin of uptake cannot be determined here.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.72,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Offering a harmonious living environment for all relies on a balance that requires the utmost vigilance on a daily basis, whether it concerns environmental protection, economic dynamism, or public services."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Implement a methodology for monitoring the social and environmental impact of public policy actions."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The territorial project explicitly brings social provision and environmental protection together and proposes assessing both social and environmental impacts. This supports a balanced-integrative orientation for the policy setting containing the Doughnut commitment. Confidence is qualified because this window does not explicitly articulate social foundations and ecological ceilings as Doughnut assessment criteria.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Promote local raw materials from the Agglomeration in the construction of public facilities. The objective is to promote and enhance the riches of the territory while contributing to local economic development."
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The challenge is to find a balance between these economic zones where a large number of citizens work and our agricultural zones essential for the economy, biodiversity, and our future food supply."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The visible emphasis is on territorial employment, services, land, biodiversity, and local resources. Local sourcing is justified through territorial economic benefits rather than external footprints or labour conditions. Connections to neighbouring territories and transport networks do not by themselves establish supply-chain or global responsibility. This judgement applies only to this window.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.76,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "€150 M on public policies to be included in the Doughnut economy"
+              },
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The administration project internally reinforces a shared vision and values among all agents and also promotes areas of organizational progress."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The clearest Doughnut-specific function is intended incorporation into government policy and investment planning. The surrounding administrative arrangements support a strategic-governance interpretation, although their specific use of Doughnut criteria is unconfirmed. Social-service commitments and consultation do not establish a distinct Doughnut-led equity-reform or community-experimental prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C39D02",
+        "window": 3,
+        "start": 0,
+        "end": 13518,
+        "chars": 13518,
+        "text_sha256": "d878fbc506c00f3e13810e97c1c0589219dfe82375b4339783989b51cffe649b",
+        "prompt_sha256": "9fad8befe864b8027323a9916e4d5b0e94136506d71e9fa575764a224724c3b6",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The window describes an unfinished evaluation experiment with ambitions for annual monitoring and policy steering. It supports coding the intended framework use, but does not establish an operational monitoring system or institutional embedding. Governance entry combines an external incubation proposal with joint work involving the Agglo.",
+          "city": "Valence Romans Agglo",
+          "institutional_depth": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The team therefore focused on the experimental implementation of the Donut applied to the central kitchen, which could then be extended to the Territorial Food Project (PAT), and then potentially to the entire Territorial Project."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "However, before considering the automation phase via a digital tool, the experimental realization of the Donut of the central kitchen of Valence Romans Agglo remains to be finalized and then the adaptability of the method to other public policies and local authorities to be tested."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The documented activity is an investigation and experimental evaluation tool for the central kitchen. Extension to wider policy remains prospective, and the experiment itself is unfinished. Connection to the territorial project and administrative interest do not establish formal adoption or recurring implementation.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Review the relative dominance of Monitoring versus Strategic use and Externally introduced versus Collaborative entry. The window clearly documents evaluation ambitions and an external proposal, but implementation remains incomplete and the respective institutional roles are only partly specified. These uncertainties apply to this window and do not imply absence of further evidence elsewhere in the corpus.",
+          "rq1_framework_use": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The year 2021 will thus be used to \"territorialize\" the reasoning of the Donut, and to make it a tool for monitoring the Agglo's territorial project with a measure of its progress from one year to the next."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The team then made progress on the identification of the axes to be evaluated in the context of the central kitchen and began to list indicators, existing or to be developed, and to build a reference system to position the measurement of each indicator, so as to situate them on the Donut."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The donut will be a decision-making aid for elected officials and a tool for legibility and communication for users."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The team was unable to identify clear and simply measurable impact indicators, particularly when it comes to improving an irritant experienced by citizens."
+              }
+            ],
+            "primary": "Monitoring",
+            "rationale": "Systemic evaluation, indicator construction and intended annual progress assessment dominate the framework's proposed use. Decision support provides a meaningful strategic tendency. Monitoring is coded as the purpose of the experimental work; the difficulty identifying impact indicators limits claims about operational performance assessment.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.77,
+            "evidence": [
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The EPL fab.t proposes to Valence Romans Agglo to install an innovative evaluation method inspired by the Doughnut theory to measure the overall impact of the VRA territory project. The incubation proposal consists of implementing an experiment on the theme of food."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This approach will involve elected officials and will be carried out in association with all the departments of the Agglo."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The framework and methods of implementation of this work remain to be defined, in which the Agglo and the Fab.t have shown a strong interest and have affirmed their ability to remain mobilized on the project."
+              }
+            ],
+            "primary": "Externally introduced",
+            "rationale": "The explicit entry mechanism is an incubation proposal made by EPL fab.t to the Agglo. Joint involvement by Fab.t and the Agglo supports a collaborative secondary code. Elected officials and departments participate, but the text does not establish that government independently initiated the approach.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The aim is to set up a systemic evaluation tool for the Valence Romans Agglo territorial project taking into account the challenges of sustainable development and social solidarity arising from the 2030 Agenda"
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "to explain the selling price of meals (considered potentially too high by the end consumer) by taking into account the territorial objectives (economic, environmental and social)."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "a representation offering a global vision of the impacts and externalities on the different axes (social, environmental, etc.)"
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The local experiment explicitly combines environmental and social objectives within a systemic evaluation of public services. Meal costs, social solidarity and environmental effects are considered together, without a clear dominant orientation toward either foundation or ceiling.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Mainly made as management decisions, the choices (of model and operators) are not made in full knowledge of their impact on the territory."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "As a common service between municipalities and inter-municipalities, it is confronted with new and legitimate problems of methodology and explanation of its choices (investments, purchases, pricing policy, etc.) to its funders and users."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "to make a common service facility a lever for local economic development."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "Responsibility is framed around territorial impacts, municipal services, local economic development and residents. Purchases and consumption appear in this local evaluation context, but the window does not explicitly extend responsibility to external supply-chain footprints or global social and ecological impacts. References to the UN and Paris agreements do not independently establish outward responsibility.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The donut will be a decision-making aid for elected officials and a tool for legibility and communication for users."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "To offer a global and systemic vision of the impacts and possible externalities on the other policies of the agglomeration."
+              },
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "As the Donut is, in itself, a management and evaluation tool, the team has forged the conviction of a long-term impact on improving the management of public policies and their readability by citizens, while acknowledging that it would be very complex to measure this impact in the short term."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The experiment centres on government decision support, evaluation and connections across public policies. Its pilot status does not make it community experimental: interviews and communication support an administratively oriented tool. Social equity is relevant to catering provision, but the documented Doughnut application does not primarily advance an equity reform programme.",
+            "secondary": null
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "confirmed",
+            "boundary_case": true,
+            "boundary_case_note": "The window supports strategic incorporation into an adopted territorial project. Monitoring is a meaningful secondary tendency, but annual indicators are still being defined; an operational Doughnut monitoring system is not demonstrated. Global sustainability language does not establish responsibility for impacts outside the territory. All classifications apply only to this window.",
+            "city": "Valence Romans Agglo",
+            "institutional_depth": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "MARCH 2021 > VOTE ON THE TERRITORY PROJECT IN THE COMMUNITY COUNCIL\nThe territory project was unanimously adopted."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "FEB. 2021 > BUDGETARY ORIENTATION DEBATE\nIt allows to validate the financial commitments of the territory project."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Doughnut Valence Romans Agglo has worked based on the Doughnut model or \"doughnut economy\" approach to offer a global vision of the actions undertaken, with two essential objectives:"
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The substantive text explicitly places Doughnut within a territorial project adopted unanimously by the community council and linked to a budgetary orientation process. This supports formal strategic embedding, while leaving the extent of operational implementation and recurring accountability uncertain.",
+              "secondary": null
+            },
+            "researcher_review_reason": null,
+            "rq1_framework_use": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The desire to base the territorial project on a medium-term vision, beyond the end of the current mandate: to align with 2030 objectives, to offer an unprecedented territorial interpretation of the sustainable development goals."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Doughnut Valence Romans Agglo has worked based on the Doughnut model or \"doughnut economy\" approach to offer a global vision of the actions undertaken, with two essential objectives:"
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Annual monitoring indicators are being defined. They will quantify the progress of the territorial project in relation to the sustainable development goals."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "Doughnut supplies an overarching framework for the adopted 2020–2030 territorial project and its policy direction. The text also explicitly connects the framework to planned annual progress indicators, supporting Monitoring as a secondary tendency. Those indicators are prospective, and the window does not demonstrate an operating monitoring system.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.89,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "SEPT. 2020 > CONSULTATION OF ELECTED OFFICIALS\n9 meetings of elected officials in several communes of the territory.\nNearly 1000 community and municipal elected officials participated."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "More than 3,000 people expressed their opinion, taken into account in the territory project."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It is the result of collaborative work between community elected officials, municipal elected officials, and, of course, citizen consultation."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "MARCH 2021 > VOTE ON THE TERRITORY PROJECT IN THE COMMUNITY COUNCIL\nThe territory project was unanimously adopted."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "Government and elected officials led preparation, prioritisation, and formal adoption of the project incorporating Doughnut. Citizen consultation demonstrably informed the project, supporting a secondary collaborative tendency. The evidence concerns the wider project process rather than citizen co-development of the Doughnut framework itself. Consultant participation does not establish external introduction of Doughnut.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To preserve our resources by not consuming more than our planet can offer, which the Doughnut calls the \"environmental ceiling\";\nTo work for ever greater social justice, which the Doughnut calls the \"social foundation.\""
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Between these two boundaries, there is a \"safe\" environmental space and a \"just\" social space in which humanity can prosper and economic activity must take place."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The document explicitly holds resource limits and social justice together as the two essential objectives of its Doughnut approach and situates economic activity within both boundaries.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We have made the very strong choice to anchor ourselves in environmental, social, and economic issues which are, of course, global issues, but which we want to be implemented locally through our actions, for the benefit of all inhabitants."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Because our natural resources are exhaustible, their preservation is essential for the future of our territory, the planet, and humanity. At the scale of our territory, it is essential to preserve these resources, to ensure that human activity does not exceed the planet's capacity to respond sustainably."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The objective, by 2050, is food autonomy to meet the essential needs of all with healthy and sufficient food, based on an environmentally respectful economy."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The dominant operational focus is territorial wellbeing, resources, services, and food autonomy. References to planetary limits, humanity, and global Sustainable Development Goals retain an outward ethical horizon, but this window does not explicitly address external footprints, outsourced impacts, labour conditions, or global distributive responsibility. Local food sourcing alone does not establish a supply-chain extension code.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Doughnut Valence Romans Agglo has worked based on the Doughnut model or \"doughnut economy\" approach to offer a global vision of the actions undertaken, with two essential objectives:"
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Annual monitoring indicators are being defined. They will quantify the progress of the territorial project in relation to the sustainable development goals."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "MARCH 2021 > VOTE ON THE TERRITORY PROJECT IN THE COMMUNITY COUNCIL\nThe territory project was unanimously adopted."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "Doughnut chiefly advances a government-led territorial strategy with planned progress assessment. Social justice and participation are substantive components, but this window does not establish a distinct Doughnut-led equity reform programme or community experimental governance as an additional prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window explicitly links Doughnut Economics to a planned €150 million public-policy investment envelope. The surrounding territorial project provides substantial governance and policy context, but does not explicitly connect its participation, impact monitoring, or individual policy measures to the Doughnut. Coding therefore distinguishes intended strategic and budgetary incorporation from demonstrated implementation.",
+            "city": "Valence Romans Agglo",
+            "institutional_depth": {
+              "confidence": 0.73,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "€150 M on public policies to be included in the Doughnut economy"
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Administration Project Defined by the elected officials, the territorial project will be deployed on the ground by the Agglomeration's teams through the \"Administration Project.\""
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The explicit allocation of a substantial public-policy investment envelope to prospective Doughnut incorporation supports institutional/governance coding at the level of stated budgetary and strategic intent. The administration project establishes an implementation pathway for the wider territorial project. However, the future-oriented wording does not establish that Doughnut criteria already govern expenditure, administrative decisions, or accountability.",
+              "secondary": null
+            },
+            "researcher_review_reason": "The sole explicit Doughnut reference in this window concerns public policies 'to be included' in the framework. Review is needed to establish the operational meaning and implementation status of that commitment. Balanced objectives, citizen participation, and proposed impact monitoring are evidenced for the territorial project, but their specific relationship to Doughnut use remains uncertain within this window.",
+            "rq1_framework_use": {
+              "confidence": 0.78,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "A significant investment level\n€150 M on public policies to be included in the Doughnut economy"
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The explicit Doughnut reference concerns incorporating public policies within an investment programme, supporting strategic use. The window also proposes general impact monitoring and citizen participation, but does not explicitly identify either as a Doughnut application; these therefore do not justify secondary Monitoring or Participatory codes.",
+              "secondary": null
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.73,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "€150 M on public policies to be included in the Doughnut economy"
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It will involve effectively implementing the proposals of the elected officials and providing quality service to citizens."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "In the development of this new territorial project, more than 3,000 responded to the consultation organized to identify their priorities and understand their vision for the territory's development."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The visible entry point is an elected-authority territorial project and its public-policy investment commitments. Citizen consultation provides a meaningful participatory context, but the window does not establish joint development or governance of the Doughnut application itself. The historical origin of uptake cannot be determined here.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.72,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Offering a harmonious living environment for all relies on a balance that requires the utmost vigilance on a daily basis, whether it concerns environmental protection, economic dynamism, or public services."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Implement a methodology for monitoring the social and environmental impact of public policy actions."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The territorial project explicitly brings social provision and environmental protection together and proposes assessing both social and environmental impacts. This supports a balanced-integrative orientation for the policy setting containing the Doughnut commitment. Confidence is qualified because this window does not explicitly articulate social foundations and ecological ceilings as Doughnut assessment criteria.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.8,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Promote local raw materials from the Agglomeration in the construction of public facilities. The objective is to promote and enhance the riches of the territory while contributing to local economic development."
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The challenge is to find a balance between these economic zones where a large number of citizens work and our agricultural zones essential for the economy, biodiversity, and our future food supply."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The visible emphasis is on territorial employment, services, land, biodiversity, and local resources. Local sourcing is justified through territorial economic benefits rather than external footprints or labour conditions. Connections to neighbouring territories and transport networks do not by themselves establish supply-chain or global responsibility. This judgement applies only to this window.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.76,
+              "evidence": [
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "€150 M on public policies to be included in the Doughnut economy"
+                },
+                {
+                  "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The administration project internally reinforces a shared vision and values among all agents and also promotes areas of organizational progress."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The clearest Doughnut-specific function is intended incorporation into government policy and investment planning. The surrounding administrative arrangements support a strategic-governance interpretation, although their specific use of Doughnut criteria is unconfirmed. Social-service commitments and consultation do not establish a distinct Doughnut-led equity-reform or community-experimental prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The window describes an unfinished evaluation experiment with ambitions for annual monitoring and policy steering. It supports coding the intended framework use, but does not establish an operational monitoring system or institutional embedding. Governance entry combines an external incubation proposal with joint work involving the Agglo.",
+            "city": "Valence Romans Agglo",
+            "institutional_depth": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The team therefore focused on the experimental implementation of the Donut applied to the central kitchen, which could then be extended to the Territorial Food Project (PAT), and then potentially to the entire Territorial Project."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "However, before considering the automation phase via a digital tool, the experimental realization of the Donut of the central kitchen of Valence Romans Agglo remains to be finalized and then the adaptability of the method to other public policies and local authorities to be tested."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The documented activity is an investigation and experimental evaluation tool for the central kitchen. Extension to wider policy remains prospective, and the experiment itself is unfinished. Connection to the territorial project and administrative interest do not establish formal adoption or recurring implementation.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Review the relative dominance of Monitoring versus Strategic use and Externally introduced versus Collaborative entry. The window clearly documents evaluation ambitions and an external proposal, but implementation remains incomplete and the respective institutional roles are only partly specified. These uncertainties apply to this window and do not imply absence of further evidence elsewhere in the corpus.",
+            "rq1_framework_use": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The year 2021 will thus be used to \"territorialize\" the reasoning of the Donut, and to make it a tool for monitoring the Agglo's territorial project with a measure of its progress from one year to the next."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The team then made progress on the identification of the axes to be evaluated in the context of the central kitchen and began to list indicators, existing or to be developed, and to build a reference system to position the measurement of each indicator, so as to situate them on the Donut."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The donut will be a decision-making aid for elected officials and a tool for legibility and communication for users."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The team was unable to identify clear and simply measurable impact indicators, particularly when it comes to improving an irritant experienced by citizens."
+                }
+              ],
+              "primary": "Monitoring",
+              "rationale": "Systemic evaluation, indicator construction and intended annual progress assessment dominate the framework's proposed use. Decision support provides a meaningful strategic tendency. Monitoring is coded as the purpose of the experimental work; the difficulty identifying impact indicators limits claims about operational performance assessment.",
+              "secondary": "Strategic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.77,
+              "evidence": [
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The EPL fab.t proposes to Valence Romans Agglo to install an innovative evaluation method inspired by the Doughnut theory to measure the overall impact of the VRA territory project. The incubation proposal consists of implementing an experiment on the theme of food."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This approach will involve elected officials and will be carried out in association with all the departments of the Agglo."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The framework and methods of implementation of this work remain to be defined, in which the Agglo and the Fab.t have shown a strong interest and have affirmed their ability to remain mobilized on the project."
+                }
+              ],
+              "primary": "Externally introduced",
+              "rationale": "The explicit entry mechanism is an incubation proposal made by EPL fab.t to the Agglo. Joint involvement by Fab.t and the Agglo supports a collaborative secondary code. Elected officials and departments participate, but the text does not establish that government independently initiated the approach.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The aim is to set up a systemic evaluation tool for the Valence Romans Agglo territorial project taking into account the challenges of sustainable development and social solidarity arising from the 2030 Agenda"
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "to explain the selling price of meals (considered potentially too high by the end consumer) by taking into account the territorial objectives (economic, environmental and social)."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "a representation offering a global vision of the impacts and externalities on the different axes (social, environmental, etc.)"
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The local experiment explicitly combines environmental and social objectives within a systemic evaluation of public services. Meal costs, social solidarity and environmental effects are considered together, without a clear dominant orientation toward either foundation or ceiling.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Mainly made as management decisions, the choices (of model and operators) are not made in full knowledge of their impact on the territory."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "As a common service between municipalities and inter-municipalities, it is confronted with new and legitimate problems of methodology and explanation of its choices (investments, purchases, pricing policy, etc.) to its funders and users."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "to make a common service facility a lever for local economic development."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "Responsibility is framed around territorial impacts, municipal services, local economic development and residents. Purchases and consumption appear in this local evaluation context, but the window does not explicitly extend responsibility to external supply-chain footprints or global social and ecological impacts. References to the UN and Paris agreements do not independently establish outward responsibility.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.93,
+              "evidence": [
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The donut will be a decision-making aid for elected officials and a tool for legibility and communication for users."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "To offer a global and systemic vision of the impacts and possible externalities on the other policies of the agglomeration."
+                },
+                {
+                  "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "As the Donut is, in itself, a management and evaluation tool, the team has forged the conviction of a long-term impact on improving the management of public policies and their readability by citizens, while acknowledging that it would be very complex to measure this impact in the short term."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The experiment centres on government decision support, evaluation and connections across public policies. Its pilot status does not make it community experimental: interviews and communication support an administratively oriented tool. Social equity is relevant to catering provision, but the documented Doughnut application does not primarily advance an equity reform programme.",
+              "secondary": null
+            }
+          }
+        ],
+        "prompt_sha256": "5aa346c8deb3a5650b2e4b94785803c0533576ce18b79c2e388080bbae4c56d6",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "Formal strategic incorporation coexists with an unfinished monitoring pilot. Government leadership, external incubation and collaboration describe different aspects of uptake; operational implementation remains uncertain.",
+          "city": "Valence Romans Agglo",
+          "institutional_depth": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The territory project was unanimously adopted."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The adopted territorial project and prospective budget commitment establish strategic embedding. The unfinished central-kitchen experiment supports secondary pilot depth; operational expenditure criteria and recurring accountability remain unverified.",
+            "secondary": "Project/pilot"
+          },
+          "researcher_review_reason": "Clarify Fab.t’s role in initial uptake and whether planned indicators, budget incorporation and pilot expansion became operational. Available evidence establishes strategic adoption and experimental evaluation.",
+          "rq1_framework_use": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "to make it a tool for monitoring the Agglo's territorial project with a measure of its progress from one year to the next."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Doughnut frames the adopted territorial strategy and intended policy investment. Indicator development and annual assessment establish substantial secondary Monitoring use, although the evaluation experiment remains unfinished.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.84,
+            "evidence": [
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The EPL fab.t proposes to Valence Romans Agglo to install an innovative evaluation method inspired by the Doughnut theory"
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Elected authorities lead strategic adoption. Citizen input and Agglo–Fab.t work support Collaborative secondary entry; Fab.t’s external incubation proposal specifically characterises the evaluation pilot, leaving initial uptake uncertain.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "document_title": "[C39D01] The Territorial Project 2020–2030 (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Between these two boundaries, there is a \"safe\" environmental space and a \"just\" social space in which humanity can prosper"
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "Explicit environmental ceilings and social foundations anchor the territorial framework; the catering experiment likewise integrates social solidarity, affordability and environmental impacts.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "to make a common service facility a lever for local economic development."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "Strategy and pilot emphasise territorial wellbeing, resources and services. Planetary language, local sourcing and purchasing references do not establish external footprint assessment or global distributive responsibility.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C39D02] The Territorialized Donut (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The donut will be a decision-making aid for elected officials and a tool for legibility and communication for users."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Across strategy and pilot, Doughnut advances government planning, evaluation and decision support. Consultation and social objectives do not establish separate community experimental or equity reform prototypes.",
+            "secondary": null
+          }
+        }
+      }
+    ]
+  }
+}

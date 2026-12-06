@@ -1,0 +1,720 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "A completed diagnosis and indicator barometer support applied use; political appropriation remains prospective. Imported labor indicators establish outward concern without demonstrating a global responsibility governance programme.",
+  "city": "Greater Geneva",
+  "institutional_depth": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "the political world, which must now appropriate the scientific tool"
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Completed territorial diagnosis and an indicator barometer establish applied project activity. Neither source establishes formal adoption, recurring reporting, or accountable implementation; political appropriation remains prospective.",
+    "secondary": "Narrative/advocacy"
+  },
+  "researcher_review_reason": "Verify the barometer’s adoption, reporting cycle, and decision-making role. Available evidence establishes application and external-impact indicators, but leaves institutional embedding and implementation responsibilities uncertain.",
+  "rq1_framework_use": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "The charter establishes indicator assessment against targets, extending the earlier diagnosis. Diagnostic use remains substantial; quantified objectives support strategic tendencies, while recurring tracking remains unverified.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The academic world can help public actors prioritize issues and gain clarity on the paths to take."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "University support within PACTE establishes substantive academic–public collaboration. The elected-official setting adds a top-down channel; the charter window’s silence does not negate this evidence.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "All this, of course, while maintaining a minimum social foundation ensuring the well-being of all inhabitants of the territory."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Both sources integrate social foundations and ecological limits. Ecological overshoot, reduction targets, and environmental priorities give ecological ceilings a secondary emphasis alongside health and equity.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "TRI: Imported forced and child labor"
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "The charter explicitly includes indirect emissions, material footprints, and imported labor harms, resolving earlier uncertainty. External labor conditions support secondary global responsibility; implementation remains unspecified.",
+    "secondary": "Global responsibility"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This diagnosis makes it possible to set precise and ambitious objectives in terms of ecological transition"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Diagnosis, quantified objectives, and the indicator barometer chiefly support public transition direction. Institutional uptake remains uncertain; participation, equity, and external-impact indicators establish no alternative dominant prototype.",
+    "secondary": null
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "32b36243a42a00a254e73328bdb63024d0a9b26ce1ee116c5c0344d26300b1da",
+    "body_sha256": "c3472330f165ecacf52461b38c939a4e1304c8a7b485a755a98a3118eb410435",
+    "body_chars": 33522,
+    "covered_chars": 33522,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 2,
+    "window_count": 2,
+    "windows": [
+      {
+        "document_id": "C16D01",
+        "window": 1,
+        "start": 0,
+        "end": 31693,
+        "chars": 31693,
+        "text_sha256": "dc664bd95e0339ef38d20f5699978c1c0571f55c92271fdb94db5e6cf58bdc75",
+        "prompt_sha256": "b87a92c02a1fc36eeb86291be9e698cbf3d11944e8e77ac393749774e37e2964",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window documents a completed Doughnut diagnosis presented within a government convened transition discussion, while political appropriation remains prospective. It supports diagnostic use and academic–public collaboration more clearly than formal strategic embedding. The extensive discussion of citizen participation does not establish that the Doughnut itself organised participatory processes.",
+          "city": "Greater Geneva",
+          "institutional_depth": {
+            "confidence": 0.84,
+            "evidence": [
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The work carried out for Greater Geneva has shown that, despite quite marked inequalities, the territory largely meets the objectives required by the Doughnut's social foundation."
+              },
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This work remains, of course, that of the political world, which must now appropriate the scientific tool and propose to citizens or with citizens possible paths to guide Greater Geneva towards the Doughnut."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "A territory specific diagnostic exercise has been carried out within the PACTE transition approach. The text presents political appropriation as a next step and does not substantiate formal adoption, implementation arrangements, or recurring monitoring in this window.",
+            "secondary": "Narrative/advocacy"
+          },
+          "researcher_review_reason": "The evidence is limited to this window of C16D01. Review is needed to determine whether diagnostic findings became formally embedded in governance, whether the stated barometer function became operational monitoring, and whether material footprint targets explicitly encompass external impacts. The strategic governance prototype is provisional because policy direction is evident but institutional uptake remains prospective.",
+          "rq1_framework_use": {
+            "confidence": 0.93,
+            "evidence": [
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Greater Geneva largely meets the objectives of the social foundation, but it significantly exceeds the ecological ceiling of planetary boundaries."
+              },
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This diagnosis makes it possible to set precise and ambitious objectives in terms of ecological transition: it involves, in particular, drastically reducing our material footprint (dividing it by five by 2050) and our greenhouse gas emissions (dividing them by ten)."
+              },
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "But it can also serve as a barometer, because it allows us to position a territory on the transition trajectory, and thus measure the efforts that remain to be made."
+              }
+            ],
+            "primary": "Diagnostic",
+            "rationale": "The strongest evidence concerns an actual assessment of social achievement and ecological overshoot. Strategic use is a meaningful secondary tendency because the diagnosis informs quantified transition objectives. The barometer language describes a capability, without demonstrating recurring progress tracking. General participation discussions do not establish participatory use of the framework.",
+            "secondary": "Strategic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The academic world can help public actors prioritize issues and gain clarity on the paths to take. This is notably what the University of Lausanne and its Centre for Sustainability Competence have proposed to Greater Geneva, as part of the PACTE Greater Geneva in transition approach, by using the Doughnut model: a tool that can serve as both a compass and a barometer on the unchartered path of transition."
+              },
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Once a year, the Cross-Border Elected Officials' Meeting brings together Genevan, Vaudois, and French parliamentarians as well as local elected officials from the territory."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "The framework enters through substantive academic support to public actors within the named territorial transition approach. The elected official setting provides an additional top-down channel. Academic introduction alone does not establish a predominantly consultant or externally funded mode of entry.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The transition must take place by respecting an ecological ceiling, drawn by planetary boundaries, and a social foundation, which contains the needs necessary for the well-being of each individual."
+              },
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "We must drastically reduce our material footprint and our greenhouse gas emissions."
+              },
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "All this, of course, while maintaining a minimum social foundation ensuring the well-being of all inhabitants of the territory."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The framework explicitly combines ecological limits with social wellbeing, and the proposed ecological reductions are conditional on maintaining the social foundation. Ecological-ceiling orientation is a meaningful secondary emphasis because ecological overshoot supplies the central diagnosis and quantified priorities, although social inequalities are acknowledged.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.64,
+            "evidence": [
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "On the other hand, the people of Greater Geneva have a very high environmental impact, which far exceeds the ecological ceiling embodied by planetary boundaries."
+              },
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "All this, of course, while maintaining a minimum social foundation ensuring the well-being of all inhabitants of the territory."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The evidenced responsibility is framed around transforming Greater Geneva and securing its inhabitants' wellbeing against planetary limits. Material footprint language could imply impacts beyond the territory, but the window does not explicitly identify supply chains, imported impacts, consumption accounting, or global social obligations. Cross-border territorial cooperation does not itself establish global responsibility. This classification remains provisional.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.74,
+            "evidence": [
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Transition is a profound transformation, which can take several paths. It therefore requires a shared vision and adapted tools: in other words, a strategy."
+              },
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "However, while the academic Doughnut model makes it possible to refine the diagnosis and the objectives to be achieved, it does not provide ready-made solutions for the transition process."
+              },
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This work remains, of course, that of the political world, which must now appropriate the scientific tool and propose to citizens or with citizens possible paths to guide Greater Geneva towards the Doughnut."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The Doughnut chiefly supplies diagnosis, direction, and objectives for public transition strategy. This supports a strategic governance prototype at an exploratory stage. The surrounding participation examples are not explicitly Doughnut based, so they do not justify a secondary community experimental prototype.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C16D02",
+        "window": 2,
+        "start": 0,
+        "end": 1829,
+        "chars": 1829,
+        "text_sha256": "70f6d59f3675515d1f6aa3fa022530679005204756e939a319931be77085ae9c",
+        "prompt_sha256": "120b689cc4a086c044d03fe8ac19aae16e276a55dfa230a38e58791f3ee017c4",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window supports an indicator-based diagnostic and monitoring application, but does not establish governance entry or formal institutional embedding. Imported forced and child labor provides explicit evidence of an outward social concern, although its role in governance is not described.",
+          "city": "Greater Geneva",
+          "institutional_depth": {
+            "confidence": 0.6,
+            "evidence": [
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+              },
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Indicators whose current status or target value has not yet been assessed are shown in gray."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The window establishes a concrete indicator tool with assessments against targets, supporting project-level application. It does not describe formal adoption, recurring reporting, implementation responsibilities, or another accountable governance mechanism. Project/pilot is therefore a provisional depth classification, not a claim that the complete case lacks institutional embedding.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Governance entry cannot be determined from the substantive text in this window. Institutional depth and the strategic governance prototype remain provisional because the barometer's formal status, reporting arrangements, and connection to government decisions are unspecified.",
+          "rq1_framework_use": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The Greater Geneva donut contains the 14 indicators of ecological transition."
+              },
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+              },
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This representation shows that the most significant efforts required concern climate change, biodiversity loss,and air quality."
+              },
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "Indicators whose current status or target value has not yet been assessed are shown in gray."
+              }
+            ],
+            "primary": "Monitoring",
+            "rationale": "The dominant application is an indicator barometer assessing current conditions against targets. Diagnostic use is also explicit because the representation identifies priority ecological pressures and social gaps. A recurring monitoring cycle is not established.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.0,
+            "evidence": [],
+            "primary": "Undetermined",
+            "rationale": "The window does not describe who initiated, adopted, developed, or jointly governed the Doughnut application. Document provenance alone does not establish a mode of governance entry.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The orange quadrants on the outside of the green donut represent exceeding planetary boundaries."
+              },
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The red quadrants inside the donut represent a gap to be filled in relation to the social foundation."
+              },
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "While healthy life expectancy at birth and perceived health status are close to the target value, there is still room for improvement, particularly in terms of social and cross-border equity."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The same assessment explicitly combines planetary boundaries with social foundations, including health and equity. The ecological-transition framing and identified ecological priorities do not negate this explicit integration.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.87,
+            "evidence": [
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "MATTER: Material footprint (non-renewable resources and biomass)"
+              },
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "CLIMATE: Greenhouse gas emissions (direct and indirect)"
+              },
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "TRI: Imported forced and child labor"
+              }
+            ],
+            "primary": "Supply-chain extension",
+            "rationale": "Material footprints, indirect emissions, and imported labor harms extend the assessment beyond territorial conditions. The imported forced and child labor indicator additionally supports global responsibility through explicit concern with external labor conditions, but the window does not establish a broader global-justice agenda or associated action.",
+            "secondary": "Global responsibility"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.59,
+            "evidence": [
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+              },
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This representation shows that the most significant efforts required concern climate change, biodiversity loss,and air quality."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "An indicator barometer that assesses performance and identifies priorities is most consistent with the monitoring component of strategic governance. This is a provisional functional classification: the window does not demonstrate government adoption or decision-making use. Social equity and external labor indicators do not alone establish equity reform or global responsibility as a dominant governance prototype.",
+            "secondary": null
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window documents a completed Doughnut diagnosis presented within a government convened transition discussion, while political appropriation remains prospective. It supports diagnostic use and academic–public collaboration more clearly than formal strategic embedding. The extensive discussion of citizen participation does not establish that the Doughnut itself organised participatory processes.",
+            "city": "Greater Geneva",
+            "institutional_depth": {
+              "confidence": 0.84,
+              "evidence": [
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The work carried out for Greater Geneva has shown that, despite quite marked inequalities, the territory largely meets the objectives required by the Doughnut's social foundation."
+                },
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This work remains, of course, that of the political world, which must now appropriate the scientific tool and propose to citizens or with citizens possible paths to guide Greater Geneva towards the Doughnut."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "A territory specific diagnostic exercise has been carried out within the PACTE transition approach. The text presents political appropriation as a next step and does not substantiate formal adoption, implementation arrangements, or recurring monitoring in this window.",
+              "secondary": "Narrative/advocacy"
+            },
+            "researcher_review_reason": "The evidence is limited to this window of C16D01. Review is needed to determine whether diagnostic findings became formally embedded in governance, whether the stated barometer function became operational monitoring, and whether material footprint targets explicitly encompass external impacts. The strategic governance prototype is provisional because policy direction is evident but institutional uptake remains prospective.",
+            "rq1_framework_use": {
+              "confidence": 0.93,
+              "evidence": [
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Greater Geneva largely meets the objectives of the social foundation, but it significantly exceeds the ecological ceiling of planetary boundaries."
+                },
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This diagnosis makes it possible to set precise and ambitious objectives in terms of ecological transition: it involves, in particular, drastically reducing our material footprint (dividing it by five by 2050) and our greenhouse gas emissions (dividing them by ten)."
+                },
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "But it can also serve as a barometer, because it allows us to position a territory on the transition trajectory, and thus measure the efforts that remain to be made."
+                }
+              ],
+              "primary": "Diagnostic",
+              "rationale": "The strongest evidence concerns an actual assessment of social achievement and ecological overshoot. Strategic use is a meaningful secondary tendency because the diagnosis informs quantified transition objectives. The barometer language describes a capability, without demonstrating recurring progress tracking. General participation discussions do not establish participatory use of the framework.",
+              "secondary": "Strategic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The academic world can help public actors prioritize issues and gain clarity on the paths to take. This is notably what the University of Lausanne and its Centre for Sustainability Competence have proposed to Greater Geneva, as part of the PACTE Greater Geneva in transition approach, by using the Doughnut model: a tool that can serve as both a compass and a barometer on the unchartered path of transition."
+                },
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Once a year, the Cross-Border Elected Officials' Meeting brings together Genevan, Vaudois, and French parliamentarians as well as local elected officials from the territory."
+                }
+              ],
+              "primary": "Collaborative",
+              "rationale": "The framework enters through substantive academic support to public actors within the named territorial transition approach. The elected official setting provides an additional top-down channel. Academic introduction alone does not establish a predominantly consultant or externally funded mode of entry.",
+              "secondary": "Top-down"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The transition must take place by respecting an ecological ceiling, drawn by planetary boundaries, and a social foundation, which contains the needs necessary for the well-being of each individual."
+                },
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "We must drastically reduce our material footprint and our greenhouse gas emissions."
+                },
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "All this, of course, while maintaining a minimum social foundation ensuring the well-being of all inhabitants of the territory."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The framework explicitly combines ecological limits with social wellbeing, and the proposed ecological reductions are conditional on maintaining the social foundation. Ecological-ceiling orientation is a meaningful secondary emphasis because ecological overshoot supplies the central diagnosis and quantified priorities, although social inequalities are acknowledged.",
+              "secondary": "Ecological-ceiling oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.64,
+              "evidence": [
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "On the other hand, the people of Greater Geneva have a very high environmental impact, which far exceeds the ecological ceiling embodied by planetary boundaries."
+                },
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "All this, of course, while maintaining a minimum social foundation ensuring the well-being of all inhabitants of the territory."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The evidenced responsibility is framed around transforming Greater Geneva and securing its inhabitants' wellbeing against planetary limits. Material footprint language could imply impacts beyond the territory, but the window does not explicitly identify supply chains, imported impacts, consumption accounting, or global social obligations. Cross-border territorial cooperation does not itself establish global responsibility. This classification remains provisional.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.74,
+              "evidence": [
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Transition is a profound transformation, which can take several paths. It therefore requires a shared vision and adapted tools: in other words, a strategy."
+                },
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "However, while the academic Doughnut model makes it possible to refine the diagnosis and the objectives to be achieved, it does not provide ready-made solutions for the transition process."
+                },
+                {
+                  "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This work remains, of course, that of the political world, which must now appropriate the scientific tool and propose to citizens or with citizens possible paths to guide Greater Geneva towards the Doughnut."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The Doughnut chiefly supplies diagnosis, direction, and objectives for public transition strategy. This supports a strategic governance prototype at an exploratory stage. The surrounding participation examples are not explicitly Doughnut based, so they do not justify a secondary community experimental prototype.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window supports an indicator-based diagnostic and monitoring application, but does not establish governance entry or formal institutional embedding. Imported forced and child labor provides explicit evidence of an outward social concern, although its role in governance is not described.",
+            "city": "Greater Geneva",
+            "institutional_depth": {
+              "confidence": 0.6,
+              "evidence": [
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+                },
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Indicators whose current status or target value has not yet been assessed are shown in gray."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The window establishes a concrete indicator tool with assessments against targets, supporting project-level application. It does not describe formal adoption, recurring reporting, implementation responsibilities, or another accountable governance mechanism. Project/pilot is therefore a provisional depth classification, not a claim that the complete case lacks institutional embedding.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Governance entry cannot be determined from the substantive text in this window. Institutional depth and the strategic governance prototype remain provisional because the barometer's formal status, reporting arrangements, and connection to government decisions are unspecified.",
+            "rq1_framework_use": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The Greater Geneva donut contains the 14 indicators of ecological transition."
+                },
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+                },
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This representation shows that the most significant efforts required concern climate change, biodiversity loss,and air quality."
+                },
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "Indicators whose current status or target value has not yet been assessed are shown in gray."
+                }
+              ],
+              "primary": "Monitoring",
+              "rationale": "The dominant application is an indicator barometer assessing current conditions against targets. Diagnostic use is also explicit because the representation identifies priority ecological pressures and social gaps. A recurring monitoring cycle is not established.",
+              "secondary": "Diagnostic"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.0,
+              "evidence": [],
+              "primary": "Undetermined",
+              "rationale": "The window does not describe who initiated, adopted, developed, or jointly governed the Doughnut application. Document provenance alone does not establish a mode of governance entry.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The orange quadrants on the outside of the green donut represent exceeding planetary boundaries."
+                },
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "The red quadrants inside the donut represent a gap to be filled in relation to the social foundation."
+                },
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "While healthy life expectancy at birth and perceived health status are close to the target value, there is still room for improvement, particularly in terms of social and cross-border equity."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The same assessment explicitly combines planetary boundaries with social foundations, including health and equity. The ecological-transition framing and identified ecological priorities do not negate this explicit integration.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.87,
+              "evidence": [
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "MATTER: Material footprint (non-renewable resources and biomass)"
+                },
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "CLIMATE: Greenhouse gas emissions (direct and indirect)"
+                },
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "TRI: Imported forced and child labor"
+                }
+              ],
+              "primary": "Supply-chain extension",
+              "rationale": "Material footprints, indirect emissions, and imported labor harms extend the assessment beyond territorial conditions. The imported forced and child labor indicator additionally supports global responsibility through explicit concern with external labor conditions, but the window does not establish a broader global-justice agenda or associated action.",
+              "secondary": "Global responsibility"
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.59,
+              "evidence": [
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+                },
+                {
+                  "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                  "evidentiary_weight": "B",
+                  "quote_or_paraphrase": "This representation shows that the most significant efforts required concern climate change, biodiversity loss,and air quality."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "An indicator barometer that assesses performance and identifies priorities is most consistent with the monitoring component of strategic governance. This is a provisional functional classification: the window does not demonstrate government adoption or decision-making use. Social equity and external labor indicators do not alone establish equity reform or global responsibility as a dominant governance prototype.",
+              "secondary": null
+            }
+          }
+        ],
+        "prompt_sha256": "9d0678db19a07e0932f1284113cdd1e12ae74dc06e4bccbb8b594a7ab6d2e9b2",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "A completed diagnosis and indicator barometer support applied use; political appropriation remains prospective. Imported labor indicators establish outward concern without demonstrating a global responsibility governance programme.",
+          "city": "Greater Geneva",
+          "institutional_depth": {
+            "confidence": 0.84,
+            "evidence": [
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "the political world, which must now appropriate the scientific tool"
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "Completed territorial diagnosis and an indicator barometer establish applied project activity. Neither source establishes formal adoption, recurring reporting, or accountable implementation; political appropriation remains prospective.",
+            "secondary": "Narrative/advocacy"
+          },
+          "researcher_review_reason": "Verify the barometer’s adoption, reporting cycle, and decision-making role. Available evidence establishes application and external-impact indicators, but leaves institutional embedding and implementation responsibilities uncertain.",
+          "rq1_framework_use": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+              }
+            ],
+            "primary": "Monitoring",
+            "rationale": "The charter establishes indicator assessment against targets, extending the earlier diagnosis. Diagnostic use remains substantial; quantified objectives support strategic tendencies, while recurring tracking remains unverified.",
+            "secondary": "Diagnostic"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "The academic world can help public actors prioritize issues and gain clarity on the paths to take."
+              }
+            ],
+            "primary": "Collaborative",
+            "rationale": "University support within PACTE establishes substantive academic–public collaboration. The elected-official setting adds a top-down channel; the charter window’s silence does not negate this evidence.",
+            "secondary": "Top-down"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "All this, of course, while maintaining a minimum social foundation ensuring the well-being of all inhabitants of the territory."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "Both sources integrate social foundations and ecological limits. Ecological overshoot, reduction targets, and environmental priorities give ecological ceilings a secondary emphasis alongside health and equity.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C16D02] Greater Geneva in Transition Charter (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "TRI: Imported forced and child labor"
+              }
+            ],
+            "primary": "Supply-chain extension",
+            "rationale": "The charter explicitly includes indirect emissions, material footprints, and imported labor harms, resolving earlier uncertainty. External labor conditions support secondary global responsibility; implementation remains unspecified.",
+            "secondary": "Global responsibility"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C16D01] Cross - border Assizes of Elected Representatives of Greater Geneva (Translated)",
+                "evidentiary_weight": "B",
+                "quote_or_paraphrase": "This diagnosis makes it possible to set precise and ambitious objectives in terms of ecological transition"
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Diagnosis, quantified objectives, and the indicator barometer chiefly support public transition direction. Institutional uptake remains uncertain; participation, equity, and external-impact indicators establish no alternative dominant prototype.",
+            "secondary": null
+          }
+        }
+      }
+    ]
+  }
+}

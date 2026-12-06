@@ -1,0 +1,1370 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal bylaw framing supports institutional depth beyond draft-stage uncertainty; operational monitoring remains unverified. Global responsibility is aspirational, and draft geographic inconsistencies require attribution checks.",
+  "city": "North Saanich",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Policies, goals, and objectives identified in this OCP can be cross-referenced against the North Saanich “doughnut”"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The later formal bylaw embeds Doughnut in policy and measurement, outweighing draft-stage classifications. Actual adoption procedures, implementation and recurring reporting remain unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify bylaw adoption and operational indicators; resolve Central Saanich references in the draft and conflicting housing provisions. Global commitments lack demonstrated implementation mechanisms.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Planning for the community, through policy development, and its consequences, can then be systematically translated into data measurements"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Both documents integrate Doughnut into policy direction. The bylaw adds explicit indicators and measurement, supporting Monitoring secondarily; draft compass language retains Vision. Operational tracking remains unverified.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The District has selected the Doughnut Economics framework"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Explicit District selection establishes municipal entry. Draft advisory-group involvement and substantive public contributions support secondary collaboration in plan preparation; joint framework selection is unproven.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Doughnut Economics is a framework for sustainable development that seeks to balance human well-being and ecological sustainability."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Both documents explicitly integrate social needs and ecological limits. Draft climate, biodiversity and natural-asset policies retain an ecological secondary emphasis alongside housing and food equity.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the community also needs to consider its functioning and its impacts on both the local and the global environment/community."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Local conditions and District-controlled indicators dominate. Explicit global impacts and inequality support aspirational Global responsibility; draft food-transport emissions retain a narrower supply-chain tendency.",
+    "secondary": "Global responsibility"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "constructing strategies and envisioning goals, as well as for devising indicators for developing a continual process of monitoring."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Official planning, policy coordination and proposed measurement dominate. Draft affordable housing, farmland access and Indigenous food sovereignty support secondary Equity reform, with attribution and implementation caveats.",
+    "secondary": "Equity reform"
+  },
+  "_processing": {
+    "version": "document-windows-v2",
+    "mode": "api",
+    "model": "gpt-6.1-sol",
+    "fingerprint": "42e99305e57e035afb8c6ea6da9041dae31a75927f212ddacdf8e27014e3a6b4",
+    "body_sha256": "c63403ec169c63aadcf61e4845d10adb0a64b4e03baea8884e6632458433c343",
+    "body_chars": 141587,
+    "covered_chars": 141587,
+    "window_chars": 45000,
+    "overlap_chars": 1000,
+    "document_count": 2,
+    "window_count": 4,
+    "windows": [
+      {
+        "document_id": "C28D01",
+        "window": 1,
+        "start": 0,
+        "end": 45000,
+        "chars": 45000,
+        "text_sha256": "f43ce52796ac256c9ab308abf821857c87bc72e8736648b52d945dc9faa5b0cf",
+        "prompt_sha256": "74750c1a07cc9dbd67cfa743ca7766f923cf54d572091c1f9eda16231343e8ba",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The Doughnut is explicitly integrated into a draft statutory planning document, including policy-chapter framing and intended implementation. This supports strategic use, but this window does not establish adoption or implementation. Institutional depth therefore remains provisional between project/pilot and institutional/governance.",
+          "city": "North Saanich",
+          "institutional_depth": {
+            "confidence": 0.72,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "North Saanich Official Community Plan (DRAFT)"
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "At the start of each policy chapter, a preamble explains the relationship between the main goal of the chapter and the social and planetary boundaries most impacted. It is intended to help focus the OCP’s implementation towards a more sustainable and equitable future."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "An Official Community Plan does not commit the Council or any other administrative body to undertake any of the projects suggested or outlined in the Plan but bylaws enacted or works undertaken after the adoption of the bylaw must be consistent with the Plan."
+              }
+            ],
+            "primary": "Project/pilot",
+            "rationale": "The window demonstrates substantive framework integration through a draft planning exercise. Its intended connection to statutory decisions points toward institutional depth, but the draft status and conditional language about adoption prevent confirmation of established governance embedding. Project/pilot is a provisional classification of the demonstrated stage, not evidence that the complete city case lacks institutionalisation.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Review subsequent windows for adoption, retention of the Doughnut framing, and implementation mechanisms. This window establishes strategic integration in a draft OCP but cannot confirm that the proposed framework acquired statutory or operational standing. Collaborative entry and outward supply-chain responsibility are secondary tendencies with narrower evidence.",
+          "rq1_framework_use": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Doughnut of Social and Planetary Boundaries is a useful framework for North Saanich’s OCP."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "At the start of each policy chapter, a preamble explains the relationship between the main goal of the chapter and the social and planetary boundaries most impacted. It is intended to help focus the OCP’s implementation towards a more sustainable and equitable future."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Kate Raworth, creator of the Doughnut, explains the concept as a compass for human prosperity in the 21st century, and the goal is to meet the needs of all people within the means of the planet."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The framework organises policy-chapter interpretation and is intended to guide OCP implementation, making strategic use dominant. The explicit compass and prosperity narrative also supports Vision. General OCP participation and emissions targets do not establish Doughnut-specific participatory or monitoring use.",
+            "secondary": "Vision"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "During this period, the District’s Mayors and Councillors provided important leadership and guidance to the project."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Official Community Plan’s Advisory Working Group (AWG) was formed to provide feedback to the project team through all phases of the OCP review\nprocess."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The vision, goals, objectives and policies of this document all stem from the rich feedback received from the public, community organizations, and neighbourhood groups."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The demonstrated entry point is a municipality-led OCP process under council leadership. Sustained advisory-group involvement and substantive public input support a collaborative secondary tendency in plan preparation. The window does not identify who originally proposed the Doughnut or demonstrate shared authority over its selection.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Therefore, it is important that the OCP promotes and facilitates decreases in overall consumption of energy, land, and resources, to align with our ecological ceiling, as well as ensuring a strong social foundation is in place for residents which includes social equity, access to food, water, housing, and meaningful work opportunities."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies of this chapter will support the District of North Saanich in staying within its ecological ceiling as described in the OCP’s framework of social and planetary boundaries."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Centreing equity strengthens these social foundations by ensuring that the transition towards a more sustainable future supports community capacity to withstand change, while not repeating or reinforcing existing social inequities."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The text explicitly joins resource and ecological limits to social equity and essential needs, then applies that relationship to climate-policy implementation. Its climate-lens placement gives ecology particular prominence, but the explicit integration is stronger than a separate ecological-ceiling classification.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.84,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This requires addressing the District’s contributions to climate change (mitigation) and ensuring the long term resilience of natural assets in the face of a changing climate (adaptation)."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Encourage the establishment of local farmers markets and agricultural processing facilities to reduce the greenhouse gases emitted to transport food."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Although fixing these difficult global problems is well beyond the ability of any single local government, North Saanich has an important role to play."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The operational emphasis is on district emissions, local resilience, resident needs, and regional relationships. Recognition of food-transport emissions provides a limited supply-chain extension. General planetary responsibility and discussion of local settler colonial history do not, in this window, establish systematic responsibility for global inequality, outsourced impacts, or global supply-chain justice.",
+            "secondary": "Supply-chain extension"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The OCP, while primarily a land use plan, has the opportunity to introduce an ecological lens to inform future decision-making while supporting this critical transition."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "At the start of each policy chapter, a preamble explains the relationship between the main goal of the chapter and the social and planetary boundaries most impacted. It is intended to help focus the OCP’s implementation towards a more sustainable and equitable future."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Applying a climate lens to all local government decision-making in order to integrate greenhouse gas mitigation efforts and adaptation considerations across all District programs, projects and services."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The Doughnut chiefly supplies a framework for municipal planning, policy coherence, and future decision-making. Equity considerations are substantive but operate within this broader planning approach; the window does not establish a distinct Doughnut-led equity-reform programme or community-experimentation prototype. This classification describes intended governance use and does not imply confirmed implementation.",
+            "secondary": null
+          }
+        }
+      },
+      {
+        "document_id": "C28D01",
+        "window": 2,
+        "start": 44000,
+        "end": 89000,
+        "chars": 45000,
+        "text_sha256": "f2627075ef09950c13b8b6ed4c7eb6bc5372b6ae9a3402fc3ecd4c908f8008ad",
+        "prompt_sha256": "1630e477ee6f24ec5caf1e5959de05d86941b09e02d922980343f30046061aae",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "The window shows a social and planetary boundaries framework incorporated into a draft Official Community Plan's sector policies. It supports strategic policy integration, but does not establish adoption or implementation. The framework is named without an explicit reference to Doughnut Economics in this window.",
+          "city": "North Saanich",
+          "institutional_depth": {
+            "confidence": 0.75,
+            "evidence": [
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to both the planetary boundaries and social foundations in the OCP’s framework of social and planetary boundaries."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Natural asset strategies account for the value and services that ecosystems provide through the District’s financial planning and asset management programs."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Create development permit area guidelines for the protection of farmland and farming"
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The framework structures draft OCP objectives and policies and connects them to proposed planning, asset management, and regulatory mechanisms. This classification describes its incorporation into the draft governance document; the window does not demonstrate adopted requirements, completed implementation, or accountable framework reporting.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Verify the relationship between the named social and planetary boundaries framework and Doughnut Economics, and distinguish draft policy integration from adopted institutionalisation. This window does not establish how the framework originally entered municipal governance or whether the proposed measures were implemented.",
+          "rq1_framework_use": {
+            "confidence": 0.92,
+            "evidence": [
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to both the planetary boundaries and social foundations in the OCP’s framework of social and planetary boundaries."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "For the District to stay within its ecological ceiling, these agricultural lands should be treated as part of the natural systems they inhabit. This means encouraging a regenerative approach to farming and supporting biodiversity and ecological services on farmland."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District of North Saanich with directions and actions to support the OCP’s goals."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The framework explicitly informs sector objectives, policy directions, and their relationships to OCP goals. References to monitoring streams or natural assets do not establish monitoring of the framework itself, and this window does not show framework-specific participatory or diagnostic exercises.",
+            "secondary": null
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.76,
+            "evidence": [
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to the planetary boundaries in the OCP's framework of social and planetary boundaries."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District with directions and actions to support the OCP’s goals."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Collaborate with W̱SÁNEĆ Nations to identify, protect and restore ecologically and culturally sensitive areas within the District, including the Parks and Trails system."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The visible uptake is municipal: the framework appears within the District's OCP and guides its policy agenda. The document also calls for collaboration with First Nations and other actors, but these prospective sector partnerships do not establish joint introduction or co-development of the framework. Its original entry pathway remains uncertain.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to both the planetary boundaries and social foundations in the OCP’s framework of social and planetary boundaries."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Moreover, to ensure residents have access to secure sources of healthy and affordable food, the region can strengthen the relationship between food production, processing, and sales in the District’s communities."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to the planetary boundaries in the OCP's framework of social and planetary boundaries."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The agriculture chapter explicitly joins ecological ceilings with food security, affordability, and equitable food systems. The marine and land environment chapter places stronger emphasis on planetary boundaries, retaining an ecological tendency within the broader integrative approach.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The land dedicated to agricultural use in the District is extensive and the role these lands play in securing food for local residents is significant."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Strong action to address the climate crisis is reducing greenhouse gas emissions and helping us adapt to a changing climate since access to local and fresh produce reduces transportation GHG emissions"
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Recognize that Indigenous food systems and land ethics that view humans as part of nature have not been historically valued and that modern agriculture and land ownership has impacted Indigenous food sovereignty by limiting access to land for hunting, fishing and gathering."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "Responsibility centres on local ecosystems, residents, regional food security, and Indigenous access to land and food systems. Food transport emissions offer a limited indication of impacts associated with provisioning, but do not establish a meaningful external footprint or supply-chain responsibility programme. Recognition of Indigenous injustice is substantive, yet is not explicitly extended to global or transboundary responsibility.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.88,
+            "evidence": [
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District with directions and actions to support the OCP’s goals."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Develop a municipal natural asset management strategy"
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "This can create more affordable access to farmland for farmers starting out and bring more lands into active food production."
+              },
+              {
+                "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Support collaborative efforts that respect Indigenous food systems and advance more sustainable and equitable models of agriculture."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant vehicle is municipal policy coordination through the draft OCP, including sector strategies and development guidelines. Affordable farmland access and Indigenous food sovereignty provide a meaningful secondary equity reform tendency, although their implementation is not demonstrated here.",
+            "secondary": "Equity reform"
+          }
+        }
+      },
+      {
+        "document_id": "C28D01",
+        "window": 3,
+        "start": 88000,
+        "end": 130509,
+        "chars": 42509,
+        "text_sha256": "b7fb3235993d48f8cb53b4fbedd7d06790d9da80e2042d0504fcdc1f95027a2e",
+        "prompt_sha256": "fc908e297b07c06996b92a8b9bd9570bf105b8840c97fe177bd93bd8d8ac4db6",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "This window explicitly connects draft OCP policies to social foundations and an ecological ceiling, supporting strategic use. However, draft status limits conclusions about enacted institutionalisation. References to Central Saanich and its commercial centres within the supplied North Saanich text also create attribution uncertainty.",
+          "city": "North Saanich",
+          "institutional_depth": {
+            "confidence": 0.73,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to the social foundations in the OCP’s framework of social and planetary boundaries."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Development must be consistent with the goals and objectives of the Plan."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "New affordable housing development will use registered housing agreements to protect the use for the maximum period of time."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The framework is embedded in draft statutory planning language and linked to development requirements and housing mechanisms. This supports institutional/governance depth at the level of proposed policy design; this window does not establish adoption, implementation, or recurring accountability.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Verify the draft's adoption and implementation status and resolve geographic attribution inconsistencies. The text includes “approximately 1% a year in Central Saanich” and identifies “Brentwood Bay Village, Saanichton Village, and the Keating Business District” as district employment areas. The supplied window does not establish the framework's original uptake process or actual joint development with external actors. All classifications are limited to this window.",
+          "rq1_framework_use": {
+            "confidence": 0.91,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to the social foundations in the OCP’s framework of social and planetary boundaries."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Further, if housing and other forms of development are built in a compact and connected way, the District has a greater chance at staying within its ecological ceiling by preventing natural land loss and reducing greenhouse gas emissions and pollution."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District of North Saanich with directions and actions to support the OCP’s goals."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "The social and planetary boundaries framework explicitly informs housing and economic policy direction, with connections drawn between policy actions and OCP goals. This is substantive strategic use in a draft plan. No distinct monitoring, diagnostic, or participatory use of the framework is demonstrated here.",
+            "secondary": null
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.76,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District of North Saanich with directions and actions to support the OCP’s goals."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The District, in evaluating development or rezoning applications, will consult the recommendations outlined in the Liquid Waste Management Plan."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Partner with Central Saanich, Sidney, and W̱ SÁNEĆ communities to create a Saanich Peninsula Heritage Strategy that is informed by Indigenous knowledge and provides greater direction on protecting significant cultural and archaeological sites."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The observed entry point is municipal planning, with the District directing policy and development review. Proposed partnerships provide a collaborative tendency in policy delivery, but do not establish meaningful joint uptake of the framework itself or its historical entry route.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Many policies are related to ensuring residents have access to safe, stable, and affordable housing, while providing services that support healthy lifestyles."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Further, if housing and other forms of development are built in a compact and connected way, the District has a greater chance at staying within its ecological ceiling by preventing natural land loss and reducing greenhouse gas emissions and pollution."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Economic development is necessary to ensure residents can find well-paying local jobs to keep them above the social foundations and sustain a rewarding quality of life."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The text explicitly connects social foundations, affordable housing, health, and livelihoods with ecological ceilings, land protection, emissions reduction, and circular economic activity. Integration is stated directly rather than inferred from separate sectoral policies.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Develop a “green economy” strategy that encourages local industries and businesses to collaborate and manage their waste in more sustainable ways."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Regional collaboration is founded on trusting relationships with W̱ SÁNEĆ, Sidney, and Central Saanich communities."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Agricultural lands are protected and farmed sustainably, while contributing to a thriving local food system."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The responsibility articulated here concerns local and peninsula-scale housing, livelihoods, ecosystems, transport, food, and waste. Circularity and regional Indigenous partnerships are substantive, but the excerpts do not explicitly extend responsibility to external supply-chain impacts or global justice. This finding applies only to this window.",
+            "secondary": null
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.86,
+            "evidence": [
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District of North Saanich with directions and actions to support the OCP’s goals."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Promote housing diversity and housing affordability for current and future residents of all incomes, ages, abilities, and household arrangements."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "In new developments in Areas 1 and 2, the District will require all new development to be affordable housing for low-income families and seniors."
+              },
+              {
+                "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Develop an economically feasible affordable housing policy that can deliver more affordable housing units within the McTavish Village area, which may include a mix of market and below-market housing units."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant prototype uses the framework to organise municipal planning and policy direction across sectors. Equity reform is a meaningful secondary tendency through affordable housing and inclusion. Housing provisions retain a tension between requiring all development in designated areas to be affordable and allowing a market/below-market mix; this window does not resolve their relationship or implementation.",
+            "secondary": "Equity reform"
+          }
+        }
+      },
+      {
+        "document_id": "C28D02",
+        "window": 4,
+        "start": 0,
+        "end": 11078,
+        "chars": 11078,
+        "text_sha256": "7ae25966944e238beeccce020e7587b4b22fb5e6a1d390deb32071d32cffb1ae",
+        "prompt_sha256": "3e1632caa9e201cd2edbe48d7aa836f40138dede42331635bfdf8ee237035522",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "Outward responsibility is a boundary case: the plan explicitly asks communities to consider global impacts and discusses global inequality, but the operational emphasis in this window is on locally controlled indicators and District goals. Global responsibility is therefore coded only as a secondary, aspirational tendency.",
+          "city": "North Saanich",
+          "institutional_depth": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "To help enable the District’s evidence-based decision-making to reach its sustainable community goal, this OCP uses the Doughnut Economic framework to identify the key components of sustainability that must be accounted for and measured."
+              },
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Policies, goals, and objectives identified in this OCP can be cross-referenced against the North Saanich “doughnut” and should be measured through data and indicators to determine whether the community is achieving sustainability."
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The substantive plan text incorporates Doughnut Economics into the OCP’s decision-making and measurement framework. This supports formal strategic embedding, although the window does not establish that reporting cycles, indicators, or implementation mechanisms are already operating.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Review the outward-responsibility classification: explicit global-impact and global-inequality language supports an aspirational secondary code, but this window provides no concrete municipal mechanism for addressing external impacts. The referenced implementation section is outside this window, so operational monitoring cannot be verified here.",
+          "rq1_framework_use": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "To help enable the District’s evidence-based decision-making to reach its sustainable community goal, this OCP uses the Doughnut Economic framework to identify the key components of sustainability that must be accounted for and measured."
+              },
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The proposed targets and indicators (see section 6, Implementation) for each key component have been selected as they are quantitative characteristics of the community largely under the control of the District where data is available."
+              },
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Planning for the community, through policy development, and its consequences, can then be systematically translated into data measurements to ensure the community achieves sustainability through the doughnut lens."
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Doughnut Economics explicitly structures OCP policy development and evidence-based decisions. Monitoring is a substantial additional use through proposed targets, indicators, and measurement of policy outcomes, but functioning monitoring arrangements are not demonstrated in this window.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The District has selected the Doughnut Economics framework as it has been successfully applied in many cities and communities around the world."
+              },
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "To help enable the District’s evidence-based decision-making to reach its sustainable community goal, this OCP uses the Doughnut Economic framework to identify the key components of sustainability that must be accounted for and measured."
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "The District explicitly selects and incorporates the framework into its official planning instrument. General commitments to participation and First Nations cooperation do not establish joint development or introduction of the Doughnut framework in this window.",
+            "secondary": null
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Doughnut Economics is a framework for sustainable development that seeks to balance human well-being and ecological sustainability."
+              },
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "It acknowledges the interdependence of social well-being and environmental preservation, encouraging a regenerative and distributive economic model that respects planetary boundaries while ensuring basic human needs are met."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "The plan explicitly connects social foundations, human needs, and equity with ecological ceilings and planetary boundaries. Integration is central to its stated use of the framework.",
+            "secondary": null
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.73,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The proposed targets and indicators (see section 6, Implementation) for each key component have been selected as they are quantitative characteristics of the community largely under the control of the District where data is available."
+              },
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "c) Local and global considerations: When considering what a community needs to thrive, the community also needs to consider its functioning and its impacts on both the local and the global environment/community."
+              },
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "On a global scale, the Doughnut Economics framework provides a blueprint for addressing complex challenges such as poverty, inequality, and environmental degradation."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "The clearest operational commitment concerns community conditions and indicators largely under District control. Explicit recognition of community impacts on the global environment and society, alongside global poverty and inequality, supports a secondary global-responsibility tendency at the level of principles. This window does not establish supply-chain accounting, external-footprint targets, or implemented global-justice measures.",
+            "secondary": "Global responsibility"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The Doughnut Economics framework provides support particularly for constructing strategies and envisioning goals, as well as for devising indicators for developing a continual process of monitoring."
+              },
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Policies, goals, and objectives identified in this OCP can be cross-referenced against the North Saanich “doughnut” and should be measured through data and indicators to determine whether the community is achieving sustainability."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "The dominant governance function is to guide official strategy, policy decisions, and assessment of progress. Social inclusion and global concerns are present, but this window does not demonstrate a distinct Doughnut-led equity-reform programme, community experiment, or operational global-responsibility programme.",
+            "secondary": null
+          }
+        }
+      }
+    ],
+    "synthesis_steps": [
+      {
+        "level": 1,
+        "group": 1,
+        "input_reports": [
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The Doughnut is explicitly integrated into a draft statutory planning document, including policy-chapter framing and intended implementation. This supports strategic use, but this window does not establish adoption or implementation. Institutional depth therefore remains provisional between project/pilot and institutional/governance.",
+            "city": "North Saanich",
+            "institutional_depth": {
+              "confidence": 0.72,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "North Saanich Official Community Plan (DRAFT)"
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "At the start of each policy chapter, a preamble explains the relationship between the main goal of the chapter and the social and planetary boundaries most impacted. It is intended to help focus the OCP’s implementation towards a more sustainable and equitable future."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "An Official Community Plan does not commit the Council or any other administrative body to undertake any of the projects suggested or outlined in the Plan but bylaws enacted or works undertaken after the adoption of the bylaw must be consistent with the Plan."
+                }
+              ],
+              "primary": "Project/pilot",
+              "rationale": "The window demonstrates substantive framework integration through a draft planning exercise. Its intended connection to statutory decisions points toward institutional depth, but the draft status and conditional language about adoption prevent confirmation of established governance embedding. Project/pilot is a provisional classification of the demonstrated stage, not evidence that the complete city case lacks institutionalisation.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Review subsequent windows for adoption, retention of the Doughnut framing, and implementation mechanisms. This window establishes strategic integration in a draft OCP but cannot confirm that the proposed framework acquired statutory or operational standing. Collaborative entry and outward supply-chain responsibility are secondary tendencies with narrower evidence.",
+            "rq1_framework_use": {
+              "confidence": 0.94,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Doughnut of Social and Planetary Boundaries is a useful framework for North Saanich’s OCP."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "At the start of each policy chapter, a preamble explains the relationship between the main goal of the chapter and the social and planetary boundaries most impacted. It is intended to help focus the OCP’s implementation towards a more sustainable and equitable future."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Kate Raworth, creator of the Doughnut, explains the concept as a compass for human prosperity in the 21st century, and the goal is to meet the needs of all people within the means of the planet."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The framework organises policy-chapter interpretation and is intended to guide OCP implementation, making strategic use dominant. The explicit compass and prosperity narrative also supports Vision. General OCP participation and emissions targets do not establish Doughnut-specific participatory or monitoring use.",
+              "secondary": "Vision"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "During this period, the District’s Mayors and Councillors provided important leadership and guidance to the project."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Official Community Plan’s Advisory Working Group (AWG) was formed to provide feedback to the project team through all phases of the OCP review\nprocess."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The vision, goals, objectives and policies of this document all stem from the rich feedback received from the public, community organizations, and neighbourhood groups."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The demonstrated entry point is a municipality-led OCP process under council leadership. Sustained advisory-group involvement and substantive public input support a collaborative secondary tendency in plan preparation. The window does not identify who originally proposed the Doughnut or demonstrate shared authority over its selection.",
+              "secondary": "Collaborative"
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Therefore, it is important that the OCP promotes and facilitates decreases in overall consumption of energy, land, and resources, to align with our ecological ceiling, as well as ensuring a strong social foundation is in place for residents which includes social equity, access to food, water, housing, and meaningful work opportunities."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies of this chapter will support the District of North Saanich in staying within its ecological ceiling as described in the OCP’s framework of social and planetary boundaries."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Centreing equity strengthens these social foundations by ensuring that the transition towards a more sustainable future supports community capacity to withstand change, while not repeating or reinforcing existing social inequities."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The text explicitly joins resource and ecological limits to social equity and essential needs, then applies that relationship to climate-policy implementation. Its climate-lens placement gives ecology particular prominence, but the explicit integration is stronger than a separate ecological-ceiling classification.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.84,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "This requires addressing the District’s contributions to climate change (mitigation) and ensuring the long term resilience of natural assets in the face of a changing climate (adaptation)."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Encourage the establishment of local farmers markets and agricultural processing facilities to reduce the greenhouse gases emitted to transport food."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Although fixing these difficult global problems is well beyond the ability of any single local government, North Saanich has an important role to play."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The operational emphasis is on district emissions, local resilience, resident needs, and regional relationships. Recognition of food-transport emissions provides a limited supply-chain extension. General planetary responsibility and discussion of local settler colonial history do not, in this window, establish systematic responsibility for global inequality, outsourced impacts, or global supply-chain justice.",
+              "secondary": "Supply-chain extension"
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.92,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The OCP, while primarily a land use plan, has the opportunity to introduce an ecological lens to inform future decision-making while supporting this critical transition."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "At the start of each policy chapter, a preamble explains the relationship between the main goal of the chapter and the social and planetary boundaries most impacted. It is intended to help focus the OCP’s implementation towards a more sustainable and equitable future."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Applying a climate lens to all local government decision-making in order to integrate greenhouse gas mitigation efforts and adaptation considerations across all District programs, projects and services."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The Doughnut chiefly supplies a framework for municipal planning, policy coherence, and future decision-making. Equity considerations are substantive but operate within this broader planning approach; the window does not establish a distinct Doughnut-led equity-reform programme or community-experimentation prototype. This classification describes intended governance use and does not imply confirmed implementation.",
+              "secondary": null
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "The window shows a social and planetary boundaries framework incorporated into a draft Official Community Plan's sector policies. It supports strategic policy integration, but does not establish adoption or implementation. The framework is named without an explicit reference to Doughnut Economics in this window.",
+            "city": "North Saanich",
+            "institutional_depth": {
+              "confidence": 0.75,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to both the planetary boundaries and social foundations in the OCP’s framework of social and planetary boundaries."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Natural asset strategies account for the value and services that ecosystems provide through the District’s financial planning and asset management programs."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Create development permit area guidelines for the protection of farmland and farming"
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The framework structures draft OCP objectives and policies and connects them to proposed planning, asset management, and regulatory mechanisms. This classification describes its incorporation into the draft governance document; the window does not demonstrate adopted requirements, completed implementation, or accountable framework reporting.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Verify the relationship between the named social and planetary boundaries framework and Doughnut Economics, and distinguish draft policy integration from adopted institutionalisation. This window does not establish how the framework originally entered municipal governance or whether the proposed measures were implemented.",
+            "rq1_framework_use": {
+              "confidence": 0.92,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to both the planetary boundaries and social foundations in the OCP’s framework of social and planetary boundaries."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "For the District to stay within its ecological ceiling, these agricultural lands should be treated as part of the natural systems they inhabit. This means encouraging a regenerative approach to farming and supporting biodiversity and ecological services on farmland."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District of North Saanich with directions and actions to support the OCP’s goals."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The framework explicitly informs sector objectives, policy directions, and their relationships to OCP goals. References to monitoring streams or natural assets do not establish monitoring of the framework itself, and this window does not show framework-specific participatory or diagnostic exercises.",
+              "secondary": null
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.76,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to the planetary boundaries in the OCP's framework of social and planetary boundaries."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District with directions and actions to support the OCP’s goals."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Collaborate with W̱SÁNEĆ Nations to identify, protect and restore ecologically and culturally sensitive areas within the District, including the Parks and Trails system."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The visible uptake is municipal: the framework appears within the District's OCP and guides its policy agenda. The document also calls for collaboration with First Nations and other actors, but these prospective sector partnerships do not establish joint introduction or co-development of the framework. Its original entry pathway remains uncertain.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to both the planetary boundaries and social foundations in the OCP’s framework of social and planetary boundaries."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Moreover, to ensure residents have access to secure sources of healthy and affordable food, the region can strengthen the relationship between food production, processing, and sales in the District’s communities."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to the planetary boundaries in the OCP's framework of social and planetary boundaries."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The agriculture chapter explicitly joins ecological ceilings with food security, affordability, and equitable food systems. The marine and land environment chapter places stronger emphasis on planetary boundaries, retaining an ecological tendency within the broader integrative approach.",
+              "secondary": "Ecological-ceiling oriented"
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The land dedicated to agricultural use in the District is extensive and the role these lands play in securing food for local residents is significant."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Strong action to address the climate crisis is reducing greenhouse gas emissions and helping us adapt to a changing climate since access to local and fresh produce reduces transportation GHG emissions"
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Recognize that Indigenous food systems and land ethics that view humans as part of nature have not been historically valued and that modern agriculture and land ownership has impacted Indigenous food sovereignty by limiting access to land for hunting, fishing and gathering."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "Responsibility centres on local ecosystems, residents, regional food security, and Indigenous access to land and food systems. Food transport emissions offer a limited indication of impacts associated with provisioning, but do not establish a meaningful external footprint or supply-chain responsibility programme. Recognition of Indigenous injustice is substantive, yet is not explicitly extended to global or transboundary responsibility.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.88,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District with directions and actions to support the OCP’s goals."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Develop a municipal natural asset management strategy"
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "This can create more affordable access to farmland for farmers starting out and bring more lands into active food production."
+                },
+                {
+                  "document_title": "[C28D01] C28D01 — North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Support collaborative efforts that respect Indigenous food systems and advance more sustainable and equitable models of agriculture."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant vehicle is municipal policy coordination through the draft OCP, including sector strategies and development guidelines. Affordable farmland access and Indigenous food sovereignty provide a meaningful secondary equity reform tendency, although their implementation is not demonstrated here.",
+              "secondary": "Equity reform"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "This window explicitly connects draft OCP policies to social foundations and an ecological ceiling, supporting strategic use. However, draft status limits conclusions about enacted institutionalisation. References to Central Saanich and its commercial centres within the supplied North Saanich text also create attribution uncertainty.",
+            "city": "North Saanich",
+            "institutional_depth": {
+              "confidence": 0.73,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to the social foundations in the OCP’s framework of social and planetary boundaries."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Development must be consistent with the goals and objectives of the Plan."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "New affordable housing development will use registered housing agreements to protect the use for the maximum period of time."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The framework is embedded in draft statutory planning language and linked to development requirements and housing mechanisms. This supports institutional/governance depth at the level of proposed policy design; this window does not establish adoption, implementation, or recurring accountability.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Verify the draft's adoption and implementation status and resolve geographic attribution inconsistencies. The text includes “approximately 1% a year in Central Saanich” and identifies “Brentwood Bay Village, Saanichton Village, and the Keating Business District” as district employment areas. The supplied window does not establish the framework's original uptake process or actual joint development with external actors. All classifications are limited to this window.",
+            "rq1_framework_use": {
+              "confidence": 0.91,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies of this chapter are strongly linked to the social foundations in the OCP’s framework of social and planetary boundaries."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Further, if housing and other forms of development are built in a compact and connected way, the District has a greater chance at staying within its ecological ceiling by preventing natural land loss and reducing greenhouse gas emissions and pollution."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District of North Saanich with directions and actions to support the OCP’s goals."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "The social and planetary boundaries framework explicitly informs housing and economic policy direction, with connections drawn between policy actions and OCP goals. This is substantive strategic use in a draft plan. No distinct monitoring, diagnostic, or participatory use of the framework is demonstrated here.",
+              "secondary": null
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.76,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District of North Saanich with directions and actions to support the OCP’s goals."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The District, in evaluating development or rezoning applications, will consult the recommendations outlined in the Liquid Waste Management Plan."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Partner with Central Saanich, Sidney, and W̱ SÁNEĆ communities to create a Saanich Peninsula Heritage Strategy that is informed by Indigenous knowledge and provides greater direction on protecting significant cultural and archaeological sites."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The observed entry point is municipal planning, with the District directing policy and development review. Proposed partnerships provide a collaborative tendency in policy delivery, but do not establish meaningful joint uptake of the framework itself or its historical entry route.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Many policies are related to ensuring residents have access to safe, stable, and affordable housing, while providing services that support healthy lifestyles."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Further, if housing and other forms of development are built in a compact and connected way, the District has a greater chance at staying within its ecological ceiling by preventing natural land loss and reducing greenhouse gas emissions and pollution."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Economic development is necessary to ensure residents can find well-paying local jobs to keep them above the social foundations and sustain a rewarding quality of life."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The text explicitly connects social foundations, affordable housing, health, and livelihoods with ecological ceilings, land protection, emissions reduction, and circular economic activity. Integration is stated directly rather than inferred from separate sectoral policies.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.9,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Develop a “green economy” strategy that encourages local industries and businesses to collaborate and manage their waste in more sustainable ways."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Regional collaboration is founded on trusting relationships with W̱ SÁNEĆ, Sidney, and Central Saanich communities."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Agricultural lands are protected and farmed sustainably, while contributing to a thriving local food system."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The responsibility articulated here concerns local and peninsula-scale housing, livelihoods, ecosystems, transport, food, and waste. Circularity and regional Indigenous partnerships are substantive, but the excerpts do not explicitly extend responsibility to external supply-chain impacts or global justice. This finding applies only to this window.",
+              "secondary": null
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.86,
+              "evidence": [
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The objectives and policies described in this chapter provide the District of North Saanich with directions and actions to support the OCP’s goals."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Promote housing diversity and housing affordability for current and future residents of all incomes, ages, abilities, and household arrangements."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "In new developments in Areas 1 and 2, the District will require all new development to be affordable housing for low-income families and seniors."
+                },
+                {
+                  "document_title": "[C28D01] North Saanich Official Community Plan (DRAFT)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Develop an economically feasible affordable housing policy that can deliver more affordable housing units within the McTavish Village area, which may include a mix of market and below-market housing units."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant prototype uses the framework to organise municipal planning and policy direction across sectors. Equity reform is a meaningful secondary tendency through affordable housing and inclusion. Housing provisions retain a tension between requiring all development in designated areas to be affordable and allowing a market/below-market mix; this window does not resolve their relationship or implementation.",
+              "secondary": "Equity reform"
+            }
+          },
+          {
+            "audit_flag": "needs researcher review",
+            "boundary_case": true,
+            "boundary_case_note": "Outward responsibility is a boundary case: the plan explicitly asks communities to consider global impacts and discusses global inequality, but the operational emphasis in this window is on locally controlled indicators and District goals. Global responsibility is therefore coded only as a secondary, aspirational tendency.",
+            "city": "North Saanich",
+            "institutional_depth": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "To help enable the District’s evidence-based decision-making to reach its sustainable community goal, this OCP uses the Doughnut Economic framework to identify the key components of sustainability that must be accounted for and measured."
+                },
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Policies, goals, and objectives identified in this OCP can be cross-referenced against the North Saanich “doughnut” and should be measured through data and indicators to determine whether the community is achieving sustainability."
+                }
+              ],
+              "primary": "Institutional/governance",
+              "rationale": "The substantive plan text incorporates Doughnut Economics into the OCP’s decision-making and measurement framework. This supports formal strategic embedding, although the window does not establish that reporting cycles, indicators, or implementation mechanisms are already operating.",
+              "secondary": null
+            },
+            "researcher_review_reason": "Review the outward-responsibility classification: explicit global-impact and global-inequality language supports an aspirational secondary code, but this window provides no concrete municipal mechanism for addressing external impacts. The referenced implementation section is outside this window, so operational monitoring cannot be verified here.",
+            "rq1_framework_use": {
+              "confidence": 0.96,
+              "evidence": [
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "To help enable the District’s evidence-based decision-making to reach its sustainable community goal, this OCP uses the Doughnut Economic framework to identify the key components of sustainability that must be accounted for and measured."
+                },
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The proposed targets and indicators (see section 6, Implementation) for each key component have been selected as they are quantitative characteristics of the community largely under the control of the District where data is available."
+                },
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Planning for the community, through policy development, and its consequences, can then be systematically translated into data measurements to ensure the community achieves sustainability through the doughnut lens."
+                }
+              ],
+              "primary": "Strategic",
+              "rationale": "Doughnut Economics explicitly structures OCP policy development and evidence-based decisions. Monitoring is a substantial additional use through proposed targets, indicators, and measurement of policy outcomes, but functioning monitoring arrangements are not demonstrated in this window.",
+              "secondary": "Monitoring"
+            },
+            "rq2_governance_entry": {
+              "confidence": 0.95,
+              "evidence": [
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The District has selected the Doughnut Economics framework as it has been successfully applied in many cities and communities around the world."
+                },
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "To help enable the District’s evidence-based decision-making to reach its sustainable community goal, this OCP uses the Doughnut Economic framework to identify the key components of sustainability that must be accounted for and measured."
+                }
+              ],
+              "primary": "Top-down",
+              "rationale": "The District explicitly selects and incorporates the framework into its official planning instrument. General commitments to participation and First Nations cooperation do not establish joint development or introduction of the Doughnut framework in this window.",
+              "secondary": null
+            },
+            "rq3_normative_orientation": {
+              "confidence": 0.99,
+              "evidence": [
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Doughnut Economics is a framework for sustainable development that seeks to balance human well-being and ecological sustainability."
+                },
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "It acknowledges the interdependence of social well-being and environmental preservation, encouraging a regenerative and distributive economic model that respects planetary boundaries while ensuring basic human needs are met."
+                }
+              ],
+              "primary": "Balanced-integrative",
+              "rationale": "The plan explicitly connects social foundations, human needs, and equity with ecological ceilings and planetary boundaries. Integration is central to its stated use of the framework.",
+              "secondary": null
+            },
+            "rq4_outward_responsibility": {
+              "confidence": 0.73,
+              "evidence": [
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The proposed targets and indicators (see section 6, Implementation) for each key component have been selected as they are quantitative characteristics of the community largely under the control of the District where data is available."
+                },
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "c) Local and global considerations: When considering what a community needs to thrive, the community also needs to consider its functioning and its impacts on both the local and the global environment/community."
+                },
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "On a global scale, the Doughnut Economics framework provides a blueprint for addressing complex challenges such as poverty, inequality, and environmental degradation."
+                }
+              ],
+              "primary": "Local inward focus",
+              "rationale": "The clearest operational commitment concerns community conditions and indicators largely under District control. Explicit recognition of community impacts on the global environment and society, alongside global poverty and inequality, supports a secondary global-responsibility tendency at the level of principles. This window does not establish supply-chain accounting, external-footprint targets, or implemented global-justice measures.",
+              "secondary": "Global responsibility"
+            },
+            "rq5_governance_prototype": {
+              "confidence": 0.97,
+              "evidence": [
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "The Doughnut Economics framework provides support particularly for constructing strategies and envisioning goals, as well as for devising indicators for developing a continual process of monitoring."
+                },
+                {
+                  "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                  "evidentiary_weight": "A",
+                  "quote_or_paraphrase": "Policies, goals, and objectives identified in this OCP can be cross-referenced against the North Saanich “doughnut” and should be measured through data and indicators to determine whether the community is achieving sustainability."
+                }
+              ],
+              "primary": "Strategic governance",
+              "rationale": "The dominant governance function is to guide official strategy, policy decisions, and assessment of progress. Social inclusion and global concerns are present, but this window does not demonstrate a distinct Doughnut-led equity-reform programme, community experiment, or operational global-responsibility programme.",
+              "secondary": null
+            }
+          }
+        ],
+        "prompt_sha256": "c82bfa08eb18b07c65daf937df5eea2bfca9c910c26a441a6661b53b0ad88e60",
+        "result": {
+          "audit_flag": "needs researcher review",
+          "boundary_case": true,
+          "boundary_case_note": "Formal bylaw framing supports institutional depth beyond draft-stage uncertainty; operational monitoring remains unverified. Global responsibility is aspirational, and draft geographic inconsistencies require attribution checks.",
+          "city": "North Saanich",
+          "institutional_depth": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Policies, goals, and objectives identified in this OCP can be cross-referenced against the North Saanich “doughnut”"
+              }
+            ],
+            "primary": "Institutional/governance",
+            "rationale": "The later formal bylaw embeds Doughnut in policy and measurement, outweighing draft-stage classifications. Actual adoption procedures, implementation and recurring reporting remain unverified.",
+            "secondary": null
+          },
+          "researcher_review_reason": "Verify bylaw adoption and operational indicators; resolve Central Saanich references in the draft and conflicting housing provisions. Global commitments lack demonstrated implementation mechanisms.",
+          "rq1_framework_use": {
+            "confidence": 0.97,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Planning for the community, through policy development, and its consequences, can then be systematically translated into data measurements"
+              }
+            ],
+            "primary": "Strategic",
+            "rationale": "Both documents integrate Doughnut into policy direction. The bylaw adds explicit indicators and measurement, supporting Monitoring secondarily; draft compass language retains Vision. Operational tracking remains unverified.",
+            "secondary": "Monitoring"
+          },
+          "rq2_governance_entry": {
+            "confidence": 0.94,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "The District has selected the Doughnut Economics framework"
+              }
+            ],
+            "primary": "Top-down",
+            "rationale": "Explicit District selection establishes municipal entry. Draft advisory-group involvement and substantive public contributions support secondary collaboration in plan preparation; joint framework selection is unproven.",
+            "secondary": "Collaborative"
+          },
+          "rq3_normative_orientation": {
+            "confidence": 0.99,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "Doughnut Economics is a framework for sustainable development that seeks to balance human well-being and ecological sustainability."
+              }
+            ],
+            "primary": "Balanced-integrative",
+            "rationale": "Both documents explicitly integrate social needs and ecological limits. Draft climate, biodiversity and natural-asset policies retain an ecological secondary emphasis alongside housing and food equity.",
+            "secondary": "Ecological-ceiling oriented"
+          },
+          "rq4_outward_responsibility": {
+            "confidence": 0.8,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "the community also needs to consider its functioning and its impacts on both the local and the global environment/community."
+              }
+            ],
+            "primary": "Local inward focus",
+            "rationale": "Local conditions and District-controlled indicators dominate. Explicit global impacts and inequality support aspirational Global responsibility; draft food-transport emissions retain a narrower supply-chain tendency.",
+            "secondary": "Global responsibility"
+          },
+          "rq5_governance_prototype": {
+            "confidence": 0.96,
+            "evidence": [
+              {
+                "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+                "evidentiary_weight": "A",
+                "quote_or_paraphrase": "constructing strategies and envisioning goals, as well as for devising indicators for developing a continual process of monitoring."
+              }
+            ],
+            "primary": "Strategic governance",
+            "rationale": "Official planning, policy coordination and proposed measurement dominate. Draft affordable housing, farmland access and Indigenous food sovereignty support secondary Equity reform, with attribution and implementation caveats.",
+            "secondary": "Equity reform"
+          }
+        }
+      }
+    ]
+  }
+}
