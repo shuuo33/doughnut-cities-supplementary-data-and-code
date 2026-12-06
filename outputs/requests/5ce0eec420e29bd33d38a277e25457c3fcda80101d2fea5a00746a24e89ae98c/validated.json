@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Institutional embedding concerns planning appraisal, not demonstrated final plan adoption. Participatory activity supplements strategic governance; C04D08 concerns a different authority.",
+  "city": "Bath & North East Somerset",
+  "institutional_depth": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C04D06] Bath and North East Somerset Council Local Plan 2022–2042: Options Document",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the social foundations and environmental limits set out in the decision-making wheel are closely reflected and incorporated into Sustainability Appraisal of the Local Plan."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal planning appraisal establishes institutional embedding. Workshops retain a project tendency; reported administrative coordination corroborates integration, while final plan adoption and implementation outcomes remain unverified.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify C04D08 attribution: North Somerset is a different authority and excluded from city judgements. Confirm reported administrative integration and distinguish planning appraisal from final plan adoption.",
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C04D06] Bath and North East Somerset Council Local Plan 2022–2042: Options Document",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "understanding the sustainability effects of different alternatives or options and therefore, fundamentally informs decision making moving forward to the Draft Local Plan."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Decision tools and planning appraisal establish strategic use, with diagnostic assessment secondary. C04D07 additionally reports participatory workshops and planned conversations; Doughnut-specific monitoring remains unestablished.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C04D06] Bath and North East Somerset Council Local Plan 2022–2042: Options Document",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Council is looking to use the Doughnut Economics Model in underpinning our approach to improving people's lives"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council-led planning establishes primary entry. C04D07 reports stakeholder partnership groups supporting a qualified collaborative tendency; consultant involvement does not establish external introduction.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C04D06] Bath and North East Somerset Council Local Plan 2022–2042: Options Document",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "meet or address our social and economic foundations or needs, without exceeding environmental limits or capacity."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration of social needs and environmental limits anchors the classification. Reported housing, digital inclusion, climate and nature activities reinforce this orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "[C04D06] Bath and North East Somerset Council Local Plan 2022–2042: Options Document",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Our Local Plan will plan for development in response to local needs to create attractive, healthy and sustainable places"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "District needs dominate. Embodied carbon offers a limited indirect-impact signal; residents’ food-system concerns do not establish council commitment to supply-chain or global responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C04D06] Bath and North East Somerset Council Local Plan 2022–2042: Options Document",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This approach is articulated through the Bath and North East Somerset decision-making wheel."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Planning appraisal and decision tools dominate. C04D07 workshops support secondary civic experimentation; planned conversations remain prospective, implementation tensions unresolved, and distinct equity reform unestablished.",
+    "secondary": "Community experimental"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 5/5; document character range [172149, 189894).\nDocument ID: C22D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Leeds\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C22D01 | The First Leeds Doughnut City Portrait: Towards a Safe and Thriving City for All | B | City Portrait/Report | False | False | high |\n\nPolicy-text evidence:\nificant impact on the health of the planet, especially in terms of the carbon footprint of its residents, the resources we are using and our impact on global biodiversity. This ecological footprint is not generated equally across everyone in Leeds. Higher income groups are much more responsible for these impacts.\nLeeds, like many cities, has progress to make in living up to its global responsibilities and ensuring people across the world also thrive. Life in Leeds depends on supply chains of consumer goods and services that span the world and cause harm in the form of, for example, forced and child labour, workplace harm and land use. There are many invisible global harms built in to consumption of goods and services in Leeds: these need to be made visible and accounted for.\nOpportunities for action\nFrom this rather sobering baseline, the opportunities are huge. The Doughnut framework offers a compass for exploring what our local aspirations and global responsibilities could be. There is an opportunity to move away from a current economic model that generates social division and ecological degeneration to a new economy based on key principles:\nRegenerative how can we create development that nurtures and regenerates people, places and nature? How can we harness and work with the circular patterns of nature to restore and enhance our natural world in ways that creates human thriving? Examples include blue-green infrastructure, rewilding, water-centric design, zero carbon placemaking, active travel, 20-minute neighbourhoods, circular and zero waste initiatives.\nDistributive - how can we create city economies that don't rely on constant extraction, linear growth and external ownership; but instead build an economy that creates work, income, local patterns of ownership and investment where everyone can thrive? Examples include community and co-operative businesses, income guarantees, local employment hubs, maker spaces, a sharing economy, community ownership of land and assets through local trusts.\nWhile there is considerable work to be done to move Leeds towards the safe and just space of the Doughnut, there are many existing and emerging examples which help show the way. Of the many examples, here are a few:\nThe Leeds Climate Commission's zero-carbon roadmap The Leeds Climate Change Citizens' Jury and its recommendations\nThe Racial Justice Network's additional Thirteenth Recommendation and climate justice activism work The Foodwise partnership local food strategy The Council's transport strategy: a city where you don't need a car Leeds Community Homes and its support for community-led housing Pioneering eco-developments such as CITU and Lilac Grove Work on anchor institutions and community wealth building The Yorkshire Circular Economy network The Leeds PIPES renewable heat network Zero Waste Leeds\nMoving Leeds towards the Doughnut won't happen overnight. It will take patient work across the different dimensions highlighted in this report and supporting the kinds of initiatives mentioned above. It will also need broader change at the regional and national level. Leeds cannot act alone, nor does it have the power or resources to get itself into the Doughnut. Ultimately, our work also has to focus on getting West Yorkshire and the UK into the safe and just space of the Doughnut. Our work has only just begun. Our intention from now on is to amplify, connect and support existing work across Leeds, to support pulling these threads into a broader city level planning process for a 'zero-carbon, socially just nature-friendly Leeds by the 2030s.\nExploring inter-connections across the four lenses\nOne of the main reasons for using the Doughnut framework is to create a change of mindset - to think and work in an interconnected way across the challenges and solutions facing a place. Following the Doughnut method, this means taking a local and global perspective across our social and natural world all at the same time. Broadening our ideas and policy making in this way can be unfamiliar and disruptive work. We are often more comfortable working in certain areas and focusing on what is happening locally. But ultimately, Leeds will only be a thriving place if all people and our whole planet are thriving too.\nThis Doughnut work points to a number of exciting opportunities for the city, and these are highlighted when we start to explore the interconnections across our four lenses and understand how they affect each other. There are two aspects here:\nLose-lose activities: which can be identified and minimised, where a negative change in one area creates a knock-on problem elsewhere. For example, poor planning decisions in local-social issues can increase carbon emissions with global-ecological health; neglecting issues of racial justice in local-social issues can create a hostile environment more generally at the global-social level.\nWin-win activities: which can be identified and enhanced, where a positive change in one area can create gains in another. For example, increasing sustainable mobility in local-social issues can help reduce pollution in local-ecological issues and carbon emissions in terms of global-ecological health; stimulating local goods and services based on well paid jobs in the local-ecological domain can reduce our impact on people across the world in terms of dangerous, poorly paid labour at the global-social level; supporting local eco-housing in the local-social level can protect land at the local-ecological level and reduce dependency on external fossil fuels and corporate home builders at the global-social level..\nAn essential next step then, is to recognise the interconnections across the four lenses, and how they affect each other. This has big implications for how we organise our work and how policy is made in Leeds.\nWhere next for the Doughnut?\nRather than an end point, our work is an invitation to many groups in the city including:\nYoung people - what does this mean for people under 30 years old who will live through many of the decisions being made now? How can we support them so their voices are heard and amplified? We are working in partnership with Angel House and Black Lives Matter Leeds to undertake youth engagement around what the Doughnut means for young people, as part of a broader project of decolonising the economy.\nTransition partners what do particular sectors, like energy, food, housing, education and employment, look like through the four lenses?\nCommunities taking climate action - what does your community look like in the Doughnut? Leeds City Council - how can this work inform Leeds' strategic work to meet local aspirations within its global responsibilities?\nClimate and racial justice partners - how can we continue to decolonise the way we work and the ideas we generate, and use this approach to highlight the ongoing legacies of colonialism, racism and oppression?\nLeeds universities how can we create an open platform for research and learning that supports the Doughnut?\nLeeds businesses - we are keen to reach out and learn from what the business community is doing. How can we support firms and entrepreneurs in Leeds to support local social and ecological aspirations alongside global responsibilities?\nClimate Action Leeds we are showcasing the Doughnut work in a city centre venue as a climate emergency hub for the city\nUsing the Doughnut our city planning process\nThe Doughnut Portrait is one of many steps in a journey towards transforming a city. It creates a first baseline, an initial Portrait of where Leeds is at. It offers a framework for changing how we see the issues, and how to respond. It is an invitation to ask how did we get here, how do we change course and what are we already doing that adds to this work? From hereon, we want to use this work to engage and reach out. We want to hold up these initial findings to scrutiny and critique - to see if they reflect people's lived experience of Leeds. We want people to create their own Portraits and see how these compare, adding in new dimensions and aspects based on what is important to them.\nOur aim is to use this initial Doughnut framework to support a longer-term city planning process. This work is part of Climate Action Leeds and its aim to create a zero-carbon, nature-friendly, socially just city by the 2030s. This planning process will need to work across all Leeds' sectors, to amplify, learn and share. Our city planning process involves testing and learning from projects and groups across the city and looking at how to support and expand them. This will involve using the ideas in this report to support practical action planning.\nWe want to create a city-wide planning process fit for the challenges ahead. Many of these challenges are becoming more urgent. We need to halve our carbon emissions by the early 2030s to play our part in stopping dangerous climate heating across the world. At the same time, we have to find ways to recover and regenerate natural species that are rapidly becoming extinct and unlock the stubborn social problems that are far too widespread in our city. In particular, our Doughnut work needs to support COVID recovery in Leeds - to support new ways of living, working and staying healthy. How can we support what worked well, but also encourage us not to fall back into previous harmful patterns?\nThis is our decade of transformation, which this initial work supports. We hope that this Doughnut Portrait can provide a guide to what we need to do next. There is no room left for tinkering. To create a thriving, safe place for all will require a transformative approach thinking and acting across boundaries, trying out new and disruptive ideas and creating conversations with those traditionally disempowered.\nOur call to action\nWould you like to try this Doughnut approach in your community or sector? There are of resources available to do this on the Climate Action Leeds and DEAL websites. Get in touch with us if you would like to explore the Doughnut approach, or join our group that is taking this work forward.\nThe Leeds Doughnut Project emerged from the work of a group of people that includes:\nPaul Chatterton - Strategy Jenni Brooks - Communications & Engagement Anzir Boodoo - City Planning Catriona Rawsthorne - Policy & Analysis Anisha Solanki - Internationalism & Climate Justice Joel Millward-Hopkins - Global Modelling Irena Bauman - Design & Ecology Andy Goldring - City Hub Shannon Jackson & Marvina Newton - Youth Partners Shannon Coles & Andrew Howarth - Otley 2030 Community Partners\n\n\nAppendix 1.\nDimensions of the Local-Social lens\n16 social dimensions\nIndicators\nLeeds snapshot / value\nThreshold\nCity target\nHealth\nInequality of life expectancy of birth (2018-2020)\nCombined, the average inequality of life expectancy at birth is 10.55 years between the most and least deprived areas in Leeds (PHE).\n2 years based on best UK benchmarks (Barking & Dagenham for males: 2.3 years And Richmond upon Thames for females: 1.2) (PHE).\nLeeds will be a healthy and caring city for all ages, where people who are the poorest improve their health the fastest. (Health and Wellbeing Strategy, 2016-2021).\nHousing\nAffordability ratio (Price income)\nOn average, house prices in Leeds are 6.3 times more than median gross annual workplace-based earnings (ONS, 2020).\nWe propose a threshold of 4 based on a comparator case of Liverpool (ONS, 2020).\nAll Leeds residents will be living in good quality affordable homes, affordable homes with appropriate levels of support and safe and harmonious communities.' (Housing Strategy 2016 - 2021)\nWater\nPeople experiencing water poverty (paying more than 5% of their disposable income on water bills).\nIn 2019, across Yorkshire there are roughly an estimated 150,000 customers with a water bill that exceeds the threshold for water poverty (paying more than 5% of their disposable income). This data is not yet available at the Leeds scale. (Source: UKWIR, 2020)\n0% UKWIR suggested industry target by 2030. (Source: UKWIR report, 2020)\nNo target identified.\nFood\nNo. of people who accessed a food bank.\nIn 2019/2020, the Trussell Trust provided 31,526 food parcels across Leeds, 41% of which were provided for children. (Trussell Trust, 2021).\n0% UN Sustainable Development Goal 2 'Zero Hunger\nTarget in development.\nConnectivity\n% of the population classed as digitally excluded due to lacking all of the foundational essential digital skills.\nIn 2021, across Yorkshire and the Humber, 7% of the population are classed as digitally excluded due to lacking all of the seven basic digital skills.\n0% - LCC\nFor Leeds to be 100% digitally connected and competent (100% digital Leeds campaign)\n\n% of the population without the essential digital skills deemed necessary for life.\n23% of the population do not reach the level of essential digital skills deemed necessary for life (Lloyds/IpsosMori 2021).\n\n\n\nEssential Digital Skills (EDS)\nThe data for Leeds specifically is not yet identified.\n\n\nCommunity\nLeeds survey respondents' satisfaction with their local area as a place to live\nIn 2020, 78% of Leeds respondents were satisfied with their local area as a place to live in the annual 'Your View Survey' (Your View Survey 2019/2020: Office of the police and crime commissioner, West Yorkshire).\nCopenhagen - 98% (Source: European Commission report)\nFor Leeds to have strong, engaged and well-connected communities (Health and Wellbeing Strategy, 2016-2021)\nMobility\nNumber of serious injuries or deaths resulting from road accidents.\nIn 2019, there were 357 people in Leeds seriously injured or killed in road traffic accidents. (Source: Pedestrian Safety)\n0-LCC\n'Zero people killed or serious injured on Leeds roads by 2040.' (Leeds Transport Strategy)\nCulture\nNo. of visitors at local authority-run museums & galleries\nLeeds Museums & Galleries is the largest local authority-run museum service in England, welcoming 1.7m visitors across its 9 sites in 2018/19 (BCP 2020-2025, p.23).\nN/A\nLeeds will be a city where local culture and sporting activities will be available to all (Best Council Plan)\nJobs\nPercentage of Leeds' resident population who earned less than the National Living Wage. Percentage of Leeds' resident population who earned less than the Living Foundation's Living Wage in 2020.\nIn 2021, 9.9% of all Leeds working residents are estimated to have earned less than the National Living Wage, affecting 30,294 FTE residents. Compared to the Real Living Wage, this increases to 21.5% (65,900 residents). (Leeds observatory poverty factbook, via JSA)\nBelgium only 1% experience low pay. Source: Eurostat, (2018)\nThe city has a strong economy with quality local jobs (Health and Wellbeing Strategy, 2016-2021) 'We want everyone in\nIncome\nPercentage of working age adults across Leeds affected by in work poverty\nIt is estimated that around 74,000 (14%) working age adults across the city are affected by in work poverty. (Leeds observatory poverty factbook, via JSA)\n0% - LCC\nLeeds to...earn enough to support themselves and their families (Outcomes: BCP, p.11).\nEducation\n% of 16-and 17-year-olds in full time education and training (includes apprenticeships and all other pathways).\n85.9% of 16 and 17-year-old are in full time education or training (2021) - Dept for education, gov.uk\n100%\nTo ensure every child and young person in Leeds has the opportunity and support to achieve their potential (3As strategy, 2019) 'We want everyone in Leeds to... Do well at all levels of learning and have the skills they need for life' (Outcomes: BCP, p.11).\nEnergy\nPercentage of Leeds households considered to be in fuel poverty. Fuel poverty: Low Income High Costs definition, which considers a household to be fuel poor if they have required fuel costs that are above average (the national median level) and were they to spend that amount, they would be left with a residual income below the official poverty line.\n2019: 57,429 households = 16.8 (17) % of households in Leeds (Department for Business, Energy and Industrial Strategy)\n0-LCC\n'all homes in the city are of a decent standard and that everyone can afford to stay warm.' Leeds Affordable Warmth Strategy 2017-2030.\nPeace & Justice\nPercentage of Leeds resident survey respondents who feel safe in their neighbourhood\nIn 2020, of 5618 Leeds survey respondents, 84% of residents feel safe in their community. (Your View Survey - 2019/2020: Office of the policy and crime commissioner, West Yorkshire). March 2019-2020.\n100% LCC\nWe want everyone in Leeds to... Be safe and feel safe (BCP, 2020-25, p.11).\nSocial Equity\nChild poverty\nIn 2019/2020, 20% of children in Leeds were living in poverty before housing costs. (Leeds Observatory)\nLess than 10% of children in poverty - Child Poverty Act (2010) 0-new labour target (see JRF article govt target to end child pov. By 2020)\nLeeds to be inclusive, where all citizens are treated fairly. (BCP 2020-2025, p.26)\nPolitical voice\nVoter turnout in local elections and the WYCA mayoral elections (May 2021) (%)\nAverage voter turnout in Leeds was 34.3% in Leeds City Council's 2018 Local Elections. 113\n51.4% the local authority with the highest voter (Richmond upon Thames) turnout in 2018. (Source: parliament UK)\nFor Leeds to have strong, engaged and well-connected communities (Health and Wellbeing Strategy, 2016-2021).\nEquality In diversity\nNumber of hate crimes recorded\nThere were 3,654 recorded incidents of hate crime in the 12 months to the end of September 2021. This is up from 1789 in 2016, and 711 in 2014. (Sources: Best Council Plan scorecard (leeds.gov.uk) & Fol request, West Yorkshire Police).\n0-LCC\nLeeds to be inclusive, where all citizens are treated fairly. (BCP 2020-2025, p.26)\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

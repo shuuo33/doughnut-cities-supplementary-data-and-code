@@ -1,0 +1,98 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The window contains Nanaimo City Plan land-use and environmental policies, although the supplied document ID and title identify a Greater Victoria recovery document. It contains no explicit reference to Doughnut Economics. Policy characteristics can be coded provisionally, but their relationship to Doughnut adoption or use cannot be established from this window.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D2.1.1 The City Boundary and Urban Containment Boundary are shown in Schedule 1: City Boundary & Urban Containment Boundary and illustrated on Figure 16."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D2.1.3 Consider revisions to the UCB every three years starting from City Plan adoption, or as part of a major review of City Plan or the Regional District of Nanaimo's Regional Growth Strategy, or senior government treaty settlements with First Nations."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The excerpt presents numbered planning policies, official schedules, and a recurring boundary-review provision. These substantiate institutional planning mechanisms in the visible text. They do not establish that Doughnut Economics itself is embedded in those mechanisms; the classification is provisional and applies to the policy material shown.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the document attribution: the supplied C27D02 title refers to Greater Victoria, while the excerpt identifies Nanaimo City Plan policies. The title and B weight have been retained as supplied. No explicit Doughnut reference supports framework-use or governance-prototype coding, and the other codes describe the visible policy content rather than confirmed Doughnut implementation.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window contains strategic planning content but does not identify Doughnut Economics as its framework. Strategic framework use cannot be inferred from the existence of planning policies alone.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.58,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D2.1.2 The City will complete a City Boundary review to identify potential adjustments to reflect current land use and future needs, including consideration of the Regional District of Nanaimo's Regional Growth Strategy (RGS), and senior government treaty negotiations with First Nations."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible policy activity is led by municipal government through City Plan and boundary review. This supports a provisional top-down characterization of the policy material, but does not establish how Doughnut Economics entered Nanaimo governance. A participant quotation and references to other authorities do not establish meaningful joint Doughnut work.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The UCB helps to focus growth in areas where urban uses make sense from social, economic, and environmental perspectives."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "City Plan builds on Nanaimo's previous Official Community Plan to support land uses that embrace Nanaimo's existing structure, while filling gaps to create a more regenerative city. The Future Land Use Designations are comprised of a mix of land uses, with varying forms and functions, that work together to create complete and equitable areas."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We will strive to manage urban development and redevelopment in ways that sustain or restore ecosystem functions, even as urban density increases in some areas."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly combines social, economic, and environmental considerations and connects equitable urban development with ecosystem protection. Ecological protection and climate adaptation receive particularly sustained attention, supporting an additional ecological tendency. This codes the excerpt's normative content, without attributing it to Doughnut Economics.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Blue and Green Network is focused on habitat values and ecosystem services within our environment waterfronts, lakes, watercourses, forests, tree canopy, and the sponge of absorbent soils and vegetation cover within developed areas."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Healthy ecosystems within Nanaimo play a broader role in a healthy region and beyond."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Although local and world efforts on greenhouse gas (GHG) emissions reduction are critical and urgent, there are impacts of climate change coming nevertheless."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Policies concentrate on local growth, ecosystem functions, infrastructure, housing, and adaptation. Regional ecological connections and world emissions efforts are acknowledged, but do not establish supply-chain accountability or global justice responsibility. This conclusion is limited to the window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Municipal strategic planning is visible, but the window does not show what Doughnut Economics advances within it. Assigning a Doughnut governance prototype would require an unsupported connection between these policies and the framework.",
+    "secondary": null
+  }
+}
