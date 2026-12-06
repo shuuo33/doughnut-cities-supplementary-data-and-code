@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The portrait combines an explicitly diagnostic purpose with substantial indicator-based assessment of progress. It supports a Strategic governance prototype at the level of an exploratory tool, while this window does not establish formal government uptake or recurring institutional monitoring.",
+  "city": "Brussels Capital Region",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This work is based on the first version of the portrait (V1) created during the Brussels Donut part 1 project (which ended in May 2021)"
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To overcome these shortcomings, strong institutional commitment and further research are required."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The window documents a developed and revised portrait project with an indicator database and assessment methodology. References to political commitments as target sources do not establish formal adoption of the portrait. Institutional commitment is described as still required to address limitations.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The route of governance entry cannot be established from this window: civic and expert participation is documented, but meaningful joint work with public authorities, government initiation, or external introduction is not established. The Strategic governance prototype is provisional because the tool supports diagnosis and progress assessment while formal policy integration remains unverified.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The methodological choices made by the Brussels Donut team were guided by this specific objective of providing a diagnostic tool, built according to the Doughnut economy approach (Raworth, 2017)."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "For each indicator, and using the longitudinal data adjacent to those indicators, the Brussels Donut team looked at the recent evolution of BCR to determine whether, at constant evolution, BCR would enter the flesh of the Doughnut (i.e., the indicator would reach its target)."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The second category includes indicators for which we suggest, as part of the monitoring of this portrait, an annual update of their adjacent data given their high relevance;"
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The report explicitly identifies diagnosis as the purpose guiding methodological choices. Monitoring is a substantial secondary tendency because the portrait assesses target attainment, historical trends, and speed of progress. Annual updating is proposed; an established reporting cycle is not demonstrated.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.35,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Initiated by the Brussels Donut team, the BCR Donut Portrait was designed as a powerful tool to establish a comprehensive diagnosis of the social and environmental aspects of the territory."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Thanks to direct contact with various field organisations and experts, we were able to refine our understanding of the available data by taking into account their own point of view in interpreting the data adjacent to the indicators, thereby reinforcing the participatory and multi-stakeholder process of the Brussels Donut."
+      }
+    ],
+    "primary": "Undetermined",
+    "rationale": "The portrait was initiated by the Brussels Donut team and developed through participation by field organisations and experts. This does not establish the team's institutional position or the route into governance. Multi-stakeholder involvement alone is insufficient to code Collaborative, which requires meaningful joint work with public authorities; the other entry modes are also unverified.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "By analogy with a compass, this portrait guides the BCR in its quest for a balance between respecting a social foundation to guarantee human dignity, and respecting an ecological ceiling to prevent environmental risks."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "These fundamental values are based on the need to ensure that no fundamental human right can be violated and that human activity cannot have a negative impact on the systemic balance of its environment."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Social dignity and ecological limits are explicitly combined in the portrait's objectives, lens structure, and principles for setting targets. Uneven data availability across lenses does not negate this integrative normative commitment.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The \"global-ecological\" lens examines the extent to which the Brussels-Capital Region is responsible for global environmental impacts and aims to determine whether or not it is respecting its \"fair share\" of the planet's resources and ecological capacities."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Our consumption patterns have an impact on the people who work to satisfy them or extract the resources we need."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "As far as the \"global-social\" lens is concerned, there is a lack of BCR-specific indicators that would be relevant to implement levers in order to reduce the social impact of Brussels elsewhere in the world."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "The report explicitly assigns responsibility for global environmental impacts through a fair-share principle and connects Brussels consumption to workers and resource extraction elsewhere. Supply-chain extension is also substantive through consumption footprints. Global responsibility is clearly articulated, although its measurement and translation into action remain constrained, especially for global social impacts.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It encourages reflection on the construction of a desirable society, allows indicators to be structured according to a relevant narrative, supports the planning and justification of political actions, assesses the trajectory of BCR and facilitates collective action."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The \"global-ecological\" lens examines the extent to which the Brussels-Capital Region is responsible for global environmental impacts and aims to determine whether or not it is respecting its \"fair share\" of the planet's resources and ecological capacities."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant output is a regional diagnostic and progress-assessment tool intended to inform political planning, making Strategic governance the closest prototype. This classification concerns the tool's function and intended application, not demonstrated institutional embedding. Global responsibility is a meaningful secondary tendency because outward ecological and social impacts form two of its four lenses, with acknowledged measurement weaknesses.",
+    "secondary": "Global responsibility"
+  }
+}

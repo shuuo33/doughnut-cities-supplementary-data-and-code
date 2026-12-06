@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 14/16; document character range [0, 3044).\nDocument ID: C13D12. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Épalinges\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C13D01 | Réponse à la motion « Pour un plan climat à Épalinges » — Demande d’un crédit d’études pour l’élaboration d’un plan de transition écologique et sociale | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D02 | Plan de transition écologique et sociale — Consultation des sociétés locales — Synthèse | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D03 | Plan de transition écologique et sociale — Sondage à la population — Synthèse publique | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D04 | Rapport de gestion 2024 de la Municipalité d’Épalinges | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D05 | Le Palinzard — N° 225 — Juin 2025 | C | Type: Journal communal | False |  | Doughnut-related source in revised SI |\n| C13D06 | Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D07 | Budget 2026 | A | Type: Budget report | False |  | Doughnut-related source in revised SI |\n| C13D08 | Plan de transition écologique et sociale — Acteurs économiques | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D09 | Plan de transition écologique et sociale — Synthèse du rapport technique — Épalinges, agissons ensemble pour demain ! | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D10 | Plan de transition écologique et sociale d’Épalinges — Rapport technique | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D11 | Portrait Donut de la commune — Méthodologie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D12 | Plan de transition écologique et sociale — Cohérence avec Cité de l’Énergie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D13 | Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs | B | Type: Indicator definitions, methods, sources and threshold explanations (Bio-Éco and Municipality of Épalinges); original-language text extracts; PDF pp. 3–21 | False |  | Doughnut-related source in revised SI |\n| C13D14 | Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges | B | not specified | False |  | Doughnut-related source in revised SI |\n\nPolicy-text evidence:\nPlan de transition écologique et sociale — Cohérence avec Cité de l’Énergie\nTime: August 2026 (PTES annex edition)\nProvided by: Municipality of Épalinges; Energy and Sustainability Sector\nAvailable at: https://www.epalinges.ch/wp-content/uploads/2026/09/202608_PTES_CiteEnergie.pdf\n\nPLAN DE TRANSITION ÉCOLOGIQUE ET SOCIALE\nCohérence avec Cité de l’Énergie\nCITÉ DE L’ÉNERGIE\nLa Commune d’Épalinges a adhéré à l’association Cité de l’Énergie en 2011 et a été labélisée pour la première fois en 2018. Quatre ans plus tard, la commune a obtenu le score de 73.2% lors de son réaudit. En 2026, elle vise le label Cité de l’Énergie Gold.\nL’association a remanié en 2024 son catalogue en supprimant le chapitre Biodiversité et en rendant facultatif celui sur l’Adaptation au changement climatique mais en orientant fortement les collectivités vers l’objectif zéro émission nette au plus tard en 2050 et en 2040 pour l’administration des Cités de l’Énergie Gold. Le catalogue s’appuie sur des thématiques et une multitude d’indicateurs permettant de suivre l’effet des mesures.\nLe label se concentre sur sept chapitres :\n1. Planification du développement et aménagement du territoire\n2. Bâtiments et installations communaux\n3. Approvisionnement et élimination\n4. Mobilité\n5. Organisation interne\n6. Coopération et communication\n7. Gestion des effets du changement climatique (facultatif)\nEn bref, le label se met à jour afin de prendre en compte les évolutions techniques et les modifications légales récentes pour respecter les objectifs nationaux et les accords internationaux.\nToutefois, il se focalise sur les émissions de gaz à effet de serre, principaux responsables du changement climatique, et ne prend pas en compte les autres limites planétaires et les aspects sociaux de la transition écologique. C’est ce manque que tente de combler le Plan de Transition Écologique et Sociale.\nPLAN DE TRANSITION ÉCOLOGIQUE ET SOCIALE\nCe plan va plus loin que le label Cité de l’Énergie ou qu’un Plan climat. Il se veut plus complet en tenant aussi compte des enjeux environnementaux autres que le climat et les droits sociaux afin de démontrer que la transition écologique ne peut dissocier les deux.\nLe plan repose sur la théorie du donut de Kate Raworth qui lie les neuf limites planétaires et les droits sociaux inspirés des Objectifs de Développement Durable de l’ONU. L’intention est d’étendre les préoccupations à l’égard des alertes de ces dernières années qui démontrent que les sources des problèmes qui menacent l’habitabilité de la Terre et la dignité humaine sont multiples.\nAinsi, le PTES introduit de nouveaux domaines et intègre une multitude d’autres indicateurs. Pour les thématiques communes au label Cité de l’Énergie et au PTES, les mêmes indicateurs de suivi sont repris, et sont parfois complétés par d’autres données.\nChaque année un bref bilan sera rendu sur le PTES et chaque quatre ans un rapport plus détaillé sera rédigé, à l’occasion du réaudit Cité de l’Énergie. Les deux démarches se veulent complémentaires.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

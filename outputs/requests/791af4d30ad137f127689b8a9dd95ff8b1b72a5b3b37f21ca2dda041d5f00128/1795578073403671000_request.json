@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Barcelona.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C03D01 | Barcelona Moves Towards a New Economic Model | C | Other | False | False | low |\n| C03D02 | Change for Climate 2030 Plan (Translated) | A | Plan | True | True | high |\n| C03D03 | Citizen Commitment for a Sustainable Barcelona 2024-2034 (Translated) | B | Other | True | False | medium |\n| C03D04 | Barcelona City Doughnut (Translated) | B | Other | True | False | high |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Barcelona combines a municipal Doughnut compass, a diagnostic city portrait, and a collaboratively developed sustainability commitment. Institutional embedding is supported at the level of formal strategic framing and Citizen Council-approved network governance. Dedicated Doughnut budgeting, operational monitoring, binding municipal obligations, and completed implementation are not established. Community delivery and strategic governance remain closely intertwined.\", \"city\": \"Barcelona\", \"institutional_depth\": {\"confidence\": 0.85, \"evidence\": [], \"primary\": \"Institutional/governance\", \"rationale\": \"The A-weight Change for Climate 2030 Plan places the Doughnut within a formal municipal strategic framework and provides for renewal of the Citizen Commitment through debate on ecological limits and social foundations. The B-weight Citizen Commitment reports Citizen Council approval on May 7, 2024, and coordinated action over 2024–2034 informed by the city portrait. Together these establish institutional incorporation beyond the prospective narrative in C03D01. The plan's coordination, annual funding, procurement and reporting arrangements establish the surrounding institutional setting, but cannot all be attributed to Doughnut implementation. Commitment-specific accountability mechanisms remain partly prospective.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"All six supplied reports were integrated by source authority, specificity and connection to Doughnut use, without counting overlapping windows as independent evidence. Original source texts were not supplied, so no excerpt could be checked character by character; evidence lists are therefore empty. The classifications rely on the reports' attributed findings and require source verification. Review should establish the extent of Doughnut-specific implementation and accountability and the balance between network delivery and municipal strategic governance. C03D04 appears only in the registry and supplies no substantive evidence in these reports.\", \"rq1_framework_use\": {\"confidence\": 0.87, \"evidence\": [], \"primary\": \"Diagnostic\", \"rationale\": \"The most concrete reported application is the city portrait used to identify ecological overshoot, social deficits and priority challenges in C03D03. Strategic use is also established through its influence on intervention priorities and the decade-long commitment, alongside incorporation into the A-weight municipal plan. Vision remains an important earlier and continuing function, documented in C03D01 and the plan's sustainability compass. Participatory use is supported by the plan's proposed debate connecting ecological limits and social foundations and by the commitment's collaborative development, although the evidence does not establish that Doughnut structured every participatory activity. General sustainability indicators and annual plan reporting do not establish Doughnut-specific monitoring.\", \"secondary\": \"Strategic\"}, \"rq2_governance_entry\": {\"confidence\": 0.93, \"evidence\": [], \"primary\": \"Collaborative\", \"rationale\": \"The municipal plan reports substantive co-production involving citizens, civic organizations, businesses, educational actors, academics and council departments. C03D03 strengthens this finding through extensive Barcelona + Sustainable Network participation, regulated revision of the commitment and Citizen Council approval. Municipal initiation, technical support and cross-departmental leadership establish a strong top-down component. Network member leadership and demands on public institutions also retain a bottom-up tendency. DEAL support reported in C03D01 does not establish externally introduced uptake, and the historical first introduction remains uncertain.\", \"secondary\": \"Top-down\"}, \"rq3_normative_orientation\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Balanced-integrative\", \"rationale\": \"C03D01, the A-weight municipal plan and C03D03 consistently connect social wellbeing, poverty reduction, universal rights and social guarantees with ecological limits. The explicit integrated framework outweighs an ecological-primary reading of an action-heavy climate-plan window. Climate action, resource conservation, biodiversity and ecological overshoot nevertheless give implementation and diagnosis a substantial ecological emphasis. Housing, inclusion and vulnerable groups remain meaningful social concerns within the integrated orientation.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.92, \"evidence\": [], \"primary\": \"Global responsibility\", \"rationale\": \"C03D03 explicitly connects the city's lifestyle and production-consumption model to global ecological impacts, human-rights violations, labour exploitation and migration. This specific, Doughnut-linked diagnosis supports global responsibility more strongly than the local action emphasis of individual plan windows supports a city-wide inward classification. The A-weight plan is compatible with this orientation through concern about shifting problems elsewhere and solidarity with populations exposed to climate impacts. Material imports, material footprints, responsible consumption and procurement establish supply-chain extension as an additional tendency. Most documented delivery remains local, and enforceable transboundary protections are not demonstrated.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.81, \"evidence\": [], \"primary\": \"Community experimental\", \"rationale\": \"The clearest reported delivery model directly associated with the portrait-informed commitment is a broad civic-administrative network organizing collaborative projects, shared challenges and member participation in governance. The A-weight plan also supports civic deliberation and local experimentation, although many of its programmes cannot be attributed specifically to Doughnut uptake. Strategic governance is a strong secondary prototype because the framework informs municipal strategic framing and priorities within a council-approved commitment. Global responsibility is substantively present in the diagnosis and values, but does not dominate the documented delivery mechanisms; social concerns likewise do not establish a primarily equity-reform prototype.\", \"secondary\": \"Strategic governance\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Barcelona combines a completed participatory city diagnosis with municipal coordination, a driving core, and a monitoring committee. Integration into the renewed Citizen Commitment, municipal strategy, procurement, and recurring progress reporting is described largely as intended or recommended. This places the case near the boundary between Project/pilot and Institutional/governance. Community experimental is the strongest demonstrated governance prototype, with Strategic governance and Global responsibility as substantial additional tendencies.\", \"city\": \"Barcelona\", \"institutional_depth\": {\"confidence\": 0.88, \"evidence\": [], \"primary\": \"Project/pilot\", \"rationale\": \"Across all four reports, the demonstrated activities include the completed four-lens portrait, indicator development, public debate, participatory workshops, and collaborative project selection. The reported driving core and monitoring committee provide organisational depth, but their continuing mandate, implementation authority, and accountability are not established. Policy approval is reported as in process, project responsibilities require further specification, and recurring reporting remains prospective. These findings support Project/pilot while preserving uncertainty about subsequent institutional embedding. The registry identifies a formal A-weight climate plan, but no substantive excerpts from that plan are supplied; its authority cannot establish Doughnut incorporation without relevant content.\", \"secondary\": null}, \"researcher_review_reason\": \"Original source texts were not supplied, so the excerpts reproduced in the coding reports cannot be checked character by character against their sources. All evidence lists are therefore empty rather than presenting unverified quotations. The integrated classifications use the findings of all four supplied reports, which draw on the same B-weight Barcelona City Doughnut document; overlapping windows are not treated as independent corroboration. Review should establish whether the monitoring committee became an accountable recurring mechanism and whether the formal climate plan or renewed Citizen Commitment adopted Doughnut measures. The reports also reproduce inconsistent global-to-local emissions ratios of approximately 4:1 and 3:1; no numerical ratio is adopted here. The ranking of diagnostic versus participatory use, and community experimentation versus strategic governance, remains interpretive.\", \"rq1_framework_use\": {\"confidence\": 0.93, \"evidence\": [], \"primary\": \"Diagnostic\", \"rationale\": \"The four-lens city portrait provides the central demonstrated use: quantitative indicators and community perceptions assess social shortfalls, ecological pressures, and local and global impacts, then identify shared city challenges. Participatory use is substantial throughout indicator validation, community portrait construction, public debate, and collaborative project design. Strategic use is an emerging additional direction through renewal of the Citizen Commitment and proposed municipal measures. Indicator calculation and current-to-target comparison do not establish recurring Monitoring, which remains prospective in the supplied reports. Differences between eight and ten challenges are described as an expansion during the process rather than evidence of distinct policy priorities.\", \"secondary\": \"Participatory\"}, \"rq2_governance_entry\": {\"confidence\": 0.95, \"evidence\": [], \"primary\": \"Collaborative\", \"rationale\": \"The more detailed process accounts identify substantive joint work among the City Council, university researchers, DEAL, businesses, unions, social organisations, sustainability networks, and residents. A predominantly municipal driving core and council-defined objectives establish a meaningful Top-down tendency within this collaboration. These explicit accounts resolve leadership uncertainty in windows that contain less institutional detail. External support does not establish externally led uptake, and calls for future bottom-up involvement do not demonstrate grassroots initiation. Reported low participation and limited reach beyond sustainability-engaged actors qualify the breadth of collaboration.\", \"secondary\": \"Top-down\"}, \"rq3_normative_orientation\": {\"confidence\": 0.99, \"evidence\": [], \"primary\": \"Balanced-integrative\", \"rationale\": \"All supplied reports describe explicit integration of social justice, wellbeing, redistribution, and social rights with ecological regeneration and planetary limits. This integration informs the portrait, community exercises, and proposed action pathways at local and global scales. Ecological emphasis in several projects coexists with substantive attention to housing, inequality, and energy poverty; it does not displace the integrative orientation.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Global responsibility\", \"rationale\": \"The combined reports describe a quantified global social lens connecting Barcelona's consumption and material origins to living conditions in producer countries, unequal exchange, labour exploitation, colonial appropriation, and economic dependency. This supports Global responsibility beyond environmental footprint recognition. Consumption-based accounting, imported materials, and production and transport impacts also establish Supply-chain extension. A window lacking specific supply-chain mechanisms does not negate their explicit treatment elsewhere. These are demonstrated analytical and normative commitments; implemented global-justice obligations are not established. The inconsistent emissions ratios do not undermine the qualitative evidence of outsourced impacts.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.84, \"evidence\": [], \"primary\": \"Community experimental\", \"rationale\": \"The strongest demonstrated governance pathway consists of participatory diagnosis, public debate, civic-network mobilisation, collaborative learning, and selection of joint projects connected to existing initiatives. Strategic governance is a substantial secondary tendency through municipal coordination, renewal of the Citizen Commitment, and recommendations concerning municipal plans, procurement, and progress reporting. The report favouring Strategic governance concentrates on these recommendations; their prospective status gives them less weight for the dominant demonstrated prototype than completed collaborative activities. Global responsibility is also a substantial tendency, supported by the global social methodology and decolonial analysis, but corresponding action mechanisms are less developed than the local collaborative programme. Limited participation and unresolved project assignments qualify the reach and maturity of community experimentation.\", \"secondary\": \"Strategic governance\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Barcelona combines a municipally coordinated diagnostic portrait, participatory project development, retrospective indicator monitoring, and explicit global-responsibility analysis. Community experimental is the best-supported operational prototype, with substantial global-responsibility and strategic-governance tendencies. Reported municipal adoption does not establish recurring, accountable institutional implementation. Original source texts were not supplied, so none of the reported quotations can be independently verified as verbatim and contiguous; evidence arrays are therefore empty.\", \"city\": \"Barcelona\", \"institutional_depth\": {\"confidence\": 0.82, \"evidence\": [], \"primary\": \"Project/pilot\", \"rationale\": \"Across all three reports, C03D04 describes a completed city portrait, historical indicator analysis, municipal project coordination, and an implemented workshop programme. The reported council adoption announcement and connection to the Citizen Commitment indicate institutional sponsorship and a pathway towards strategy. However, reported unfinished project assignments and requests for more coherent council involvement qualify the adoption claim: sponsorship and announced uptake do not establish accountable implementation or recurring reporting. This is a provisional synthesis of reported findings, pending source verification.\", \"secondary\": \"Narrative/advocacy\"}, \"researcher_review_reason\": \"All three supplied reports were integrated, with overlapping passages treated as shared evidence rather than independent votes. Each report draws on C03D04, a weight-B document. The original source text is unavailable, preventing the requested verification of every quotation; all evidence entries have consequently been omitted. The registry identifies C03D02 as a weight-A formal plan, but provides no substantive text or coding findings from it, so its authority cannot resolve institutional embedding or prototype dominance. C03D01 and C03D03 likewise have no supplied source passages or separate coding findings. Review should verify quotations, examine the formal plan's actual relationship to Doughnut Economics, and determine whether portrait indicators and workshop projects entered routine municipal decisions or reporting.\", \"rq1_framework_use\": {\"confidence\": 0.78, \"evidence\": [], \"primary\": \"Diagnostic\", \"rationale\": \"The integrated reports describe the city portrait as identifying social shortfalls, ecological overshoots, local challenges, and hidden international dependencies. This diagnostic function connects the indicator work to subsequent deliberation and project design, supporting primary status on functional grounds rather than window counts. Participatory use is demonstrated through successive workshops that develop indicators, construct a community portrait, identify levers, and formulate projects. Monitoring is also substantive: historical charts and indicator trajectories assess change over time. Its demonstrated analytical role should be preserved without inferring an ongoing municipal reporting cycle. Strategic and vision uses appear through reported adoption and links to the Citizen Commitment, but their operational embedding remains uncertain.\", \"secondary\": \"Participatory\"}, \"rq2_governance_entry\": {\"confidence\": 0.88, \"evidence\": [], \"primary\": \"Collaborative\", \"rationale\": \"The reports describe substantive joint work among municipal staff, DEAL, academic contributors, civic organisations, businesses, and Barcelona + Sostenible participants in portrait production and project development. Municipal coordination and reported council adoption establish a meaningful top-down component. International partners contribute expertise, but the supplied findings do not establish that external introduction was the principal entry route. Participation reportedly underrepresents less sustainability-engaged actors, and the distribution of decision-making influence remains unclear.\", \"secondary\": \"Top-down\"}, \"rq3_normative_orientation\": {\"confidence\": 0.91, \"evidence\": [], \"primary\": \"Balanced-integrative\", \"rationale\": \"All supplied reports describe an explicit combination of social foundations and ecological ceilings through local and global lenses. Reported project proposals connect energy transition with energy-poverty relief, reinforcing integration beyond a general statement of values. An ecological secondary tendency is supported by the workshop portfolio's emphasis on mobility, energy, food, biodiversity, circularity, and material consumption. These proposals do not establish enacted measures.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.92, \"evidence\": [], \"primary\": \"Global responsibility\", \"rationale\": \"The reports describe an explicit connection between Barcelona's wellbeing and economic activity and social deprivation, labour-rights deficits, extraction, and ecological harm elsewhere, particularly in the Global South. The hidden-doughnut analysis addresses systematic outsourcing and obscuring of these consequences, exceeding external-footprint recognition alone. Footprint indicators and proposed external supply-chain labour criteria support a secondary supply-chain tendency. This classification concerns the reported analytical and normative orientation; binding measures to remedy global harms are not established.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.72, \"evidence\": [], \"primary\": \"Community experimental\", \"rationale\": \"The most concretely described governance mechanism is a council-supported network process using workshops, collective diagnosis, and collaborative project development. This supports Community experimental despite municipal leadership. Global responsibility is a substantial secondary tendency because the portrait explicitly examines distant social and ecological harms. Strategic governance is also supported by indicator-based performance assessment and intended guidance of action, but the monitoring-focused report does not establish routine decision integration. Its strategic classification is therefore retained as a meaningful tendency without overriding the fuller account of demonstrated participatory practice. Equity concerns are integrated throughout, but a distinct implemented social-policy reform programme is not established.\", \"secondary\": \"Global responsibility\"}}]\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

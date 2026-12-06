@@ -1,0 +1,82 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains general Doughnut Economics Action Lab principles reproduced in the Amsterdam report. It supports coding the framework's stated orientation, but does not establish Amsterdam-specific implementation, governance entry, or institutional embedding.",
+  "city": "Amsterdam",
+  "institutional_depth": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "The Amsterdam City Doughnut a Tool for Transformative Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Doughnut Economics Action Lab requests that all projects and initiatives using the Doughnut as a foundational concept be designed and implemented in ways that aim to embody the core principles of Doughnut Economics"
+      }
+    ],
+    "primary": "Narrative/advocacy",
+    "rationale": "The window presents prescriptive principles for practice. It provides no evidence of a specific Amsterdam project, formal adoption, or accountable implementation mechanism. This classification describes the evidence in this window only.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The substantive text is general framework guidance rather than an account of Amsterdam's activities. Governance entry, outward responsibility, and governance prototype cannot be established from this window; the other codes describe the principles presented, with uncertain applicability to city practice.",
+  "rq1_framework_use": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "The Amsterdam City Doughnut a Tool for Transformative Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Embrace the 21st century goal. Aim to meet the needs of all people within the means of the living planet."
+      },
+      {
+        "document_title": "The Amsterdam City Doughnut a Tool for Transformative Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Seek to align your organisation’s purpose, networks, governance, ownership and finance with this goal."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "Doughnut is presented as a guiding goal and a set of transformative values. References to organisational alignment and participation are prescriptions, without evidence of operational strategy or an organised participation process.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.16,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "The window does not describe how Doughnut entered Amsterdam governance. Attribution of the principles to Doughnut Economics Action Lab does not establish external introduction, and calls for collaboration do not demonstrate collaborative uptake.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "The Amsterdam City Doughnut a Tool for Transformative Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Aim to meet the needs of all people within the means of the living planet."
+      },
+      {
+        "document_title": "The Amsterdam City Doughnut a Tool for Transformative Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Be aware of power and seek to redistribute it to improve equity amongst stakeholders."
+      },
+      {
+        "document_title": "The Amsterdam City Doughnut a Tool for Transformative Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Be regenerative. Aim to work with and within the cycles of the living world."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The principles explicitly combine meeting human needs and redistributing power for equity with respecting planetary limits and regenerative ecological practice.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.2,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "Universal references to people and the living planet do not establish responsibility for external footprints, supply chains, global inequalities, or transboundary impacts. The window also does not establish a primarily local inward focus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.19,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "General recommendations about participation, experimentation, equity, and organisational alignment do not establish which governance prototype characterises Amsterdam's use of Doughnut.",
+    "secondary": null
+  }
+}

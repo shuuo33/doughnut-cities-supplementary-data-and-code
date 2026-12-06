@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 2/4; document character range [0, 7766).\nDocument ID: C31D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Portland\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C31D01 | About the TCI Pilot Project | C | Other | False | False | low |\n| C31D02 | How Can Portland Work Toward a Thriving Recovery from COVID-19? | B | Other | False | False | low |\n| C31D03 | Exploring Portland's City Portrait | B | City Portrait/Report | False | False | high |\n| C31D04 | Sustainable Consumption and Production Report and Two-year Workplan | A | Plan | False | True | high |\n\nPolicy-text evidence:\nHow Can Portland Work Toward a Thriving Recovery from COVID-19?\nTime: September 20, 2020\nProvided by: Kyle Diesner\nAvailable at: https://www.portland.gov/bps/climate-action/thriving-cities/news/2020/9/20/how-can-portland-work-toward-thriving-recovery  \nType: Government council (Portland.gov)\n\nIn March 2020, COVID-19 stopped the pilot program just before delivering the second TCI workshop in Portland. Unfortunately, the impact of the pandemic has been far greater than we expected, disrupting all parts of society and exacerbating multiple other crises, including climate change, racial inequities, and an economic meltdown. So, it's even more evident that a participatory process for cities to transition to safer, more equitable, resilient and sustainable communities is necessary.\nTo sustain the TCI momentum during the pandemic, the City of Portland hosted an interactive online workshop on Sept. 17, 2020, to explore how Portland could integrate the Doughnut Economics framework and become a thriving city in the wake of current crises.\nRepresentatives from a variety of City bureaus gathered together to strengthen mutual connections, reflect on the impacts of the current crises, and envision the way forward. Participants were introduced to the City Portrait and used it to consider how the City can re-think and reform its economic recovery strategy and policy development to ensure they improve equity and foster sustainable living for all. \nThe online session consisted of three parts:\nPart 1: Introducing the City Portrait and its holistic thinking.Participants from various City offices were introduced to the Thriving City concept and the City Portrait with an introductory video.\nPart 2: Understanding the current state of the city through the City Portrait; its ecological and social, local and global lenses.A guided activity increased understanding of the current crisis (health, economic, social, ecological) as well as the City Portrait and its four interconnected lenses. Participants explored the synergies and dynamics of the city in the local and global context.\nPart 3: Reflecting on practical steps toward a green and just recovery.Participants discussed the foundations needed to support a thriving recovery. Ideas, values and practical actions were shared, which will inform the City’s recovery efforts and who it needs to work with.\nOutcomes: Practical steps toward a green and just recovery\nParticipants worked in four groups, each one focusing on a different aspect of the City’s COVID-19 relief and recovery efforts. Working independently, the groups explored new insights and thinking that could be brought to a particular recovery strategy, sharing their findings with the whole plenary session. Interestingly, there were a number of common insights among the groups:\nCommon themes\nEquity-focused support for communities that have the least and are most vulnerable to the many consequences of the pandemic. Targeted support for BIPOC communities through the recovery strategy was emphasized as a crucial component of a green and just recovery.\nGreen local businesses to boost the local economy, while reducing environmental damage created by globalized supply chains. Many of the groups identified the opportunity to support sustainable businesses and initiatives through Portland’s COVID-19 recovery strategy. \nCross-bureau collaboration as a key to tackling citywide challenges. Participatory governance with communities and businesses is critical to grow industries in a way that meets the needs of the community and supports a green and just recovery.\nCitywide performance measures designed to reflect the holistic nature (citywide and cross-bureau) of the current challenges that Portland is facing.\nInsights per group\nDuring the online session, each group discussed Portland’s COVID recovery strategy in relation to one of four core themes, including practical steps to realize a green and just recovery. Key insights from each group included:\nGroup 1: Economic Recovery – Small Business Support\n\nEconomic recovery lies at the center of a green and just recovery for Portland. Participants noted that the City is still primarily in response mode to the economic impacts of COVID-19, prioritizing immediate relief for individuals and businesses that are most impacted by using a racial equity lens. City staff are working with businesses and industry groups to understand their needs and develop long-term recovery strategies.\nThe group discussed opportunities to strengthen the green economy and create shared economic prosperity by expanding apprenticeships, training, and re-skilling programs for jobs in green local businesses. Participants agreed that collaboration is vital to ensure economic recovery strategies address the needs of local communities and industry, as well as building capacity to implement the ideas that come out of collaboration. What’s more, designing a limited number of targeted performance indicators with community input can communicate progress on community priorities and help decision-makers create thriving recovery strategies.\nGroup 2: Housing and Household Stability\n\nThe pandemic has emphasized the need for housing and household stability in Portland. The group acknowledged the importance of providing additional housing units to increase household stability throughout the city, as well as the possible environmental footprint of such activities.\nConversations highlighted possible tensions between the pursuit of green practices (which could potentially be more expensive in the short term) and the affordability and quality of housing units in Portland. Yet, there is an opportunity to support the creation of more affordable, smaller rental units, which use less material and energy than larger units. And to ensure benefits are equitable, it's important to provide support for smaller landlords and developers to increase the pool of BIPOC landlords in Portland.\nGroup 3: Safe Streets Initiative\n\nThe Safe Streets Initiative was implemented as an emergency response to the pandemic. So far it has provided a more livable environment, both ecologically and socially, by allowing more space in the streets for businesses to operate and for biking and walking.\nThe group discussed how the Safe Streets Initiative presents an opportunity to reimagine the use of the city’s streets for a more thriving future. For example, more streets could be dedicated to providing social services. Participants discussed how the City could utilize existing forums to engage with community on future opportunities, as well as to understand and identify relevant metrics and benchmarks to define success of the initiative.\nGroup 4: Sustainable Consumption\n\nA number of Portland’s COVID-recovery strategies have focused on the digital divide and sustainable consumption strategies, such as providing laptops and technology kits to households, and promoting repair and reuse.\nThe group focused on food access and local production, including opportunities to support local businesses and communities to produce more seasonal and local food, including training to local community-owned collaboratives. To address rising food insecurity, it's crucial to center disadvantaged communities, such as BIPOC groups, through financial support. The group noted the importance of supporting the local economy while reducing consumption-based carbon emissions. \nParticipating organizations\nThe following departments and organizations participated:\nPortland Housing Bureau\nBureau of Planning and Sustainability\nBureau of Development Services\nBureau of Transportation\nCity Budget Office\nMayor's Office\nOffice of Management and Finance\nProsper Portland\nBureau of Emergency Management\nOffice of Equity & Human Rights\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

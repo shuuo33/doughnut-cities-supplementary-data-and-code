@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Document ID: C20D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Izmir\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C20D01 | Mesyuarat Pelarasan Peserta COP29, Baku, Azerbaijan dan Global Donut Day, Izmir Turkiye | C | Other | False | False | high |\n\nPolicy-text evidence:\nIzmir\nMesyuarat Pelarasan Peserta COP29, Baku, Azerbaijan dan Global Donut Day, Izmir Turkiye\nTime: 2024\nProvided by: IDEC（Izmir Development and Economy Congress）\nAvailable at: https://mbi.gov.my/images/donutipoh/MESYUARAT_PELARASAN_COP29_DAN_GLOBAL_DONUT_DAY.pdf \nType: Government council (United Nations)\n\nBRIEF INTRODUCTION TO IZMIR DOUGHNUT ECONOMICS CONCEPT\nThe Izmir Gevrek Model, inspired by Doughnut Economics, is an initiative by Izmir Municipality to create a sustainable, inclusive, and ecologically balanced city. Named after the local pastry \"Gevrek,\" the model represents the delicate balance between social and ecological well-being. It seeks to keep Izmir within ecological limits (e.g., reducing carbon emissions) while meeting social needs (e.g., improving quality of life and promoting social justice).\nKey Objectives:\nPrevent exceeding ecological limits, with a goal for Izmir to become a zero-carbon city.\nStrengthen the social foundation by enhancing quality of life and advancing social justice.\nRoadmap:\nIzmir's five-year strategic plan (2025-2029) is driven by two core questions:\nHow can Izmir protect its environment in urban development?\nHow can Izmir ensure a high quality of life while respecting planetary boundaries?\nTo achieve this, the model follows seven key pathways, adapted from Doughnut Economics:\nThriving City: Align local goals with global responsibilities to create a vibrant city.\nCollaboration: Strengthen partnerships between the metropolitan municipality, district municipalities, and Aegean region municipalities, and align these with national and global goals.\nPromoting Sustainability: Encourage innovative, ecosystem-friendly behaviors and capacity-building among citizens.\nHolistic Thinking: Integrate holistic approaches to protect and improve Izmir's ecosystem and the broader environment.\nData Transparency: Facilitate open access to socio-economic and ecological data to support decentralized decision-making.\nSustainable Work: Focus on creating jobs and conditions that regenerate and enhance life cycles, rather than endless growth.\nAdaptability: Commit to transparency and flexibility by adjusting strategic decisions as needed over time.\nMethodology: The model's implementation relies on four main areas:\nEstablishing a comprehensive \"Gevrek\" database for data-driven planning.\nDeveloping a participatory city portrait to involve citizens in defining Izmir's identity and goals.\nEngaging businesses to align the economic landscape with sustainable practices.\nConducting educational programs and promotional activities to foster broad support for the model.\nThrough these pathways and methods, Izmir aims to foster a thriving, ecologically balanced city that respects social and environmental boundaries, benefiting present and future generations.\nGlobal Donut Days, held from November 6-9, 2024, will bring together communities worldwide to explore alternative economic models inspired by Doughnut Economics. The events, hosted in over 30 regions, aim to connect local actions with global networks to design a new economy centered on social justice and environmental limits.\nIn Turkey, events will take place in Istanbul, Ankara, and Izmir under the theme \"Local Actions, Global Connections.\" Organized by Doughnut Turkey in partnership with Repair Workshop, Impact Hub Ankara, and Originn Creative Hub, and in cooperation with Istanbul Planning Agency (IPA) and Izmir Planning Agency (IZPA), these gatherings will foster discussions on the restorative and distributive principles of the donut economy.\nEvent Schedule:\nNovember 7: Istanbul – IPA Florya Campus\nNovember 8: Ankara – Impact Hub Ankara\nNovember 9: Izmir – Originn Creative Hub\nParticipants will engage in bold discussions and explore innovative solutions for a fair and sustainable economy.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

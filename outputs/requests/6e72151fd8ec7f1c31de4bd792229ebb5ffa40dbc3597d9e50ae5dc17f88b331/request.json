@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 6/10; document character range [0, 6562).\nDocument ID: C11D03. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Dublin\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C11D01 | Dublin City Local Economic and Community Plan 2024 - 2029 | A | Plan | False | True | high |\n| C11D02 | Doughnut Economics: What Is It and How Can It Shape Dublin’s Next Local Economic and Community Plan | A | Plan | False | True | high |\n| C11D03 | Creating a Flourishing Irish Society: Wellbeing, Sustainability & Doughnut Economics | D | Other | False | False | high |\n| C11D04 | Stepping into the Doughnut with Kate Raworth and IDEN | B | Other | False | False | high |\n| C11D05 | Raworth Lecture: 'Doughnut Economics - From Concept to Practice' | C | Speech/Event/Workshop | False | False | high |\n| C11D06 | An Appetite for a Sustainability Mindset During Global Donut Days | C | Other | False | False | high |\n| C11D07 | Understanding Doughnut Economics: A Framework for Sustainable Development | D | Other | False | False | high |\n\nPolicy-text evidence:\nCreating a Flourishing Irish Society: Wellbeing, Sustainability & Doughnut Economics\nTime: September 05, 2024\nProvided by: An Taisce – The National Trust for Ireland\nAvailable at: https://www.antaisce.org/news/creating-a-flourishing-irish-society-wellbeing-sustainability-doughnut-economics\nType: News (An Taisce – The National Trust for Ireland)\n\nCan Ireland adopt the principles of Doughnut Economics to build a future that prioritises both human wellbeing and ecological sustainability?\nThis unique event, ‘Creating a Flourishing Irish Society: Wellbeing, Sustainability & Doughnut Economics,’ took place in the beautiful setting of the 17th century Irish Museum of Modern Art Great Hall on 3 September.\nAn Taisce and An Taisce’s Green Campus Programme co-hosted this World Café-style interactive afternoon exploring Doughnut Economic principals through an Irish context.\nWe were delighted to welcome Kate Raworth, the creator of Doughnut Economics, as keynote speaker. We were also privileged to have Dr Tony Holohan, Director of the Centre for One Health as host, lending his expertise in public health, sustainability, and climate leadership to the day’s proceedings. At the event, Cathy Baxter, An Taisce's Director of Education and Community Action explained the inter-relationships between the organisation's programmes and initiatives. How they work together creating space for community engagement and long-term commitment to environmental actions across Irish society.\nYouTube Video of Kate Raworth's keynote speech is in full below. \nThis gathering brought together a wide range of participants from different sectors, all eager to explore how Ireland could adopt the principles of Doughnut Economics to build a future prioritising human wellbeing alongside ecological sustainability. \nWe would like to also acknowledge and thank the support and attendance of representatives from government, including from the Department of The Taoiseach and the Department of Public Expenditure, NDP Delivery and Reform. We were honoured to welcome visits from both Minister Eamon Ryan and Minister Pippa Hackett over the course of the afternoon.\nCan we adopt the principals of Doughnut Economics?\nThe central theme of the event revolved around the possibility of Ireland creating a society where people’s essential needs are met within the planet’s environmental limits.\nDr Holohan set out in his opening remarks the importance of getting the balance between wellbeing and economic systems right.\n“Challenges facing society will require leadership and innovative approaches that are interdisciplinary, collaborative and focused on the common good. One Health is one such example. It is based on a fundamental recognition of the interconnectedness of human, animal and environmental health. Health and wellbeing are essential assets for happiness, fulfilment for personal growth as well as vital natural resources for sustainable economic and social functioning for individuals — and for society as a whole. The economy exists to serve our wellbeing and not the other way around.”\nThe event featured keynote speaker Kate Raworth, the creator of Doughnut Economics, whose innovative model seeks to reframe traditional economic priorities. Her approach challenges the conventional focus on GDP and continuous growth.\nIn her talk, she shared how she came to develop the concept of Doughnut Economics as a counterpoint to how economic systems are traditionally understood. “Here’s the market, the metric of concern is price and anything that falls outside of that we call an ‘externality’. So every economist is taught to talk about environmental breakdown as, ‘that’s an environmental externality’. To me this was the first reason that I thought there was no way we could do justice to the living world — and the extraordinary damage we’re doing to her — if we go around calling it, ‘an externality’.”\nShe went on to explain, “the economy is a social construct. We invent our economy. The good news is that we can reinvent it. Our societies are part of the living world. Our economies need to be aligned with how this planet works. Those are the only laws that we need to be following.”\n“The economy needs to move from degenerative to regenerative. To create a more circular system that reuses and repair in industry, agriculture, transport and energy … in how we use all materials.”\n“We’ve also inherited ‘divisive economies’. The rise of resources in the hands of the few. Globally, the amount of billionaires has more than doubled … Society can’t thrive in the doughnut with the scale of inequality that exists today in the world. It’s not feasible.”\n“We need to move from a divisive economic design to a distributive one, where resources are shared far more equitably with everybody who co-creates them.”\nRaworth's participation was instrumental in providing a clear framework for how these ideas could be practically applied in Ireland.\nDesigned as a World Café-style event, the day encouraged participants to share diverse perspectives on some pressing questions.\nDiscussions were organised around three core topics:\n• National Economic Policy and Governance: How can the principles of Doughnut Economics guide national policy to foster a fairer society and drive effective climate action? Roisin Markham from Irish Doughnut Economics Network facilitated this topic with participants.\n• Urban and Regional Development: How can we reimagine Ireland’s cities and regions through the lens of Doughnut Economics to promote sustainability and climate resilience? This energising discussion was facilitated by An Taisce Director Helen Shaw.\n• Community-Level Action and Integration: What role can communities play in supporting biodiversity, addressing climate change, and advancing social justice through the Doughnut Economics framework? Deirdre O’Carroll from Green Campus Ireland facilitated this topic with groups of participants.\nThe inputs from participants were diverse and wide ranging. An Taisce is currently collating the inputs into a report which will be widely shared once this work is complete.\nWe would like to take the opportunity to thank all the wonderful speakers, participants, facilitators and volunteers who went above and beyond to make this event so special.\nWe would also like to thank the sponsors, partners and collaborators for all that they contribute.\nNative Events provided sustainable environmentally friendly plastic-free event hire for the afternoon, which allies with An Taisce’s commitment to its Sustainable Development Goals.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

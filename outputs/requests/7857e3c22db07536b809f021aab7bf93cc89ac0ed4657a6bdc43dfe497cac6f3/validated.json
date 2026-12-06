@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The territorial unit is a National Park governed by a statutory authority, rather than a city municipality.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C06D04] Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal annual monitoring provisions establish institutional embedding beyond the draft’s emerging project. Project development remains relevant; completed monitoring and full appraisal integration remain unverified.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify completed annual monitoring, sustainability appraisal integration, original framework introduction, and whether global commitments operationally structure Doughnut implementation.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C06D02] Understanding the Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have applied the model to the statutory purposes and duty of the National Park Authority."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Statutory application and mission coordination establish strategic use. Annual assessments substantiate monitoring; overshoot and shortfall diagnosis also informs priorities, despite prospective language in the draft.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C06D04] Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Indicators were identified through detailed workshop sessions with expert contributions from BBNPA officers and the National Park’s Stakeholder Reference Panel."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Authority-led statutory planning establishes the visible entry. Joint indicator development, stakeholder consultation and research partnerships substantiate collaboration; original introduction remains undocumented.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Planning explicitly integrates ecological ceilings and social foundations. Climate, nature and ecosystem resilience retain particular prominence alongside housing, poverty, inequality and wellbeing.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C06D07] The Management Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "our visitor economy is taking an unfair share of global carbon"
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Explicit global carbon fairness qualifies the locally focused assessment. Consumption emissions and resource life cycles support supply-chain extension; direct operational Doughnut linkage remains uncertain.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C06D08] Brecon Beacons National Park Draft Management Plan 2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Statutory planning, mission coordination and monitoring dominate. Global fairness commitments support a secondary global responsibility tendency, although their operational connection to Doughnut governance remains uncertain.",
+    "secondary": "Global responsibility"
+  }
+}

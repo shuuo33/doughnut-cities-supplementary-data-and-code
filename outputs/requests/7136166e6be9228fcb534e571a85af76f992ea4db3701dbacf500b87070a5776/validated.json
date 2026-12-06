@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The unit is a National Park authority and landscape rather than a city. The reports also straddle an emerging Doughnut project, proposed integration into draft-plan monitoring, and a statutory management plan whose reported passages do not explicitly name Doughnut Economics. Institutionalisation of the wider plan must therefore be distinguished from institutionalisation of the Doughnut.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.73,
+    "evidence": [],
+    "primary": "Project/pilot",
+    "rationale": "Across the supplied reports, C06D08 describes an existing but emerging National Park Doughnut with initial findings, alongside prospective integration into appraisal, monitoring and State of the Park reporting. This supports Project/pilot as the demonstrated depth of Doughnut use. Institutional/governance is a substantial intended trajectory: the draft assigns monitoring responsibilities and connections to statutory reporting systems. C06D07 establishes the statutory standing of the wider management plan, but its reported passages do not explicitly establish adoption or operation of the Doughnut mechanisms. The contradictory depth classifications therefore reflect a distinction between demonstrated project development and intended institutional embedding, rather than evidence that completed embedding has been established.",
+    "secondary": "Institutional/governance"
+  },
+  "researcher_review_reason": "All three supplied reports were integrated, treating repeated passages from C06D08 as overlapping evidence rather than independent votes. The underlying source texts were not supplied: the registry and reports alone cannot establish that any reported quotation occurs verbatim and contiguously in its source. Consequently, all evidence arrays are empty, and these classifications remain provisional report-based judgements. Source checking should verify the reported passages in C06D07 and C06D08, establish whether proposed Doughnut monitoring arrangements were adopted and implemented, and clarify the operational relationship between the Doughnut and the management plan's global-responsibility commitments. Registry entries C06D01–C06D06 provide metadata but no substantive passages in the supplied reports.",
+  "rq1_framework_use": {
+    "confidence": 0.85,
+    "evidence": [],
+    "primary": "Monitoring",
+    "rationale": "The most explicit Doughnut-specific function reported in C06D08 is organising, collating and reporting monitoring information, with an intended future role in State of the Park reporting and appraisal. Diagnostic use is already reported through identification of ecological overshoot, social shortfalls and the Park's current condition. Strategic use is also a relevant tendency through proposed links to planning and coordinated assessment, but the strategic functions reported in C06D07 concern the wider management plan without an explicit Doughnut attribution. Monitoring is therefore primary, with its prospective operational status retained as a qualification.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.77,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "The reported institutional entry point is the National Park Authority's management planning, appraisal and State of the Park reporting. Its statutory responsibility and administrative leadership support Top-down. Stakeholder input, citizen assemblies, reference panels, thematic partnerships and research partnerships establish a meaningful Collaborative tendency in the surrounding governance process. They do not independently establish joint introduction or development of the Doughnut itself. The historical origin of framework uptake remains unresolved.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.86,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "C06D08 is reported to assess ecological ceilings and social foundations together, including housing insecurity, poverty and inequality alongside environmental overshoot. C06D07 reportedly connects climate, nature and wellbeing and relates visitor-economy carbon impacts to housing affordability and displacement. These explicit integrative functions outweigh the ecological predominance of one environmental-assessment window. Ecological-ceiling orientation remains a meaningful secondary tendency because climate mitigation, nature recovery and ecosystem resilience receive substantial emphasis.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.78,
+    "evidence": [],
+    "primary": "Global responsibility",
+    "rationale": "The local-focus classification in one C06D08 window does not establish a case-wide absence of outward responsibility. Another C06D08 window reportedly recognises consumption-driven global emissions and resource life cycles, supporting Supply-chain extension. C06D07 reportedly makes global responsibility an explicit implementation objective and addresses unfair use of global carbon and adverse impacts beyond the Park boundary. That substantive commitment supports Global responsibility as the primary normative orientation. Operational footprint accounting, delivery outcomes and the direct incorporation of these commitments into the Doughnut remain unverified.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.82,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "Across the reports, the clearest Doughnut-specific contribution is improving authority-led monitoring, reporting, assessment and understanding of the Park's condition. The wider management plan adds mission setting and coordination of collective action. Together these support Strategic governance, even while much of the Doughnut's institutional role remains prospective. Global responsibility is a meaningful secondary orientation through the management plan's reported transboundary commitments, although its operational connection to the Doughnut requires verification. Participation and social concerns do not establish community experimentation or equity reform as the dominant governance prototype.",
+    "secondary": "Global responsibility"
+  }
+}

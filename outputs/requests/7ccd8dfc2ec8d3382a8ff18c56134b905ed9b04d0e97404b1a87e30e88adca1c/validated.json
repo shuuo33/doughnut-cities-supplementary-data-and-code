@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Copenhagen has a formally authorised municipal reporting mechanism, but the 2023–2025 annual reporting programme is explicitly a pilot. Institutionalisation is established for recurring reporting and administrative coordination; permanent adoption, funded secretariat establishment, and operational integration into budgeting or binding decisions remain unverified.",
+  "city": "Copenhagen",
+  "institutional_depth": {
+    "confidence": 0.93,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "C09D03 reports council approval and an administrative development mandate; C09D02 reports a municipal implementation decision and a second annual report within a three-year programme. These specific accounts establish formal authorisation and recurring reporting, resolving the provisional Project/pilot classifications in windows lacking implementation context. Institutional depth remains qualified by the programme's pilot status. Approval to prepare a financing memorandum does not establish that a secretariat was funded, and ambitions for management and budgeting do not establish operational implementation.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "All four supplied reports were integrated, with overlapping windows treated as contextual evidence rather than independent votes. All registered documents have weight B; explicit accounts of decisions, mandates, and recurring reporting resolve uncertainties in narrower indicator windows. Original source texts were not supplied, and the reports label their evidence as quotations or paraphrases. Consequently, none of their passages can be verified character by character against the originals. Evidence lists are empty to avoid presenting unverified wording as exact source excerpts. Researcher review should verify source wording and any claims of implementation beyond the authorised reporting pilot.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Monitoring",
+    "rationale": "C09D01 and C09D02 demonstrate repeated indicator assessment, comparison with municipal targets and benchmarks, indexed shortfalls, and annual reporting. Diagnostic use is substantial through identification of unmet social needs and ecological overshoot. C09D03 additionally establishes strategic development through cross-departmental coordination and intended management and budgeting applications, but the later reporting evidence supports monitoring as the principal demonstrated use. Changes in methods and indicators limit year-to-year comparability.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "C09D03 supplies the entry history missing from the indicator windows: political proposals, council decisions, and Finance Administration leadership established the municipal development process. C09D02 reinforces this through an implementation decision and administrative indicator selection. Collaboration with DEAL and knowledge contributions from researchers, NGOs, and civic organisations support a collaborative secondary tendency. Internal administrative collaboration and civil-society involvement in individual services do not independently establish collaborative entry.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "The framing in C09D01, the holistic assessment and trade-off discussion in C09D02, and the social and environmental threshold mandate in C09D03 explicitly connect social foundations with ecological ceilings. Detailed housing, health, inclusion, safety, and inequality assessments preserve a substantial social-foundation tendency. Social emphasis in particular windows does not overturn the explicit integrative orientation across the documents; indicator counts likewise do not establish normative priority.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.94,
+    "evidence": [],
+    "primary": "Global responsibility",
+    "rationale": "C09D02 explicitly attributes obligations toward the global community and future generations to affluent Copenhagen and connects its resource consumption to global ecological imbalance. Consumption-based emissions and planetary footprints substantiate a supply-chain extension, also present in C09D03. Local welfare and environmental-health assessments remain important, but their predominance in narrower windows does not negate explicit outward responsibility elsewhere. Earlier national-average proxies, uncertain planetary indicators, and evolving Copenhagen-specific accounting qualify measurement precision. The evidence establishes global responsibility in framing and assessment, without establishing enforceable global-justice commitments or supply-chain interventions.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "Across all supplied reports, the principal governance mechanism is municipal performance assessment against policy objectives, supported by administrative coordination and an authorised ambition to develop management and budgeting tools. C09D04 was not represented in the supplied reports, so its title alone adds no substantive evidence. Global responsibility is a meaningful normative and diagnostic component, but no dedicated outward-responsibility programme is established. Social indicators do not demonstrate Doughnut-led equity reform, and stakeholder consultation and proposed testing do not establish a community experimental prototype.",
+    "secondary": null
+  }
+}

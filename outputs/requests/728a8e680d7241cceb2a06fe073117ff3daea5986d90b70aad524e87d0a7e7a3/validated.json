@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal bylaw framing supports institutional depth beyond draft-stage uncertainty; operational monitoring remains unverified. Global responsibility is aspirational, and draft geographic inconsistencies require attribution checks.",
+  "city": "North Saanich",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Policies, goals, and objectives identified in this OCP can be cross-referenced against the North Saanich “doughnut”"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The later formal bylaw embeds Doughnut in policy and measurement, outweighing draft-stage classifications. Actual adoption procedures, implementation and recurring reporting remain unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify bylaw adoption and operational indicators; resolve Central Saanich references in the draft and conflicting housing provisions. Global commitments lack demonstrated implementation mechanisms.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Planning for the community, through policy development, and its consequences, can then be systematically translated into data measurements"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Both documents integrate Doughnut into policy direction. The bylaw adds explicit indicators and measurement, supporting Monitoring secondarily; draft compass language retains Vision. Operational tracking remains unverified.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The District has selected the Doughnut Economics framework"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Explicit District selection establishes municipal entry. Draft advisory-group involvement and substantive public contributions support secondary collaboration in plan preparation; joint framework selection is unproven.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Doughnut Economics is a framework for sustainable development that seeks to balance human well-being and ecological sustainability."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Both documents explicitly integrate social needs and ecological limits. Draft climate, biodiversity and natural-asset policies retain an ecological secondary emphasis alongside housing and food equity.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the community also needs to consider its functioning and its impacts on both the local and the global environment/community."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Local conditions and District-controlled indicators dominate. Explicit global impacts and inequality support aspirational Global responsibility; draft food-transport emissions retain a narrower supply-chain tendency.",
+    "secondary": "Global responsibility"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C28D02] North Saanich Official Community Plan Bylaw No. 1587 (2025)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "constructing strategies and envisioning goals, as well as for devising indicators for developing a continual process of monitoring."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Official planning, policy coordination and proposed measurement dominate. Draft affordable housing, farmland access and Indigenous food sovereignty support secondary Equity reform, with attribution and implementation caveats.",
+    "secondary": "Equity reform"
+  }
+}

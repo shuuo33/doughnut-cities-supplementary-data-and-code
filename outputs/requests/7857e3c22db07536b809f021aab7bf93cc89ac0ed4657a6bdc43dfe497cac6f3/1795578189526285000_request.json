@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Bannau Brycheiniog (Brecon Beacons) National Park.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C06D01 | Executive Summary | B | Other | False | False | low |\n| C06D02 | Understanding the Plan | A | Plan | False | True | high |\n| C06D03 | Measuring, Monitoring, Evaluating and Reportin | A | Monitoring/Progress | False | True | high |\n| C06D04 | Monitoring | A | Monitoring/Progress | False | True | high |\n| C06D05 | Monitoring and reporting actions by all partners | A | Monitoring/Progress | False | True | high |\n| C06D06 | Mission Led Approach | B | Other | False | False | low |\n| C06D07 | The Management Plan | A | Plan | False | True | high |\n| C06D08 | Brecon Beacons National Park Draft Management Plan 2021 | A | Plan | False | True | high |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"The territorial unit is a National Park governed by a statutory authority, rather than a city municipality.\", \"city\": \"Bannau Brycheiniog (Brecon Beacons) National Park\", \"institutional_depth\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C06D04] Monitoring\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Annual Doughnut Economics assessment ‘health check’ of the National Park, and annual assessment of progress in achieving the missions.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Statutory planning, organisational objectives, annual assessments, and reporting establish institutional embedding. Glossary-only evidence does not negate substantive provisions; completed implementation remains unverified.\", \"secondary\": null}, \"researcher_review_reason\": \"Supply-chain recognition remains glossary-level; operational external-footprint coverage and completed monitoring require verification. Registry documents C06D07–C06D08 have no supplied coding reports.\", \"rq1_framework_use\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C06D02] Understanding the Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"We have applied the model to the statutory purposes and duty of the National Park Authority.\"}], \"primary\": \"Strategic\", \"rationale\": \"Doughnut structures statutory implementation and mission priorities, with explicit recurring monitoring. Diagnosis identifies overshoots and informs strategy; glossary definitions provide only conceptual vision evidence.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C06D04] Monitoring\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Indicators were identified through detailed workshop sessions with expert contributions from BBNPA officers and the National Park’s Stakeholder Reference Panel.\"}], \"primary\": \"Top-down\", \"rationale\": \"Authority-led statutory planning establishes institutional entry. Joint indicator development and partner-shaped delivery substantiate collaboration; collaborative monitoring complements authority leadership. Original introduction remains undocumented.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.98, \"evidence\": [{\"document_title\": \"[C06D02] Understanding the Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Between these two boundaries lies a doughnut-shaped space that is both ecologically safe and socially just.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Formal planning and monitoring explicitly integrate ecological ceilings and social foundations. Climate, water, and nature missions establish ecological urgency alongside housing, wellbeing, and social needs.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.83, \"evidence\": [{\"document_title\": \"[C06D05] Monitoring and reporting actions by all partners\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Measures the total greenhouse gas emissions caused directly and indirectly by a person, organisation, event or product.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Applied priorities concern Park residents, users, and ecosystems. Footprint definitions recognise indirect impacts, supporting a conceptual supply-chain tendency; operational extension and global justice responsibilities remain unestablished.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C06D04] Monitoring\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"It is an important moment to reflect on the key issues facing the Park in order to inform the review of Y Bannau.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Doughnut links statutory purposes, mission selection, organisational objectives, monitoring, and plan review. Participation and social priorities support this architecture without establishing another governance prototype.\", \"secondary\": null}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"The unit is a National Park rather than a city. An emerging Doughnut project connects to statutory planning, but completed institutional integration remains unverified.\", \"city\": \"Bannau Brycheiniog (Brecon Beacons) National Park\", \"institutional_depth\": {\"confidence\": 0.86, \"evidence\": [{\"document_title\": \"[C06D08] Brecon Beacons National Park Draft Management Plan 2021\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The doughnut is yet to be fully integrated within the sustainability appraisal methodology; however, this is an aspiration in the near term.\"}], \"primary\": \"Project/pilot\", \"rationale\": \"Explicit Doughnut evidence establishes an emerging project with intended governance embedding. The statutory management plan alone does not establish completed Doughnut institutionalisation.\", \"secondary\": \"Institutional/governance\"}, \"researcher_review_reason\": \"Verify adopted, operational Doughnut monitoring and appraisal integration, its original introduction, and whether the management plan’s global commitments directly structure Doughnut implementation.\", \"rq1_framework_use\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C06D08] Brecon Beacons National Park Draft Management Plan 2021\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The doughnut will help focus research and environmental monitoring and will, in the future, replace and act as the State of the Park Report.\"}], \"primary\": \"Monitoring\", \"rationale\": \"Monitoring and reporting are the clearest explicit Doughnut functions; existing overshoot and shortfall findings establish diagnosis. Strategic coordination is evident, while several monitoring commitments remain prospective.\", \"secondary\": \"Diagnostic\"}, \"rq2_governance_entry\": {\"confidence\": 0.83, \"evidence\": [{\"document_title\": \"[C06D07] The Management Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The Plan is produced by the National Park Authority, however, it is developed in consultation with a range of stakeholders\"}], \"primary\": \"Top-down\", \"rationale\": \"Authority-led planning and reporting provide the visible entry point. Citizen assemblies, stakeholder involvement and research partnerships support collaboration; the framework’s original introduction remains undocumented.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C06D08] Brecon Beacons National Park Draft Management Plan 2021\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Red segments showing where ecological ceiling is being exceeded and social foundations not met. Action is needed to eliminate these red segments.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit integration of ecological ceilings and social foundations outweighs environmental-assessment emphasis. Climate, nature and ecosystem resilience remain prominent alongside housing, poverty, inequality and wellbeing.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.91, \"evidence\": [{\"document_title\": \"[C06D07] The Management Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"our visitor economy is taking an unfair share of global carbon\"}], \"primary\": \"Global responsibility\", \"rationale\": \"Explicit global responsibility and unfair carbon appropriation outweigh locally focused passages. Consumption emissions and resource life cycles support supply-chain extension; operational Doughnut linkage remains uncertain.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.92, \"evidence\": [{\"document_title\": \"[C06D08] Brecon Beacons National Park Draft Management Plan 2021\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The National Park Doughnut project will evolve and act as the focus for collating and reporting monitoring information\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Doughnut chiefly supports planning, assessment and monitoring coordination. Global responsibility is a substantive statutory-plan orientation, although its direct incorporation into Doughnut governance remains unverified.\", \"secondary\": \"Global responsibility\"}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

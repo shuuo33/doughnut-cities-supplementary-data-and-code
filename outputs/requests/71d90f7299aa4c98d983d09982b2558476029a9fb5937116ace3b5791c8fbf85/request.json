@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Oxfordshire.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C29D01 | The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire | B | City Portrait/Report | False | False | high |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Completed portrait and assessment prototype approach institutional uptake, but fuller Doughnut alignment, council-wide rollout and governance remain proposed. Strategic governance coexists with substantial global responsibility.\", \"city\": \"Oxfordshire\", \"institutional_depth\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Phase 1 has been completed with a prototype excel-based integrated tool\"}], \"primary\": \"Project/pilot\", \"rationale\": \"Completed portrait and assessment prototype establish project activity. Proposed rollout and deeper Doughnut alignment do not establish formal embedding in council decisions, budgets or recurring reporting.\", \"secondary\": null}, \"researcher_review_reason\": \"All reports derive from one non-policy report. Subsequent institutionalisation remains unverified; diagnostic versus strategic dominance warrants review. Global-impact attribution partly relies on national and regional proxies.\", \"rq1_framework_use\": {\"confidence\": 0.91, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"a data-informed snapshot of where we are now relative to the safe and just space of the Doughnut\"}], \"primary\": \"Diagnostic\", \"rationale\": \"The completed baseline portrait anchors demonstrated use. Decision-tool development provides substantial strategic use; workshops contribute participation, while baseline indicators do not establish recurring monitoring.\", \"secondary\": \"Strategic\"}, \"rq2_governance_entry\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"members of an emerging network of Doughnut Economics practitioners connected with Oxfordshire County Council officers and Martin Reeves\"}], \"primary\": \"Collaborative\", \"rationale\": \"Practitioner–council connections, joint portrait development, academic expertise and stakeholder workshops establish collaboration. Council leadership of assessment-tool development adds a substantial top-down tendency.\", \"secondary\": \"Top-down\"}, \"rq3_normative_orientation\": {\"confidence\": 0.99, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Our goal is for all people to thrive in a flourishing Oxfordshire, respecting the wellbeing of all people and the health of the planet.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"The four-lens portrait and integrated assessment approach explicitly connect social wellbeing, inequality and ecological limits, without consistently subordinating either social foundations or ecological ceilings.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.99, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"a good standard of living for most in Oxfordshire relies on low wages, poor working conditions, poverty and lack of education\"}], \"primary\": \"Global responsibility\", \"rationale\": \"Explicit links between local affluence, overseas exploitation and unequal exchange establish global responsibility. Imported-material and footprint analysis substantiate supply-chain extension; proxies limit precise county attribution.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.88, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"With portrait creating a holistic snapshot, delivering data and insight for goal setting, the Decision Making Tool can shape policy design, strategies, plans and projects.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"The emerging model connects portrait evidence, council decision tools and economic planning. Global responsibility substantially shapes its proposed direction, but operational integration remains unverified.\", \"secondary\": \"Global responsibility\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"A county-level exploratory portrait links diagnosis to policy and monitoring ambitions; formal Doughnut adoption, recurring reporting, and the governance entry route remain unestablished.\", \"city\": \"Oxfordshire\", \"institutional_depth\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"With this complexity in mind, the team determined that deeper exploration and further engagement was required to do true justice to this dimension.\"}], \"primary\": \"Project/pilot\", \"rationale\": \"Both reports describe exploratory assessment, indicator development, and further engagement. Alignment with existing strategies does not establish formal Doughnut embedding or recurring accountable reporting.\", \"secondary\": null}, \"researcher_review_reason\": \"Governance entry remains provisional: council alignment and academic acknowledgement establish neither initiation nor joint governance. Check reported energy-value and community-date inconsistencies against the original document.\", \"rq1_framework_use\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Specific metrics have not been applied but, based on these snapshots Oxfordshire falls below 'safe and just' threshold.\"}], \"primary\": \"Diagnostic\", \"rationale\": \"Threshold assessments identify social and ecological shortfalls. Indicators, targets, and proposed progress alignment support secondary monitoring; recurring Doughnut reporting remains unestablished.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.42, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"With thanks to Alison Smith, Leverhulme Centre for Nature Recovery and Nature-based Solutions Initiative.\"}], \"primary\": \"Top-down\", \"rationale\": \"Council-facing policy alignment provisionally favours top-down entry; acknowledged academic input preserves a collaborative tendency. Neither same-source account establishes initiation or meaningful joint governance.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Energy efficiency encompasses ambitions and targets that sit at the intersection of energy, affordability, climate resilience, future generations, and health and wellbeing.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit social–ecological connections and trade-offs establish integration across both reports. Extensive attention to inequality, housing, affordability, and access preserves a secondary social-foundation tendency.\", \"secondary\": \"Social-foundation oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.9, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"minimise any trade-offs with food production (otherwise impacts could just be displaced overseas).\"}], \"primary\": \"Local inward focus\", \"rationale\": \"County conditions dominate. Explicit overseas displacement risks and globally traded livestock substantiate secondary supply-chain extension; broader global justice responsibility remains undeveloped.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.73, \"evidence\": [{\"document_title\": \"[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Alignment across the districts for targets, indicators, and progress for ease of communicating progress.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Policy-linked assessment and proposed coordination favour strategic governance. Fairness benchmarks support secondary equity reform, although neither formal strategic uptake nor enacted Doughnut-led reform is established.\", \"secondary\": \"Equity reform\"}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}
