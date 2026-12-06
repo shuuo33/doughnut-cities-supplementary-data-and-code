@@ -1,0 +1,76 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains substantial evidence of municipal participation programmes, social rights work, and district reorganisation, but no explicit identification of Doughnut Economics or an attributable application of its framework. General policy characteristics can be described provisionally; Doughnut-specific uptake and institutionalisation cannot be established from this window.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window documents administrative mechanisms and implemented programmes, but does not connect these to Doughnut Economics. Their institutional status cannot establish the institutional depth of the framework. This finding concerns this window only.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Check other corpus windows for an explicit connection between Doughnut Economics and the activities reported here. The normative and outward-responsibility codes below describe the supplied policy text provisionally; they do not establish the orientation of a verified Doughnut initiative. The document registry was not used as substantive policy evidence.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Participation, strategic planning, territorial diagnosis, and indicators appear in the window, but none is explicitly attributed to Doughnut Economics. A dominant mode of framework use cannot therefore be assigned.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Municipal leadership and collaboration with communities, a university, and UN-Habitat are described for district reorganisation and participation programmes. The window does not establish which actors introduced or adopted Doughnut Economics.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The methodology regarding territorial characterization indicators was updated with the ESCR rights (Economic, Social, and Cultural Rights), which include the rights to food, adequate housing, education, health, social security, participation in cultural life, water and sanitation, and work."
+      },
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With these spaces, the aim is to advance in social inclusion, human development, social fabric, and activate community participation, through a social intervention methodology that focuses, articulates, and synchronizes social, public, and private interventions in specific territories to ensure greater impact."
+      },
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Contributing to strengthening citizen participation, and in turn, the possibility of acquiring food in the territories, reducing the emission of polluting gases, and producing organic food that does not affect health as it is free of chemicals and preservatives."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Social rights, inclusion, participation, food access, housing, and protection from violence dominate the supplied text. Environmental care and gardening provide an additional ecological strand, including explicit social-environmental connections, but do not establish a sustained integration with ecological ceilings. This classification describes the window's policy emphasis; attribution to Doughnut Economics remains unverified.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Interventions were carried out from the 5 lines in 30 territories, generating a monthly rotation of each line by groups of 5 territories, thus allowing coverage of all territories with the intervention processes scheduled by each of the strategic lines."
+      },
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This seedbed aims to strengthen food sovereignty, allowing the creation of social fabric and supply networks that generate stronger ties of coexistence, improving the living conditions of the inhabitants, strengthening the relationship between the District Administration and the communities through the recognition of mutual actions."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The reported interventions concentrate on Cali's neighbourhoods, rural districts, residents, and local environments. The supply networks described concern community food provision and do not establish attention to external supply-chain impacts. International exchanges and human-rights references do not themselves establish responsibility for global inequality or outsourced impacts. This is a window-level classification, not a claim that outward responsibility is absent elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window contains social-policy and community-participation activities, alongside administrative planning, but does not identify them as applications of Doughnut Economics. Assigning a Doughnut governance prototype would require an unsupported connection.",
+    "secondary": null
+  }
+}

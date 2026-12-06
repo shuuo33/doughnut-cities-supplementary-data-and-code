@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 6/9; document character range [0, 3790).\nDocument ID: C06D06. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Bannau Brycheiniog (Brecon Beacons) National Park\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C06D01 | Executive Summary | B | Other | False | False | low |\n| C06D02 | Understanding the Plan | A | Plan | False | True | high |\n| C06D03 | Measuring, Monitoring, Evaluating and Reportin | A | Monitoring/Progress | False | True | high |\n| C06D04 | Monitoring | A | Monitoring/Progress | False | True | high |\n| C06D05 | Monitoring and reporting actions by all partners | A | Monitoring/Progress | False | True | high |\n| C06D06 | Mission Led Approach | B | Other | False | False | low |\n| C06D07 | The Management Plan | A | Plan | False | True | high |\n| C06D08 | Brecon Beacons National Park Draft Management Plan 2021 | A | Plan | False | True | high |\n\nPolicy-text evidence:\nMission Led Approach\nTime: April 17, 2023\nProvided by: Bannau Brycheiniog National Park Authority\nAvailable at: https://future.bannau.wales/a-mission-led-approach/\n\nMission Family\nOur Mission approach comprises five key interconnected mission areas. We refer to them as our family of missions as they are all interconnected, reliant on one another and interrelated\nThese subject areas are based on our reading of the National Park Doughnut (see above) and concentrate on the key areas where the National Park breaches safe operating limits the furthest (see Issues section). These areas are those where we are in dangerous proximity to irreversible tipping points. These must be acted on as a matter of urgency. This understanding of the evidence requires concerted action in the following areas: –\nClimate\nWater\nNature\nAnd, in recognition of the significant breaches across almost the entirety of our social foundation and National Park Core, we have identified more generalised mission areas focused on:-\nPeople (visitors, residents, and business owners)\nPlace (the geographical area where impacts can be felt)\nThe Missions\nEach mission has its own chapter in this Plan. These chapters explain the mission, whilst also providing a wider contextualising rationale for the mission focus. In creating mission-based chapters, we acknowledge that we are establishing a false sense of delineation between the mission areas.\nWe know such separation is false, unfortunately it is the clearest way we can find to best communicate our vision. We want to acknowledge here that success for each mission area is actually dependent upon complex interacting systems between mission areas. To understand how our actions impact across the full range of our missions we return to our doughnut model to provide a holistic understanding.\nThese mission statements form our Well-being Objectives for the period 2023-2028 and demonstrate how the geographic area of the Park will contribute to the delivery of the 7 well-being goals through the five ways of working.\nA bold collaborative approach\nAlthough our Mission approach may seem hugely ambitious, we know that by pledging to commit our own resources, and working with our partners, the change that is needed can and will happen. Think of each of our missions as building up a tower of blocks. To build the tower, you need many blocks all coming together to create the final structure, the tower itself. Each block is placed in turn, and builds on the foundation of the blocks below. In our mission tower, each block represents a project, plan or activity, which in combination work together, to create the change that is needed. The job of Future Beacons is to define the parameters for this future activity, it is not to prescribe the exact form it should take. In accordance with our values of involvement and collaboration, the shape of each block and the contribution it makes, is for our partners to determine working with us. In the following pages you will find case studies of activities which form the foundation of these missions towers, which we call our ‘Ser y Bannau’ and details of the partnerships we will be working with to help deliver mission Future Bannau.\nThe National Park’s role in delivery\nTo demonstrate our commitment to the Mission approach we, as an organisation, set out what we believe our role is in helping deliver the missions. They are the biggest contributions we think we can make to achieve the missions. As well as our mission-orientated approach, we also believe that we as an organisation have a central role which we define as our overarching contribution to mission y Bannau. These define future activity which spans all our missions and will define a general pattern of activity for the organisation as a whole.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

@@ -1,0 +1,124 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window supports an indicator-based diagnostic and monitoring application, but does not establish governance entry or formal institutional embedding. Imported forced and child labor provides explicit evidence of an outward social concern, although its role in governance is not described.",
+  "city": "Greater Geneva",
+  "institutional_depth": {
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+      },
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Indicators whose current status or target value has not yet been assessed are shown in gray."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The window establishes a concrete indicator tool with assessments against targets, supporting project-level application. It does not describe formal adoption, recurring reporting, implementation responsibilities, or another accountable governance mechanism. Project/pilot is therefore a provisional depth classification, not a claim that the complete case lacks institutional embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Governance entry cannot be determined from the substantive text in this window. Institutional depth and the strategic governance prototype remain provisional because the barometer's formal status, reporting arrangements, and connection to government decisions are unspecified.",
+  "rq1_framework_use": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Greater Geneva donut contains the 14 indicators of ecological transition."
+      },
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+      },
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This representation shows that the most significant efforts required concern climate change, biodiversity loss,and air quality."
+      },
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Indicators whose current status or target value has not yet been assessed are shown in gray."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "The dominant application is an indicator barometer assessing current conditions against targets. Diagnostic use is also explicit because the representation identifies priority ecological pressures and social gaps. A recurring monitoring cycle is not established.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "The window does not describe who initiated, adopted, developed, or jointly governed the Doughnut application. Document provenance alone does not establish a mode of governance entry.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The orange quadrants on the outside of the green donut represent exceeding planetary boundaries."
+      },
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The red quadrants inside the donut represent a gap to be filled in relation to the social foundation."
+      },
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "While healthy life expectancy at birth and perceived health status are close to the target value, there is still room for improvement, particularly in terms of social and cross-border equity."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The same assessment explicitly combines planetary boundaries with social foundations, including health and equity. The ecological-transition framing and identified ecological priorities do not negate this explicit integration.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "MATTER: Material footprint (non-renewable resources and biomass)"
+      },
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "CLIMATE: Greenhouse gas emissions (direct and indirect)"
+      },
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "TRI: Imported forced and child labor"
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Material footprints, indirect emissions, and imported labor harms extend the assessment beyond territorial conditions. The imported forced and child labor indicator additionally supports global responsibility through explicit concern with external labor conditions, but the window does not establish a broader global-justice agenda or associated action.",
+    "secondary": "Global responsibility"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.59,
+    "evidence": [
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It is a graphical representation of the ecological transition barometer."
+      },
+      {
+        "document_title": "Greater Geneva in Transition Charter (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This representation shows that the most significant efforts required concern climate change, biodiversity loss,and air quality."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "An indicator barometer that assesses performance and identifies priorities is most consistent with the monitoring component of strategic governance. This is a provisional functional classification: the window does not demonstrate government adoption or decision-making use. Social equity and external labor indicators do not alone establish equity reform or global responsibility as a dominant governance prototype.",
+    "secondary": null
+  }
+}

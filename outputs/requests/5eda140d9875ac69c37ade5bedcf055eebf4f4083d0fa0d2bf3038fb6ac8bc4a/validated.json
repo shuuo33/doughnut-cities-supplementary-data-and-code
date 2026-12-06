@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The case concerns a National Park and its statutory authority rather than a city municipality. The codes describe park-level governance and should be treated as a territorial boundary case in city comparisons.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "The supplied reports describe substantive incorporation into statutory management planning, organisational Well-being Objectives for 2023–2028, indicator selection, annual Doughnut assessments, and State of the Park reporting linked to plan review. The A-weight planning and monitoring accounts in C06D02–C06D04 establish stronger institutional depth than the glossary-only window in C06D05 can assess. C06D01 and C06D06 provide supporting accounts of statutory planning and mission objectives. These are formal commitments and arrangements; completed implementation, actual reporting performance, budgets, and demonstrated outcomes remain unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "All six supplied reports were integrated, with substantive A-weight planning and monitoring evidence taking precedence over executive-summary interpretations and glossary-only classifications. Original source texts were not supplied, so none of the reported quotations can be checked for verbatim, contiguous occurrence in those sources. Evidence arrays are therefore empty, and the classifications remain a synthesis of reported evidence pending source verification. C06D07 and C06D08 appear only in the registry and have no supplied coding reports or source passages; their content cannot be inferred. Review should verify quotations, the operation of recurring monitoring arrangements, and whether footprint concepts are applied beyond glossary definitions.",
+  "rq1_framework_use": {
+    "confidence": 0.9,
+    "evidence": [],
+    "primary": "Strategic",
+    "rationale": "Across the supplied reports, the Doughnut connects statutory purposes, social and ecological constraints on activity, mission selection, organisational objectives, and management-plan review. This substantive planning role supports Strategic as primary. Monitoring is a strong secondary use because C06D03–C06D04 describe indicators, annual assessments, reporting, and feedback into review. Diagnostic use is also substantial: C06D01, C06D02, and C06D06 describe identifying shortfalls and overshoots and selecting priorities accordingly. The single secondary field retains Monitoring because recurring assessment is more institutionally specified, while diagnosis remains an explicit component of the integrated interpretation. Indicator workshops support participation within this process but do not establish Participatory as its dominant purpose. C06D05's provisional Vision classification reflects glossary content rather than contrary evidence about applied use.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.89,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "The reported institutional route is the National Park Authority's application of the Doughnut to its statutory planning remit, objectives, and monitoring responsibilities. Collaborative is a substantive secondary tendency: C06D04 reports joint indicator-development workshops involving authority officers and the Stakeholder Reference Panel, while C06D01 and C06D06 describe stakeholder contributions to missions and partner involvement in shaping delivery. The Collaborative primary classification in the monitoring window describes meaningful joint work within the broader authority-led framework rather than a contradictory case-wide adoption route. The original introduction of the framework is not independently established.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "The substantive planning and monitoring reports explicitly connect ecological ceilings with social foundations, including environmental sustainability, basic needs, wellbeing, housing, and community conditions. Mission design brings climate, water, and nature together with people and place, and reported monitoring arrangements assess both ecological and social breaches. C06D05's conceptual definition corroborates this orientation but is not treated as implementation evidence. An ecological secondary tendency is retained because C06D06 identifies concentrated action on climate, water, and nature in response to major ecological breaches; this does not displace the explicit integration of social objectives.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.77,
+    "evidence": [],
+    "primary": "Local inward focus",
+    "rationale": "The substantive reported application centres on the Park's environmental condition, residents' social essentials, visitors, local infrastructure, land management, housing, and territorial sustainability. This provides positive support for a primarily local orientation rather than relying on missing evidence in individual windows. C06D05 introduces a conceptual outward tendency through definitions of indirect carbon emissions and ecological footprints, but the report does not establish their application to the Park's consumption, procurement, supply chains, or external impacts. Its provisional Supply-chain extension classification therefore does not warrant an applied secondary code. C06D04's undetermined classification reflects that window's limited evidence and does not overturn the wider territorial focus. Planetary boundaries, national wellbeing, and references to external costs do not independently establish global responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.94,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "The reported dominant contribution is to statutory strategy, mission priorities, organisational objectives, coordinated delivery, indicator-based assessment, and management-plan review. Stakeholder workshops and partner contributions strengthen this governance process without establishing community experimentation as a separate dominant prototype. Housing, wellbeing, and fairness are substantive integrated concerns, but the supplied reports do not establish a distinct Doughnut-led social-policy reform programme. Glossary references to footprints likewise do not establish a global-responsibility prototype. C06D05's inability to identify a prototype is a window-specific evidentiary limitation.",
+    "secondary": null
+  }
+}

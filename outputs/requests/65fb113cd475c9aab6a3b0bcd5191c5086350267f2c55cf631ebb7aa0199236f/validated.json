@@ -1,0 +1,78 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The source describes preparation of a Doughnut governance tool within an action-research project. This supports an emerging strategic use, but does not establish operational use or formal institutional embedding.",
+  "city": "Cergy-Pontoise",
+  "institutional_depth": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Recherche Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "La Chaire Transition de l’ESSEC mentionne une recherche-action réalisée en 2025 avec la Communauté d’agglomération de Cergy-Pontoise pour développer l’approche Doughnut sur le territoire."
+      },
+      {
+        "document_title": "Recherche Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Parmi les sujets traités figure la préfiguration d’un outil Doughnut destiné au pilotage de l’agglomération."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Action research and preparation of a governance tool establish project-level activity. The excerpt provides no evidence of formal adoption, implementation, recurring reporting, or an accountable governance mechanism.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The brief summary supports a collaborative project with a strategic ambition, but does not establish the tool’s implementation, the relative prominence of this activity within the project, its normative orientation, or its geographical scope of responsibility.",
+  "rq1_framework_use": {
+    "confidence": 0.73,
+    "evidence": [
+      {
+        "document_title": "Recherche Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Parmi les sujets traités figure la préfiguration d’un outil Doughnut destiné au pilotage de l’agglomération."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The intended use is a tool for steering the agglomeration. Strategic use is the only specific framework application described, although it remains preparatory and is identified as one of several project topics.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Recherche Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "La Chaire Transition de l’ESSEC mentionne une recherche-action réalisée en 2025 avec la Communauté d’agglomération de Cergy-Pontoise pour développer l’approche Doughnut sur le territoire."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "The action research explicitly involves an academic chair working with the agglomeration authority. The excerpt does not identify who initiated the uptake, so an externally introduced secondary code is not warranted.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The excerpt does not specify social priorities, ecological priorities, or an explicit integration of the two. Mentioning Doughnut alone does not establish a balanced-integrative orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "A territorial project setting does not establish an inward responsibility orientation. The excerpt provides no substantive account of local impacts, supply chains, external footprints, or global responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "Recherche Action",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Parmi les sujets traités figure la préfiguration d’un outil Doughnut destiné au pilotage de l’agglomération."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The proposed governance tool points toward strategic steering by the agglomeration. This is a provisional prototype classification based on intended function; operational governance integration is not demonstrated.",
+    "secondary": null
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window describes a conference in Étoile-sur-Rhône, focused on Drôme Ardèche and a regional donut in Valence Romans. Grenoble appears through Grenoble Management School affiliation. The event supports provisional coding of framework-related activity, but does not establish uptake by Grenoble city government or Grenoble civic organisations.",
+  "city": "Grenoble",
+  "institutional_depth": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This conference is an opportunity to meet the public authorities and companies involved in the circular economy in the French Drôme Ardèche region."
+      },
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The conference will take place in French on 5 June at 09:00 CEST at Les Clévos, Cité des Savoirs, 390 Route de Marmans 26800 Étoile-sur-Rhône."
+      }
+    ],
+    "primary": "Narrative/advocacy",
+    "rationale": "The documented activity is a conference with discussion, workshops and visits. This supports event-level engagement; the window does not establish a Doughnut pilot, formal adoption or an accountable implementation mechanism in Grenoble.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The main uncertainty is geographic attribution: the event concerns Drôme Ardèche and Valence Romans, while the explicit Grenoble connection is an academic affiliation. Participation is advertised rather than documented as completed, and the window does not identify organisers or demonstrate joint governance. Codes describe the activity presented here and should not be generalised to the complete Grenoble case.",
+  "rq1_framework_use": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "There will be a round table discussion on the regional donut in Valence Romans."
+      },
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "There will also be five workshops:"
+      },
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The main session will explore the topic of the Donut and living well: a circular and cross-cutting approach for tomorrow's economy, with Fiona Ottaviani, associate professor at Grenoble Management School."
+      }
+    ],
+    "primary": "Participatory",
+    "rationale": "The framework is presented through a conference, a regional donut round table and a workshop programme. A secondary visionary tendency appears in the framing of living well and tomorrow's economy. The text does not establish that all workshops apply the Doughnut directly.",
+    "secondary": "Vision"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.45,
+    "evidence": [
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This conference is an opportunity to meet the public authorities and companies involved in the circular economy in the French Drôme Ardèche region."
+      },
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It is intended for regional professionals, specifically local authorities, businesses, social housing associations, joint agricultural groups (GAEC) and social and solidarity economy stakeholders."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "The advertised format brings public authorities together with business, academic and social economy actors. Collaborative entry is provisional: intended cross-sector participation does not itself demonstrate meaningful joint governance or establish how the framework entered Grenoble governance.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "How to identify the region's materials and energy flows to roll out a local circular economy policy?"
+      },
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Recycling plastic in Drôme"
+      },
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The main session will explore the topic of the Donut and living well: a circular and cross-cutting approach for tomorrow's economy, with Fiona Ottaviani, associate professor at Grenoble Management School."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "The substantive programme emphasises materials, energy flows, recycling and circular economy policy. Living well adds a social aspiration, but the excerpt does not explicitly develop social foundations alongside ecological ceilings sufficiently to support a balanced-integrative code.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "How to identify the region's materials and energy flows to roll out a local circular economy policy?"
+      },
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The food loop, from field to plate: regional food projects"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The programme explicitly focuses on regional flows and local circular economy activity. Materials and food-loop references do not establish external footprints, outsourced impacts or global justice responsibilities. This classification concerns the window's regional focus, not the complete Grenoble corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.48,
+    "evidence": [
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "There will be a round table discussion on the regional donut in Valence Romans."
+      },
+      {
+        "document_title": "The Circular Economy Donut",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It is intended for regional professionals, specifically local authorities, businesses, social housing associations, joint agricultural groups (GAEC) and social and solidarity economy stakeholders."
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "The closest provisional prototype is a convening and exploratory approach involving regional actors through discussion and workshops. Evidence is limited because the audience is professional, civic experimentation is not demonstrated, and the activity cannot be securely attributed to Grenoble governance.",
+    "secondary": null
+  }
+}

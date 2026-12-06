@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Bad Nauheim.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C02D01 | Online Citizen Participation on Sustainability Launched (Translated) | C | Speech/Event/Workshop | True | False | low |\n| C02D02 | Sustainable Bad Nauheim - Livable and Sustainable (Translated) | B | Other | True | False | medium |\n| C02D03 | The Donut for Bad Nauheim's Future - First International Meeting | C | Speech/Event/Workshop | False | False | high |\n| C02D04 | Climate Protection in Bad Nauheim (Translated) | B | Other | True | False | medium |\n| C02D05 | Integrated Climate Protection Concept of the City of Bad Nauheim (Translated) | B | Other | True | False | medium |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Completed Donut assessments establish governance integration beyond earlier workshops. Budget steering remains prospective; the adopted climate concept’s correspondence with the supplied final draft requires verification.\", \"city\": \"Bad Nauheim\", \"institutional_depth\": {\"confidence\": 0.88, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"All measures of the integrated climate protection concept underwent an extensive \\\"Donut Check\\\" to make opportunities visible and identify potential risks.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Completed policy assessments outweigh earlier narrative and pilot classifications. Municipal adoption reported elsewhere strengthens institutional evidence, although final-draft correspondence and proposed budget operation remain uncertain.\", \"secondary\": null}, \"researcher_review_reason\": \"Verify whether the adopted climate concept retains the supplied draft’s Donut provisions and whether sustainability budgeting operates. Climate reporting and international exchange do not establish Donut monitoring or global responsibility.\", \"rq1_framework_use\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C02D02] Sustainable Bad Nauheim - Livable and Sustainable (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"For us, it represents the conceptual basis and control tool for a well-thought-out goal setting and implementation of measures.\"}], \"primary\": \"Strategic\", \"rationale\": \"Municipal strategy and completed policy checks establish strategic primacy. Citizen co-development supports participation; diagnostic checking and vision also feature. Dedicated Donut performance monitoring remains unverified.\", \"secondary\": \"Participatory\"}, \"rq2_governance_entry\": {\"confidence\": 0.93, \"evidence\": [{\"document_title\": \"[C02D01] Online Citizen Participation on Sustainability Launched (Translated)\", \"evidentiary_weight\": \"C\", \"quote_or_paraphrase\": \"these random citizens developed measures together with experts from the city's departments and subsidiaries.\"}], \"primary\": \"Top-down\", \"rationale\": \"Council initiation, municipal staffing and strategic ownership establish government entry. Citizen co-development and the Climate Forum substantiate collaboration; external involvement does not establish external introduction.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.88, \"evidence\": [{\"document_title\": \"[C02D02] Sustainable Bad Nauheim - Livable and Sustainable (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"which at the same time aims at the well-being of all people and uses existing resources responsibly.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"The city’s overarching sustainability statement explicitly integrates wellbeing and resources. Ecological workshop priorities and climate measures establish a strong ecological tendency without displacing that broader orientation.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.91, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Indirect emissions from energy procurement (Scope 2) were also recorded alongside direct emissions (Scope 1).\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Local wellbeing and territorial climate action dominate. Indirect energy emissions and fair procurement establish limited supply-chain extension; international exchange does not establish global responsibility.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"All measures of the integrated climate protection concept underwent an extensive \\\"Donut Check\\\" to make opportunities visible and identify potential risks.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Policy assessment, strategic coordination and proposed budget steering establish strategic governance. The explicitly Donut-based future workshop and public consultation preserve a community experimental tendency.\", \"secondary\": \"Community experimental\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Municipally led strategic embedding coexists with substantial co-creation. Ecological implementation predominates; supply-chain considerations remain secondary, and several broader governance mechanisms are proposed.\", \"city\": \"Bad Nauheim\", \"institutional_depth\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"All measures underwent an extensive \\\"Donut\\\" Check to identify risks, which were then reacted to by optimization.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Completed screening, administrative anchoring, and council prioritisation establish institutional embedding. Workshop projects remain a secondary delivery form; universal resolution checks and automated reporting remain proposed.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"Verify operational status and Doughnut attribution of proposed monitoring, procurement, and universal resolution checks. Contextual climate measures alone do not establish framework implementation.\", \"rq1_framework_use\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"a Donut Screening Tool was developed to identify both the type and severity of potential impacts of projects and measures.\"}], \"primary\": \"Strategic\", \"rationale\": \"Explicit steering tools and completed checks outweigh workshop-only interpretations. Participation remains substantial; diagnostic screening and repeated administrative surveys add diagnostic and monitoring tendencies.\", \"secondary\": \"Participatory\"}, \"rq2_governance_entry\": {\"confidence\": 0.93, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"A large-scale participation process was initiated through a joint application by the CDU, Bündnis90/Die Grünen, and SPD factions\"}], \"primary\": \"Top-down\", \"rationale\": \"Political initiation and management-led administrative uptake establish government leadership. Joint measure development with citizens, businesses, civil society, and specialists establishes meaningful collaboration.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"This served as the conceptual basis for the eight-month work process, which focused on the six ecological dimensions of the Donut:\"}], \"primary\": \"Ecological-ceiling oriented\", \"rationale\": \"Operational dimensions and priorities emphasise ecology. The integrative mandate, ecological-social procurement requirements, affordability, and social justice preserve a secondary balanced orientation.\", \"secondary\": \"Balanced-integrative\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.87, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Indirect saving e.g., through waste reduction and resulting savings in the supply chain (production of a product).\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Municipal environmental conditions and territorial decarbonisation dominate. Procurement, Fair Trade, and production impacts establish secondary supply-chain responsibility; explicit global justice remains unestablished.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"topics like sustainability, climate protection, and adaptation have already been strategically anchored by the management level in the administration, municipal utilities, and housing company.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Administrative steering, screening, and council implementation pathways establish strategic governance. Doughnut-based workshops and civic co-creation sustain a substantial community experimental tendency.\", \"secondary\": \"Community experimental\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Explicit Doughnut links establish administrative embedding and planned strategic steering. Council adoption and operational budgeting, monitoring, reporting, and management tools remain unverified.\", \"city\": \"Bad Nauheim\", \"institutional_depth\": {\"confidence\": 0.9, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"The establishment of these structures was decided group-wide at the top management level\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Management-established structures and explicit Doughnut responsibilities support institutional embedding. Proposed budget steering and reporting exceed pilot scope, although adoption and full operation remain unverified.\", \"secondary\": null}, \"researcher_review_reason\": \"Verify council adoption and implementation of Doughnut budgeting, annual indicator reporting, the management tool, and data-platform integration; clarify procurement linkage and proposed causal-accounting scope.\", \"rq1_framework_use\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"The measures are further developed through a holistic sustainability assessment (Bad Nauheim Donut) and a reliable screening for funding opportunities.\"}], \"primary\": \"Strategic\", \"rationale\": \"Explicit Doughnut assessment, decision support, and budget steering establish strategic use. Planned annual indicator screening supports secondary monitoring; operational monitoring remains unverified.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.91, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"FB 1: Smart City / Dashboards / Sensors / Donut evaluation\"}], \"primary\": \"Top-down\", \"rationale\": \"Municipal leadership, departmental responsibility, and political budget authority dominate uptake. Incorporated citizen proposals and Climate Forum contributions support collaboration, though original Doughnut introduction remains uncertain.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"the social and ecological dimensions of the Bad Nauheim Donut serve to make interactions and unintended side effects visible and plannable.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit Doughnut integration of social and ecological dimensions outweighs climate-only windows. Emissions, energy, and mobility dominate implementation, supporting secondary ecological emphasis alongside meaningful social commitments.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.85, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Sustainable procurement (regional value creation, Fair Trade).\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Local wellbeing and territorial climate outcomes dominate. Fair Trade procurement supports limited secondary supply-chain extension in surrounding policy; Doughnut linkage and proposed causal-accounting scope remain uncertain.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C02D05] Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Through a sustainability hierarchy (based on the Bad Nauheim Donut), the networked nature of the climate protection task becomes transparent\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Explicit Doughnut planning, administrative coordination, budget steering, and proposed indicator reporting establish strategic governance. Participation and social measures remain supporting tendencies without establishing another prototype.\", \"secondary\": null}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

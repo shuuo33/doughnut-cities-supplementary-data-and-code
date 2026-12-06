@@ -1,0 +1,71 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains everyday-economy analysis, recommendations and ownership-hub activity, but no explicit reference to Doughnut Economics. Social and local orientations can be identified in the report; their relationship to Doughnut use remains unestablished. Examples from other authorities and proposed policy levers are not treated as implemented WMCA practices.",
+  "city": "West Midlands Combined Authority",
+  "institutional_depth": {
+    "confidence": 0.16,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window does not establish the institutional depth of Doughnut use. Existing ownership-hub activities and recommendations for government intervention cannot establish Doughnut institutionalisation without a substantive connection to the framework.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review other corpus windows for an explicit connection between Doughnut Economics and the everyday-economy agenda. This window supports contextual social and local orientations, but cannot establish framework use, governance entry, institutional depth or a Doughnut governance prototype. Missing evidence applies only to this window.",
+  "rq1_framework_use": {
+    "confidence": 0.15,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The report diagnoses employment problems and proposes policy responses, but this window does not attribute those activities to Doughnut Economics. Diagnostic or Strategic framework use therefore cannot be established.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.15,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Government, cooperative-sector and community actors appear in the everyday-economy discussion, but the window does not establish how Doughnut Economics entered WMCA governance. Collaboration around ownership hubs is not sufficient evidence of collaborative Doughnut uptake.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "C43D03 — The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In this final chapter, we take a look at the challenges to address in EE sectors, review the available policy levers and upcoming developments in national and regional policies, and propose ways in which the WMCA can support better productivity, job quality and service quality in the EE."
+      },
+      {
+        "document_title": "C43D03 — The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Interventions to lower the costs of transport or housing of people working in EE occupations may improve their leftover income after meeting their essential needs, ultimately improving their wellbeing."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "The window predominantly addresses wages, secure employment, worker voice, essential services, housing, transport affordability and wellbeing. This is a strong coding of the report's substantive orientation; its connection to Doughnut Economics remains uncertain. Incidental sustainability references do not establish a meaningful ecological-ceiling or balanced-integrative tendency.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "C43D03 — The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Local and combined authorities have powers over housing development that could incorporate more appreciation of the EE and the issues affecting lower-paid workers locally."
+      },
+      {
+        "document_title": "C43D03 — The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Combined authorities can apply their transport powers to change the way local public transport serves areas where a high share of EE workers live, or routes to key EE workplaces, and can offer targeted discounted fare schemes, including to people from certain occupations, of a given age or seeking work."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The report's recommendations focus on regional workers, local services, housing and transport. Procurement discussion concerns employment standards and local provision; it does not establish external footprints or global justice responsibility. This classification describes the supplied window and does not imply that outward responsibility is absent elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.2,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The everyday-economy agenda has a strong equity-reform emphasis and includes community experimentation, but this window does not show that Doughnut Economics advances either tendency. Assigning a Doughnut governance prototype would require evidence linking the framework to these activities.",
+    "secondary": null
+  }
+}

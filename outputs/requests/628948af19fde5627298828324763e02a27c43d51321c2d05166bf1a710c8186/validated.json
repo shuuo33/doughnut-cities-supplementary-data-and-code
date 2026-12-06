@@ -1,0 +1,105 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Doughnut Economics Lab appears as an organiser of the Thriving City Initiative in one background paragraph. This supports a provisional classification of initiative-linked activity, but the document does not demonstrate direct use of the Doughnut framework or establish that the wider waste pilot's funding, evaluation requirements, and equity criteria implement that framework.",
+  "city": "Philadelphia",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Call for Solutions: Waste Reduction and Diversion",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Philadelphia is a pilot city for the Thriving City Initiative organized by C40, Circle Economy, and Doughnut Economics Lab."
+      },
+      {
+        "document_title": "Call for Solutions: Waste Reduction and Diversion",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Through the initiative, the City is working to develop a public and private sector strategy for reducing waste and consumption while at the same time continuing to rebuild Philadelphia’s economy."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The explicit Doughnut-linked evidence establishes participation in a pilot initiative and strategy development. It does not establish an adopted Doughnut strategy, recurring reporting, or an accountable implementation mechanism. Formal arrangements for the separate technology pilot cannot establish institutionalisation of Doughnut Economics.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The only explicit Doughnut connection is a brief description of the Thriving City Initiative in a low-relevance, weight-C document. Further evidence is needed to establish how the framework was actually used, the relative roles of external organisers and city government, and whether the initiative progressed beyond pilot participation and strategy development.",
+  "rq1_framework_use": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "Call for Solutions: Waste Reduction and Diversion",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Through the initiative, the City is working to develop a public and private sector strategy for reducing waste and consumption while at the same time continuing to rebuild Philadelphia’s economy."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The initiative associated with Doughnut Economics Lab is explicitly directed toward developing a public and private sector strategy. This supports provisional strategic use, although the document does not describe a Doughnut decision tool or adopted strategy. Monitoring and participation requirements elsewhere concern the technology pilot and are not explicitly linked to Doughnut use.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Call for Solutions: Waste Reduction and Diversion",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Philadelphia is a pilot city for the Thriving City Initiative organized by C40, Circle Economy, and Doughnut Economics Lab."
+      },
+      {
+        "document_title": "Call for Solutions: Waste Reduction and Diversion",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Through the initiative, the City is working to develop a public and private sector strategy for reducing waste and consumption while at the same time continuing to rebuild Philadelphia’s economy."
+      }
+    ],
+    "primary": "Externally introduced",
+    "rationale": "The documented entry point is a pilot initiative organised by external networks and expert organisations. City involvement in strategy development provides a meaningful top-down tendency. The evidence does not establish the history of introduction or enough detail about joint working to make Collaborative the dominant code.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "Call for Solutions: Waste Reduction and Diversion",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Through the initiative, the City is working to develop a public and private sector strategy for reducing waste and consumption while at the same time continuing to rebuild Philadelphia’s economy."
+      },
+      {
+        "document_title": "Call for Solutions: Waste Reduction and Diversion",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The proposed solution prioritizes disadvantaged Philadelphians and respects the privacy of any data collected."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Waste and consumption reduction dominate the initiative-linked description and the document overall. Equity requirements provide a meaningful social-foundation tendency in the surrounding pilot programme, but their connection to Doughnut is indirect. Economic rebuilding alone does not establish explicit integration of social foundations and ecological ceilings.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Call for Solutions: Waste Reduction and Diversion",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The City of Philadelphia is in need of creative solutions for reducing waste and increasing waste diversion away from landfills and incineration."
+      },
+      {
+        "document_title": "Call for Solutions: Waste Reduction and Diversion",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The City has the goal of fully eliminating the use of landfills and conventional incinerators by 2035, including by increasing waste diversion by 90 percent, while enhancing the cleanliness of streets and public spaces."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The stated concerns are Philadelphia's waste, disposal practices, and public-space cleanliness. Consumption reduction is mentioned without identifying external footprints, supply-chain impacts, overseas labour conditions, or global justice obligations. External network participation does not itself establish outward responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Call for Solutions: Waste Reduction and Diversion",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Through the initiative, the City is working to develop a public and private sector strategy for reducing waste and consumption while at the same time continuing to rebuild Philadelphia’s economy."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The clearest Doughnut-linked activity is city involvement in developing a strategy for waste and consumption reduction. Pilot status alone does not establish community experimental governance, and the document does not connect Doughnut to substantive equity reform or global responsibility.",
+    "secondary": null
+  }
+}
