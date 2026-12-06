@@ -1,0 +1,129 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents an exploratory indicator portrait with substantial diagnostic and monitoring functions, but explicitly unresolved targets and data limitations. It does not establish formal governance adoption or the mode of entry into regional government. Global social responsibility is explicit, although its measurement relies on a qualified fair-trade proxy.",
+  "city": "Brussels Capital Region",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Several deliverables result from the work to consolidate the RBC Doughnut portrait. In addition to this report, this work resulted in two Excel files entitled \"Doughnut_Portrait_Simplified\" and \"Doughnut_Portrait_Complete\" and visuals of the RBC Doughnut portrait with a view to digitizing it."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To make the Doughnut portrait operational for BCR, it is essential to carry out extensive and meticulous work in defining these limits and thresholds. Given the resources available to us for producing the portrait as part of Donut II, we were not sufficiently equipped to carry out this extensive but highly essential work."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The window establishes concrete portrait, database and visualization deliverables within Donut II. The report explicitly identifies further work needed for operational use. Formal adoption, recurring official reporting and accountable implementation are not established in this window.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The governance-entry code cannot be established from this window: expert cooperation and an earlier participatory process are documented, but public-authority involvement in framework uptake is not specified. The governance-prototype assignment is provisional because assessment-tool development is clearer than actual government use. The portrait also warns against interpreting its dimension results, and the tabular and visual accounts disagree on some scores, including fair-trade retail/HORECA and biodiversity.",
+  "rq1_framework_use": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "As shown in Table 3, the final portrait is based on 118 indicators taken from a database of 566 indicators."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The next two columns, \"Q1 2030\" and \"Q1 2050\", represent the proportion of targets that would be achieved in 2030 and 2050 if the trend calculated from 2010 (or the nearest following year) remained constant."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Firstly, the results highlight the lack of relevant indicators for constructing the Doughnut portrait of the BCR."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Given the current limitations of the data and the methodology on which this portrait is based, we do not recommend interpreting the results obtained for each dimension at this stage."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "Indicator construction, target-achievement scoring, longitudinal assessment and trend extrapolation dominate this window, supporting Monitoring as a framework function without implying an established official monitoring regime. Diagnostic use is also substantial: the portrait identifies shortfalls and measurement gaps. The authors' explicit warning limits confidence in substantive performance findings.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.2,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "No passage in this window establishes whether uptake originated primarily through government, grassroots actors, public-civic collaboration or external introduction. Cooperation between the project team and experts, and references to prior participation, do not establish the relationship with public authorities required to classify governance entry. This is a window-level evidence gap.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Instead of pitting social challenges against environmental challenges, this representation seeks to bring these different issues together."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "They therefore delimit the socially just and ecologically safe space towards which Brussels should be moving."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Firstly, the \"local-social\" lens is the most extensive in terms of the number of indicators, with 393 indicators, or 69% of the total number of indicators used for the portrait."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The report explicitly joins social justice and ecological safety and presents social and environmental issues together. The larger local-social indicator inventory is acknowledged, but the text attributes uneven coverage partly to data availability; it does not override the explicit integrative orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The aim of this lens is to account for the impact of Brussels' consumption on the social level of the rest of the planet, a methodologically perilous exercise for which no robust social footprint measurement currently exists."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We therefore hypothesise that the more Brussels’ actors use fair trade in their consumption practices, the more concerned they are about limiting the \"global-social\" impact of their consumption and the more the production conditions of their imported consumption comply with the ethical standards promoted by fair trade."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Only the dimensions of climate change (and therefore ocean acidification), fresh water withdrawal and biodiversity loss, benefit from BCR-specific footprint indicators."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "The portrait explicitly connects Brussels consumption with social conditions elsewhere and ethical production conditions for imports, exceeding recognition of external ecological footprints alone. Supply-chain and footprint assessment provide a meaningful additional tendency. This establishes an outward normative and analytical orientation, while the fair-trade relationship remains a hypothesis rather than demonstrated impact or an enforceable responsibility mechanism.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The objective of this exercise is rather to propose a representation of where BCR will be in X years if it maintains the status quo."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The aim of this lens is to account for the impact of Brussels' consumption on the social level of the rest of the planet, a methodologically perilous exercise for which no robust social footprint measurement currently exists."
+      },
+      {
+        "document_title": "Doughnut Portrait of the Brussels Capital Region",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Without legitimate and democratically chosen targets, this Doughnut portrait of BCR lacks meaning and will probably struggle to be adopted."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The closest prototype is Strategic governance because the dominant work develops a region-wide assessment tool for evaluating conditions and trajectories against targets. This classification is provisional: adoption and actual government decision use remain unestablished. Global responsibility is a meaningful secondary tendency because the tool explicitly includes external social and ecological consumption impacts. Calls for democratic target-setting describe needed future work rather than an established community-governance process.",
+    "secondary": "Global responsibility"
+  }
+}

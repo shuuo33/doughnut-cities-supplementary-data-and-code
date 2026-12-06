@@ -1,0 +1,140 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents formal political authorization and an administrative development process, while explicitly stating that practical experience and unresolved methodological work are needed before implementation as a management tool. Institutional/governance therefore describes the authorized governance process, not demonstrated routine use in budgeting or decision assessment. Findings apply only to this window.",
+  "city": "Copenhagen",
+  "institutional_depth": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Citizen Representation's decision in the meeting on January 21, 2021\nThe recommendation was approved with 29 votes against 11. 15 members abstained from voting."
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "the Finance Administration, in collaboration with all line administrations, presents a plan for how the work to keep the municipality within the social and environmental limit values can be anchored in the ongoing committee work,"
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "There is thus a need for more knowledge in the area, as well as practical experience with applying the Doughnut model in practice on concrete projects, before the model can be implemented as a management tool."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "An approved council recommendation assigns responsibilities to the Finance Administration and requires work on budgeting and committee integration. This establishes formal institutional anchoring of development work. The window also explicitly describes unresolved implementation issues and a need for project testing, supporting a secondary exploratory classification. It does not establish that the proposed secretariat was funded or that operational management tools were implemented.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "the Finance Administration, in collaboration with relevant administrations and the Doughnut Economics Action Lab team, provides suggestions on how the Doughnut model can become an operational management tool for the municipality's budgeting and not just a status report,"
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The second step is to establish concrete limit values and goals for the model parameters as well as a status for the City of Copenhagen in relation to the selected limit values and goals."
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This could, for example, be in the form of an annual status publication that takes stock of the City of Copenhagen's position in the Doughnut model across relevant parameters."
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "None of the participating stakeholders consider the doughnut model a tool for hard steering. For those who know and work with the model, it is primarily desired to be used as a dialogue tool, and among others, there was some uncertainty about developing goals and requirements for, e.g., companies, partners, etc., based on a relatively unknown and complex model."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant municipal purpose is to develop a budgeting, planning, and cross-administration management framework. Indicator tables, goal setting, and proposed status reporting establish a meaningful monitoring tendency, although recurring reporting remains prospective. Stakeholder preference for dialogue and reservations about hard steering qualify the strategic ambition.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With a member proposal adopted on June 24, 2020, the Citizen Representation has instructed the Finance Administration to prepare a recommendation for political consideration with a model for how the City of Copenhagen can use the Doughnut model as an overall management tool for the municipality's economy and development."
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Based on the mandate from the Citizen Representation, the Finance Administration has conducted a major literature review and held a number of meetings with, among others, C40, the City of Amsterdam, Kate Raworth, who is the economist behind the Doughnut model, and the Doughnut Economics Action Lab (DEAL) with a view to developing a management tool based on the Doughnut model for the City of Copenhagen."
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In the implemented involvement process, concrete indicators and threshold values have not been discussed with the participants."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Entry is clearly driven by elected representatives and a formal administrative mandate. Actual meetings with expert, civic, and international actors provide a secondary collaborative tendency. However, consultation had not extended to concrete indicators or thresholds, so the evidence supports collaboration in development rather than shared governing authority. External inspiration does not establish externally driven entry.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "According to the Doughnut model, the economy must strive to provide human needs - expressed as the social foundation - within the climate and environmental scope - the planetary boundaries."
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A few of the participants assessed that the City of Copenhagen lives up to the requirements in the inner ring, while it is the outer planetary boundary that is the city's challenge."
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Other stakeholders, e.g., KVINFO and Red Barnet, experience to a greater extent that there is also a need to raise the level on the social parameters. Here, there was great openness to a holistic approach that balances the outer and inner rings through concrete projects/focus areas."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The municipal framework explicitly combines social needs with planetary limits and develops both social and planetary indicators. Stakeholders disagree about whether social deficiencies remain substantial, but the overall approach retains both dimensions. These disagreements do not justify assigning a dominant ecological or social secondary orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The statement of the planetary boundaries is expected to take its starting point in consumption-based statements of the climate and environmental externalities."
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "By following the logic of the Doughnut model, we as politicians can ensure that we can also manage our responsibility for emissions associated with imports and consumption. With this starting point, we can help create absolutely necessary political accountability worldwide."
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "The window explicitly extends responsibility beyond territorial emissions to imports, consumption, and environmental externalities. Worldwide accountability is invoked, but the substantive mechanism presented is footprint accounting. This does not establish a separate, systematic global justice or global social responsibility orientation.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The secretariat must drive the work and develop management tools, including also considerations about integration into ongoing committee work and budget notes."
+      },
+      {
+        "document_title": "The Doughnut Model in the City of Copenhagen (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The secretariat must coordinate the efforts with the Doughnut model across the administrations in order to ensure joint ownership and support that the Doughnut model interacts with the administrations' other work."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant prototype is municipal strategy and coordination through budgeting, committee processes, indicators, and prospective decision tools. Civic involvement and concrete project testing support this government-led development agenda. The window does not establish a sufficiently distinct community experimental, equity reform, or global responsibility prototype for secondary coding.",
+    "secondary": null
+  }
+}

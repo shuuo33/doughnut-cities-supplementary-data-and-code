@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "WMCA guidance references its Inclusive Growth doughnut; Civic Square is a separate civic example. Everyday Economy recommendations lack an explicit Doughnut connection.",
+  "city": "West Midlands Combined Authority",
+  "institutional_depth": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "[C43D04] Net Zero & Environment: Community Participation Principles",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Gather relevant pre-engagement data to build a baseline picture of the place (can use the Inclusive Growth doughnut to help frame this)."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Optional practical guidance supports exploratory application. Everyday Economy recommendations establish proposals, while the separate civic demonstrator cannot establish WMCA-wide institutionalisation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify WMCA implementation and Civic Square attribution. Registry entries C43D01 and C43D02 lack supplied textual evidence; C43D01’s formal-policy status alone cannot establish Doughnut institutionalisation.",
+  "rq1_framework_use": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C43D04] Net Zero & Environment: Community Participation Principles",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Gather relevant pre-engagement data to build a baseline picture of the place (can use the Inclusive Growth doughnut to help frame this)."
+      }
+    ],
+    "primary": "Participatory",
+    "rationale": "Doughnut-linked engagement guidance supports participation, with explicit baseline diagnosis. Everyday Economy strategic recommendations lack a demonstrated Doughnut connection; civic compass language adds a visionary tendency.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.81,
+    "evidence": [
+      {
+        "document_title": "[C43D04] Net Zero & Environment: Community Participation Principles",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A version of this document should also be shared as guidance with Local Authority partners actively delivering Net Zero & Environment projects"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "WMCA administrative guidance provides the clearest entry. Public–academic delivery supports collaboration; independent civic activity and recommendations addressed to government do not establish WMCA’s uptake origins.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C43D04] Net Zero & Environment: Community Participation Principles",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "creating opportunities for all our citizens to live fulfilling lives and thrive, while also respecting the boundaries of our living planet."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration of social flourishing and planetary boundaries governs the Doughnut framing. Everyday Economy priorities reinforce a substantial social emphasis through employment, housing and service quality.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "[C43D03] The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "build a local supply chain for retrofit in the city-region that delivers good quality jobs."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Both reports prioritise regional livelihoods, neighbourhood participation and decarbonisation. Local supply chains serve employment goals; supplied evidence does not establish external-footprint or global-justice responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "[C43D04] Net Zero & Environment: Community Participation Principles",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Enable local people to design or influence a policy, service, or infrastructure project."
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "Doughnut-linked participation supports community experimentation, provisionally for WMCA. Everyday Economy proposals add equity reform and strategic coordination, although their Doughnut connection remains unverified.",
+    "secondary": "Equity reform"
+  }
+}

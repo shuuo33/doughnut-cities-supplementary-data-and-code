@@ -1,0 +1,94 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents a city-supported discussion event in Tampere. It supports event-level coding, but does not establish region-wide uptake, formal policy integration, or an outward-responsibility orientation.",
+  "city": "Tampere Region",
+  "institutional_depth": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Eco-Impact Event: The Doughnut Economics Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "We’ll explore this model together during this Eco-Impact event organized on November 23d, 5-7pm with Platform 6 and the support of Tampere City."
+      }
+    ],
+    "primary": "Narrative/advocacy",
+    "rationale": "The documented activity is an introductory discussion event. This window provides no substantive evidence of a pilot programme, formal adoption, or accountable implementation mechanism; institutional depth elsewhere in the corpus remains undetermined.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Evidence is limited to an event announcement. The extent of public-authority involvement and the regional significance of the event are uncertain. No outward-responsibility code can be substantiated from this window.",
+  "rq1_framework_use": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Eco-Impact Event: The Doughnut Economics Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Adopted by many, the doughnut model is more like a roadmap. Any structure can use it as a compass to create the most sustainable development."
+      },
+      {
+        "document_title": "Eco-Impact Event: The Doughnut Economics Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "You’re very welcome to our space of safe and creative conversation about a topic that matters to us all."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "The model is explicitly presented as a compass for sustainable development. The invitation to collective discussion supports a secondary participatory tendency, although structured co-creation or deliberative outputs are not documented.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.67,
+    "evidence": [
+      {
+        "document_title": "Eco-Impact Event: The Doughnut Economics Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "We’ll explore this model together during this Eco-Impact event organized on November 23d, 5-7pm with Platform 6 and the support of Tampere City."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "The event involves Platform 6 and explicit city support, suggesting collaborative entry at the event level. The announcement does not specify the city's responsibilities or establish sustained joint governance.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Eco-Impact Event: The Doughnut Economics Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Humanity’s 21st century challenge is to meet the needs of all within the means of the planet."
+      },
+      {
+        "document_title": "Eco-Impact Event: The Doughnut Economics Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "One of the most difficult things to grasp with climate change’s complexity has been to make people perceive how limited the planetary resources are."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The announcement explicitly combines meeting universal social needs with respecting planetary limits. Its introductory discussion gives additional emphasis to climate change, finite resources, and fossil-fuel-dependent growth.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.25,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The text acknowledges geographically unequal climate impacts and describes planetary limits, but does not establish the city or region's responsibility for external impacts, supply chains, or global injustice. It also provides insufficient substantive evidence to assign a local inward focus. Classification remains open.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.68,
+    "evidence": [
+      {
+        "document_title": "Eco-Impact Event: The Doughnut Economics Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "We’ll explore this model together during this Eco-Impact event organized on November 23d, 5-7pm with Platform 6 and the support of Tampere City."
+      },
+      {
+        "document_title": "Eco-Impact Event: The Doughnut Economics Model",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "You’re very welcome to our space of safe and creative conversation about a topic that matters to us all."
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "The closest supported prototype is community-oriented exploration through an open discussion event. Evidence supports a participatory gathering, while sustained coalition building, practical experimentation, and a broader regional governance prototype remain uncertain.",
+    "secondary": null
+  }
+}

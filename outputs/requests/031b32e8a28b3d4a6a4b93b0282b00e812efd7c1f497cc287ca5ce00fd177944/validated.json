@@ -1,0 +1,87 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents public administration, citizen participation, inclusion, and service delivery, but does not explicitly connect these activities to Doughnut Economics. Contextual governance and normative codes can be identified provisionally; framework use, Doughnut institutional depth, and governance prototype cannot be established from this window.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Formal programmes, administrative procedures, and reporting mechanisms are described, but no excerpt establishes that Doughnut Economics is embedded in them. Their institutional maturity cannot establish the institutional depth of Doughnut uptake.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review other corpus windows for an explicit connection between Doughnut Economics and the activities reported here. The governance-entry, normative-orientation, and outward-focus codes describe this window's policy context only. Missing Doughnut evidence in this window does not establish absence from the complete city case.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window contains participation activities, indicators, and planning tools, but does not identify Doughnut Economics as their framework. These generic activities do not establish Participatory, Monitoring, or Strategic framework use.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Responsible: Undersecretariat of Promotion and Strengthening of Participation"
+      },
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "They are interaction spaces within the framework of implementing the Itinerant Seedbeds, whose purpose is to serve as a channel to strengthen participation; where actors from the administration of Santiago de Cali and the inhabitants of the various territories meet in order to listen to each other, communicate, and intentionally share their perceptions to promote citizen appropriation of the environment and assertive empowerment of Cali Special District."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The reported programmes are led by municipal administrative bodies. A meaningful collaborative tendency appears in structured exchanges between authorities and residents. These are provisional descriptions of the reported governance arrangements; the window does not establish the entry route of Doughnut Economics.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Actions in this component are aimed at greater inclusion of social actors in citizen participation processes influencing territorial development."
+      },
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This manual (MAGT04.05.18.M01) is a tool explaining the documents supporting the user attention process, operating policies, dignified treatment charter, enabled channels, and service protocols guaranteeing preferential care for the elderly, pregnant women, infants and adolescents, vulnerable persons, minority ethnic groups, people of short stature, and people with disabilities."
+      },
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It was possible to implement the Comprehensive Solid Waste Management Program - PGIRS in some Integrated Local Administration Centers - CALIs."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Inclusion, rights, accessible services, and participation dominate this window. Solid-waste management supplies limited ecological evidence, but does not establish an explicit integration of social foundations with ecological ceilings or justify a secondary ecological orientation. The classification concerns the policy content shown, without establishing a Doughnut connection.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "These spaces sought to identify value groups, new citizenships, and their community participation expressions present in Santiago de Cali's territories."
+      },
+      {
+        "document_title": "Informe de Gestión 2021",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It explains the importance this term has in the world, both for relations between individuals and between countries, emphasizing that, despite international treaties, these rights are violated in many nations today."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Reported interventions primarily address participation and services within Cali's territories. International human-rights references provide educational context, but do not articulate Cali's responsibility for external impacts, supply chains, or global inequality. This window supports a local focus without establishing the orientation of the complete corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "Administrative coordination, participation, and inclusion are documented, but none is explicitly presented as an outcome or purpose of Doughnut use. Assigning a Doughnut governance prototype would therefore require an unsupported connection.",
+    "secondary": null
+  }
+}

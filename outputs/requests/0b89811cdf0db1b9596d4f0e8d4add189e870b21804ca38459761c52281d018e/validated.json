@@ -1,0 +1,115 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents a municipality-led PTES consultation but does not explicitly mention Doughnut Economics. Codes describe the activity evidenced here; its connection to Doughnut use requires verification elsewhere in the corpus.",
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Dans le cadre du Plan de transition écologique et sociale (PTES) que la Commune mène actuellement, vous avez reçu en mai dernier dans votre boîte aux lettres un courrier vous invitant à prendre part à cette consultation citoyenne portant sur des mesures à mettre en œuvre pour garantir un avenir sûr et juste à toutes et tous."
+      },
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "En effet, des choix, des adaptations et des priorisations seront effectués par la Municipalité, sous réserve des compétences du Conseil communal."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "An active consultation programme within a municipal transition plan is evidenced. Municipal prioritisation and council competence establish an institutional setting, but this window does not establish formal adoption, implementation, or embedded governance mechanisms for Doughnut Economics.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The text supports coding the PTES consultation, but does not explicitly establish that the consultation uses Doughnut Economics. Framework-specific classifications and the governance prototype remain provisional. The ecological component is named in the plan title without substantive ecological measures in this window.",
+  "rq1_framework_use": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "La population est invitée à s’exprimer sur des mesures à réaliser pour garantir le bien-vivre à Épalinges."
+      },
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "• voter pour vos mesures préférées,\n• proposer vos idées d’actions,\n• commenter, lorsque cela vous paraît utile."
+      }
+    ],
+    "primary": "Participatory",
+    "rationale": "The dominant activity is public consultation through voting, proposing actions, and commenting. This is a provisional classification of the documented PTES activity because the text does not explicitly identify a Doughnut framework.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Dans le cadre du Plan de transition écologique et sociale (PTES) que la Commune mène actuellement"
+      },
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "En effet, des choix, des adaptations et des priorisations seront effectués par la Municipalité, sous réserve des compétences du Conseil communal."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The municipality leads the process and retains responsibility for selecting and prioritising proposals within council competences. Public input is meaningful participation, but this window does not demonstrate shared governance sufficient for a Collaborative secondary code.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "La population est invitée à s’exprimer sur des mesures à réaliser pour garantir le bien-vivre à Épalinges."
+      },
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "des mesures à mettre en œuvre pour garantir un avenir sûr et juste à toutes et tous."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "The substantive framing emphasises wellbeing, safety, and fairness for everyone. Although the plan is named ecological and social, the window provides no substantive account of ecological ceilings or their integration with social foundations sufficient for a Balanced-integrative code.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "La population est invitée à s’exprimer sur des mesures à réaliser pour garantir le bien-vivre à Épalinges."
+      },
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "La Municipalité se réjouit de recevoir vos précieuses contributions et de voir s’engager des Palinzardes et des Palinzards de tous âges et de tous horizons pour l’avenir de notre commune."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The stated beneficiaries, participants, and concerns are local residents and the commune's future. This classification applies only to this window; it does not establish the absence of outward responsibility elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "N’attendez plus pour voter sur les actions présentées et proposer vos idées."
+      },
+      {
+        "document_title": "Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "En effet, des choix, des adaptations et des priorisations seront effectués par la Municipalité, sous réserve des compétences du Conseil communal."
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "Public participation and residents' action proposals dominate the documented activity, supporting a provisional Community experimental prototype. Strategic governance is a meaningful secondary tendency because the consultation feeds municipal selection and prioritisation within the PTES. Neither civic leadership nor actual implementation of experiments is established.",
+    "secondary": "Strategic governance"
+  }
+}

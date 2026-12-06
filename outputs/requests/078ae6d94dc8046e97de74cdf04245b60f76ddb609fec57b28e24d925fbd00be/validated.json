@@ -1,0 +1,115 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents a sector-specific Doughnut application within a highways pilot. It supports strategic decision-tool development, but does not establish council-wide adoption or completed institutional embedding. Findings are provisional to this window.",
+  "city": "Hampshire County Council",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The County Council is participating in the Wessex Net Zero Corridors Live Lab project, as part of the Department for Transport’s Live Labs 2 three year £30 million UK-wide programme."
+      },
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Work to date has included calculating the County’s highway maintenance carbon baseline, adapting the doughnut economic model for highways delivery, and scoring highway innovations to support a data led approach to undertaking practical changes on the trial corridors which will reduce carbon and can be readily adopted into day-to-day highway operations."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Doughnut adaptation and innovation scoring are reported as work undertaken within a trial programme. Adoption into routine operations is an intended pathway; this window does not establish a formal, recurring Doughnut governance mechanism.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The evidence is a single weight-C account of a highways pilot. Review across subsequent windows is needed to assess the dominant council-level pattern, the role of external partners in introducing the framework, and whether the decision tool became institutionally embedded.",
+  "rq1_framework_use": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Implementing Doughnut Economics: Working with Circle Economy and Doughnut Economics Action Lab, to develop a holistic decision-making tool for highway services, which better informs the social and environmental impacts of highway service delivery."
+      },
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Work to date has included calculating the County’s highway maintenance carbon baseline, adapting the doughnut economic model for highways delivery, and scoring highway innovations to support a data led approach to undertaking practical changes on the trial corridors which will reduce carbon and can be readily adopted into day-to-day highway operations."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The explicit Doughnut application is a decision-making tool intended to guide highway delivery. Scoring innovations adds an assessment tendency, although recurring Doughnut monitoring is not demonstrated and the carbon baseline is described at project level.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The Wessex Live Lab is being led by Hampshire, Cornwall and Somerset councils, working alongside a wide range of commercial and academic partners."
+      },
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Implementing Doughnut Economics: Working with Circle Economy and Doughnut Economics Action Lab, to develop a holistic decision-making tool for highway services, which better informs the social and environmental impacts of highway service delivery."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "Councils and specialist external organisations jointly develop the application. Council leadership provides a meaningful top-down tendency. External participation and programme funding do not by themselves establish that external actors introduced Doughnut Economics.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The project is seeking to promote a step change in the normalisation and uptake of zero carbon techniques, solutions, and materials across local road maintenance."
+      },
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Implementing Doughnut Economics: Working with Circle Economy and Doughnut Economics Action Lab, to develop a holistic decision-making tool for highway services, which better informs the social and environmental impacts of highway service delivery."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Carbon reduction, low-carbon materials and highway decarbonisation dominate the stated objectives and activities. The explicit intention to consider social and environmental impacts together supports a secondary integrative orientation, although social outcomes are not specified.",
+    "secondary": "Balanced-integrative"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Three Hampshire corridors have been selected as test beds for trialling innovations."
+      },
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The project supports the County’s targets to identify appropriate lower carbon treatments, and the development of appropriate design standards and materials for new capital infrastructure."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The evidenced application concerns county highway services, trial corridors and infrastructure. References to materials and replication beyond the service do not explicitly establish supply-chain footprint accounting or global responsibility. This classification describes the window's demonstrated scope only.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Implementing Doughnut Economics: Working with Circle Economy and Doughnut Economics Action Lab, to develop a holistic decision-making tool for highway services, which better informs the social and environmental impacts of highway service delivery."
+      },
+      {
+        "document_title": "Public Document Pack (Hampshire County Council)",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Work to date has included calculating the County’s highway maintenance carbon baseline, adapting the doughnut economic model for highways delivery, and scoring highway innovations to support a data led approach to undertaking practical changes on the trial corridors which will reduce carbon and can be readily adopted into day-to-day highway operations."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Doughnut is used to develop public-service decision tools and assess operational innovations. Pilot status does not imply a community experimental prototype: the documented experimentation is council-led and directed toward highway service decisions.",
+    "secondary": null
+  }
+}

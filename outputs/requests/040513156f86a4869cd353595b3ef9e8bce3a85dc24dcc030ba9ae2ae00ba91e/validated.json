@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The Doughnut is explicitly presented as a sustainability compass within a municipal plan. The plan also describes strategy coordination, participation, procurement and monitoring, but this window does not establish that those mechanisms specifically operationalise the Doughnut.",
+  "city": "Barcelona",
+  "institutional_depth": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This is the compass of sustainability, which points the way forward."
+      },
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The We Change for the Climate 2030 Plan serves as an umbrella for all these measures and actions, and will serve to accelerate the necessary changes to achieve the planned results in all these plans."
+      },
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Various cross-cutting instruments are also established to ensure effective governance of the Plan and continuous monitoring to allow for necessary adjustments."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The Doughnut is incorporated into the conceptual framework of a municipal strategy that specifies actions, coordination and governance instruments. This supports institutional embedding at the level of strategic framing. It does not establish a dedicated Doughnut implementation, budgeting or monitoring mechanism.",
+    "secondary": "Narrative/advocacy"
+  },
+  "researcher_review_reason": "Review the distinction between institutional incorporation of a Doughnut narrative and operational use of the framework. Strategic governance and outward responsibility are provisionally coded from the surrounding plan; their specific connection to Doughnut implementation remains uncertain in this window. Other corpus windows may resolve these uncertainties.",
+  "rq1_framework_use": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The metaphor represents the just and safe space where humanity can prosper, with foundations constituted by universal rights and a ceiling of security defined by the ecological limits of the planet. This is the compass of sustainability, which points the way forward."
+      },
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Without questioning the goodness or timeliness of what has been done with the political framework and available resources at each moment, a strategic vision is now necessary to align institutional efforts with the priorities derived from the climate emergency."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "The explicit Doughnut use is a metaphor and normative compass. Its inclusion in the conceptual framework of an institutional alignment strategy supports a secondary strategic tendency. Participation and monitoring are described for the wider plan, without evidence here that they use the Doughnut as their organising method.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "It is a municipal responsibility to help build a culture of sustainability, by circulating and debating emerging concepts, words, and values, and by stimulating and supporting pioneering initiatives that are at the forefront of social transformation."
+      },
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This strategy has been developed with a participatory methodology that has aimed to involve the maximum number of people, both from the citizen and social sphere as well as from the city council itself and the academic world."
+      },
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Barcelona City Council is the promoter of the initiative and provides the technical secretariat, based at La Fàbrica del Sol, and support resources, including an attention and information service, training, advice, and coordination of exchange and participatory activities."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible entry point is a City Council strategy and municipal responsibility for sustainability culture. Participatory strategy development and supported civic networks establish a meaningful collaborative tendency. These passages do not establish who originally introduced the Doughnut to Barcelona.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Sustainability is a vision of progress that involves eradicating poverty and achieving a quality of life for all within the ecological limits of the planet, safeguarding the foundations of life. These are two objectives that must be addressed together and at all scales."
+      },
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The \"doughnut\" proposed by the British economist Kate Raworth (2012) integrates ecological limits and the requirements of human development."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly requires social wellbeing, poverty eradication and ecological limits to be addressed together. Its climate and environmental education emphasis adds a meaningful ecological tendency within that integrated framing.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The city of Barcelona has been working for years to become more sustainable: with more green and biodiversity, less waste, more efficiency in the use of energy, more bicycles and better public transport, less noise and better air quality, more options for responsible consumption, etc."
+      },
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "One of the work areas of the City Council + Sustainable program is the greening of the purchase of products such as paper, wood, vehicles, and textiles and the contracting of services such as building cleaning, works projects, and the greening of events."
+      },
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Building and extending the culture of sustainability requires rethinking how we live and innovating to find solutions that improve the quality of life without degrading the environment and resources or accumulating problems for the future or for other parts of the world."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Most concrete activity concerns the city's environment, institutions and residents. Responsible consumption and municipal procurement support a secondary supply-chain extension. The explicit concern about transferring problems elsewhere retains an outward ethical dimension, but this window does not develop global inequality, labour conditions or systematic outsourcing sufficiently to assign Global responsibility.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.72,
+    "evidence": [
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The We Change for the Climate 2030 Plan serves as an umbrella for all these measures and actions, and will serve to accelerate the necessary changes to achieve the planned results in all these plans."
+      },
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The members of the B+S network promote sustainability measures within their organizations, share good practices, and develop projects with the other members of the network."
+      },
+      {
+        "document_title": "Change for Climate 2030 Plan (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The leadership of the B+S network corresponds to the Citizen Council for Sustainability, a participation body whose members are democratically elected from among and by the organizations of the network."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The strongest institutional setting is a municipal umbrella strategy using the Doughnut as a conceptual compass. Civic networks, joint projects and elected participation structures support a secondary community experimental tendency. This prototype remains provisional because the window does not demonstrate that these established programmes were designed or changed through Doughnut application.",
+    "secondary": "Community experimental"
+  }
+}

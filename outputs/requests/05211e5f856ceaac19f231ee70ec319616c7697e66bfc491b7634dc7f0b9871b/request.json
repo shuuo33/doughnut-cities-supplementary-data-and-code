@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 2/9; document character range [42140, 57275).\nDocument ID: C04D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Bath & North East Somerset\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C04D01 | Building A Fair, Green, Creative and Connected Bath with North East Somerset An Economic Strategy for Bath and North East Somerset 2024-2034 | A | Strategy | False | True | high |\n| C04D02 | Corporate Strategy 2023-2027 | A | Strategy | False | True | high |\n| C04D03 | Annual Climate and Nature Progress Report 2023-24 | A | Monitoring/Progress | False | True | medium |\n| C04D04 | Bath and North East Somerset Local Plan 2022 to 2042: Launch Document | A | Plan | False | True | high |\n| C04D05 | Bath and North East Somerset Issues, Challenges and Spatial Priorities | B | Other | False | False | low |\n| C04D06 | Bath and North East Somerset Council Local Plan 2022–2042: Options Document | A | Plan | False | True | high |\n| C04D07 | Council Meeting 19th September 2024: Statements & Questions from Public | C | Speech/Event/Workshop | False | False | low |\n| C04D08 | North Somerset Council | B | Other | False | False | low |\n\nPolicy-text evidence:\n implementation of novel solutions and technologies across transport, energy and the built environment\nWe will ensure all sectors and businesses are supported to innovate\nWe will support innovation in our foundational economy – the SMEs and large employers that provide many of our essential services and goods – to ensure all firms feel the benefits of improved efficiency and support better life outcomes. We will work in partnership with other public sector anchor institutions to encourage innovation at every level of delivery as well as through procurement.\nTo start we will:\nPrioritise the foundational economy (e.g. sectors including retail, health) and local services in innovation support, working with partners to draw from good practice and increased data sharing\nIncrease uptake of Invest in B&NES and WECA funded management and leadership training for SMEs\nWork with Innovate UK and public sector R&D funding bodies to support more local businesses and entrepreneurs with applications\n\nHousing Affordability – 1\nObjective: ensuring residents have access to affordable and high-quality housing\nIn 2022, house prices in Bath and North East Somerset were 10 times annual earnings, creating challenges across the district.37 The lack of affordable housing in our rural communities threatens the vitality of local businesses and the social sustainability of our towns and villages. In Bath, where house prices are nineteen times higher than the average annual earnings, contributing to its title of joint third least affordable city in the UK, property costs are a significant barrier to attracting talent for local jobs and contribute to employees relocating to areas with cheaper housing.38 This will likely be a barrier to young people who are just starting work.\nEnsuring high quality housing and the adoption of latest green energy solutions and improving water efficiency are important components in reducing costs. In 2020, 11% of households in B&NES were in Fuel Poverty (compared to 13.2% nationally).39 With the costs of energy remaining high, it is anticipated that this figure will continue to rise without intervention. Prioritising high quality and affordable housing is therefore key to raising resident wellbeing, retaining wealth locally, and ensuring that living and working in B&NES is attractive and accessible for all.\nOutcome: better housing affordability measured through housing costs as a proportion of income\nWe will develop a housing offer that is accessible and attractive to all Key to this is updating our understanding of what affordable housing looks like in Bath and North East Somerset, as well as the likely future demand for property. It is estimated that we will see an overall growth of 6,500 households by 2035, with 92% of growth in single people and couples aged over 65. This requires us to take a new approach.\nTo start we will:\nDeliver a B&NES Housing Delivery Plan\nScale up B&NES Homes as a local registered provider ensuring programme  meets the needs of residents and the economy\nEnsure the new Local Plan policy framework supports the delivery of housing provision at scale to respond to local need\nWe will deliver high quality and sustainable housing for future generations\nThis includes ensuring our housing stock meets the needs of different resident groups, for instance those aged 65+ (who accounted for 19.4% of the population in 2021) who will have changing accessibility and service requirements as they age.40 It also means embracing renewable energy & water efficiency solutions and removing barriers to their adoption where possible, to help lower running costs and reduce domestic emissions.\nTo start we will:\nCommission house condition modelling to inform future housing condition strategy, to ensure rented homes are decent\nReview and update the council’s strategic approach to improving existing housing standards, focusing on our most vulnerable residents and the future role of property licencing\nDevelop and implement an agreed and approved corporate role to promote low-carbon affordable warmth as part of the corporate retrofitting strategy\nWe will work with partners to unlock affordable housing\nThere may be opportunities to use public sector assets for new purposes, taking a creative approach to asset management and development. Areas to explore include housing tenure, affordable housing for workers in the local economy, and optimising space for our thriving student population.\nTo start we will:\nIdentify potential sites for new affordable accommodation in collaboration with partners including Aequus, Curo and anchor organisations\nWork with public sector partners to understand requirements to support housing need\nWork with local Higher Education Institutions on a student living and accommodation strategy, including opportunities on campus\nStronger Places - 1\nObjective: enabling all people and places to share in prosperity\nDelivering a fairer, greener, more creative and more connected Bath and North East Somerset will enable our market towns and villages to thrive alongside the city of Bath. There are many opportunities for our urban and rural communities. Regeneration activities will continue to be designed to increase footfall in the towns, providing a needed boost to the many independent retail and hospitality businesses and supply chains.\nHome to over 37,000 residents, rural B&NES is a diverse group of towns, villages, and hamlets with distinct characteristics and landscapes which accounts for over 90% of the district’s land area.41 Each settlement has their own strengths and challenges. Traditionally the rural economy has been based on farming, self-employment and small businesses, which without the right support limits growth potential. Poor public transport and digital connectivity also act as barriers to business and home working, contributing to social isolation and supporting unequal access to essential goods and services. 78% of rural residents commute to work by car,42 and alongside high transport emissions, highlights the need for more local employment and sustainable travel options for our rural communities.\nOutcome: improvements in index of multiple deprivation at neighbourhood level, and raised wage levels\nWe will improve & invest in sustainable connectivity within Bath and North East Somerset and to the subregion\nOptions are currently limited if you are travelling outside of Bath City, with 78% of  journeys to work from rural areas made partly or totally by car.43 Digital connectivity  is also key to ensuring our residents and businesses can keep up with technological  advances, but only 42% of residential and business premises have access to full fibre  (compared to 48% nationally).44 We are committed to delivering on the West of  England Digital Plan which aims to maximise the number of household and business  premises that have at least a superfast broadband connection by 2026. Ongoing work with the FAB will also support the reduction of digital exclusion through skills and employability training in the digital sphere.\nTo start we will:\nAccelerate digital infrastructure rollout, including gigabit, superfast broadband and 5G to ensure all businesses and residents across B&NES benefit from improved connectivity to help boost growth and reduce carbon emission associated with commuting\nPromote sustainable and active travel options to support home working opportunities and the visitor economy\nCollectively engage with regional partners and with utilities providers to help achieve targets for increased connectivity for our city centre, town centres and local high streets as highlighted in the regional Digital Plan\nSupport delivery of the Joint Local Transport Plan to ensure connectivity  improvements in all areas of the district, identifying priority improvements to  make in the next four years through an Active Travel Masterplan and a  Transport Action\nWe will promote place-based strengths to drive economic growth in urban centres and rural areas\nMany of our rural businesses have links to land, landscape and our strong agriculture base, presenting opportunities for sustainable rural and eco-tourism, food security, horticultural development and AgriTech innovation. We will increase communication  lines with all our businesses and engage with existing representative groups (such as  the West of England Rural Network) to understand the specific challenges facing  different industries in rural areas to enable the creation of targeted support to help  all our communities thrive.\nTo start we will:\nUnderstand and plan for future employment space demand (industrial, office and retail) through the local plan process\nSeek to understand the role of local nature-based solutions in building environmental resilience and supporting green tourism\nUse business support to support rural diversification and the adoption of green technologies as an economic growth opportunity\nSupport the High Street Renewal of market towns by creating thriving mixed use centres, including the development of co-working hubs linked to UKSPF, space for startups and small businesses, and cultural & service centres\nWe will support local food supply chains and food security\nThe upcoming Food Strategy will develop a plan to access sufficient, safe, and nutritious food, and in doing so, will support food security for all of our residents.  Securing food security is crucial both at a district level to increase resilience to global climate and political challenges, and a household level, so that ‘good’ food is accessible and affordable to everyone regardless of income. We will highlight examples of existing innovative local initiatives, such as the Veg Box Scheme run by the Chew Valley-based The Community Farm, who work with local farmers to supply fresh food sustainably.\nTo start we will:\nDevelop Local Food Strategy, including B&NES Menu to showcase local food production, sourcing, and hospitality\nWork with local producers to understand impact of new regulation and ongoing\neconomic challenges\nSupport the uptake and piloting of innovative sustainable and regenerative farming practices\nWe will drive a sustainable and innovative visitor economy\nOur thriving visitor economy is central to the economy, generating over £3 billion in total visitor spend (direct and indirect) in 2021.45 Support is required to ensure it\nremains dynamic, drawing on innovative business practices to deliver on net zero and nature positive ambitions.\nTo start we will:\nCommission a time and movement study to better understand visitor behaviour in Bath city centre and where to support the visitor experience Engage with Visitor\nEconomy businesses via the Bath Advisory Group and other forums, including those covering the rural areas and the Cotswolds and Mendip Hills National Landscapes, to understand sector aspirations for a resilient visitor economy sector\nDevelop a Sustainable Tourism and Visitor Economy strategy that links resilience in the Visitor Economy to sustainable practice and aligns with the Visit West Destination Development Plan and WECA Cultural Strategy\n\nImplementation\nThis Economic Strategy makes bold commitments which, if delivered effectively, will unlock a greener, fairer, more creative and more connected Bath with North East Somerset by 2034.\nThe actions listed are not exhaustive, and we expect activity to evolve over time as new opportunities emerge. Strategic delivery of our ten-year vision for B&NES will be supported by a series of three-year action plans which will provide further detail of the phasing of activity and any additional performance targets. To bring focus to delivery, we have identified ten ambitious projects which will bring together stakeholders to deliver on a new economy for B&NES and will be the focus of 2024 activity.\n\nA ten-point delivery plan for B&NES\nScope community green bonds to help residents to invest in local projects\nIncrease local adoption of the Real Living Wage and become a living wage place\nPromote new and emerging developments for businesses including Bath Quays and Somer Valley Enterprise Zone\nDeliver the Fashion Museum project, and wider Milsom Quarter regeneration to re-imagine this precinct in Bath as a flagship sustainable development\nDevelop a riverside tech and innovation corridor that links existing assets from\nManvers St to Bath Quays\nDeliver the affordable housing B&NES needs through the new Housing Delivery Plan including the scaling up B&NES Homes\nIdentify potential sites for new affordable accommodation using our own land assets\nSupport the High Street Renewal of market towns by creating thriving mixed use centres, including the development of co-working hubs linked to UKSPF, space for startups and small businesses, and cultural & service centres\nAccelerate digital infrastructure rollout, including gigabit, superfast broadband and 5G to ensure all businesses and residents across B&NES benefit from improved connectivity\nSecure connectivity improvements through the development of a Transport Action Plan that provides accessible, affordable and active options for all areas of the district\n\nMeasuring our success - 1\nRobust monitoring and evaluation is a critical component of strategy delivery, which will provide us with the tools to communicate our progress and showcase evidence of impact to leverage investment into the district. This strategy outlines six core outcomes, linked to the local pressing challenges highlighted in the Strategic Evidence Base, which will serve as the Key Performance Indicators (KPIs) of our collective action.\nNet zero and nature positive by 2030 through a decrease in emissions and improved air quality, biodiversity and natural capital management\nIncreased economic activity in residents as proportion of the total population\nImproved access to employment space across B&NES, with quality industrial office and retail space to meet demand\nIncreased prosperity for all measured through increased Gross Domestic Household Income and healthy life expectancy\nImproved housing affordability measured through housing costs as a proportion of income\nReduced inequality through improvements in index multiple deprivation at neighbourhood level, skills progression, raised wage levels & Real Living Wage Coverage\nAs part of implementation, we will develop a comprehensive Monitoring and Evaluation Framework (MEF) which will enrich of our understanding of what work works, for who, where and why, allowing delivery to be refined to ensure that everyone benefits.\nEconomic strategy monitoring and evaluation will be framed around the Council’s decision wheel. This will enable us to clearly communicate how activity is aligned to strategic priorities as well as its impact on our socioeconomic foundations (inner circle) and the environment (outer circle).\nBy looking beyond purely economic indicators, we will be able to tell a holistic and nuanced story of change. We will work collaboratively with partners to share learning and develop new data collection processes where required to ensure the full impact on people, place and planet is understood.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

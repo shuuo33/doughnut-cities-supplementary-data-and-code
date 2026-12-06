@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 5/5; document character range [79358, 96891).\nDocument ID: C37D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Thimphu-Paro Region\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C37D01 | Thimphu Structure Plan | A | Plan | False | True | high |\n| C37D02 | Thimphu Paro Strategic Prospectus | A | Plan | False | True | low |\n\nPolicy-text evidence:\n\n\nLOCATION\nHOUSEHOLD SIZE (NUMBER)\nUNITS BY BUILDING (NUMBER)\nAVERAGE UNIT SIZE\nEFFICIENCTY\nFAR\nTHIMPHU (Base 2022)\n3.9\n4.0\n85m2\n85%\n1\nTHIMPHU (Max)\n3.8\n4.0\n85m2\n85%\n1\nPARO (Base 2022)\n3.5\n4.0\n150m2\n100%\n0.25\nPARO (Buisness as Usual)\n3.5\n4.0\n80m2\n85%\n1\nThimphu A\nNotes on Spatial Option Method - Identify open space, heritage sites and their buffer and public land.\nConcentrate housing growth in the center of Thimphu, particularly through regeneration and focus on public lands. Establish green spaces along the river and movement corridors connecting centers.\nThimphu A + 25,000 people + 7,000 homes + 350 Ha urban land\nThimphu B\nNotes on Spatial Option Method – Identify neighborhoods and define the capacity for each for accommodating growth and density of growth through new development or regeneration.\nEstablish the existing and potential distribution of different scales of urban centres.\nDisperse housing growth across the wider Thimphu area. Focus centers adjacent or well connected to heritage sites.\nPeri urban centers – shared among residential clusters in walking distance and adjacent to public transport routes.\nUrban centers – Focused around a central green space with facilities including public transport routes within and around the central green space. Urban centers are linked through green corridors and transport routes.\nThimphu B + 25,000 people + 7,000 homes + 350 Ha urban land\nParo Mid\nNotes on Spatial Option Method - Identifies river basins, slopes and forests as development constraints.\nDefines heritage and cultural landscape/ paddy fields protection areas and buffers.\nDefines primary and secondary transport routes.\nDefines existing and proposed town centre and neighbourhood centres across Paro Valley.\nDistributed the projected growth considering the setting, location and capacity of each neighbourhood node and town centre.\nDistributes development along the main transport corridor with a focus on communities between Paro and Thimphu.\nParo “MID” + 40,000 people + 11,500 homes + 550 Ha urban land\nParo Max\nNotes on Spatial Option Method – Map out non developable land, major infrastructure/ municipal uses and existing and proposed primary and secondary centers. This resulted in identification of 2,300 ha of developable land, reduced to 1,600ha taking into consideration existing development and environmental constraints. Developable land was then ranked according to accessibility to transport and jobs.\nMaximum growth through development at FAR of 1 can be accommodated but would result in coverage of 70-80%.\nHigher densities at a FAR of 2.5 around land with greater accessibility, and lower densities across other areas would still result in a coverage of 70-80%.\nParo “MAX” + 100,000 people + 28,000 homes + 1,300Ha urban land\n5.3.2 Ideas and Projects 11th February\nTo wrap up the two weeks of in country workshops, participants sub divided into groups to discuss potential ideas for the two valleys. This includes two groups discussing top ideas for Paro, two discussing top ideas for Thimphu and a final table exploring implementation methods. The following pages summarise these ideas\nThimphu A\nLearning from the world A stadium shall not be only designed to serve a sole purpose or delinked from the city. Sydney Stadium, for instance, has economically failed due to its location and integration with other functions of the city. Learning from such experiences, the stadiums of Manchester City, Athens, Beijing, London, Rio, Tokyo, Singapore, etc., are designed in such a way that it has multiple functions and has important roles in City Revitalizations.\nRedesign of the National Stadium The Stadium shall be redesigned for hosting international events apart from national events. The existing national stadium shall be redesigned on the western and eastern side. The eastern side of the stadium shall be detachable so that it can be erected only when required, thus not obstructing the natural scenarios on the other side of the river.\nRevitalization of the Chang Lam The ground floor of the stadium facing the Chang Lam shall be proposed for commercial/recreational activities such as:\nCafes and restaurants which can be operated on a daily basis.\nNight Entertainments on weekends.\nConferences and seminars when required.\nThis shall enrich the vibrancy of the streets, especially the Chang Lam and the Norzin Lam.\nReclamation of land for Riverfront Development The current Changlimithang parking shall be reclaimed and proposed for riverfront development, thereby connecting the settlements on the other side of the river through a Bazam, while the existing parking shall be proposed underground attached to the stadium.\nThimphu B\nIn order to respond, mitigate, or for that matter, challenge the inevitability of growth and development in the Thimphu -Paro region, the team discussed the potential areas in Thimphu that could cater to the same. Whilst doing that, the team recognised the importance of understanding the neighborhood level need and potentials that could eventually lead to the identification of strategies or the so called ‘Big ideas’ at the city level.\nTo do that, the team recognised that, in fact a smaller version of the donough model proposed for the entire region could be proposed to identify the potentials of the neighbourhood which altogether could lead to city level strategies and proposals.\nLike the doughnut model, the neighborhood doughnut model consists of a outer circle representing the ecological limits, which in spatial terms would be the environmental buffers like the forest and a rivers that delineate these neighborhoods, while the inner part of the doughnut, could spatially represent the neighbourhood centres with the required social amenities. In between the circles are the aspects of a neighbourhood that evinces various potentials for a particular neighbourhood to upgrade or develop to accommodate various different strategies and proposals.\nFollowing the testing of the neighbourhood doughnut model, a series of ideas for Thimphu were developed. These are classified into priority:\nHigh Priority (Within next 5 years)\nMedium Priority (Within next 15 years)\nLow Priority (Within next 25 years)\nNorthern Thimphu (Kabisa)\nLow-density cultural village\nRiverfront Development\nAgro-Tourism Economy\nHigh Priority (5 Billion)\nAs the Kabisa area is confronted with immense pressure from the public given the delay of the plan, it is recommended that this area be released for the development of a low-density cultural village. This area has the potential for Agro-Tourism and Riverfront Development. This proposal is categorised as High-Priority with an estimated budget of 5 Billion.\nCentral Thimphu\nHigh-Density Residential\nPedestrianisation of Norzin Lam\nRedevelopment of Clock Tower\nNational Public Library (possibly at the Centenary Farmers market)\nImprovement of Walkability, Accessibility and Mobility in the Urban Core\nHigh Priority (Nu. 2 Billion)\nThe existing low-density housing above Doeboom Lam could be redeveloped into high-density residential housing. The pedestrianisation of Norzin Lam and the redevelopment of the Clock Tower are also recommended for this area. The aforementioned proposal will improve the walkability, accessibility and mobility of the urban core. Moreover, this area is suitable for the development of the National Public Library. These proposals are categorised as High Priority with an estimated budget of Nu. 2 Billion.\nNational Stadium Although there is a need for enhancing the existing stadium into international standards, the congestion of uses at the urban core of Thimphu may make the need unfeasible, therefore, in order to suffice the need and considering the larger vision of Regionally Balanced Development, the olympic/international standard stadium and affiliated housing and economic activities could be established in areas such as Bumthang or Paro.\nIntegrated Open Space along the River Transport/ Pedestrian/ Cycle Corridor along the Wangchhu\nInter-District Bus Terminal Implementation of the Inter-District Bus Terminal near Olakha Automobile Workshop is classified as High Priority, i.e. to be implemented within the next five years. The estimated budget is Nu. 500 Million.\nDistribution of Automobile Workshops across the city Despite the existing proposal to relocate the Olakha Automobile Workshop (due to the congestion and environmental issues) to the periphery, it is probable that the relocated area might be confronted with similar problems associated with Automobile Workshops. Given this possibility, the working of Automobile workshops need to be explored and the existing automobile workshops could be distributed to other neighbourhoods.\nDevelopment of the vacant land next to Info Tech Park The existing vacant land under the ownership of MoIC could be developed into I.T. Neighbourhood, which is walkable and mixed-use. This I.T. Infrastructure could be networked to other IT colleges across the country. This proposal is classified as High Priority with an estimated budget required of Nu. 5 Billion.\nYusipang and Hongtsho Area Given the predominant land use being agriculture, these areas could specialise in high-value agricultural and livestock products.\nBjemina Area Given the existing agglomeration of industries in this area, it is suitable for the establishment of the timber Manufacturing Plant for the potential timber based construction industry.\nEducation City Area The vacant land at the Education City Area could be used for future endowments, relocation and investments such as relocation of the existing uses or establishment of the solar industry.\nParo A\nDevelop an agri-based industry hub:\nFocus on crafting a small range of high-value, low volume, sought-after products.\nCluster around existing Farm Missionary Commission Limited (FMCL) and the Druk Seed Corporation (seeds and saplings).\nUpgrade existing cold storage facility.\nDevelop complementary processing facilities/ factories to craft the high-value products.\nEstablish a training college/academy with a focus on latest technologies and state-of-the-art mechanisation to train local farmers in efficient and viable agriculture practices (this function could be located within the existing Paro College (PCE).\nUndertake a Town Centre Action Plan for the Tshongdue/Paro Town Centre:\nUpgrade runway and/or terminal facilities to accommodate appropriately sized cargo aircraft.\nDevelop cargo/logistics facilities and complementary businesses to support efficient export of local products.\nUndertake a Town Centre Action Plan for the Tshongdue/Paro Town Centre:\nEstablish and protect the existing Paro Town conservation area.\nPrepare a masterplan for an expanded Paro Town centre, including mixed-use commercial, retail and residential activities.\nIntegrate public realm and green spaces, and connect these to the surrounding regional green infrastructure network.\nPedestrianise the High Street and establish an alternative route for through traffic.\nEnhance model rural villages and establish as sensitive tourist destinations:\nAttract visitors and enhance quality of life and prosperity for residents in the northern valleys (Chuba and Ramthangka).\nEncourage small-scale, eco-friendly farm-stay tourism.\nEstablish complementary recreation facilities, potentially including horse riding and/or mountain biking circuits.\nCreate a green-blue recreation and active movement network along the river corridor:\nCreate a consistent and connected network of publicly accessible green space along the river corridor.\nEstablish riverside and on-river recreation facilities/activities at key points along the river (e.g., bbq facilities, rafting).\nCreate a trunk walking and cycling corridor that connects the valley from north to south.\nParo B\nDevelop Paro Town Center (Tshongdue) as a Tourism Hub:\nRelocate current uses such as groceries and convenience stores, sales, etc, to the neighbourhoods.\nPromote appropriate uses such as arts and crafts show rooms, restaurants and eateries, plazas, etc.\nPedestrianization of the main street to ensure vitality and vibrancy of the area.\nUpgrade public realm quality across the Town center to link main destinations.\nRelocate the existing automobile workshops and non-confirming uses to appropriate locations.\nProtect the existing traditional houses or the streetscapes along the main street of the town.\nAirport:\nPromote appropriate land uses in the vicinity of the airport to capitalize on the opportunities related to the airport.\nDevelop the community next to the airport as a center of the attraction through the air redevelopment wherein the architecture of the houses are glorified and celebrated.\nEstablish a tourist information center at the arrival portion of the airport.\nCultural landscape and heritage structures:\nConnect the heritage structures of high values such as the Rinpung Dzong and Kyichu Lhakhang with hiking/trekking trails. The trails will run across the heritage villages, the steep slopes and the paddy fields engendering different experiences and emotions for the pilgrims.\nTo develop existing heritage villages as model villages showcasing the rich culture and traditions of Bhutan but at the same caters to the tourism in the form of home stays, culture exhibitions, etc.\nThe Drugyal Dzong/fortress which is currently being reconstructed to be developed as a cultural and religious center.\nPromote agritourism as a way to experience local production techniques.\nEnhancement of existing villages, providing experience of local products as part of Spirit of Bhutan, with different products from villages.\nEducation or Knowledge city:\nThe Pangbisa area has a potential to develop as the Education and Knowledge city considering the Location and existing setting of the site. It is located away from the main valleys and already accommodates the two imperative institutes (The Royal Academy and The JSW Law School).\nProvision of education centers in other areas of Paro which are centered around agriculture / sustainability / climate change.\nAgri-tourism with experiences of local styles of production.\nSports and Adventures Facilities:\nHiking trails between major heritage sites, perhaps with different trails providing different levels of difficulty – note trails within valley slopes will need to be sufficiently developed to reduce risk of destabilisation of slopes.\nUse the proposed hiking/trekking routes to develop adventure sports such as cycling, ziplining.\nRock climbing and rappelling along the steep slopes and cliffs.\nRecreation along the Pachhu and Dochhu river in the form of riverfront development.\nSmall developments or villages can exist along trails to provide authentic eating experience while providing economic opportunity for local residents.\nEconomics and Implementation\nPriority projects:\nNational stadium\nGateway to the city\nNorzim Lam beautification\nPedestrianisation\nRegeneration of area around the clocktower\nPublic art\nGreen open spaces\nMICE space – international\nNational museum\n\nFive key areas:\nFocus on education\nUse the knowledge sector as a driver for growth and innovation, to attract national and international talent. Explore opportunities to partner with leading international institutions (e.g. Oxford, MIT, Stamford etc.) through competition – public procurement. Partnerships between national institutions and international institutions could include knowledge sharing (e.g. secondment of lecturers and/ or faculties), or funding of new campus facilities. This could be targeted towards specific sectors e.g. IT and digital (blockchain), finance, climate change.\nPublic procurement、\nUse the public purchasing power of the government to drive scale and markets. Establish regulations to require all new administrative buildings to be made of X% local materials, timber etc. This could also be expanded to government led programmes for affordable housing and energy efficiency.\nAffordable housing\nGovernment of Bhutan to drive a national programme delivering affordable housing. This should start with a legal definition of affordable housing (beyond current understanding of housing for civil servants), with a mechanism for identifying and allocating housing to those in need. The National Housing Development Corporation (already in established) could be the delivery agency responsible. The corporation could benefit from loans from ADB and World Bank and retain revenue from tenants to pay off loans and cover ongoing maintenance costs. Land for development of affordable housing could come from religious institutions and existing public land holdings.\nGreen Buildings\nComprehensive programme to retrofit existing buildings through energy efficiency and renewable technologies (solar PV and thermal). A green investment bank could be established to create finance products and/ or manage funding programmes (if available).\nClimate change as a driver for economic growth and jobs\nUtilise Bhutan’s USP as a leader in managing environmental assets and as one of only three countries in the world to be carbon negative to create an economy around climate change and carbon markets. Catalytic uses could be established by attracting institutions such as ICIMOD or UNFCC to establish an office here. Opportunities could include establishing the global carbon trading platform, financial products linked to carbon trading, consultancy services, and digital assets around our understanding of climate change – e.g. apps/ software tracking forest cover, carbon sequestration and biodiversity.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

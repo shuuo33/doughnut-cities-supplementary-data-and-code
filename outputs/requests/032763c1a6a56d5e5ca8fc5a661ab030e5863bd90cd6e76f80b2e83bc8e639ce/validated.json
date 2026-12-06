@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window provides strong evidence of a diagnostic portrait linking social and ecological assessments to existing municipal policies. It does not establish that those policies formally incorporate Doughnut Economics. Governance entry and governance prototype remain provisional.",
+  "city": "Riga",
+  "institutional_depth": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This section covers the local ecological lens and addresses the environmental degradations in Riga. It also provides context on Riga’s ecological situation and presents the ecological projects currently in development."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We also used the Ecosystem Intelligence tool to identify this indicator."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The demonstrated activity is a city portrait using indicators, thresholds and exploratory assessment tools. The window describes formal municipal policies, but does not establish formal adoption, implementation accountability or recurring reporting for the Doughnut framework itself.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window does not identify who initiated or jointly produced the Doughnut work, making governance entry uncertain. Its policy references do not establish institutional embedding of Doughnut Economics. The governance prototype is inferred from policy-linked assessment. Retain source inconsistencies: the Gini coefficient is reported as 0.35 in the assessment and 0.33 in the figure; neighbourhood cultural participation is reported as both 80% and 41%; and water quantity control of 49.8% is treated as meeting a 50% threshold through rounding. These limitations apply to this window only.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In 2024, only 34% of respondents gave a positive rating of their ability to be included in local decisions, which is very low."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In Riga, all the biodiversity indicators fall below the thresholds but remain above 40% of the reference level, indicating a moderate level of deprivation."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Figure 19. Political voice indicator: current situation, 2027 target, and human deprivation threshold (in %)"
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The dominant use is identifying social deprivation and ecological degradation against explicit thresholds. Comparing current indicators with municipal targets adds a meaningful monitoring tendency, although recurring Doughnut reporting is not established.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.36,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In 2024, only 34% of respondents gave a positive rating of their ability to be included in local decisions, which is very low. Source: municipality's direct monitoring."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The municipality aims for the positive ratings to exceed 55% by 2027."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Provisional classification: municipal monitoring, targets and policies provide the main institutional reference points for the portrait. This is indirect evidence of a governmental orientation, not direct evidence of who introduced or commissioned Doughnut Economics. The municipality–NGO partnerships described here are not explicitly connected to producing or adopting the framework, so they do not establish Collaborative entry.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Are all residents able to access services and be treated equally, regardless of their ethnic, social, religious background, disability, or sexual orientation?"
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Can biodiversity thrive in Riga?"
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Riga has adopted the Riga State City Sustainable Energy and Climate Action Plan for 2022–2030, which includes goals and measures aimed at reducing energy consumption, mitigating climate impact, adapting to climate change, and reducing energy poverty."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The portrait assesses both social foundations and ecological conditions through parallel threshold-based assessments. Its discussion of energy poverty and climate action also explicitly connects social needs with ecological objectives. The extensive social material does not displace the substantial ecological assessment.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To be carbon neutral within the region, excluding consumption-based emissions, Riga's natural areas should sequester as much carbon as is produced by processes happening within the city."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "However, considering that nearly half of the population lives in the capital, the surrounding land and the rest of the country play an unaccounted role in uptaking a portion of Riga's emissions."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The assessments concentrate on residents, local ecosystems and emissions produced within the city. The regional carbon-sink observation qualifies that territorial focus, but does not establish supply-chain responsibility or global justice commitments. Consumption-based emissions are mentioned as excluded from this calculation; this alone does not support a secondary Supply-chain extension code.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.62,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Figure 19. Political voice indicator: current situation, 2027 target, and human deprivation threshold (in %)"
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "One of the priorities of the Riga Development Programme 2022–2027 is to ensure a high-quality, resilient urban environment that promotes health and well-being. The program places a strong focus on improving water quality."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The strongest available prototype is a policy-facing assessment connecting indicators, thresholds, municipal targets and existing programmes across sectors. This supports a provisional strategic-governance orientation, while leaving actual influence on decisions or coordination unverified. Social inequality is prominent, but the window does not demonstrate Doughnut-led equity reform; descriptions of community initiatives likewise do not establish Doughnut-led civic experimentation.",
+    "secondary": null
+  }
+}

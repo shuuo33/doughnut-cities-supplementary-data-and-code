@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Recurring Doughnut-informed reporting supports institutional embedding; school applications remain partly exploratory, with the authority of proposed principles in subsequent implementation unresolved.",
+  "city": "Tomelilla",
+  "institutional_depth": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "[C38D06] The Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The 2022 Sustainability Report was a first step toward adapting our follow-up work according to the principles of the Doughnut Model."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Successive reporting adaptations establish governance embedding beyond the earlier exploratory stage. School planning and research retain project characteristics; binding implementation requirements remain unverified.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify school implementation requirements and outward-impact commitments. Registry entries C38D01–C38D04 contain no supplied excerpts; their authority cannot resolve these uncertainties.",
+  "rq1_framework_use": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C38D06] The Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Since 2021, Tomelilla Municipality has been working in different ways to integrate the Doughnut Model into planning, follow-up, and evaluation."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Planning and decision support dominate. Later reporting adaptations establish Monitoring; school needs analysis adds Diagnostic use, while prosperity framing supplies a Vision tendency.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C38D06] The Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This work began with a study carried out together with RISE (Research Institutes of Sweden)"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal adoption, administration, and council oversight establish Top-down entry. Initial RISE research and subsequent SLU collaboration substantiate Collaborative involvement without demonstrating external introduction.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C38D06] The Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A society is considered to be doing well when the twelve social foundations are fulfilled without exceeding the nine ecological boundaries."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Framework explanations, governance integration, and school planning explicitly combine social needs and ecological limits; neither orientation consistently dominates.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "[C38D05] Sustainability Report 2022 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "placing clear sustainability demands on goods and services during procurement."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Municipal wellbeing, territorial impacts, and school ecology dominate. Procurement supports secondary supply-chain responsibility; national cross-border safeguards lack demonstrated city-specific Doughnut operationalisation.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C38D06] The Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "with the Doughnut Model as a tool, the method for collecting supporting material was revised."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal planning, decision tools, and reporting define the prototype. Research, pupil participation, and social objectives do not establish distinct community-experimental or equity-reform governance.",
+    "secondary": null
+  }
+}

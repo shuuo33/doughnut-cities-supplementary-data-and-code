@@ -1,0 +1,150 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Doughnut economics explicitly informs a Council economic strategy, but this window does not establish a dedicated Doughnut decision tool, implementation mechanism, or monitoring system. The strategy also retains productivity and growth priorities alongside its critique of growth-focused economics. Classification is provisional for window 1/4.",
+  "city": "Wellington",
+  "institutional_depth": {
+    "confidence": 0.81,
+    "evidence": [
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Strategy provides direction for our Council activities and for the businesses and communities of Wellington City."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This is about what the Council, and our Council Controlled Organisations can do, partnering with mana whenua and Māori, while also inspiring and empowering businesses for the future, and supporting businesses and organisations to partner with us to deliver economic wellbeing outcomes."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A new model for economics has emerged called 'doughnut economics' that considers how we can maintain our lifestyles while respecting the Earth's limits and ensuring all people are able to meet their basic needs."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The substantive strategy text incorporates Doughnut economics into its explanation of economic wellbeing and directs Council and Council Controlled Organisation activities. This supports institutional depth through formal strategic incorporation, while leaving the extent of Doughnut-specific operational embedding uncertain.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review the distinction between Strategic and Vision framework use: the strategy explicitly discusses Doughnut economics and establishes Council direction, but the connection to specific operational instruments is indirect in this window. Institutional/governance denotes incorporation into strategy, not demonstrated implementation. Later windows may clarify these issues; their absence here is not evidence of absence across the corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "As a Council, we are shifting our thinking from economic development to economic wellbeing. It is critical to develop a holistic economic strategy to guide how we grow a more sustainable, balanced and inclusive economy."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A new model for economics has emerged called 'doughnut economics' that considers how we can maintain our lifestyles while respecting the Earth's limits and ensuring all people are able to meet their basic needs."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Strategy provides direction for our Council activities and for the businesses and communities of Wellington City."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut economics helps frame the shift to economic wellbeing within a strategy that directs Council activity. Vision is a meaningful secondary tendency because the explicit framework discussion principally supplies a holistic compass. The generic depiction of planetary overshoots and social shortfalls does not establish a Wellington Doughnut diagnostic, and consultation is not explicitly organised around the framework.",
+    "secondary": "Vision"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "As a Council, we are shifting our thinking from economic development to economic wellbeing."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Over a two-year period, we engaged with more than 40 different organisations, groups, and individuals, including business groups and individual businesses, from retailers and hospitality to digital tech, finance and property development."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Finally, we formally consulted with the community in March and April 2022. Feedback from this consultation has helped to shape the final strategy."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Entry is primarily through a Council-led strategy. Collaborative is secondary because sustained engagement and consultation substantively shaped that strategy. These passages establish collaborative strategy development, but do not establish joint introduction of Doughnut economics itself.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A new model for economics has emerged called 'doughnut economics' that considers how we can maintain our lifestyles while respecting the Earth's limits and ensuring all people are able to meet their basic needs."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Wellingtonians have told us they want economic prosperity that is inclusive and doesn't leave people behind and doesn't negatively impact on the environment - which includes moving towards a carbon-free future."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The vision of this strategy is: Wellington is a dynamic city with a resilient, innovative and low waste, low carbon circular economy that provides opportunities for all and protects and regenerates our environment."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly joins meeting basic needs and inclusion with planetary limits, low-carbon circularity, and environmental regeneration. Both sides are articulated as connected objectives.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "However, the goods we consume are produced and transported from elsewhere in the country and we must understand the full picture of our carbon footprint."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We must all play our part by influencing our supply chains and changing our consumption behaviour."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Influencing their supply chains for social and environmental good"
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "The strategy recognises impacts embodied in goods produced outside Wellington and assigns responsibility through supply chains and consumption. General references to global inequality and planetary boundaries do not sufficiently establish Wellington-specific responsibility for global injustice or systematic outsourcing effects.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Strategy provides direction for our Council activities and for the businesses and communities of Wellington City."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We’re looking at how the Council’s provision of infrastructure and services enables our local economy and communities to achieve positive social and environmental outcomes."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We also advocate internally to ensure work across the council is joined up and aligned to our strategies."
+      },
+      {
+        "document_title": "Economic Wellbeing Strategy",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Having a strong economy gives our communities choices and options to invest in their social, cultural, and environmental wellbeing. And if we fail to have a strong, productive economy we will end up debating how to redistribute a relatively declining income."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant approach uses a Council economic strategy to orient services, infrastructure, partnerships, and policy coordination toward integrated wellbeing. Participation, equity, and supply-chain responsibility are substantive concerns but do not establish an additional dominant governance prototype here. Continued emphasis on productivity and growth qualifies the extent of the proposed economic transformation.",
+    "secondary": null
+  }
+}

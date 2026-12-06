@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city West Midlands Combined Authority.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C43D01 | Inclusive Growth Framework Fundamentals | A | Other | False | True | low |\n| C43D02 | Using Doughnuts to Deliver Shared Prosperity | B | Other | False | False | high |\n| C43D03 | The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority | B | City Portrait/Report | False | False | low |\n| C43D04 | Net Zero & Environment: Community Participation Principles | B | Other | False | False | low |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"This window contains recommendations about the Everyday Economy and refers to the WMCA Inclusive Growth Framework, but does not explicitly mention Doughnut Economics. It supports coding the report's substantive priorities and proposed governance mechanisms, while leaving their relationship to Doughnut uptake unresolved. Recommendations do not establish implementation.\", \"city\": \"West Midlands Combined Authority\", \"institutional_depth\": {\"confidence\": 0.58, \"evidence\": [{\"document_title\": \"[C43D03] The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"We propose the following recommendations to maximise the use of available levers to better support the EE.\"}, {\"document_title\": \"[C43D03] The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"The WMCA Inclusive Growth Framework is a potential foundation in which to anchor the desired impact in these sectors, in addition to the needs identified in preliminary data analysis.\"}], \"primary\": \"Project/pilot\", \"rationale\": \"The report offers exploratory recommendations and identifies a potential framework for anchoring future interventions. This supports a provisional report-stage classification, but does not demonstrate that its recommendations, or Doughnut Economics, are embedded in formal governance. Existing devolved powers and programmes do not by themselves establish Doughnut institutionalisation.\", \"secondary\": null}, \"researcher_review_reason\": \"The window does not explicitly connect its Everyday Economy analysis to Doughnut Economics. Framework use and governance entry therefore remain unclassified. The other codes describe the priorities and proposal stage visible in this report, rather than established characteristics of the complete city case.\", \"rq1_framework_use\": {\"confidence\": 0.96, \"evidence\": [], \"primary\": \"Insufficient evidence\", \"rationale\": \"No excerpt explicitly identifies a use of Doughnut Economics. Although the report proposes strategies, analysis and outcome measurement, attributing those activities to the Doughnut framework would exceed the evidence in this window.\", \"secondary\": null}, \"rq2_governance_entry\": {\"confidence\": 0.95, \"evidence\": [], \"primary\": \"Insufficient evidence\", \"rationale\": \"Recommendations address central government, WMCA and local authorities, but their intended recipients do not establish how Doughnut Economics entered governance. The window provides no explicit account of its introduction or uptake.\", \"secondary\": null}, \"rq3_normative_orientation\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C43D03] The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Develop EE economic strategies for target EE sectors, setting out the improvements in the quality of work and services that will be sought in the coming years and interventions to achieve these.\"}, {\"document_title\": \"[C43D03] The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Conduct further research into how poor-quality work, poor-quality housing and transport options interact for people in the lowest-paid EE occupations and the areas of highest share of these jobs.\"}, {\"document_title\": \"[C43D03] The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Plan for how the devolved retrofit programme can be used to steadily build a local supply chain for retrofit in the city-region that delivers good quality jobs.\"}], \"primary\": \"Social-foundation oriented\", \"rationale\": \"Job quality, low pay, skills access, housing and transport disadvantage dominate the recommendations. Retrofit supplies an environmental connection, but is framed here around local employment benefits; the window does not explicitly hold social foundations and ecological ceilings together.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.87, \"evidence\": [{\"document_title\": \"[C43D03] The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Engage local authority planning teams to make plans to maximise the job quality benefits of upcoming property development under the Investment Zones, Levelling Up Zones and housing development, aiming to introduce conditionality in the Section 106 process to drive improvements in job quality and local spending during and after construction.\"}, {\"document_title\": \"[C43D03] The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Plan for how the devolved retrofit programme can be used to steadily build a local supply chain for retrofit in the city-region that delivers good quality jobs.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"The visible recommendations prioritise workers, services, spending and supply-chain development within the city-region. Procurement and local supply chains appear as instruments for improving local job quality, without explicit consideration of external footprints or global social impacts. This classification applies only to this window.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.78, \"evidence\": [{\"document_title\": \"[C43D03] The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Use the evidence of this report and other research to plan for which EE sectors should be targeted for sector-wide improvements in job quality and productivity (moving to a high road approach).\"}, {\"document_title\": \"[C43D03] The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"These could include an assessment of the different components of job quality, service quality and productivity that need to be addressed in the sector, matched to proposals for how the CA and its member LAs will apply available policy levers over a defined timescale, with outcomes and outputs to be measured against the desired changes.\"}], \"primary\": \"Equity reform\", \"rationale\": \"The proposed interventions chiefly seek better employment conditions and services, especially in sectors with poor job quality. Strategic governance is a meaningful secondary tendency because the report proposes sector strategies, coordinated policy levers, defined timescales and outcome measurement. Both classifications concern recommended activity; their connection to Doughnut governance and their implementation remain unestablished.\", \"secondary\": \"Strategic governance\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"This window connects the WMCA inclusive growth doughnut to community engagement guidance and presents a separate, explicitly Doughnut-informed Civic Square project. These support participatory use, but the civic project's implementation should not be treated as evidence of WMCA-wide institutionalisation. The guidance also supports a top-down entry alongside collaborative and community-led practices.\", \"city\": \"West Midlands Combined Authority\", \"institutional_depth\": {\"confidence\": 0.77, \"evidence\": [{\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"This is not intended to be prescriptive. Rather than offering rigid instructions, it outlines underlying principles that drive inclusive and effective community engagement.\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Gather relevant pre-engagement data to build a baseline picture of the place (can use the Inclusive Growth doughnut to help frame this).\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Objective: Visioning, building and investing in social and civic infrastructure for neighbourhoods of the future using Kate Raworths doughnut principles as a compass for action.\"}], \"primary\": \"Project/pilot\", \"rationale\": \"The window documents an optional Doughnut application within engagement guidance and an explicitly Doughnut-informed neighbourhood demonstrator. This supports practical project-level use. Although the guidance connects to the Inclusive Growth Framework, the window does not establish formal adoption, recurring accountability, or mandatory use of the Doughnut in WMCA governance.\", \"secondary\": null}, \"researcher_review_reason\": \"Review is needed to distinguish WMCA's own Doughnut uptake from the independent civic examples used in its guidance, and to establish whether the guidance has formal institutional standing. These uncertainties apply to this window; they do not establish absence of stronger evidence elsewhere in the corpus.\", \"rq1_framework_use\": {\"confidence\": 0.89, \"evidence\": [{\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"It was with the Inclusive Growth Framework that these guidelines were created. The Framework seeks to translate inclusive growth from an intellectual concept into a reality, and it is this approach that was the basis for this work.\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Aim: Put co-creation at the heart of engagement to collaborate with communities and give them ownership.\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Gather relevant pre-engagement data to build a baseline picture of the place (can use the Inclusive Growth doughnut to help frame this).\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Objective: Visioning, building and investing in social and civic infrastructure for neighbourhoods of the future using Kate Raworths doughnut principles as a compass for action.\"}], \"primary\": \"Participatory\", \"rationale\": \"The dominant application is organising inclusive engagement, co-creation and resident-led neighbourhood activity. Diagnostic use is also explicit: the inclusive growth doughnut can frame baseline information about a place. Compass language adds a visionary element, but participation is the principal operational purpose in this window.\", \"secondary\": \"Diagnostic\"}, \"rq2_governance_entry\": {\"confidence\": 0.81, \"evidence\": [{\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"A version of this document should also be shared as guidance with Local Authority partners actively delivering Net Zero & Environment projects that involve community participation\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"By emphasizing principles such as those outlined in Arnstein's ladder of participation, we aim to promote genuine collaboration, where communities are not spectators, but active partners in the decision-making processes around their place.\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Lead partner: Dudley MBC\\nCommunity engagement partner: Keele University\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Engagement activities have been planned by the Keele team, but staffed with representatives across the project partners. This has helped build specific skill sets and has helped with capacity within the LA.\"}], \"primary\": \"Top-down\", \"rationale\": \"For WMCA itself, the clearest entry is administrative guidance connecting its inclusive growth framework to local-authority project delivery. Collaboration is a meaningful additional tendency, supported by explicit shared decision-making principles and public–academic project delivery. The community-led Civic Square example shows further diversity, but does not establish a bottom-up origin for WMCA's uptake.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"In essence, this gives our work the overarching goal of ensuring that everything we do contributes to creating opportunities for all our citizens to live fulfilling lives and thrive, while also respecting the boundaries of our living planet.\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Inclusive growth is often understood in doughnut form, with the WMCA’s inclusive growth doughnut having eight themes: Climate resilience, affordable and safe places, education and learning, connected communities, health and wellbeing, power and participation, inclusive economy and equality.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"The document explicitly combines social flourishing and inclusion with planetary boundaries. Its Doughnut themes join climate resilience to housing, health, education, equality and participation, while the engagement guidance applies these concerns to decarbonisation.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.9, \"evidence\": [{\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"This document is intended to set out best practice when organising, engaging or speaking with communities and neighbourhoods around Net Zero, sustainability and low-carbon technologies, including key considerations for each stage of the engagement process.\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"The WMCA has committed the region to achieve net zero by 2041.\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Deliver on the things that matter most to residents, and empower them to make informed decisions by sharing knowledge about potential outcomes, both positive and negative.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"The substantive focus is regional net zero and neighbourhood participation, infrastructure and resident priorities. Planetary-boundary language supplies an overarching ecological commitment, but this window does not connect it to supply-chain impacts, consumption outsourcing or global justice. This classification is limited to the supplied window.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.84, \"evidence\": [{\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Enable local people to design or influence a policy, service, or infrastructure project.\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"This ties into the underlying ethos of Civic Square’s engagement approach – which rather than parachuting in, attempting to lead a project with the community, empowers and provides the space and infrastructure required for residents to design, lead, and deliver projects that work best for the neighbourhood.\"}, {\"document_title\": \"[C43D04] Net Zero & Environment: Community Participation Principles\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"As such, these small grants delivered both small wins to keep momentum and provided space for hyper-local governance to develop.\"}], \"primary\": \"Community experimental\", \"rationale\": \"The dominant practice is participatory neighbourhood experimentation: co-design, resident ownership, community learning and small grants supporting local governance. Administrative guidance provides a route for supporting these practices, but the window offers less evidence of Doughnut-based strategic decision systems or monitoring. The clearest implemented Doughnut example is Civic Square, so this prototype remains provisional for WMCA as a whole.\", \"secondary\": null}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}
