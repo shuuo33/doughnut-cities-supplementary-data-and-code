@@ -1,0 +1,145 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains detailed municipal implementation actions but no explicit reference to Doughnut Economics. It supports coding the action plan's governance characteristics, while attribution of those characteristics to Doughnut framework use remains provisional.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Update Transportation Development Cost Charge Projects with prioritization aligned to support Goals and Objectives within City Plan"
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Target $365,000 over the next 5 years to enhance safety through traffic calming."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Review the City's corporate policies and procurement practices to ensure they incorporate circular economy principles"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The substantive text specifies implementation through development charges, a quantified funding target, corporate policies, and procurement. These support institutional depth for the action agenda. The window does not independently establish that Doughnut Economics itself is embedded in these mechanisms, and scheduled actions do not establish completed implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review the link between this implementation agenda and explicit Doughnut framework adoption elsewhere in the corpus. This window supports institutional planning, integrated objectives, and implementation partnerships, but does not establish the framework's original governance entry or demonstrate a dedicated Doughnut monitoring system.",
+  "rq1_framework_use": {
+    "confidence": 0.63,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Update Transportation Development Cost Charge Projects with prioritization aligned to support Goals and Objectives within City Plan"
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Coordinate Complete Street improvements with planned underground utility replacements."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Work with the Regional District of Nanaimo and private waste management contractors to develop a Waste Management and Diversion Monitoring Strategy that includes all users within the city."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant observable use is translating City Plan objectives into policy instruments, coordinated infrastructure work, and scheduled programmes. Monitoring is a meaningful additional tendency through the proposed waste monitoring strategy, but this is sectoral and prospective; neither code establishes explicit Doughnut use within this window.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "WHAT THE CITY DOES ► Implements Complete Streets policies and sets the engineering standards for streets in Nanaimo. ► Prioritizes, funds, and constructs Complete Streets retrofits to existing City streets."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Work with the Regional District of Nanaimo and private waste management contractors to develop a Waste Management and Diversion Monitoring Strategy that includes all users within the city."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Work with user and bike groups to continue to maintain and expand the diversity of single-track trails at Westwood Lake Park."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal authority over standards, prioritisation, funding, and delivery dominates the observed governance arrangement. Joint work with private contractors and civic user groups provides a meaningful collaborative tendency. These are implementation arrangements; the historical route by which Doughnut Economics entered city governance cannot be established here.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Balance recreation and environmental objectives Why? Parks and open spaces play a critical role for both human activity and enjoyment and protection of environmentally sensitive areas and habitat."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Turn off the lights Why? Like in our homes, limiting lighting where and when it's not needed both saves energy and helps promote dark skies, which in turn helps protect wildlife, supports human health, and provides access to night sky viewing."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Create an implementation plan for more inclusive trails on City-owned sites including trails, trailheads, signage and information, and more."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly joins ecological protection with human health, recreation, wellbeing, and inclusive access. The balance is demonstrated within individual policy areas, alongside substantial waste-reduction and equitable-mobility agendas.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop and implement a construction recycling, decontruction, and demolition bylaw. The bylaw will include measures to reduce the amount of waste that goes to landfill from construction and demolition activities, and promote re-use of construction materials in Nanaimo."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Review the City's corporate policies and procurement practices to ensure they incorporate circular economy principles"
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Conduct a study on Enhancing Recycling Self-Consolidation to improve the environmental impact and financial cost of consolidating and transporting recycling materials."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The dominant focus is city and regional waste, infrastructure, accessibility, and environmental quality. Circular procurement and material transport provide a limited supply-chain tendency. The window does not explicitly connect these measures to overseas impacts, consumption-based accounting, global inequality, or global justice; this is a window-specific limitation.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Ensure all street design and construction follows the Complete Street Design Guidelines and the Manual of Engineering Standards and Specifications."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Create a Vision Zero Toolkit to support strategic monitoring, assessing, and mitigation of collision characteristics across the City."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Update Transportation Development Cost Charge Projects with prioritization aligned to support Goals and Objectives within City Plan"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Policy standards, investment prioritisation, decision tools, and coordinated municipal implementation dominate this window. Inclusion and civic partnerships are substantive supporting features, but do not establish a separate dominant reform or community-experimental prototype. Attribution of this strategic governance pattern to Doughnut Economics requires evidence beyond this window.",
+    "secondary": null
+  }
+}

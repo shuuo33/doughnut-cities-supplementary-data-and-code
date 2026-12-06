@@ -1,0 +1,120 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The window explicitly places Doughnut Economics in a formal implementation agenda, including organisational training and proposed outcome-based budgeting. These actions support institutional embedding at the agenda level, but their wording does not establish completed implementation or an operational budgeting mechanism.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Include in Council orientation for 2022/23 and establish an ad hoc Committee to develop awareness training for City staff and council on the City's Doughnut Economic Framework, to embed the concept through the organization."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Named actions in the implementation agenda connect the framework to Council, staff training, an organisational committee, and budgeting. This supports institutional/governance depth through formal agenda incorporation. The prospective verbs leave delivery and operationalisation uncertain.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review is needed to distinguish formal commitments from completed implementation, particularly whether the committee, training programme, and outcome-based budgeting approach became operational. This window supports coding the agenda but cannot establish implementation status or the framework's historical route of entry. Missing evidence here does not establish absence elsewhere in the corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Include in Council orientation for 2022/23 and establish an ad hoc Committee to develop awareness training for City staff and council on the City's Doughnut Economic Framework, to embed the concept through the organization."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A strong economy must also be socially equitable and environmentally sustainable. Using frameworks like Doughnut Economics ensures that growth benefits everyone without exceeding ecological limits."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant explicit use is to guide budgeting and embed the framework across municipal administration. A meaningful secondary use is as a normative compass for equitable economic development within ecological limits. Outcome-based budgeting is proposed, but this window does not establish Doughnut indicators, reporting, or performance tracking sufficient for a Monitoring code.",
+    "secondary": "Vision"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Include in Council orientation for 2022/23 and establish an ad hoc Committee to develop awareness training for City staff and council on the City's Doughnut Economic Framework, to embed the concept through the organization."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop an awareness program on the City's Doughnut Economic Framework for City entities: Nanaimo Prosperity Corporation, Tourism Nanaimo, and the Systems Planning Organization, and engage with key stakeholders e.g. Port Theatre, Museum, etc."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible uptake is led through Council and municipal administration, with awareness extended to City entities and stakeholders. Stakeholder engagement does not by itself establish joint framework development or shared authority. Neighbourhood participation elsewhere in the window demonstrates broader planning collaboration but is not explicitly identified as the framework's route of entry.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A strong economy must also be socially equitable and environmentally sustainable. Using frameworks like Doughnut Economics ensures that growth benefits everyone without exceeding ecological limits."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The explicit Doughnut passage joins social equity and broadly shared economic benefits with environmental sustainability and ecological limits. This directly supports an integrative orientation. It states an intended balance rather than demonstrating equitable outcomes across the plan's actions.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Align economic development with community goals"
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Promotes quality of life amenities that attract and retain a skilled workforce. Adopts sustainable practices and circular economy initiatives to protect natural capital."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Nanaimo's waterfront is its defining feature. Balancing public access with ecological protection ensures that the shoreline remains a vibrant, healthy asset for generations."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The responsibility articulated here centres on community economic goals, local quality of life, natural capital, and waterfront ecology. Circular economy language alone does not establish supply-chain responsibility. The window provides no explicit basis for coding external footprints or global justice; that limitation applies only to this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council."
+      },
+      {
+        "document_title": "Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Include in Council orientation for 2022/23 and establish an ad hoc Committee to develop awareness training for City staff and council on the City's Doughnut Economic Framework, to embed the concept through the organization."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The explicit framework actions prioritise municipal organisational capacity and a Council budgeting approach. Community requests and public-space projects are substantial surrounding activities, but the window does not explicitly connect them to Doughnut-led civic experimentation or social-policy reform strongly enough to support a secondary prototype.",
+    "secondary": null
+  }
+}

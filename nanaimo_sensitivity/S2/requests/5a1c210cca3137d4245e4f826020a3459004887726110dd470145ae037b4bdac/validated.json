@@ -1,0 +1,130 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains detailed municipal planning policies but no explicit reference to Doughnut Economics. It supports coding the plan's substantive orientation and governance mechanisms, while attribution of those characteristics to Doughnut use remains uncertain. Missing evidence here does not establish absence elsewhere in the corpus.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.5.38 The Old City Neighbourhood Concept Plan will serve as a guiding document in the review of development applications."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.8.5 Acquire future parkland in accordance with priorities of the City's Land Acquisition Strategy. The City will update the strategy regularly to identify candidate areas that would support the goals of City Plan."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text specifies development-review guidance, land acquisition, and recurring strategy updates, supporting institutional depth for the planning instrument. This window does not establish that Doughnut Economics itself is embedded in these mechanisms or verify their implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review is required because the window does not explicitly connect its municipal policies to Doughnut Economics. Strategic framework use, government-led entry, and the strategic governance prototype are provisional interpretations of the plan's operation, not verified accounts of Doughnut adoption. The window also does not document an adoption process.",
+  "rq1_framework_use": {
+    "confidence": 0.51,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "City Plan aligns Nanaimo's planned Urban Centre and Corridor land use designations (see Section D4 Future Land Use Designations) with our mobility hubs and active transportation, transit, and road networks."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "City Plan integrates and builds on the Transportation Master Plan, with the goal of aligning mobility; land use designations; and parks, recreation, culture, and wellness to support the vision of an integrated city."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Integrated planning and policy direction dominate the window. Strategic is a provisional classification of the visible planning approach; the excerpts do not explicitly identify Doughnut as the framework informing it. Descriptive diagnoses and density targets do not independently establish diagnostic or monitoring use of Doughnut.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.54,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In 2014 the City developed a Transportation Master Plan to provide the foundation needed to expand travel choices within Nanaimo over the coming 25 years, while maintaining and improving the quality of life for residents."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Hierarchy of Mobility Modes proposes that the City considers the needs of walking / rolling, cycling, public transit, and goods and services movement before that of private automobiles."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.7.3 Recognize the importance of waterfront lands to Snuneymuxw First Nation and explore opportunities to co-develop plans in areas of mutual priority."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible governance channel is municipal planning and City-directed prioritisation. Proposed co-development with Snuneymuxw First Nation indicates an opening for collaboration, but does not establish completed joint work or a collaborative route of Doughnut entry. The actual framework adoption process is not shown.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A system of interconnected facilities and services aims to provide affordable mobility, while supporting a shift towards a more sustainable mix of transportation options."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.5.9 Encourage cluster housing designs and siting that protect environmentally sensitive features, hazard lands, and existing trees and that provide for open spaces. Additional density may be considered in exchange for the preservation of open space."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.5.3 Support ongoing and equitable investment in Neighbourhoods to maintain their viability, meet the needs of changing demographics, and increase attractiveness, including infrastructure upgrades, expansion of community services, and open spaces."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Policies explicitly combine affordability, equitable access, housing, and community services with sustainable mobility, habitat protection, and preservation of natural features. This integration is directly evidenced even though its attribution to Doughnut is not explicit.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Maintaining viable Industrial Lands is essential to supporting local employment and minimizing vehicle trips outside the community for people accessing jobs."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.6.7 Encourage synergies between industries in Industrial Lands and support businesses in developing an eco-industrial network to share energy, resources, and waste management."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.7.2 Support fish and other aquatic life, with particular focus on protection of the sensitive habitat in the Nanaimo River Estuary."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibility in this window centres on local employment, mobility, industrial resource efficiency, and habitat protection. Circular resource sharing and references to trade do not by themselves establish responsibility for external supply-chain impacts or global justice. This classification applies only to the supplied window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.66,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Land Use Priority is linked to the Hierarchy of Mobility Modes. It indicates that in locations where there will be higher concentrations of activity, the City will seek to prioritize investments to improve mobility for walking / rolling, cycling, and transit."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.5.18 Work towards an overall target density for the Neighbourhood designation of 60 units per hectare. This target density is intended to describe general unit density for the overall land use area."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant approach coordinates land use, transportation, investment priorities, and development guidance. Equity objectives are meaningful but operate within this broader planning approach rather than establishing a distinct equity-reform prototype. Attribution of the prototype to Doughnut remains provisional.",
+    "secondary": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal institutional embedding is clear; completion of Doughnut training, budgeting integration, and operational indicator monitoring remains unverified.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The IAP is a living document to be regularly reviewed and updated to align with capital plans and budgets"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal planning, Council priorities, recurring review, and budget alignment establish institutional embedding. Repeated commitments in progress reports do not establish completed implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify actions 173–175 and indicator implementation. Monitoring is supported as a planned function; aggregate progress reporting does not confirm operational Doughnut assessment.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut organizes integrated municipal planning and proposed budgeting. The explicitly linked indicator strategy supports secondary Monitoring, despite uncertain implementation.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The priority list is a collection of actions Council has identified"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council and administration lead uptake. Joint planning partnerships support secondary collaboration in implementation, without establishing collaborative origins or shared Doughnut authority.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Together, they are meant to guide a balanced approach to achieving our goals."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration across social and ecological goals outweighs ecological emphasis in individual sections. Detailed climate, habitat, and resource actions preserve an ecological secondary tendency.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a consumption-based emissions inventory for the City"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Local wellbeing and environmental management dominate. Consumption accounting, building lifecycle emissions, and circular procurement establish supply-chain extension; explicit global justice responsibility remains unsupported.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Planning coordination and proposed budgeting dominate. Tenant protection and equitable service allocation support secondary Equity reform within the explicitly Doughnut-organized agenda.",
+    "secondary": "Equity reform"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains substantive land-use and climate-adaptation policies, but no explicit reference to Doughnut Economics. Codes describe the policy characteristics visible here; their attribution to Doughnut framework use or uptake remains provisional.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.8 Require Area Plans for Urban Centres to provide more detailed land use and policy guidance for future development to remove constraints, coordinate infrastructure, and identify amenity needs."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.24 Use the Nanaimo Downtown Plan and Port Drive Waterfront Master Plan as the Area Plans for the Downtown Urban Centre, providing detailed policy guidance for this area. These documents form part of City Plan."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text establishes formal planning requirements and incorporates area plans into City Plan. This supports institutional depth for the policies shown, while this window does not establish their specific connection to Doughnut Economics or demonstrate implementation outcomes.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review against other corpus windows is needed to establish whether the formal policies, density-monitoring provisions, and governance arrangements shown here operationalise Doughnut Economics. This window supports substantive policy coding but does not establish the framework's adoption pathway.",
+  "rq1_framework_use": {
+    "confidence": 0.61,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Nanaimo's Future Land Use Designations provide a framework to guide how future development can fit together to create vibrant and diverse areas for living, working, and experiencing our city."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Target densities, where shown, are intended to describe general average density and massing for the overall land use designation and to support monitoring."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant activity is directing growth through land-use designations, development policies, and coordinated area planning. Density targets explicitly support monitoring, providing a meaningful secondary tendency. Neither activity is explicitly identified as Doughnut framework use in this window.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.51,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.7 Consider prioritizing City investments in Urban Centres in the following order:"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.59 Continue to collaborate with Vancouver Island University in their future plans for student housing and how best to integrate with the surrounding Harewood Neighbourhood."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal investment direction and formal development policies indicate a predominantly governmental mode in the material shown. University collaboration qualifies this picture but concerns sectoral implementation; it does not establish collaborative introduction of Doughnut Economics. The actual framework entry pathway remains uncertain.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.4 Include a mix of high and medium density residential development in Urban Centres to provide more housing near employment; maximize the use of infrastructure, services, and amenities; meet changing demographics; and support a mix of incomes."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.4.4 Distribute social and community services among all Urban Centres and Corridors to best meet the needs of residents and target populations. Prioritize locations that are accessible by transit in compact, walkable areas to improve access for all, especially those with limited mobility."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Protection of existing trees and planting of new trees throughout the city for shading, habitat, and reduction of heat-island effects"
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Housing, access to services, inclusion, health, and everyday mobility dominate this land-use window. Climate adaptation, habitat protection, and resource conservation constitute a meaningful ecological tendency. Their coexistence supports a secondary ecological code, but this excerpt does not explicitly articulate a balance between social foundations and ecological ceilings.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Future Land Use Designations, which are based on the Conceptual City Structure shown in Figure 11, illustrate how growth will be accommodated within Nanaimo's current boundary."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Preparation for Sea Level Rise impacts in low lying parts of the community, including Departure Bay, Downtown, and Protection Island"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibility is framed around local development, resident needs, ecosystems, and adaptation to climate hazards. Regional service roles do not establish supply-chain or global responsibility. This classification applies only to the supplied window and does not imply those wider responsibilities are absent elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.8 Require Area Plans for Urban Centres to provide more detailed land use and policy guidance for future development to remove constraints, coordinate infrastructure, and identify amenity needs."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "D4.3.18 Distribute social and community services among all Urban Centres and Corridors to best meet the needs of residents and target populations. Prioritize locations that are accessible by transit in compact, walkable areas to improve access for all, especially those with limited mobility."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Formal spatial planning, infrastructure coordination, and development direction dominate. Policies distributing services and improving access for people with limited mobility provide a secondary equity-reform tendency. This is a provisional prototype for the policy material shown, pending evidence linking it explicitly to Doughnut Economics.",
+    "secondary": "Equity reform"
+  }
+}
