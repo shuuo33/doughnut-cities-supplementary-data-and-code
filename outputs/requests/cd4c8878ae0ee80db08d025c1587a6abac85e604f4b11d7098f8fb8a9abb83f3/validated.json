@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "A county-level exploratory portrait links diagnosis to policy and monitoring ambitions; formal Doughnut adoption, recurring reporting, and the governance entry route remain unestablished.",
+  "city": "Oxfordshire",
+  "institutional_depth": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With this complexity in mind, the team determined that deeper exploration and further engagement was required to do true justice to this dimension."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Both reports describe exploratory assessment, indicator development, and further engagement. Alignment with existing strategies does not establish formal Doughnut embedding or recurring accountable reporting.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Governance entry remains provisional: council alignment and academic acknowledgement establish neither initiation nor joint governance. Check reported energy-value and community-date inconsistencies against the original document.",
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Specific metrics have not been applied but, based on these snapshots Oxfordshire falls below 'safe and just' threshold."
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "Threshold assessments identify social and ecological shortfalls. Indicators, targets, and proposed progress alignment support secondary monitoring; recurring Doughnut reporting remains unestablished.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.42,
+    "evidence": [
+      {
+        "document_title": "[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With thanks to Alison Smith, Leverhulme Centre for Nature Recovery and Nature-based Solutions Initiative."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council-facing policy alignment provisionally favours top-down entry; acknowledged academic input preserves a collaborative tendency. Neither same-source account establishes initiation or meaningful joint governance.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Energy efficiency encompasses ambitions and targets that sit at the intersection of energy, affordability, climate resilience, future generations, and health and wellbeing."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit social–ecological connections and trade-offs establish integration across both reports. Extensive attention to inequality, housing, affordability, and access preserves a secondary social-foundation tendency.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "minimise any trade-offs with food production (otherwise impacts could just be displaced overseas)."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "County conditions dominate. Explicit overseas displacement risks and globally traded livestock substantiate secondary supply-chain extension; broader global justice responsibility remains undeveloped.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.73,
+    "evidence": [
+      {
+        "document_title": "[C29D01] The Oxfordshire Doughnut Project Final Report to Oxfordshire County Council——A Compass Toward a Thriving and Resilient Oxfordshire",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Alignment across the districts for targets, indicators, and progress for ease of communicating progress."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Policy-linked assessment and proposed coordination favour strategic governance. Fairness benchmarks support secondary equity reform, although neither formal strategic uptake nor enacted Doughnut-led reform is established.",
+    "secondary": "Equity reform"
+  }
+}

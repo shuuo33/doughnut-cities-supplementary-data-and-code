@@ -1,0 +1,87 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The supplied text contains detailed Nanaimo City Plan land-use policies, but the document is identified as C27D02, 'A Doughnut-Shaped Recovery for Greater Victoria.' This attribution mismatch requires review. No explicit reference to Doughnut Economics appears in this window, so formal planning activity cannot establish institutionalisation of the Doughnut framework.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D4.3.24 Use the Nanaimo Downtown Plan and Port Drive Waterfront Master Plan as the Area Plans for the Downtown Urban Centre, providing detailed policy guidance for this area. These documents form part of City Plan."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D4.3.8 Require Area Plans for Urban Centres to provide more detailed land use and policy guidance for future development to remove constraints, coordinate infrastructure, and identify amenity needs."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The visible policies establish formal planning instruments, development requirements, and coordination mechanisms. This classification describes the institutional depth of the policy material in this window; its connection to Doughnut Economics remains unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the mismatch between the supplied document identification and the Nanaimo City Plan content. The window supports substantive coding of planning orientation and local scope, but does not establish how Doughnut Economics is used, how it entered governance, or which Doughnut governance prototype dominates. Missing evidence applies only to this window.",
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "No excerpt explicitly connects Doughnut Economics to the planning policies, density targets, or monitoring references. These features cannot independently establish Strategic or Monitoring use of the framework.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "Municipal policy authority and references to collaboration are visible, but neither establishes the route through which Doughnut Economics entered Nanaimo governance.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D4.3.18 Distribute social and community services among all Urban Centres and Corridors to best meet the needs of residents and target populations. Prioritize locations that are accessible by transit in compact, walkable areas to improve access for all, especially those with limited mobility."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D4.5.3 Support ongoing and equitable investment in Neighbourhoods to maintain their viability, meet the needs of changing demographics, and increase attractiveness, including infrastructure upgrades, expansion of community services, and open spaces."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "D4.5.9 Encourage cluster housing designs and siting that protect environmentally sensitive features, hazard lands, and existing trees and that provide for open spaces. Additional density may be considered in exchange for the preservation of open space."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Housing choice, equitable investment, accessible services, wellbeing, and social connectedness dominate the excerpt. Environmental protection is a meaningful additional tendency. Their coexistence does not establish an explicit effort to balance social foundations against ecological ceilings.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "By focusing growth in Centres, we can positively impact our entire city and better serve the Nanaimo region and beyond."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Maintaining viable Industrial Lands is essential to supporting local employment and minimizing vehicle trips outside the community for people accessing jobs."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The substantive responsibilities described concern local and regional housing, services, employment, mobility, and environmental protection. References to serving areas beyond Nanaimo and connections to markets do not establish supply-chain accountability or global justice responsibilities. This finding is limited to the window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.92,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "The excerpt shows strategic municipal planning with substantial social-policy content, but does not demonstrate that Doughnut Economics advances these activities. Assigning a Doughnut governance prototype would require evidence linking the framework to these policies.",
+    "secondary": null
+  }
+}

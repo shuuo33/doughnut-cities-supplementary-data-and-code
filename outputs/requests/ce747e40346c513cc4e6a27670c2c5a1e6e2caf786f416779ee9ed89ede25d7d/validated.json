@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "A civic alliance combines diagnostic participation with organisational strategy and global responsibility. Formal nonprofit governance is established; municipal institutionalisation and operational global responsibility remain uncertain.",
+  "city": "Melbourne",
+  "institutional_depth": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "[C25D03] A Living Strategy Regen Melbourne",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Our Systems Lab prototypes are tested and our demonstrations developed and scaled via our Wildly Ambitious Projects."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Portrait development, prototypes and demonstrations dominate delivery. Formal nonprofit strategy and board accountability support institutional depth secondarily; municipal embedding and recurring reporting remain unverified.",
+    "secondary": "Institutional/governance"
+  },
+  "researcher_review_reason": "Verify municipal uptake and whether nonprofit strategy constitutes institutional embedding. Strategic use is organisational; government coordination and implemented global responsibility remain less established.",
+  "rq1_framework_use": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C25D03] A Living Strategy Regen Melbourne",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Our work is led by a small team of systems ninjas who work to create tangible pathways towards the safe and just space of the Melbourne Doughnut."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The authoritative strategy connects Doughnut direction to organisational delivery. Diagnostic portrait work remains substantial; participation shapes development, while monitoring and portfolio tracking are emerging.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "[C25D02] Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Co-developed with dozens of partners, including experts from across academia, government and industry"
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "Government participation in co-development and City of Melbourne's founding membership support collaborative entry. Community-led research and civic mobilisation establish a strong bottom-up tendency.",
+    "secondary": "Bottom-up"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C25D03] A Living Strategy Regen Melbourne",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "That ultimately move Melbourne into the safe and just space between our social foundations and ecological ceiling."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Strategy, portrait methods and recommendations explicitly integrate human needs with ecological limits, including interconnected challenges and trade-offs.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C25D02] Greater Melbourne City Portrait-Insights & Recommendations",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "the cheap goods and services we frequently take for granted are too often produced by people without the rights and income to meet their basic needs."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Explicit global responsibility, producer rights and equal environmental entitlements extend consumption-footprint assessment. The strategy's place-based focus does not negate these commitments; quantitative global-social assessment remains prospective.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C25D03] A Living Strategy Regen Melbourne",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Our role is to act as a systems convenor for each, a backbone function that increases the collective ambition and deepens the impact."
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "The authoritative strategy prioritises alliance convening and demonstrations. Global responsibility substantively shapes diagnosis; strategic government coordination remains recommended rather than demonstrated.",
+    "secondary": "Global responsibility"
+  }
+}

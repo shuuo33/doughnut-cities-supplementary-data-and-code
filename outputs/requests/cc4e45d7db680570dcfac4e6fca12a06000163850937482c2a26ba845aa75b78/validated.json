@@ -1,0 +1,145 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents a regional planning process and a Vision and Objectives Framework, but contains no explicit reference to Doughnut Economics. The codes describe the evidenced planning approach; its attribution to Doughnut use remains unverified within this window.",
+  "city": "Thimphu-Paro Region",
+  "institutional_depth": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Building on the Vision and Objectives Framework and the kick-off workshops held between 9th and 11th February 2022, a Regional Strategy will be developed."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This will provide strategic direction for the development of a comprehensive regional plan to be undertaken under a separate commission and will provide context to inform the review of the Thimphu Structure Plan (Project 3)."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The prospectus establishes an early planning framework and records completed workshops, while the regional strategy, comprehensive plan and associated implementation mechanisms remain prospective. This window does not establish adopted or operational Doughnut governance mechanisms.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the connection between the Vision and Objectives Framework and Doughnut Economics using other corpus windows. This window supports substantive planning classifications but does not explicitly establish that connection. It also leaves adoption, implementation and the composition of stakeholder participation uncertain.",
+  "rq1_framework_use": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Sites will be evaluated and scored against the Vision and Objectives Framework to confirm their suitability."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Once the basis for planning is established, spatial scenarios will be developed to explore possible spatial outcomes for the Regional Strategy, these will be evaluated against the Vision and Objectives Framework, to establish the preferred direction, with the preferred scenario being developed and refined."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Breakout groups were established and explored how these scenarios could be accomodated spatially including consideration of the implication."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The framework is intended to guide site scoring, spatial scenario evaluation and regional planning. Workshops and breakout groups provide a meaningful participatory tendency. These are classifications of the framework described here; its Doughnut provenance is not explicit.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.72,
+    "evidence": [
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "6.2f Devolve more responsibility to the Thromdes and Dzongkhag administration, particularly with regard to financing and human resources."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A buildings database and development pipeline should be created. This should be accessed and shared by all Government Ministries and Departments to ensure a unified and transparent information set."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Through a rapid assessment of issues and opportunities, and extensive engagement with key stakeholders, it has identified a Vision and Objectives Framework that will guide the development of this plan over the long-term and identify priorities for investment in the short-to-medium-term."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The proposed governance arrangements centre on public administrations, government departments and formal regional planning. Stakeholder engagement is documented, but participants and their authority are insufficiently specified to establish collaborative governance entry. The original introduction of Doughnut Economics cannot be determined here.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This Strategic Prospectus is a call to action to deliver a sustainable plan for Thimphu-Paro region's future health, happiness, and prosperity."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Supporting strategies will be developed to underpin the Regional Strategy, covering land use planning, environment, socio-economy, transport, utility infrastructure and economics."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Government of Bhutan is well placed to drive a programme of affordable housing in Thimphu – and beyond as required."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "7.3a Reduce carbon emissions from buildings through the promotion of sustainable construction techniques such as timber and improved thermal efficiency for new and existing buildings including programmes for retrofit"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The common planning framework combines wellbeing, affordable housing and service access with carbon reduction, biodiversity and resource management. Ecological objectives are extensive, while substantial housing and tenant reforms sustain an integrative interpretation. Explicit Doughnut social-foundation and ecological-ceiling terminology is absent.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "7.1a Create 'room for the river' through a return to natural alignments, protection of catchment areas and compensation mechanisms to protect setbacks from rivers, wetlands and other sensitive areas."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "There is an opportunity to use the public purchasing power of the Government of Bhutan to drive scale and markets in the green building economy. Regulations could be developed that would require all new administrative buildings to be made of X% local materials, timber etc."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibility centres on regional habitats, development risks, housing and services. Public purchasing and material sourcing provide a limited supply-chain tendency, although the proposal is framed around green building markets rather than accounting for external impacts. Global justice or systematic outsourcing responsibility is not evidenced in this window.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Regional Strategy (Project 2) will establish a high-level spatial planning framework for the Thimphu-Paro region."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A successful GIS strategy will facilitate data-informed integration and collaboration between departments and between stakeholders within these departments."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This programme would need to start with a legal definition of affordable housing (beyond the current understanding of housing for civil servants), and a mechanism for identifying and allocating housing to those in need."
+      },
+      {
+        "document_title": "Thimphu Paro Strategic Prospectus",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Revisions to the Tenant Act (or a new Landlord and Tenant Act) should be made to clearly set out the legal relationship between both parties and to give adequate protection for tenants."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Spatial strategy, decision tools, administrative coordination and development regulation dominate the proposed governance approach. Affordable housing allocation and tenant protection constitute a meaningful secondary equity-reform tendency. Both the reforms' implementation and their connection to Doughnut Economics remain unverified here.",
+    "secondary": "Equity reform"
+  }
+}

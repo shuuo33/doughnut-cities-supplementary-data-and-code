@@ -1,0 +1,110 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The post states that the Doughnut was implemented as a control tool three years earlier, suggesting governance use, but this window does not describe a formal mandate, recurring process, or accountable implementation mechanism. International exchange does not itself establish outward responsibility.",
+  "city": "Bad Nauheim",
+  "institutional_depth": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The model of the doughnut economy visualizes this understanding and was implemented three years ago as a control tool."
+      },
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Recently, Bad Nauheim was the first German municipality to host the international gathering of cities and regions working with the donut economy model, organized by the Doughnut Economics Action Lab team."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The window establishes active engagement and reports an implemented tool, supporting at least project-level activity. Project/pilot is a provisional classification: the control-tool claim could support Institutional/governance if its operational and formal status were documented.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the institutional status and operation of the reported control tool. Workshop discussion concerns participating municipalities collectively and cannot establish Bad Nauheim-specific monitoring or decision routines. The normative wording also requires caution: the local statement repeats 'economic', while the explicit planetary-and-human formulation describes the wider framework.",
+  "rq1_framework_use": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The model of the doughnut economy visualizes this understanding and was implemented three years ago as a control tool."
+      },
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "For a more liveable and future-proof Bad Nauheim, we are pursuing a holistic approach to anchoring sustainability in our city by taking into account social, economic and economic fields of action."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The reported implementation as a municipal control tool is the clearest city-specific indication of framework use. A holistic sustainability vision is also explicit. Discussion of making priorities measurable does not establish an operating city monitoring system.",
+    "secondary": "Vision"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "For a more liveable and future-proof Bad Nauheim, we are pursuing a holistic approach to anchoring sustainability in our city by taking into account social, economic and economic fields of action."
+      },
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The model of the doughnut economy visualizes this understanding and was implemented three years ago as a control tool."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The municipal post presents the approach and implemented control tool as city activity. The externally organised gathering demonstrates exchange, but does not establish that external actors introduced the framework locally or jointly govern its implementation.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "For a more liveable and future-proof Bad Nauheim, we are pursuing a holistic approach to anchoring sustainability in our city by taking into account social, economic and economic fields of action."
+      },
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Together with her team at the Doughnut Economics Action Lab, she supports global efforts to bring the holistic understanding of planetary and human well-being into practice."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The post connects the city's holistic approach to a framework explicitly described through planetary and human well-being. Confidence is limited because the explicit pairing concerns the broader framework, and the city-specific sentence repeats 'economic' without explicitly naming ecological limits.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "For a more liveable and future-proof Bad Nauheim, we are pursuing a holistic approach to anchoring sustainability in our city by taking into account social, economic and economic fields of action."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The stated city objective concerns sustainability and liveability within Bad Nauheim. International participation and references to global framework implementation do not establish responsibility for supply chains, external footprints, or global inequalities. This classification applies only to this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The model of the doughnut economy visualizes this understanding and was implemented three years ago as a control tool."
+      },
+      {
+        "document_title": "The Donut for Bad Nauheim's Future - First International Meeting",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Over the course of two days, representatives of cities, academia and consultants from the public sector exchanged views on how data-driven tools in municipalities lead to better decisions."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The reported municipal control tool and the event's emphasis on data-informed decisions point toward strategic governance. The event provides supporting context, while the city-specific tool claim carries the classification. Formal institutional embedding remains uncertain.",
+    "secondary": null
+  }
+}

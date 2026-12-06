@@ -1,0 +1,115 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The supplied text contains Nanaimo City Plan policies, including an explicit Doughnut Economics reference, but is assigned to C27D02, whose registered title concerns Greater Victoria. Coding follows the supplied text; document attribution and formal adoption status require verification. Governance entry is inferred cautiously from policy presentation because this window does not describe the history of Doughnut uptake.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C5.2.6 Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C5.1.8 Endeavour to reflect the land use designations in City Plan in determining the demands and priorities for use of Development Cost Charges (DCCs) funds in capital project planning."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The explicit Doughnut reference appears as a numbered policy within a substantive municipal planning text, supporting policy-level embedding. The surrounding plan connects land-use directions to capital planning. This window does not establish adoption status, delivery of the Doughnut-linked policy, or a Doughnut-specific budget or accountability mechanism.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the mismatch between the C27D02 registry title and the supplied Nanaimo planning text, and confirm the plan's formal status. The window supports strategic policy use but provides limited evidence about the original governance entry route. These classifications apply only to this window.",
+  "rq1_framework_use": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C5.2.6 Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut Economics explicitly informs a municipal policy direction for circular economy development. This is direct evidence of strategic use. Surveys and public engagement references elsewhere in the window do not establish Doughnut-specific participatory or diagnostic use.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.59,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C5.2.6 Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C5.2.3 Nurture strategic partnerships with community, social, sport, recreational, wellness, cultural, and environmental organizations and provide support for collaborative initiatives."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible uptake takes the form of municipal policy direction, making Top-down the best-supported provisional code. Partnerships are encouraged in the same policy area, but the text does not demonstrate joint introduction or development of the Doughnut framework. The historical entry route remains uncertain.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A circular economy that promotes business opportunities towards a net-zero carbon future."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "An inclusive workforce that provides many opportunities for marginalized groups facing social, physical, and equity challenges to participate in training and employment."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Business development targets retention, expansion, and entrepreneurship as pathways to growing a sustainable local economy that respects the environment, helps meet our social needs, and supports thriving businesses throughout the community."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The policy area containing the Doughnut reference combines net-zero circular economy objectives with workforce inclusion, and the adjacent business-development section explicitly brings environmental and social needs together. Ecological emphasis is particularly visible in the direct circular-economy application, warranting a secondary code.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C5.2.6 Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A Prosperous Nanaimo benefits everyone who lives, works, does business in, or receives services in Nanaimo."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The visible application centres on Nanaimo's economy, residents, services, and environment. Circular economy language alone does not establish responsibility for external footprints or supply chains. References to global connections, markets, and tourism do not establish global justice obligations. This finding is limited to the window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "C5.2.6 Support the development of the circular economy in Nanaimo to build on the principles of Doughnut Economics."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Our Conceptual City Structure is our physical growth plan that puts our framework and goals into action."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The explicit Doughnut application is a municipal policy direction situated within integrated planning. The broader text supports coordinated social, ecological, and spatial objectives, but does not demonstrate Doughnut-led community experimentation or social-policy reform sufficient for an additional prototype code.",
+    "secondary": null
+  }
+}

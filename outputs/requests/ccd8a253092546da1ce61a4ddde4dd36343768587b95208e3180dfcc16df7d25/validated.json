@@ -1,0 +1,125 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains an adopted urban development vision that explicitly combines social foundations and planetary boundaries, but it does not name Doughnut Economics or establish that the framework shaped the vision. Strategic use and institutional depth therefore describe the documented policy alignment; explicit institutionalisation of Doughnut Economics remains unverified.",
+  "city": "Amsterdam",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The council adopted the Comprehensive Vision Amsterdam 2050: a humane metropolis on 8 July 2021."
+      },
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This growth will be subject to conditions, because Amsterdam wants to strengthen the social foundations of the city without exceeding the planetary boundaries."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Council adoption establishes a formal strategic setting for the explicit social-foundation and planetary-boundary principle. This supports institutional depth for the documented policy, but does not independently establish formal adoption of Doughnut Economics.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The document explicitly uses social-foundation and planetary-boundary language within an adopted vision, but never names Doughnut Economics. Review is needed to establish whether this constitutes framework uptake. Participatory opportunities are described, but this window does not establish joint development of the framework or its use in participatory exercises.",
+  "rq1_framework_use": {
+    "confidence": 0.72,
+    "evidence": [
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This growth will be subject to conditions, because Amsterdam wants to strengthen the social foundations of the city without exceeding the planetary boundaries. For this reason, growth will be permitted only inside the current city limits."
+      },
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This Comprehensive Vision for 2050 combines a number of spatial planning targets aimed at greenery, living, working, sustainability, and the living environment."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The integrated social and ecological principle directs spatial growth and coordinated planning, supporting a provisional Strategic classification. The window does not explicitly attribute this planning approach to Doughnut Economics.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The council adopted the Comprehensive Vision Amsterdam 2050: a humane metropolis on 8 July 2021."
+      },
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Amsterdam city council will therefore direct developments by means of broad guidelines."
+      },
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We will offer more opportunities for residents – whether individually or in collectives such as cooperatives – to build affordable rental homes, manage services, generate energy, participate in the planning and design of their neighbourhoods, and run local businesses."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The documented entry is council adoption and municipal direction. Opportunities for resident participation qualify this governmental approach, but do not demonstrate collaborative introduction or uptake of Doughnut Economics.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This growth will be subject to conditions, because Amsterdam wants to strengthen the social foundations of the city without exceeding the planetary boundaries."
+      },
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Greening is an ecological necessity, but it must also meet the desires of those who live here."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The policy explicitly holds social foundations and planetary boundaries together and connects ecological measures with residents' needs.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This will allow us to improve the quality of existing neighbourhoods, to make existing buildings more sustainable, and to keep vulnerable landscapes open and unspoiled."
+      },
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Other important aims are to reduce heat stress in the city, and to expand its water absorption capacity."
+      },
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This city-making collaboration also concerns the region and the state, because our mutual dependencies are becoming ever stronger."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The window concentrates on city and regional housing, liveability, mobility, energy and landscapes. Planetary boundaries provide a normative limit, but the text does not connect urban activity to supply-chain impacts or global justice. This classification applies only to the present window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Instead of trying to fulfil separate policy aims resulting from different priorities – first traffic, then work, then energy, and what about liveability and neighbourhood quality? – in the future these ambitions will be brought together."
+      },
+      {
+        "document_title": "Policy: Urban development",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Amsterdam city council will therefore direct developments by means of broad guidelines."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant mechanism is municipal strategy integrating multiple policy objectives and directing development. Housing cooperatives and resident initiatives are meaningful components, but the window does not establish a separate Doughnut-led programme of equity reform or community experimentation.",
+    "secondary": null
+  }
+}

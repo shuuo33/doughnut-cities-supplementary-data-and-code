@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 12/16; document character range [0, 11070).\nDocument ID: C01D07. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Amsterdam\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C01D01 | The Amsterdam City Doughnut a Tool for Transformative Action | B | City Portrait/Report | False | False | high |\n| C01D02 | Implementation Agenda for a Circular Amsterdam 2023-2026 | A | Plan | False | True | low |\n| C01D03 | Here’s why the world’s recovery from COVID-19 could be doughnut shaped | B | Other | False | False | high |\n| C01D04 | Amsterdam Circular 2020-2025 Strategy | A | Strategy | False | True | high |\n| C01D05 | Doughnut Economics within urban climate action: a comparative study between Amsterdam, Copenhagen and Stockholm | D | Other | False | False | high |\n| C01D06 | Circular Economy Programme: Lessons and Recommendations 2020-2021 | A | Plan | False | True | high |\n| C01D07 | Policy: Urban development | A | Policy/Guidance | False | True | medium |\n| C01D08 | City of Amsterdam Voluntary Local Review 2022 | B | Other | False | False | low |\n\nPolicy-text evidence:\nPolicy: Urban development\nTime: July 8, 2021\nProvided by: City of Amsterdam\nAvailabile at: https://www.amsterdam.nl/en/policy/urban-development/#h8fde8a2a-3c95-4927-8f17-79d972bc5898 \n\nThe council adopted the Comprehensive Vision Amsterdam 2050: a humane metropolis on 8 July 2021. This vision replaces the Stuctuurvisie Amsterdam 2040. With the exception of the subjects main green structure and high-rise buildings. The vision describes the desired development based on 5 strategic choices: polycentric development; growth within limits; sustainable and healthy mobility; rigorous greening; and making the city together.\nPolycentric development\nFrom rolling out from the city centre towards a multi-centred, more diverse urban model\nRegional distribution of city services and job opportunities.\nThe distinctive development of Nieuw-West, Zuidoost and Noord.\nTwo fixed links between the banks of the IJ and a regional network of cycle routes.\nThe expansion of high-quality public transport and the metro network, and the development of station districts.\nGrowth within limits\nIncreased urban density through comprehensive, sustainable district development\nSpace for 150,000 new dwellings in complete neighbourhoods.\nThe improved sustainability of existing neighbourhoods and dwellings.\nSpace for clean energy and sustainable initiatives.\nSustainability development of the Port of Amsterdam.\nSustainable and healthy mobility\nThe whole of Amsterdam as a walking and cycling city\nPublic space that invites encounters and exercise.\nMore room for cyclists and pedestrians.\nCars are guests.\nBusy traffic routes (Gooiseweg, Lelylaan, Burg. Roëllstraat) become green avenues lined with buildings.\nRigorous greening\nA healthy, climate-resilient living environment for people and animals\nPublic space is made as green as possible.\nPark development (Oeverlanden, Hondsrugpark, Gaasperdakpark, Zuidasdokpark and NDSM-Oost).\nGreen routes and ecological corridors.\nInvestment in landscape: nature development, circular agriculture, and space for sports and exercise.\nMaking the city together\nGive general direction and make space for initiatives\nEqual (digital) access to information during planning.\nNeighbourhood benefit agreements and local visions.\nA larger role for Amsterdammers in management and development.\nMore scope for residential cooperatives: towards 10% of housing stock in 2040.\nFree space as a fixed planning component.\nMore information on the 5 strategic choices\nPolycentric developmentInklappen\nAmsterdam is out of balance: everything is directed towards a single centre. One of the principal aims of this new Comprehensive Vision is to become a city and a region with more than one urban core. This intervention in the structure of the city can be achieved by turning business areas such as Haven-Stad, Schinkelkwartier and the northern IJ banks into bustling urban districts, and by investing strongly in urban amenities for the existing centres of Nieuw-West, Zuidoost and Noord. Density and quality are key concepts here: more residents and more space for business activities mean more support for shops, cafés and restaurants, and high-profile facilities, such as a theatre overlooking the Sloterplas and a cultural centre at Buikslotermeerplein.\nThis ‘polycentric’ objective also applies to the wider region. The current distribution of employment opportunities and services is skewed against the region, with large transport and commuter flows as a result. The aim is to spread work more evenly, and to improve the urban quality of regional towns such as Almere, Zaandam, Purmerend and Hoofddorp with amenities such as higher education and cultural organizations. Amsterdam and the region will also be integrated more intensely by concentrating new housing and employment opportunities around public transport hubs. We plan to improve mutual transport links, with a metro line to Schiphol and Hoofddorp, a full-circle metro Ring line, and metros, regional trains or express buses to Almere, Zaanstad, Haarlem and Hilversum. New transport hubs will be created around the city, where car commuters can switch to rapid public transport or bicycle.\nGrowth within limitsInklappen\nAmsterdam is aiming to provide at least 150,000 dwellings for 250,000 new residents in 2050 – a continuation of the growth tempo seen in the last 10 years – as well as 200,000 new jobs. This growth will be subject to conditions, because Amsterdam wants to strengthen the social foundations of the city without exceeding the planetary boundaries. For this reason, growth will be permitted only inside the current city limits. This will allow us to improve the quality of existing neighbourhoods, to make existing buildings more sustainable, and to keep vulnerable landscapes open and unspoiled. Growth inside the existing city limits can be achieved by converting light industrial districts into mixed-use areas, such as Schinkelkwartier and the largest example, Haven-Stad. There is also room for growth in the post-war districts of Nieuw-West, Zuidoost and Noord, where smart densification is possible. There is space for high-rise (>70m) living and working space around the larger stations, such as Lelylaan, Zuid, RAI and Sloterdijk. This kind of high-rise development is also appropriate alongside the wide waters of the IJ. In densifying a district, the central principle is to raise the quality of life, with pleasant streets and squares and lots of spaces to meet.\nAt the same time the city will be designed to reuse materials and resources and to meet its power requirements in alternative, more self-reliant ways, such as with district heating, solar power, and wind power. This will further increase the pressure on the little open space that is available, but it is done in the knowledge that living close together in cities is inherently more sustainable because it is more efficient in every way. Scarcity fosters creative solutions, such as taking roof areas into use. In the landscape around the city we will make space for wind turbines.\nSustainable and healthy mobilityInklappen\nIn an ever-denser city we will have to be very careful about how we use scarce open spaces. We need space to build houses, to create green areas and for cyclists and pedestrians. Cars, as heavy users of space, will therefore have to take a step back. The council has a three-fold aim: more space, cleaner air, and active mobility – at no cost to accessibility. Partly thanks to densification, Amsterdammers will soon be only a short walk or cycle ride away from city amenities, including parks, in their own neighbourhoods. Districts and urban centres will be linked by a network of safe cycle routes and public transport links. Busy through-routes for car traffic, such as Lelylaan and Gooiseweg, will be turned into attractive, green avenues that give substantial space to cyclists and public transport, and which are also pleasant residential areas in themselves, with shops, restaurants and other amenities. New connections will be created between city districts, such as two proposed bridges across the IJ, a bridge across the Schinkel, and a cycle bridge across the Amstel. Adjacent municipalities will be brought closer together by promoting clean transport: fast cycle routes and more train, metro and bus connections.\nRigorous greeningInklappen\nHigher urban density will be combined with an expansion of urban greenery. The aim is not just more green, but more importantly better green, with less hard surfacing and more greenery around and on buildings. A rigorous greening programme will add more and better greenery throughout Amsterdam. Streets and squares will be greened, and paving stones will make way for trees and plants. Calming city traffic will help to free up the necessary space. Buildings will include more nature, with greened facades and roofs. This will only be possible if Amsterdammers think along and participate. Greening is an ecological necessity, but it must also meet the desires of those who live here.\nAll the greenery planted in streets, squares and parks – Haven-Stad and the northern bank of the IJ will have their own new parks – will be designed to encourage personal contact, relaxation and recreation. Other important aims are to reduce heat stress in the city, and to expand its water absorption capacity. The same applies to the famous Amsterdamse scheggen, the ‘green wedges’ that protrude into the city, including Waterland. The quality of these landscapes will improve, through a transition to circular agriculture, interventions to counter soil subsidence, and the restoration of biodiversity. Connections between these green wedges and the new urban centres in Nieuw-West, Zuidoost and Noord will be improved, thereby creating attractive residential and recreational areas along the edges of the Amstelscheg, the Amsterdamse Bos, the Bretten and the Noorder IJ-plas. The Tuinen van West are an existing example.\nMaking the city togetherInklappen\nThis Comprehensive Vision for 2050 combines a number of spatial planning targets aimed at greenery, living, working, sustainability, and the living environment. This is exactly how Amsterdam wants to work in the future: cohesively. Instead of trying to fulfil separate policy aims resulting from different priorities – first traffic, then work, then energy, and what about liveability and neighbourhood quality? – in the future these ambitions will be brought together. This is only possible if we are clear on the direction in which we’re going. But at the same time we want to create opportunities and not stifle them. Amsterdam city council will therefore direct developments by means of broad guidelines. The underlying principle here is that the rules should allow not just the usual participants – developers, housing corporations, and so on – but also individual Amsterdammers to get independently involved. We will offer more opportunities for residents – whether individually or in collectives such as cooperatives – to build affordable rental homes, manage services, generate energy, participate in the planning and design of their neighbourhoods, and run local businesses. We are examining the feasibility of a municipal housing fund for cooperatives from which Amsterdammers could borrow in order to finance their plans. Such initiatives can restore a sense of local identity and breathe new life into a neighbourhood. They are nothing new; Amsterdam has a long tradition, from Blijburg city beach to the NDSM wharf, to name just two very different and very successful examples.\nThis city-making collaboration also concerns the region and the state, because our mutual dependencies are becoming ever stronger. A great deal of coordination and alignment at this level has already been achieved, but this is not yet the case at the ‘conurban agglomeration’ scale – the contiguous area comprising Zaanstad, Diemen, Ouder-Amstel, Amstelveen and Amsterdam – even though there is considerable overlap between these areas. Closer cooperation between them is therefore being sought.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}
