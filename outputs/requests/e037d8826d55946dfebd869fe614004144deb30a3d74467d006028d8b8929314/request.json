@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 7/8; document character range [0, 4117).\nDocument ID: C38D06. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Tomelilla\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C38D01 | City Portrait of Tomelilla-Sustainable Development and Quality of Life Progress Report. | A | Monitoring/Progress | False | True | high |\n| C38D02 | Annexes Municipal Portraits 2023 | B | City Portrait/Report | False | False | high |\n| C38D03 | Municipal Portrait 2024: Follow-Up of Sustainable Social Development and Quality of Life (Translated) | B | Monitoring/Progress | True | False | high |\n| C38D04 | Annexes to the Municipal Portrait 2024 (Translated) | B | City Portrait/Report | True | False | high |\n| C38D05 | Sustainability Report 2022 (Translated) | B | City Portrait/Report | True | False | low |\n| C38D06 | The Doughnut Model (Translated) | B | Other | True | False | high |\n| C38D07 | New School Area (Translated) | B | Other | True | False | low |\n\nPolicy-text evidence:\nThe Doughnut Model (Translated)\nTime: November 21, 2025\nOriginal title: Munkmodellen\nOriginal language: Swedish\nProvided by: Tomelilla Municipality\nAvailable at: https://tomelilla.se/byggaboochmiljo/miljoochhallbarhet/hallbarutveckling/munkmodellen.1690.html \n\nTo integrate Agenda 2030 into the municipality’s work, we have chosen to work with the Doughnut Model.\nThe Doughnut Model is a way of visualising the economy. Doughnut Economics is a way of shifting the goal from a linear economy to a society that thrives within ecological boundaries. It gets its name from its circular shape, which resembles a doughnut.\nSince 2021, Tomelilla Municipality has been working in different ways to integrate the Doughnut Model into planning, follow-up, and evaluation. Several cities around the world are exploring the model’s potential as a tool in different parts of sustainability work, including Amsterdam, Copenhagen, and Brussels. In Sweden, Tomelilla is the first municipality to test the model.\nThis work began with a study carried out together with RISE (Research Institutes of Sweden) to examine the conditions for using the Doughnut Model as a tool for visualising and evaluating the municipality’s quality-of-life programme.\nMunicipal Portrait as Sustainability Reporting\nThe study showed that the Doughnut Model can help create an overview of social, ecological, and economic sustainability aspects across the whole municipality, which can make it easier for us to work together to promote a high quality of life in both the short and long term. The 2022 Sustainability Report was a first step toward adapting our follow-up work according to the principles of the Doughnut Model.\nThe 2023 Sustainability Report was developed further, and with the Doughnut Model as a tool, the method for collecting supporting material was revised. The result was Tomelilla’s first municipal portrait, which was published in spring 2024.\nA New School Area Based on the Doughnut Model\nA major school development project is being planned in the area near Österlenhallen and Kastanjeskolan in central Tomelilla. The project is extensive and will continue for several years. The new school is expected to be completed in autumn 2029.\nDuring autumn 2023 and spring 2024, the architecture firms WhenWhen! and Wingårdh’s carried out a needs analysis based on the Doughnut Model—Doughnut Economics—as a tool for taking environmental, economic, and social sustainability into account.\nIn the master plan, which is based on that needs analysis, construction is proposed in line with the Doughnut Model’s principles of environmental, social, and economic sustainability.\nThe four basic pillars of the master plan are:\necological regeneration\nregenerative architecture\ntechnological innovation\nsociety and community\nHow the Doughnut Model Works\nThe Doughnut Model is a new way of visualising the economy. It is named after its doughnut-like circular form. Doughnut Economics is a way of shifting the goal from a linear economy to a society that thrives within ecological boundaries.\nThe model is based on Agenda 2030 and the Stockholm Resilience Centre’s framework on planetary boundaries. A society is considered to be doing well when the twelve social foundations are fulfilled without exceeding the nine ecological boundaries. In the Doughnut Model, this is shown as the green space between the inner and outer ring.\nThe model can be seen as a compass for human well-being, with the goal of meeting everyone’s needs within the limits of the planet’s resources.\n“The Doughnut of social and planetary boundaries”\nCredit: Kate Raworth and Christian Guthier. CC BY-SA 4.0.\nThe model was developed by the British economist Kate Raworth in order to incorporate today’s environmental and public health challenges into economic thinking. Doughnut Economics Action Lab (DEAL) is a digital platform created by Raworth and her team with the goal of turning ideas about the Doughnut Model into action.\nSource cited on the page:\nRaworth, K. (2017), Doughnut Economics: Seven Ways to Think Like a 21st Century Economist. London: Penguin Random House.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

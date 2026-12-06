@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 3/3; document character range [44013, 50519).\nDocument ID: C18D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Hampshire County Council\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C18D01 | Public Document Pack (Hampshire County Council) | C | Other | False | False | low |\n| C18D02 | Public Document Pack (Winchester City Council) | C | Other | False | False | low |\n\nPolicy-text evidence:\nContents\nIntroduction\nA Portrait of Winchester\nDoughnut Economics\nReview of selected Strategies & Plans\nApplying the Doughnut\nFindings, Recommendations & Next Steps\n\nFindings (1)\nThe Doughnut provides a framework to integrate policies and strategies to address the climate emergency\nThe holistic structure of the Doughnut facilitates a balance across environmental and social needs and demands\nDoughnut Economics is being used in many regions and cities around the world aiming for a more hopeful future\nThere are a growing number of cities and regions in the UK and internationally which are currently developing Doughnut strategies, providing opportunities to learn from one another\nThe Doughnut Economics approach is fully open to all with no proprietary rights; support and guidance can be provided by the UK based Doughnut Economics Action Lab (DEAL)\nA Doughnut methodology can be used to create a roadmap for action to guide systemic improvement\nThe policies and strategies currently in place in Winchester can be integrated effectively into a Doughnut-based roadmap\nA city or regional roadmap should be guided by the specific local needs of that area\nOther cities are developing their own roadmaps along similar lines, appropriate to their locality, geography and history\nThere are many ways of 'doing' Doughnut Economics - it must be appropriate and relevant for your place\nIt is important to identify a 'north star' of intent and purpose for the region or city\nThis 'north star' can then be used to guide and align the development of diverse policies, strategies and plans\nIt also provides a 'check back' during the implementation and operational phases\n\nFindings (2)\nCooperation and co-creation are essential to take the community and all stakeholders into a better future together\nThe Doughnut provides a serious yet playful model to structure policy and strategy making as well as engagement with partners, stakeholders and the public\nA Doughnut approach provides a democratic basis of co-creation with opportunities for different parts of the community to come together\nExperiences demonstrate the importance of working together with other authorities, organisations, charities, community groups, businesses, etc\nThe Doughnut is not 'owned' by anyone - the approach needs to be collaborative and transparent\n'Follow the energy': the need to spend time building relationships and trust was hugely emphasised by all cities\nAll cities are highly aware of the lack of diversity and inclusiveness in their initiatives, and have made this a priority as they move forward.\nSuccessful development of a Doughnut approach seems to come from a group of committed individuals working closely with and supported by local organisations and local government\nCreating a holistic approach cannot be done either only top down or bottom up - it needs a 'middle out' approach, integrating the passion and skills of the community\nWorking with existing stakeholder groups and 'other issue' initiatives and programmes is key\nThe benefit of aligning the local Doughnut to local challenges and values is recognised\nIt is importance to identify appropriate funding sources: e.g. shared funding models - collaborative and not aligned with a single authority or agenda.\n\nRecommendations (1)\nOverall\nUse the concept of the Doughnut to bring the impact of the Climate & Biodiversity Emergency alive - for members, officers and the public - and use it as a core framework for Council decision making and communications\nCommunications\nInternal WCC presentation to senior leadership team and elected members to introduce the concept of Doughnut Economics and propose the development of a Winchester Doughnut\nBilateral review of Doughnut approach with the new 10 year Green Economic Strategy to enable and facilitate linkages\nWCC to support a workshop(s) with other local authorities and organisations with a role or an interest in the area of Winchester District to introduce the concept of Doughnut Economics and the development of a Winchester Doughnut\nActions\nCreate a simple check sheet that enables all WCC decisions to be reviewed against the Winchester Doughnut and to assess the absolute impact of the proposed action or inaction and also its relative materiality to the overall vision for Winchester District\nWCC workshop to define a detailed vision of what Winchester 2040 could look like - and what we want it to look like - based on all the relevant inputs - policies, strategies, surveys, consultations etc that have taken place\nCompile and agree a set of appropriate indicators for Winchester to measure each of the dimensions of the Winchester Doughnut - the social foundations and the planetary boundaries\nCreate a dashboard for WCC to communicate the impact of all proposed and actual decisions on the dimensions of the Winchester Doughnut\n\nRecommendations (2)\nDevelopment\nDevelop the dashboard into an assessment tool to enable WCC to model the impact of all policies and initiatives for their overall impact on the local area\nProduce a Change Management Plan to support effective and compassionate change across Winchester District in line with the needs of the region and its people\nSupport the establishment of a District Doughnut Citizens' Assembly - as a cross-community panel for the climate emergency and social emergency - to lead on the development of multi-lateral and inclusive Doughnut for Winchester District as a beacon of progress, fairness and hope across the south of England\nDefine a holistic vision for Winchester District (beyond the Climate & Biodiversity Emergency and outside of party politics). Consider aligning this vision with the 7th generation principle (the Children's Fire) or the principles of the Well-Being of Future Generations Act (Wales)\n\nNext steps\nWinchester City Council, Wessex Green Hub, Winchester Action on Climate Change and others working collaboratively to create a flourishing environment for all, based on the principles of the Doughnut, through:\nCo-creating projects which moves us all towards zero-carbon\nConvening and facilitating workshops and forums\nManifesting and following the energy\nUsing the power of place and connections to create and unlock\nTelling stories to share good practice\nCreating a strong network of individuals who can hold the space, weave the threads of this work and craft the stories to create the more beautiful world our hearts know is possible*\nMaking Winchester a place in which everyone thrives\nSource: * Eisenstein, C. (2013)\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

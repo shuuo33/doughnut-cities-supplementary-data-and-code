@@ -1,0 +1,115 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Cornwall",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We are already using the wheel for all Cabinet decisions. We will be using it for other Council decisions soon."
+      },
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Completed wheels, like the one below, are used in reports to explain the effect of a project to help our Cabinet Members when making decisions."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text reports current use across all Cabinet decisions and inclusion of completed wheels in decision reports. This supports embedding in an accountable decision mechanism, while extension to other Council decisions remains prospective. The classification is limited to the practice reported in this window.",
+    "secondary": null
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The wheel helps to show us how projects and decisions will affect the environment and people. If the wheel shows that the project will have a bad effect on the climate or people, we can redesign it. We are already using the wheel for all Cabinet decisions."
+      },
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "By looking at a set of completed wheels we can see how we are changing and improving the services we provide. The completed wheels also let us know how close the Council is to becoming a carbon neutral council."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant use is a decision tool that informs Cabinet choices and project redesign. Monitoring is a meaningful secondary tendency because completed wheels are also used collectively to assess service improvement and progress toward council carbon neutrality; a separate recurring reporting system is not established here.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We have introduced a new tool to help us make decisions that combat climate change and do not disadvantage the people of Cornwall."
+      },
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The decision-making wheel is introducing a new way of thinking for the Council."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The account presents uptake through Council administration and Cabinet decision-making. It does not establish the tool's wider origins or any additional governance-entry pathway in this window.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We also have a duty to consider social justice and make sure that Cornwall’s residents are not worse off. In looking after the environment, we need to make sure that we do not disadvantage anyone."
+      },
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The wheel has two parts: The inner wheel focuses on social and economic issues like wealth and homes. The outer wheel focuses on environmental issues like greenhouse gas emissions and biodiversity."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The wheel explicitly combines social and economic needs with environmental impacts, and frames climate action as subject to social-justice considerations. Although carbon neutrality motivates its introduction, the stated decision criteria deliberately integrate both dimensions.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We are working to become a carbon neutral council and combat climate change, making changes to how we work to reduce the greenhouse gases and carbon emissions that we produce."
+      },
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This is far outweighed by the huge health benefits and enjoyments of the local environment that will be gained by residents and visitors."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The substantive discussion centres on council emissions, Cornwall residents, and local project impacts. Environmental indicator names alone do not establish supply-chain analysis or global responsibility. This describes the focus of this window and does not imply that outward responsibility is absent elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We are already using the wheel for all Cabinet decisions."
+      },
+      {
+        "document_title": "Cornwall Decision-Making Wheel",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Completed wheels, like the one below, are used in reports to explain the effect of a project to help our Cabinet Members when making decisions."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Doughnut Economics primarily advances a Council decision tool, integrating impact assessment into Cabinet reports and supporting assessment of progress. Social justice is an explicit criterion, but this window does not demonstrate a distinct programme of equity reform warranting a secondary prototype.",
+    "secondary": null
+  }
+}

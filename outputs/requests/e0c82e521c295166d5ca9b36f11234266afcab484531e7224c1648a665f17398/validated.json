@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Five reports attribute Nanaimo City Plan content to a Greater Victoria document. Authoritative monitoring evidence supports institutional use, but explicit Doughnut attribution needs verification.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City is sharing performance indicators and data that could provide meaningful, holistic insights on progress towards achieving City Plan goals."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Authoritative municipal monitoring establishes institutional embedding. Misattributed planning excerpts corroborate implementation mechanisms provisionally; binding budget rules and comprehensive accountability remain unestablished.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify C27D02 provenance, explicit Doughnut linkage, adoption history, and C27D03 dates. Collaborative and equity tendencies derive from planning excerpts with unresolved attribution.",
+  "rq1_framework_use": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Gain an impression of the status of the Key Indicators through the Nanaimo Monitoring Bar - our annual data portrait."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "Authoritative annual indicators establish monitoring; planning excerpts support strategic coordination secondarily. Overshoot and shortfall assessment adds diagnostic use. Window-level missing links do not establish city-wide absence.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City is sharing performance indicators and data that could provide meaningful, holistic insights on progress towards achieving City Plan goals."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal publication and formal planning establish government-led uptake. Community involvement supports a provisional collaborative implementation tendency; original introduction and joint Doughnut adoption remain unresolved.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The aim is to stay in the centre of the 'sweet spot' where we are meeting our social needs while living within our ecological ceiling."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit simultaneous social and ecological objectives outweigh section-specific emphases. Environmental protection supplies an ecological secondary tendency; housing, accessibility, and equity remain substantive.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Key Indicators will tell us how the City is doing at a high-level and how close or how far we are to our end goals."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Across supplied reports, operational responsibilities concern municipal and regional conditions. Planetary aspirations, industrial circularity, and regional connections do not establish external-footprint or global-justice accountability.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City is sharing performance indicators and data that could provide meaningful, holistic insights on progress towards achieving City Plan goals."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Formal monitoring and coordinated planning dominate. Rental protections and marginalized residents’ service access support provisional equity reform secondarily, subject to source attribution and framework-link verification.",
+    "secondary": "Equity reform"
+  }
+}

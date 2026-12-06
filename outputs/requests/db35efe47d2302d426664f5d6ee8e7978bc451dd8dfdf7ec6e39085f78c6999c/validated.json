@@ -1,0 +1,85 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C13D07] Budget 2026",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Mesures Plan de transition écologique et sociale (PTES)\n100'000.00"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The explicitly Doughnut-based municipal framework, action agenda, study credit and implementation funding establish institutional embedding. Youth consultation remains project-level; completed recurring monitoring is unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C’est ce modèle, adapté aux spécificités de la Commune, qui a servi de base pour l’élaboration du PTES."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut structures municipal strategy and measures. Completed portraits establish diagnostic use; consultations add participation, while regular indicator monitoring is planned rather than demonstrated through repeated assessments.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C13D09] Plan de transition écologique et sociale — Synthèse du rapport technique — Épalinges, agissons ensemble pour demain !",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "sur demande du Conseil communal"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council initiation and municipal leadership dominate. Residents, associations, youth, businesses and Bio-Éco contribute collaboratively; expert assistance does not establish external introduction or shared decision authority.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Le respect de ces limites planétaires et la satisfaction des besoins sociaux forment les deux piliers indissociables de l’approche “Donut”."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The authoritative framework explicitly integrates ecological limits and social needs. Ecological emphasis in budget and business excerpts reflects narrower activities, while youth proposals reinforce social inclusion.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Les émissions indirectes, liées aux activités de la zone mais produites en dehors de ses limites (achat d’une télévision, d’habits ou de nourriture par exemple)."
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Consumption accounting explicitly includes external emissions. Local amenities, businesses and wellbeing remain substantial; global social justice obligations are insufficiently developed for Global responsibility.",
+    "secondary": "Local inward focus"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Le PTES est un document cadre pour la Commune."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal coordination, targets, measures and funding dominate. Youth participation adds community experimentation tendencies, but proposed citizen projects do not establish a distinct implemented community prototype.",
+    "secondary": null
+  }
+}

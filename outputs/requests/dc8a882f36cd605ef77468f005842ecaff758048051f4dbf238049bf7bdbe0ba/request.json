@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 1/3; document character range [0, 10568).\nDocument ID: C19D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Ipoh\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C19D01 | Ipoh Doughnut Economics in Bahasa (Translated) | B | Other | True | False | high |\n| C19D02 | Ipoh Doughnut Economy - A City Portrait in Action | B | City Portrait/Report | False | False | high |\n\nPolicy-text evidence:\nIpoh\nIpoh Doughnut Economics in Bahasa (Translated)\nTime: \nOriginal title: Ipoh Menuju Bandar Ekonomi Donat 2027\nOriginal language: Malay\nProvided by: Ipoh City Council\nAvailable at: https://www.mbi.gov.my/en/sumber/ipoh-bandar-ekonomi-donat \nType: Report (Ipoh city council)\n\nRESILIENT CITIES: RESPONDING TO CLIMATE CHAGNE CHALLENGES IN ENVIRONMENT\nIPOH MENUJU BANDAR EKONOMI DONAT 2027\n\nA city with an identity. \"Ipoh, Bandar Donat\" unites all old and present identities into one vision.\nSource: Sunway Centre for Planetary Health\nA city for all generations. An \"Affordable City\" where the young grow rapidly, and the elderly get good care.\nIn line with the plan. Perak State Structure 2040, Core 2:\nRSA 13 Reduce migration out of the city.\nRSA 14 Providing inclusive and affordable housing for retirees\nRSA 15 Improve the marketability of the workforce\nA city that takes the lead. Be the first city in Asia to adopt the model. Donuts inspire other cities towards sustainability.\nThe Ipoh Local Plan 2020 and Perak State Structure Plan 2040 have been adapted for sustainable development.\nThe Donat Economic Model is able to harness the strengths of Ipoh, helping the city to operate more effectively and internationally.\n\nIpoh remains green and environmentally friendly, with 60% of its land preserved as green areas.\nIpoh City Council is committed to maintaining ecological standards by preserving our green spaces and transforming vacant land into an eco-tourism area, thereby reducing impact on the environment.\n\nPreservation and restoration of the area green\n\"The Ipoh City Council (MBI) shows a high commitment in efforts to increase the green area of the city while sticking firmly to the principles of the Donut Economy model. MBI is determined to create a sustainable environment that ensures ecological balance and community well-being.\"\n\nDONAT IPOH'S ECONOMY AS A STEP TOWARDS A HUMAN-BASED RESISTANT CITY.\nIn April 2020, Amsterdam announced the use of this model to repair the post-COVID-19 economy through urban economic planning.\nMaking IPOH the FIRST city in Malaysia and the Asian region to use this model.\n\nIn June 2022, the Donut Economy (DE) was chosen as Main Project 15 in the Perak Prosperity Plan 2030, with Ipoh as the pioneer city—the first in Malaysia and in Southeast Asia.\n\nDevelopment of the Donut Economy in Perak's Prosperity Plan 2030\nJune 2022\nThe Donut Economy (DE) was selected as Main Project 15 in the Perak Prosperity Plan 2030, with Ipoh as the pioneer city—the first in Malaysia and in Southeast Asia.\nOrganisational Structure Development March 2023\nSunway University was awarded a grant by the Hasanah Foundation to document and build capacity towards implementing the Donut Economy model in Ipoh.\nMay 2023\nEstablishment of the Ipoh Donut Economy Center (IDEC) led by Tpr. Dr. Zulqarnain Mohamad\nInitial meeting between MBI, IDR, and SCPH.\nSeries of capacity-sharing workshops August 2023 A series of workshops funded by the Hasanah Foundation were jointly organized by SCPH, MBI, and IDR.\n7 workshops/sharing sessions\n3 coaching sessions\n2 steering committee meetings\n1 baseline study\n3 external meetings\nDevelopment of Ipoh Doughnut City Portrait in Action 2024-2030 March - June 2024\nInitial draft preparation\nMay 2024\nFirst syndication with MBI\nImplementation of the Action Plan theme and main demonstrator projects, along with timelines\nTechnical Focus Group Discussion (FGD)\nImplementation of indicators\nDecember 2024\nImplementation and Launch of Ipoh Donut Economy City 2027\nScaling up to Greater Kinta\n\nChanging the narrative of Ipoh from a tin mining industry to a regenerative economy.\n\nSOCIAL BASIC INDICATOR\nFOOD\nAccess to food\nRahmah Sale or Rahmah Sale Program\nAIR\nWater service coverage\nSanitation service coverage\nENERGY\nEnergy service coverage\nRenewable Energy\nHOUSING\nHouses can afford to belong\nHEALTH\nHealth Access\nRisk Management\nCommunity-Based Disasters\nMOBILITY\nMobility Access to the Public Transport Service Network\nCONNECTION\nInternet Service Coverage\nCULTURE & CREATIVITY\nCreative Community Program\nSECURITY & JUSTICE\nCriminal case\nINCLUSIVITY\nCycle\nUniversal Design Principles\nEDUCATION\nPercentage of people attending school\nSkills Improvement Workshop\nTOURISM\nArrival of tourists\nWORK\nPercentage of employees\nINCOME\nCommunity income\nSource: Sunway Centre for Planetary Health\n\nEcological Indicators\nBiodiversity\nSpecies Diversity\nTerrestrial Flora\nMarine Flora\nFreshwater Flora\nTerrestrial Fauna\nMarine Fauna\nFreshwater Fauna\nQuality of the Environment\nQuality of Surface Water\nQuality of Groundwater\nAir Quality\nSoil Quality\nLand Use\nUrban Development\nAgricultural Land Use\nForestry\nNatural Resources\nLand Use Changes\nGeohazards\nFood Security\nCropland\nLivestock Farming\nMarine Fisheries\nFreshwater Fisheries\nClimate Change Mitigation\nGreenhouse Gas Emissions\nCarbon Capture & Storage\nCarbon Sequestration\n\nSustainable Development Goal number 17 illustrates the principle that sustainable development is a joint effort that requires coordinated cooperation across all sectors of society. By strengthening partnerships and improving the means of implementation, the world can move forward towards achieving the Sustainable Development Goals, ensuring a better and sustainable future for all.\n\nMain Themes\nRegeneration\nProjects that focus on restoring systems designed to repair, maintain, and nourish all sectors of the environment to ensure their health, thereby also strengthening community resilience. By promoting social cohesion, these projects encourage the development of a more sustainable environment.\n\nPlanetary Health\nProjects that focus on human and planetary health to achieve ecological balance. With cooperation in all sectors, these initiatives aim to increase resilience and promote harmony. In addition to strengthening relationships and resilience in all sectors, these projects also aim to create an ecosystem that is healthy for the community.\n\nCommunity Empowerment\nProjects that focus on identifying Ipoh's identity and promoting social cohesion through food and creative industries to increase community resilience and reduce inequality. By preserving rich cultural traditions and expressing them through art, these projects aim to increase awareness and appreciation of Ipoh's unique identity, thereby strengthening the local economy and improving people's livelihoods.\n\nRegeneration - Green Spaces\nGreen spaces, including forests located at the foot of hills and iconic Ipoh rock formations, have always been ecological destinations that reflect the principles of the Donut Economy. In the past, these areas were part of the mining industry in Ipoh, which contributed to the local economy until the 1970s. However, these activities have stopped, and the areas have been abandoned, becoming a burden on the community.\nThis green space initiative aims to restore all degraded areas, while preserving and increasing biodiversity. The development of these areas will create economic opportunities in line with the sector's development, providing added value to the existing ones.\n\nRegeneration - UTC Best Market Ipoh\nThe Central Market in Ipoh, also known as Pasar Besar Ipoh, has been transformed into Ipoh Central Market, an iconic project under the UTC Perak regeneration initiative. This project aims to transform the old market into a modern public space that retains its historical charm, enhancing the local community's livelihood. By incorporating modern technology such as solar panels for electricity and rainwater harvesting systems, the market is equipped with sustainable features.\nUnder the concept of the National Food Security Agency, the market provides inclusive and accessible facilities for all community members. It is also equipped with advanced technology, including an AI-based traffic management system to improve operational efficiency. With a focus on energy efficiency and water conservation, this project aims to minimize environmental impact while promoting sustainable development and improving the quality of food supply in Ipoh.\n\nRegeneration - Karst Landscape Conservation\nA conservation project that utilizes the potential of limestone hills, which are identified as important for reducing and capturing carbon, has been established to increase carbon absorption in Ipoh, in line with the Ipoh Carbon Neutral City Council's efforts. Ipoh is surrounded by limestone hills, which offer a unique opportunity to create a green initiative. The Ipoh City Council (MBI) is committed to implementing carbon capture initiatives to increase carbon absorption effectively. This initiative encourages the Ipoh committee to declare Ipoh a Carbon Neutral City, while also creating a landscape that is beneficial for the environment.\n\nPlanetary Health - Community-Based Risk Assessment and Preparedness Strategy\nCommunity-Based Risk Assessment (CBDRM)\nObjective: To enhance coordination between MBI and communities exposed to risks through effective CBDRM.\n- Ecological Impact: Improves the quality and management of the environment while minimizing industrial pollution from key sectors.\n- Social Impact: Reduces community vulnerability, strengthens infrastructure, and provides cost savings, resulting in a safer and more resilient community.\n\nRisk Preparedness Strategy\nObjective: To strengthen policies and guidelines for the establishment of Small and Medium Enterprises (PKS) to be more resilient and in line with comprehensive risk management strategies by MBI.\n- Ecological Impact: Promotes sustainable risk management practices and reduces environmental degradation from disaster impacts.\n- Social Impact: Develops inclusive policies that consider PKS, promoting a more distributed economy in Ipoh. This provides more opportunities for PKS, increases their capacity, and contributes to a safer and healthier community.\n\nCommunity Empowerment - Ipoh Food Trails and Ipoh Music Trails\nThis initiative aligns with Ipoh's vision to enhance creative potential while embedding the principles of the Donut Economy into the community. By integrating local food identity, this initiative also provides opportunities for development that benefit the ecological and social environment. One of the main components of this vision is the Ipoh Food Trails project, which showcases local culinary culture and promotes the use of local ingredients.\nFurthermore, the designation of Ipoh as a UNESCO Music City has enriched its music and creative scene. Together, these projects form a band committee to boost the economic vitality with creativity and innovation.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

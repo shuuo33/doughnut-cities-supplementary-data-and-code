@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The reports establish active municipal planning, diagnostics and consultation. Strategic implementation remains prospective; the registry alone cannot establish subsequent adoption or institutional embedding.",
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C13D04] Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "L’élaboration de ce plan a démarré en juin 2024 et devrait se conclure à l’automne 2025."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The authoritative management report confirms ongoing preparation. Completed consultations strengthen project depth, while proposed funding, governance tools and future council consideration do not establish institutional embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify subsequent adoption, funded implementation and operational monitoring. All five supplied reports were integrated; registry entries C13D06–C13D14 provide no substantive evidence here.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C13D04] Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Une fois terminé, le PTES constituera l’axe d’action stratégique et opérationnel de la commune dans le domaine de l’action écologique et sociale."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut structures municipal strategy preparation, supported by completed diagnostics. Consultations establish substantial participatory use; monitoring tools remain proposed rather than operational.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C13D05] Le Palinzard — N° 225 — Juin 2025",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "des choix, des adaptations et des priorisations seront effectués par la Municipalité, sous réserve des compétences du Conseil communal."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal initiation, direction and validation dominate. Association workshops, resident input and expert support establish collaboration, without shared decision authority or evidence of externally originated uptake.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C13D04] Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "qui lie les notions de limites planétaires et de droits sociaux pour établir un espace sûr et juste pour l’humanité."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Authoritative framing explicitly integrates planetary limits and social rights. Climate origins retain ecological emphasis, while consultation priorities substantively strengthen wellbeing, inclusion, affordability and accessibility.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C13D01] Réponse à la motion « Pour un plan climat à Épalinges » — Demande d’un crédit d’études pour l’élaboration d’un plan de transition écologique et sociale",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Les émissions indirectes générées par la commune d’Épalinges mais produites en dehors du territoire représentent 75% des émissions totales"
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Quantified external emissions establish supply-chain responsibility. Survey preferences add international solidarity, global awareness and development assistance; these express aspirations, while local consultation topics do not negate outward scope.",
+    "secondary": "Global responsibility"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C13D04] Rapport de gestion 2024 de la Municipalité d’Épalinges",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Suivra la priorisation des actions et la rédaction du rapport final."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal strategy and action prioritisation dominate. Civic workshops and proposals support community experimentation; equity aspirations remain consultation inputs rather than demonstrated social-policy reform.",
+    "secondary": "Community experimental"
+  }
+}

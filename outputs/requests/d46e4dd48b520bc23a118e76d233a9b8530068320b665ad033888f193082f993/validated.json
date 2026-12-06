@@ -1,0 +1,109 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window provides substantive evidence of regional transition strategy and implementation measures, but contains no explicit reference to Doughnut Economics. Governance and policy-orientation codes describe the strategy excerpt; their attribution to Doughnut uptake remains unconfirmed.",
+  "city": "Brussels Capital Region",
+  "institutional_depth": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In December 2021, the resources of Brusoc SA were strengthened via a 15 million euro recapitalization."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This financial support, which was put in place in 2021 as part of the Cairgo Bike project, will be perpetuated through Brussels Economy and Employment premiums."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The regional transition agenda includes actual financing commitments and integration of support into recurring regional instruments. Other measures remain proposals, studies, or pilots. These excerpts establish institutional depth for the transition agenda, but do not independently establish institutionalisation of Doughnut Economics.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "No explicit Doughnut reference appears in this window. RQ1 cannot be established, and the remaining codes require review before being interpreted as characteristics of Doughnut-specific governance. The absence of an explicit link here does not establish its absence elsewhere in the corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.15,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The excerpt contains strategy, monitoring, consultation, and implementation measures, but does not explicitly connect any of them to Doughnut Economics. Their presence alone cannot establish a mode of framework use.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.68,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The regional Government has thus expressed its desire, through its General Policy Statement 2019-2024 and the Go4Brussels 2030 regional strategy, to make adaptations, notably to the industrial plan approved by the government in 2019 in order to align its support policy in favor of productive activities with the expressed economic transition objectives and ambitions."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To create synergies and collaboration, it will also be necessary to formalize proactive exchange spaces between clusters/professional federations and public authorities to co-construct visions and plans, for example through sectoral agreements."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Government direction and regional administrative delivery dominate the transition measures. Joint construction of sectoral visions with professional actors provides a meaningful collaborative tendency, although this passage describes intended arrangements. The original entry route of Doughnut Economics is not established.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Climatic, environmental, and social challenges dictate an in-depth review of our production processes taken as a whole."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Brussels will have become a \"Productive Region\", decarbonized, circular, regenerative, and resilient that meets the needs, today and tomorrow, of the city and its inhabitants."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "ESD 16: Direct public procurement towards SDEs In order to activate demand for social entrepreneurship offerings, it is important to direct public procurement by incorporating social clauses into it, allowing to favor solutions generating a positive impact for society."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The excerpt explicitly combines social needs and social enterprise with decarbonisation, circularity, and environmental objectives. The production, logistics, and materials sections give ecological concerns additional prominence.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Economic actors do not necessarily have the possibility of sourcing locally for all the raw materials they need. To reduce direct and indirect environmental impacts and strengthen business productivity, it is important that economic actors select raw materials with high environmental quality."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The need to strengthen the resilience and transition of the Brussels economy is evidently more pressing than ever, as demonstrated again by the crisis linked to the Covid-19 pandemic, which highlighted the fragility of our global economic system and our supply chains as soon as the context becomes uncertain."
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "The text recognises non-local sourcing, indirect environmental impacts, and supply-chain dependencies. Local employment, production, resilience, and pollution remain substantial priorities. References to global economic fragility do not establish global justice, external labour responsibility, or systematic outsourcing accountability.",
+    "secondary": "Local inward focus"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "PROD 1: Consolidate monitoring tools The objective is to consolidate certain monitoring tools such as the Observatory of productive activities or Inventimmo based on indicators that allow adequate monitoring of industrial interactions."
+      },
+      {
+        "document_title": "Shifting Economy: Regional Strategy for Economic Transition 2022 - 2030 of Brussels Capital Region",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Axis 4: Productive Regulation This axis aims to adapt the legal, fiscal, financial, urban planning, and environmental regulatory frameworks surrounding Brussels urban production in order to maintain, support, and stimulate it."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Monitoring tools, regulatory adaptation, financing, and coordinated regional implementation dominate the governance architecture in this window. Social enterprise and civic experimentation are meaningful components, but do not establish a second dominant prototype. Attribution of this strategic architecture to Doughnut Economics remains provisional.",
+    "secondary": null
+  }
+}

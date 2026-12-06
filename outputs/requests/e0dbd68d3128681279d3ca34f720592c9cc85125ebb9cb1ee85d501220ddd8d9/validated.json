@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Cornwall",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "Both supplied reports support institutional embedding through complementary mechanisms. The C10D06 report describes cabinet-level decision assessment, replacement of an existing impact-assessment system, and assigned project-manager responsibilities. The higher-authority C10D07 report describes formal plan reporting, a Doughnut dashboard, designated strategic convenors, and corrective-action responsibilities. Implementation remains qualified: the decision wheel was reportedly applied too late in some project planning, and the refreshed dashboard included baseline measures rather than established progress series. These qualifications limit claims about implementation consistency and demonstrated results, without overturning the institutional classification.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Both supplied reports were integrated, with the formal annual review C10D07 given greater authority for the refreshed plan and monitoring arrangements. Original source texts were not supplied, so none of the reported quotations could be checked for verbatim, contiguous occurrence in those sources. All evidence entries have therefore been omitted under the requested quotation rule; rationales summarize the supplied reports provisionally. Registry entries C10D01–C10D05 provide document metadata but no substantive source text or coding reports from which additional findings can be established. Researcher review should verify quotations and check whether those documents alter the governance-entry or outward-responsibility classifications.",
+  "rq1_framework_use": {
+    "confidence": 0.89,
+    "evidence": [],
+    "primary": "Strategic",
+    "rationale": "The C10D06 report presents the Doughnut as a council decision tool for project and policy design. The higher-authority C10D07 report establishes an additional monitoring application through headline indicators, a Power BI dashboard, and annual reporting linked to strategic convenors. Strategic use best captures the overarching connection between decision assessment, formal planning, coordination, and corrective action; Monitoring is a substantial secondary use. Diagnostic use is also reported through identifying impacts, evidence gaps, mitigation needs, and current outcome shortfalls. The 2023 monitoring application includes baseline-setting and should not be treated as proof of a long-running dashboard or demonstrated progress.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.84,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "The C10D06 report locates the decision wheel's uptake in council priorities, cabinet decisions, internal staff systems, and administrative responsibilities, supporting Top-down as the primary entry route. The higher-authority C10D07 report establishes meaningful collaboration in the later plan refresh and delivery arrangements, including public and civic partners jointly revising aims and metrics and delivering workstreams. Collaborative is therefore a substantive secondary tendency. These accounts concern different institutional settings and stages rather than directly contradictory origin claims; neither establishes the complete historical introduction process.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "The reports converge on explicit integration of social and ecological concerns. C10D06 describes climate change and social justice within the same decision process, while the higher-authority C10D07 report links social foundations and planetary boundaries through the plan's objectives and dashboard. The climate-emergency impetus and substantial social-policy commitments are compatible with this integrative orientation and do not justify replacing it with a single-sided primary code.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.73,
+    "evidence": [],
+    "primary": "Local inward focus",
+    "rationale": "The C10D07 report provides affirmative support for a predominantly Cornwall-focused assessment of residents, services, the economy, the environment, and territorial emissions. C10D06 leaves geographical reach undetermined; that silence is not evidence against outward responsibility. Across the supplied substantive reports, no verified basis establishes supply-chain extension or explicit global responsibility. Local inward focus is therefore provisional and describes the documented emphasis, without asserting that outward responsibility is absent from Cornwall's wider practice or from the registry documents whose substantive contents were not supplied.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.92,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "Both reports identify institutional decision tools, policy coordination, monitoring, and corrective action as the principal governance contribution. The higher-authority C10D07 report additionally describes cost-of-living coordination, housing security, income support, and living-wage commitments, supporting Equity reform as a secondary tendency within plan delivery. These social-policy activities do not establish that the Doughnut caused the reforms. Partnership participation supports collaborative delivery but does not establish community experimentation as the dominant prototype.",
+    "secondary": "Equity reform"
+  }
+}

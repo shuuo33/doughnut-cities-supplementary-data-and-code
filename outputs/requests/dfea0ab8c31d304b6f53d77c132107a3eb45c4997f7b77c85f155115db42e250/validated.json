@@ -1,0 +1,130 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": true,
+  "boundary_case_note": "The Doughnut-based Monitor explicitly anticipates social impacts, but describes them as an eventual extension. Current monitoring and most implementation evidence emphasise ecological impacts. Institutional mechanisms are present, alongside explicit evidence that procurement policy is not consistently implemented. These classifications apply only to this window.",
+  "city": "Amsterdam",
+  "institutional_depth": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In early 2022, the Amsterdam Circular Monitor was delivered in the form of a publicly accessible dashboard on the website www.onderzoek.amsterdam.nl."
+      },
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The City of Amsterdam has set the target for all its procurement to be circular by 2025. To achieve this, circularity must be embedded in the organisation. The municipal Sustainable Commissioning and Procurement Team contributes to this by advising colleagues on procurement processes."
+      },
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The team's first insights show that circular procurement is regularly discussed, but often not implemented in practice. As yet there seems to be a lack of clarity about what circularity actually means for a procurement process. Too often buyers and clients are able to deviate from agreed policy without facing any consequences."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The explicitly Doughnut-based Monitor has become a public municipal dashboard supporting policy priorities. Procurement targets and a dedicated advisory team provide further institutional context. This supports institutional depth without implying consistent enforcement, comprehensive social monitoring, or successful implementation across the organisation.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Monitor is based on Kate Raworth's Doughnut model, which means that in addition to analysing the circular economy in Amsterdam, it also considers the environmental (and ultimately social) impact of Amsterdam's use of materials."
+      },
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Thanks to the Monitor, policymakers are better equipped to make strategic choices in the circular transition. The insights make it possible to set priorities in circular policy based on data."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "The clearest explicit application of Doughnut Economics is a material-flow and environmental-impact monitoring system, delivered as a dashboard. Its stated use in setting policy priorities supports Strategic as a meaningful secondary tendency.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To direct the circular transition more accurately, it is essential that we increase our understanding of the city's use of materials. To achieve this, the City has developed the Amsterdam Circular Monitor."
+      },
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Monitor was developed by the Research and Statistics departments and the Chief Technology Office in cooperation with partners including TNO, GeoFluxus and Statistics Netherlands."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal departments lead development and policy application of the Doughnut-based Monitor. Named expert and statistical partners participate in its development, supporting a secondary Collaborative code. This window establishes the institutional route shown here, rather than the historical origin of Amsterdam's adoption.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In addition to measuring CO2 emissions, the Monitor looks at issues such as biodiversity, water pollution and land reclamation."
+      },
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Monitor is based on Kate Raworth's Doughnut model, which means that in addition to analysing the circular economy in Amsterdam, it also considers the environmental (and ultimately social) impact of Amsterdam's use of materials."
+      },
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The proceeds - almost €9,000 - were used for a social purpose: they were donated to the Amsterdam Youth Fund for Sport, which makes contributions to enable children from low-income families to participate in sport."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Material reduction, emissions and wider environmental impacts dominate the operational framework. The window retains social benefits and an intention to incorporate social impacts, but the latter is explicitly prospective. These do not establish a sufficiently developed balanced-integrative orientation for a secondary code.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Amsterdam's total material use amounts to 73.4 billion kg, of which 18.5 billion kg is consumed in the city itself;"
+      },
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "CO2 emissions related to materials are responsible for between 70% and 90% of Amsterdam's total emissions;"
+      },
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Consequently, the focus is now on value chain collaboration, with each hotel working within its own network of suppliers, drawing on pooled knowledge from the lead group."
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "The Monitor accounts for material-related environmental impacts and distinguishes total material flows from consumption within the city. Supplier collaboration provides additional evidence of responsibility extending through value chains. The window does not substantiate an explicit global-justice or global-inequality orientation.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Thanks to the Monitor, policymakers are better equipped to make strategic choices in the circular transition. The insights make it possible to set priorities in circular policy based on data."
+      },
+      {
+        "document_title": "Circular Economy Programme: Lessons and Recommendations 2020-2021",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The focus now lies on gaining further insight into specific material flows so that policymakers and market operators can ultimately make concrete market interventions."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The explicit Doughnut application advances municipal monitoring, policy prioritisation and intended market interventions. Collaborative pilots are substantial within the wider circular programme, but this window does not establish community experimentation, equity reform or global responsibility as an additional dominant purpose of Doughnut use.",
+    "secondary": null
+  }
+}

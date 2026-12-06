@@ -1,0 +1,104 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents municipal climate planning, scenario analysis, recommendations, and proposed indicators, but contains no explicit reference to Doughnut Economics. Contextual governance characteristics can be coded provisionally; Doughnut-specific use and institutionalisation cannot be established from this window.",
+  "city": "Bad Nauheim",
+  "institutional_depth": {
+    "confidence": 0.53,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Following a possible decision for one of the aforementioned scenarios, appropriate preparations must be made or prerequisites established before implementation."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Table 11 and Table 12 show the respective target value development for the two scenarios \"Climate Protection Act-compliant\" and \"Climate-neutral by 2035\". These interim goals can serve to review compliance with the implementation path."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Provisionally codes the scenario-development and planning exercise documented here. Proposed implementation paths and indicators indicate movement toward governance mechanisms, but conditional language leaves scenario adoption and operational monitoring unresolved. No institutionalisation of Doughnut Economics is demonstrated.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window does not establish a connection between the climate concept and Doughnut Economics. Review is required before treating the contextual codes as characteristics of Doughnut uptake. Adoption of the scenarios, implementation recommendations, and monitoring arrangements also remains unverified within this window.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "No excerpt explicitly identifies Doughnut Economics or establishes its use in the climate concept. Strategic planning, diagnostics, and proposed monitoring are present, but attributing those activities to Doughnut Economics would exceed the evidence.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.82,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In coordination with the Bad Nauheim city administration, the following scenarios were developed:"
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This recommends to the city council to aim essentially for the greatest possible climate neutrality by 2035 as well as CO2-neutral and autarkic energy generation via a resolution."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The climate-planning process is anchored in city administration and a committee recommendation to the council. This supports a government-led contextual classification, while the entry route of Doughnut Economics remains unestablished. Coordination alone does not demonstrate meaningful joint governance with civic or expert actors.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To achieve this CO2 neutrality by 2035, it is necessary to fundamentally replace all fossil energy carriers with renewable energy carriers."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "An example of this is the renovation of residential buildings: due to rising construction costs and high interest rates, this cannot be mapped economically without subsidies and grants without rents having to be drastically increased and thus becoming unaffordable for many people."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Emissions reduction, renewable energy, building renovation, and transport decarbonisation dominate this window. Housing affordability is an explicit social concern, but appears as a constraint on decarbonisation rather than an equally developed social-foundation agenda. Balanced-integrative orientation is therefore not established.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "These investments refer to the overall calculation in the sense of the territorial assessment and are not municipal investments."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In the long term, an investment by the Stadtwerke Bad Nauheim in renewable energy plants outside the city limits and a corresponding (also balance-sheet) electricity procurement from such plants for the city is also possible."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The dominant concern is territorial decarbonisation and securing the city's energy supply. Electricity procurement and generation outside the city introduce an external geographic connection, but the passage does not assess upstream footprints, supply-chain impacts, or responsibility toward affected populations. It is insufficient to establish a substantive outward-responsibility tendency.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "For preparatory analysis and planning as well as coordinated implementation of the aforementioned measures, the now mandatory and indispensable instrument of \"Municipal Heat Planning\" exists."
+      },
+      {
+        "document_title": "Integrated Climate Protection Concept of the City of Bad Nauheim (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "These interim goals serve to verify adherence to the implementation path and indicate deviations from the target path in good time."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The documented climate-governance approach centres on scenarios, municipal planning instruments, implementation coordination, and progress indicators. Strategic governance is the strongest contextual prototype, but its attribution to Doughnut Economics remains provisional. Affordability concerns and suggested voluntary commitments do not establish additional dominant prototypes.",
+    "secondary": null
+  }
+}

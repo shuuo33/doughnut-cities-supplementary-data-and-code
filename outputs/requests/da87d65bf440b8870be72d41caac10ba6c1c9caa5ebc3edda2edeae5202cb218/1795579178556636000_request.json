@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 3/5; document character range [44000, 46934).\nDocument ID: C41D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Vienna\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C41D01 | Circular Vienna — The Strategy to Save Resources in our City | A | not specified | False |  | Doughnut-related source in revised SI |\n| C41D02 | Donut-Ökonomie in Wien — Ein Donut-Portrait auf Grundlage des Wiener Klimafahrplans | B | not specified | False |  | Doughnut-related source in revised SI |\n| C41D03 | Wien im Donut-Check: Wie Wiens Klimapolitik Chancen schafft | C | not specified | False |  | Doughnut-related source in revised SI |\n| C41D04 | Bringing Vienna’s Climate Strategy into the Doughnut | A | not specified | False |  | Doughnut-related source in revised SI |\n\nPolicy-text evidence:\nuren Wiens verankert sind. Diese wurden jeweils konkreten lokalen Politikfeldern zugeordnet, etwa Strom- und Fernwärmeerzeugung dem Bereich Energie oder Gebäude dem Grundbedürfnis nach Wohnraum.\nInsgesamt verdeutlichen die Abbildungen zum Wiener Innen- und Außenring, wie ein kontextspezifisches Donut-Modell entsteht, das lokale Bedürfnisse mit globalen Herausforderungen verbindet.\nMögliche nächste Schritte\nDie vorliegende Analyse bildet eine fundierte Grundlage für die Entwicklung eines Wiener Donut-Portraits und zeigt zugleich das Potenzial dieses Ansatzes für die strategische Entwicklung der Stadt auf. Ein Blick auf internationale Beispiele wie Amsterdam verdeutlicht, wie Städte die Donut-Ökonomie als Orientierungsrahmen nutzen können, um soziale Mindeststandards und ökologische Grenzen systematisch miteinander zu verknüpfen und in die Umsetzung zu integrieren. Wien positioniert sich mit seinen bestehenden Strategien bereits in eine ähnliche Richtung, verfügt jedoch noch über Entwicklungspotenzial in der systematischen Quantifizierung und gleichrangigen Integration aller Dimensionen.\nZusammenfassend zeigt das erstmals erstellte qualitative Wiener Donut-Ökonomie-Portrait, dass die Stadt mit ihrem Klimafahrplan zusätzlich zum Klimaneutralitätsziel bis 2040 ambitionierte Schritte in Richtung einer sozial-ökologischen Transformation setzt. Besonders hervorzuheben ist die globale Verantwortung, die in den Wien Prinzipien verankert ist. Darüber hinaus setzt Wien mit dem Ziel einer „7-Tonnen-Zukunft“, also der Halbierung des Material-Fußabdrucks, die nicht nur auf den Klimaschutz, sondern auch auf zentrale planetare Belastungsgrenzen wie Biodiversität und Landnutzung einzahlen.\nGleichzeitig werden durch die Analyse bestehende Lücken sichtbar. Für zentrale planetare Grenzen wie biochemische Kreisläufe fehlen bislang spezifische, quantifizierte Zielsetzungen auf Stadtebene. Auch wenn einzelne Handlungsfelder diese Themen indirekt adressieren, besteht hier Bedarf nach einer systematischeren Verankerung.\nFür die Zukunft empfiehlt sich daher eine vertiefte wissenschaftliche Ausarbeitung eines quantitativen Donut-Ökonomie-Portraits für Wien. Eine solche Weiterentwicklung würde es ermöglichen, den tatsächlichen Beitrag der Stadt zu globalen ökologischen Grenzen und den SDGs präzise zu messen und die Ergebnisse im Donut-Modell anschaulich darzustellen. Damit könnte die Stadt Wien ihre Klimastrategie evidenzbasiert schärfen und ihre Rolle als Vorreiterin in der nachhaltigen Stadtentwicklung weiter ausbauen. Dafür sollten in Bezug auf die gesellschaftlichen Grundlagen und planetaren Grenzen (1) die städtischen Ziele mit globalen Zielen abgestimmt werden und (2) bestehende Daten herangezogen und fehlende Daten erhoben werden, die zeigen, in welchen Bereichen Wien diese Ziele erfüllt, das heißt die gesellschaftlichen Grundlagen (SDGs 1-12) erfüllt und dabei innerhalb der planetaren Grenzen bleibt.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}
