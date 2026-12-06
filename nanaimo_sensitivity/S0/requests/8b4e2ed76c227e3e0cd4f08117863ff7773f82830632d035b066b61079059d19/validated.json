@@ -1,0 +1,140 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window provides substantive evidence of integrated municipal planning, implementation, and monitoring, but does not explicitly mention Doughnut Economics or establish its relationship to these mechanisms. Codes describe the policy orientation visible in this window; attribution to Doughnut use remains provisional.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "E6.1.1 Maintain an Integrated Action Plan that brings together City-led actions for collective review and consideration."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "E6.2.1 Maintain a focused Monitoring Strategy for key indicators related to the Five City Goals."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "New development proposals are reviewed by City Staff and Council to determine consistency with the goals, policies, and land use outlined in City Plan."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text establishes formal implementation policies, departmental coordination, monitoring requirements, and development review against plan goals. This supports institutional depth for City Plan, while the institutionalisation of Doughnut Economics specifically cannot be confirmed from this window. Planned monitoring arrangements do not establish that reporting has already occurred.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the explicit connection between Doughnut Economics and the City Plan mechanisms coded here in other corpus windows. This window supports formal municipal strategy and monitoring provisions, but does not independently establish framework adoption, its original entry pathway, or implementation outcomes. No inference about absence elsewhere in the corpus is intended.",
+  "rq1_framework_use": {
+    "confidence": 0.68,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Integrated Action Plan will be a library of actions that brings together the directions of planning efforts by all City Departments so they can be reviewed and considered together."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A Monitoring Strategy will be a separate companion document to City Plan which outlines key indicators that provide meaningful, holistic insights on progress towards our goals."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Findings could lead to prioritization of new or existing actions in the Integrated Action Plan or completion of other studies needed to accelerate progress."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Policy direction, coordination across departments, and implementation planning dominate this window. Monitoring is a substantial additional tendency, with indicators and feedback into action prioritisation. These are directly evidenced uses of City Plan; their attribution to the Doughnut framework is provisional because the framework is not named here.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The option to amend City Plan allows Council the flexibility to evolve in a practical manner to meet specific local needs, while still focusing on the overarching vision, goals, and policies created through the City Plan Nanaimo Relmagined process, in collaboration with the community, and approved by Council."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "City Plan will be implemented through a variety of measures, including the development of new bylaws with the direct involvement of community members, landowners, and stakeholders through committees and engagement."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council approval, municipal policy instruments, and City-led implementation support a primarily formal governmental pathway. Community collaboration in plan creation and direct involvement in implementation support Collaborative as a secondary tendency. The original entry of Doughnut Economics is not documented in this window.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This infrastructure is vital to supporting the economic vitality, community wellbeing, and environmental health of Nanaimo."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To ensure that new housing types and sizes support all income and accessibility groups."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To ensure new development incorporates measures for water conservation and energy efficient design that supports the actions identified in City Plan Goal 1: A Green Nanaimo."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To promote net zero emissions in new development, including alterations or additions to existing buildings."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The plan explicitly connects community wellbeing and environmental health, and combines inclusive housing objectives with water conservation, energy efficiency, and emissions reduction within development guidance. Mobility and climate hazards receive substantial attention, but social inclusion and affordability also have concrete policy expression.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "E4.2.4 Consideration should be given to securing amenities in the neighbourhood and adjacent areas whenever possible."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The health, housing, social, not-for-profit, development, recreation, and culture sectors, as well as service / investment partners such as the Chamber of Commerce, Nanaimo-Ladysmith School District, and Nanaimo Port Authority, have critical roles in sharing resources and addressing gaps in our community."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To protect property and development from the impacts of sea level rise on lands at risk of flooding, erosion, and slope failure due to sea level rise."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Responsibilities described here centre on residents, neighbourhood infrastructure, local development, community service gaps, and local climate risks. Cooperation with neighbouring jurisdictions extends regional coordination but does not establish responsibility for supply chains or global justice. This classification applies only to the supplied window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The purpose is to support the City's commitment to integration and inter-departmental communication, with the goal of leveraging opportunity, investing efficiently, and maximizing community benefit through City actions."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The five year report will provide a more in-depth review of progress, analysis of trends influencing performance on key indicators, and potential recommendations for how City Plan policy and regulations may need to be adapted as part of a five year review and update."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant prototype is municipal policy coordination supported by implementation planning, indicators, and periodic policy revision. Housing equity and participation are meaningful policy elements, but this window does not establish either as a distinct secondary governance prototype. The Doughnut-specific attribution remains subject to review.",
+    "secondary": null
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This document reports a Greater Victoria event and includes a short account of Nanaimo's emerging approach. Nanaimo-specific passages support provisional coding; statements about Greater Victoria, other speakers' general principles, and Victoria breakout sessions cannot establish Nanaimo's practices.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.67,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "here in Canada, the City of Nanaimo recently agreed to adopt it."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Ben Geselbracht presented on how Vancouver Island’s own Nanaimo has begun implementing the Doughnut into municipal policy. He discussed a framework that is being developed that prioritizes the community as an important resource for input."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The account describes adoption and initial municipal implementation, but also explicitly identifies the framework as still being developed. Project/pilot is a provisional classification of the activity documented here. The adoption claim suggests possible greater institutional depth, but this window supplies neither the decision nor a completed governance mechanism through which to verify it.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Evidence is a brief secondary account within an event summary focused on another region. Verify the extent of Nanaimo's reported adoption, implementation, and indicator use against substantive city documents in other windows. Its normative orientation is only weakly supported, and this window does not establish Nanaimo's outward responsibility.",
+  "rq1_framework_use": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Ben Geselbracht presented on how Vancouver Island’s own Nanaimo has begun implementing the Doughnut into municipal policy."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A critical aspect of the framework being developed in Nanaimo is the use of targets and indicators. These targets and indicators must be allowed and used across all city and community plans for the policies to work with each other instead of against each other."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant reported use is municipal policy integration and coordination across city and community plans. Targets and indicators constitute a meaningful monitoring tendency, although their operational use and recurring reporting are not demonstrated.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "here in Canada, the City of Nanaimo recently agreed to adopt it."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Ben Geselbracht is a Nanaimo city Councillor and Regional district Director."
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "He discussed a framework that is being developed that prioritizes the community as an important resource for input."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The Nanaimo account identifies municipal adoption and a councillor presenting implementation into civic policy. Community input is an explicit intention, but the passage does not establish meaningful joint development sufficient to assign Collaborative as a secondary entry mode. The Greater Victoria event's partnerships do not establish Nanaimo's entry pathway.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.56,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "He is an advocate for environmental sustainability and an economy that works for everyone. Ben is passionate about the development of the circular economy and recently, the doughnut economy and is working to apply these principles both in civic governance and his tree service business."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The Nanaimo councillor's stated orientation combines environmental sustainability with an economy serving everyone and connects those principles to civic governance. This provides limited support for an integrative orientation, but it is a speaker profile rather than a detailed statement of Nanaimo policy objectives. The event's broader explanations of social foundations and ecological ceilings are not treated as Nanaimo-specific evidence.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.2,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "No Nanaimo-specific excerpt establishes the geographical scope of responsibility or attention to external footprints, supply chains, or global justice. Circular-economy advocacy alone does not establish supply-chain extension. Supply-chain and planetary-responsibility statements elsewhere in the window concern Greater Victoria or general presentations. This gap does not establish a local inward focus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A critical aspect of the framework being developed in Nanaimo is the use of targets and indicators. These targets and indicators must be allowed and used across all city and community plans for the policies to work with each other instead of against each other."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The clearest Nanaimo-specific function is coordinating municipal and community plans through shared targets and indicators. The reference to community input does not establish a separate community experimental prototype, and the window provides insufficient Nanaimo-specific evidence for equity reform or global responsibility as additional prototypes.",
+    "secondary": null
+  }
+}

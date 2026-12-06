@@ -1,0 +1,85 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": true,
+  "boundary_case_note": "Local implementation predominates; procurement extends responsibility outward. The portrait explicitly addresses worldwide worker welfare, but operational global responsibility remains uncertain.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "City Plan Nanaimo Relmagined adopts the Doughnut Economics model as a framework for achieving its vision"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The adopted statutory plan establishes institutional embedding, superseding early pilot descriptions. Specific actions and proposed organizational arrangements are not necessarily implemented.",
+    "secondary": null
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "evaluate choices through the framework of the Nanaimo Doughnut"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut organizes integrated planning and decisions. Targets, indicators, and planned reporting support secondary monitoring; supplied reports do not establish recurring operational reporting.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "policies developed through community collaboration and Council approval."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council adoption establishes municipal entry. Documented community collaboration supports a secondary collaborative tendency; proposed coalitions and external event partnerships do not establish alternative origins.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "where people can meet their needs within the limits of social foundations and environmental capacity."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration governs the overall framework. Housing, inclusion, food security, and equitable services establish a substantial social emphasis within particular policy sections.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C1.6.11 Incorporate circular economy principles in the City's corporate policies and procurement practices."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Local outcomes dominate; procurement and product lifecycles substantiate supply-chain extension. Worldwide worker welfare appears explicitly in the portrait, without demonstrated operational mechanisms.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27_CITYPLAN] City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "City Plan's integrated approach prepares us to tackle complexity and evaluate choices through the framework of the Nanaimo Doughnut"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The overarching function is municipal policy coordination. Housing funds, affordability requirements, equitable fees, and inclusion lenses establish equity reform as a substantive secondary tendency.",
+    "secondary": "Equity reform"
+  }
+}

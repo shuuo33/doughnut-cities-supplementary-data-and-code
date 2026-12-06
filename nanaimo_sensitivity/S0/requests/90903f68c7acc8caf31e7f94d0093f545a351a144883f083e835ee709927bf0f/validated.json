@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Formal planning and operational monitoring are established; completion of Doughnut-specific training, committee formation, and outcome-based budgeting remains uncertain.",
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future in a balanced and integrated way."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal planning, cross-departmental implementation, and operational monitoring establish institutional embedding; proposed budgeting and training actions remain unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify individual implementation statuses for actions 173–175; repeated commitments and aggregate progress totals cannot establish completed training, committee formation, or operational budgeting.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Nanaimo Doughnut is our framework for organizing how we plan for Nanaimo's future in a balanced and integrated way."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut organizes municipal planning and implementation. Operational indicators establish Monitoring as secondary; identification of overshoot and shortfall additionally demonstrates diagnostic use.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "[C27D06] Integrated Action Plan: Council Priority Actions Progress Report-2024",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop an awareness program on the City's Doughnut Economic Framework for City entities"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council and administrative uptake dominate. Joint implementation partnerships support a collaborative secondary tendency, without establishing collaborative framework origins or shared Doughnut governance.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C27D03] City Plan Monitoring",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "we are meeting our social needs while living within our ecological ceiling."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit social–ecological balance in monitoring and integrated implementation resolves earlier windows' tentative classifications; neither boundary consistently dominates.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "promote re-use of construction materials in Nanaimo."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Monitoring and implementation prioritize local conditions. Circularity partnerships do not establish external-footprint accounting or global justice; window-level omissions are not treated as city-wide absence.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C27D07] Integrated Action Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Develop a Doughnut Economic Framework focused on an outcome-based budgeting philosophy for Council."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Planning coordination and monitoring dominate. Housing protection, accessibility, and inclusion support secondary Equity reform, although delivery and specific causal dependence on Doughnut remain unverified.",
+    "secondary": "Equity reform"
+  }
+}

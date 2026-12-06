@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 2/21; document character range [0, 8841).\nDocument ID: C27D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Nanaimo\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C27D01 | The Nanaimo City Doughnut | B | Other | False | False | high |\n| C27D02 | A Doughnut-Shaped Recovery for Greater Victoria | B | Other | False | False | high |\n| C27_CITYPLAN | City Plan: Nanaimo ReImagined | A | Plan | False | True | high |\n| C27D03 | City Plan Monitoring | A | Plan | False | True | high |\n| C27D04 | Integrated Action Plan | A | Plan | False | True | high |\n| C27D05 | Integrated Action Plan: Council Priority Actions Progress Report-2025 | A | Plan | False | True | high |\n| C27D06 | Integrated Action Plan: Council Priority Actions Progress Report-2024 | A | Plan | False | True | high |\n| C27D07 | Integrated Action Plan | A | Plan | False | True | high |\n| C27D08 | Update on Doughnut Economics Framework | B | Other | False | False | high |\n\nPolicy-text evidence:\nA Doughnut-Shaped Recovery for Greater Victoria\nTime: June 07, 2021\nProvided by: Community Social Planning Council Insights·Dialogue·Solutions\nAvailable at: https://communitycouncil.ca/a-doughnut-shaped-recovery-for-greater-victoria-event-summary/ \nType: Activity (Community Social Planning Council, One Planet Saanich, South Island Prosperity Partnership, DEAL)\n\nEvent Summary \nIntroduction \nOn June 7th, 2021, the Community Social Planning Council (CSPC) of Greater Victoria organized A Doughnut Shaped Recovery for Greater Victoria, a speaker series event held in collaboration with Conversations for a One Planet Region, One Planet Saanich and the South Island Prosperity Partnership. The event focused on the ways Doughnut Economics can be explored and implemented by municipalities, local businesses, and communities within the Greater Victoria Region.  Amsterdam has pioneered it, other European and North American cities are following their lead, and here in Canada, the City of Nanaimo recently agreed to adopt it. Greater Victoria came together to talk about what Doughnut Economics could mean for our shared futures. Doughnut economics is a theory coined by economist Kate Raworth; it can be understood as an outline of how humans can prosper in the 21st century. “The Doughnut consists of two concentric rings: a social foundation, to ensure that no one is left falling short on life’s essentials, and an ecological ceiling, to ensure that humanity does not collectively overshoot the planetary boundaries that protect Earth's life-supporting systems”. It is between these two rings where humanity can thrive in a space that is both “ecologically safe and socially just.”\nThe Greater Victoria Region, with a population of about 350,000 people, is the capital of British Columbia and is located at the southern tip of Vancouver Island. It consists of 13 municipalities ranging in size from about 12,000 to 120,000. This event explored how Greater Victoria can build a vibrant region that is within our social and environmental limits and how a recovery that is fair, inclusive and ecologically sustainable can be promoted. It centered around questions such as how economic growth can be propelled while remaining within social and environmental boundaries and looked at what we as a region value in shaping our recovery. The event consisted of a plenary session with three speakers, Andrew Fanning of Oxford’s Doughnut Economics Action Lab, the Head of Innovation for C40 cities in Copenhagen, Julia Lipton, and city councilor from Nanaimo who is currently implementing the Doughnut model, Ben Geselbracht. The Plenary was followed by a question-and-answer period and a breakout session with three groups—municipal, community and business.  \nSpeaker Panel \nAndrew Fanning \nAndrew leads Doughnut Economic Action Lab's work on data analysis, research, and iteratively improving our methodologies, especially for downscaling the Doughnut to places. His research has been published in leading scientific journals, and he shares ideas and findings in many different settings. \nTwitter: @AndrewLFanning \nClick here for: Andrew Fanning's Presentation  \nAndrew Fanning began his presentation by asking questions within the local context of Greater Victoria. He posed questions such as, how can everyone in the Victoria region thrive? And how can they do that within Victoria’s natural Habitat? How can Victoria respect the health of the whole planet? And how can they do that while also respecting the wellbeing of all people? The principles of the Doughnut model are all drawn from the UN’s Sustainable Development Goals (SDG’s). Andrew proposed the idea that it is pertinent to leave no one in the hole of the doughnut lacking the essentials of life. That we must be thriving and in balance, maintaining the delicate balance of the planet’s nine planetary boundaries while meeting the needs for all. \nJulia Lipton \nJulia is the Head of Innovation at C40 cities overseeing the development of support programmes at the cutting edge of climate leadership in cities. Previous to C40 Julia worked for the City of Sydney developing strategy and programmes to address energy efficiency and sustainability in buildings. And before that the NSW Government and social and environmental NGO's in Australia focusing on corporate sustainability and ethics. \nClick here for: Julia Lipton's Presentation \nJulia Lipton touched on the idea that urban centers are currently home to 55% of the world's population with a projection that by 2050 they will be home to 70-80% of the world's population. These cities drive consumption beyond city boundaries. The Doughnut introduces the concept of redefining what economic prosperity means, we must redefine a ‘good life’ and create resilient, sustainable local economies where people can thrive. Julia discussed the ongoing Doughnut workshops that are starting a conversation about the much-needed transformation. The Doughnut is a framework that encompasses much of what already exists and relies on mitigation strategies to be implemented so we can have continuous local and global prosperity.  \nBen Geselbracht \n\nBen Geselbracht is a Nanaimo city Councillor and Regional district Director. He is an advocate for environmental sustainability and an economy that works for everyone. Ben is passionate about the development of the circular economy and recently, the doughnut economy and is working to apply these principles both in civic governance and his tree service business. \nClick here for: Ben Geselbracht's Presentation  \nBen Geselbracht presented on how Vancouver Island’s own Nanaimo has begun implementing the Doughnut into municipal policy. He discussed a framework that is being developed that prioritizes the community as an important resource for input. A critical aspect of the framework being developed in Nanaimo is the use of targets and indicators. These targets and indicators must be allowed and used across all city and community plans for the policies to work with each other instead of against each other.  \nBreakout Sessions and Next Steps \nThe event led to discussion and questions surrounding how the Doughnut could be implemented within Victoria and offered possible concerns and critiques of how this would play out. Many thought-provoking questions were proposed such as how we can ensure that the Doughnut image does not give support to the idea of a choice between economy and environment? Or, how the Doughnut model can be promoted with consideration to ongoing population growth in urban centers.  \nIn the community breakout session of the event, led by Trevor Hancock, Kate Raworth debunking the concept of homo economicus was discussed, adding how community and interdependence must be prioritized above self-interest and independence. In the local context of Victoria, community must come together and help each other. When a community is involved in the conversation, they will support what they have built and feel strongly towards the success of implementation. At the city level, the community should be engaged while the community interacts and engages with each other.  \nThe municipal breakout session, led by Cora Hallsworth, focused heavily on the importance of thinking and acting locally through using the Doughnut model to interact with and rely on local businesses. The lack of cohesion among municipalities on Vancouver Island was agreed upon by breakout participants, concluding that there must be some form of connectedness across the Island and its sustainability. We must consider the scale of the island and promote actions that connect the local and regional aspects as well as Vancouver Island as a whole. \nThe business breakout session, led by Dallas Gislason, looked at how Victoria can make a strategic choice around what is going to be done to reduce impact and create benefit for people. It is important to consciously shift and localize supply chains that function around planetary boundaries through connecting with businesses that support people living more sustainable lifestyles. There must be more circular practices that challenge the societal habit of always wanting to sell new things. These changes may not be asked of businesses to take on independently but should be based on a larger system change overall. Through looking at the larger picture, businesses will see the incentive of adapting to a more circular practice. \nSo, how can Greater Victoria take its next steps towards a Doughnut shaped recovery? This can be done by beginning the process of creating Greater Victoria’s city portrait, seeing where our metrics land within the Doughnut model and through using broader regional relationships to develop this portrait, promote action, and provide an understanding of how climate equity and social justice can fit together.  \n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}
