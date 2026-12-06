@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Barcelona combines a municipally coordinated diagnostic portrait, participatory project development, retrospective indicator monitoring, and explicit global-responsibility analysis. Community experimental is the best-supported operational prototype, with substantial global-responsibility and strategic-governance tendencies. Reported municipal adoption does not establish recurring, accountable institutional implementation. Original source texts were not supplied, so none of the reported quotations can be independently verified as verbatim and contiguous; evidence arrays are therefore empty.",
+  "city": "Barcelona",
+  "institutional_depth": {
+    "confidence": 0.82,
+    "evidence": [],
+    "primary": "Project/pilot",
+    "rationale": "Across all three reports, C03D04 describes a completed city portrait, historical indicator analysis, municipal project coordination, and an implemented workshop programme. The reported council adoption announcement and connection to the Citizen Commitment indicate institutional sponsorship and a pathway towards strategy. However, reported unfinished project assignments and requests for more coherent council involvement qualify the adoption claim: sponsorship and announced uptake do not establish accountable implementation or recurring reporting. This is a provisional synthesis of reported findings, pending source verification.",
+    "secondary": "Narrative/advocacy"
+  },
+  "researcher_review_reason": "All three supplied reports were integrated, with overlapping passages treated as shared evidence rather than independent votes. Each report draws on C03D04, a weight-B document. The original source text is unavailable, preventing the requested verification of every quotation; all evidence entries have consequently been omitted. The registry identifies C03D02 as a weight-A formal plan, but provides no substantive text or coding findings from it, so its authority cannot resolve institutional embedding or prototype dominance. C03D01 and C03D03 likewise have no supplied source passages or separate coding findings. Review should verify quotations, examine the formal plan's actual relationship to Doughnut Economics, and determine whether portrait indicators and workshop projects entered routine municipal decisions or reporting.",
+  "rq1_framework_use": {
+    "confidence": 0.78,
+    "evidence": [],
+    "primary": "Diagnostic",
+    "rationale": "The integrated reports describe the city portrait as identifying social shortfalls, ecological overshoots, local challenges, and hidden international dependencies. This diagnostic function connects the indicator work to subsequent deliberation and project design, supporting primary status on functional grounds rather than window counts. Participatory use is demonstrated through successive workshops that develop indicators, construct a community portrait, identify levers, and formulate projects. Monitoring is also substantive: historical charts and indicator trajectories assess change over time. Its demonstrated analytical role should be preserved without inferring an ongoing municipal reporting cycle. Strategic and vision uses appear through reported adoption and links to the Citizen Commitment, but their operational embedding remains uncertain.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.88,
+    "evidence": [],
+    "primary": "Collaborative",
+    "rationale": "The reports describe substantive joint work among municipal staff, DEAL, academic contributors, civic organisations, businesses, and Barcelona + Sostenible participants in portrait production and project development. Municipal coordination and reported council adoption establish a meaningful top-down component. International partners contribute expertise, but the supplied findings do not establish that external introduction was the principal entry route. Participation reportedly underrepresents less sustainability-engaged actors, and the distribution of decision-making influence remains unclear.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.91,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "All supplied reports describe an explicit combination of social foundations and ecological ceilings through local and global lenses. Reported project proposals connect energy transition with energy-poverty relief, reinforcing integration beyond a general statement of values. An ecological secondary tendency is supported by the workshop portfolio's emphasis on mobility, energy, food, biodiversity, circularity, and material consumption. These proposals do not establish enacted measures.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [],
+    "primary": "Global responsibility",
+    "rationale": "The reports describe an explicit connection between Barcelona's wellbeing and economic activity and social deprivation, labour-rights deficits, extraction, and ecological harm elsewhere, particularly in the Global South. The hidden-doughnut analysis addresses systematic outsourcing and obscuring of these consequences, exceeding external-footprint recognition alone. Footprint indicators and proposed external supply-chain labour criteria support a secondary supply-chain tendency. This classification concerns the reported analytical and normative orientation; binding measures to remedy global harms are not established.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.72,
+    "evidence": [],
+    "primary": "Community experimental",
+    "rationale": "The most concretely described governance mechanism is a council-supported network process using workshops, collective diagnosis, and collaborative project development. This supports Community experimental despite municipal leadership. Global responsibility is a substantial secondary tendency because the portrait explicitly examines distant social and ecological harms. Strategic governance is also supported by indicator-based performance assessment and intended guidance of action, but the monitoring-focused report does not establish routine decision integration. Its strategic classification is therefore retained as a meaningful tendency without overriding the fuller account of demonstrated participatory practice. Equity concerns are integrated throughout, but a distinct implemented social-policy reform programme is not established.",
+    "secondary": "Global responsibility"
+  }
+}

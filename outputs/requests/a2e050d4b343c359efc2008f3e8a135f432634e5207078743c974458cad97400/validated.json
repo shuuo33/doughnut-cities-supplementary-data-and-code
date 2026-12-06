@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window describes a municipal environmental and social assessment tool but does not explicitly connect it to Doughnut Economics. Coding captures the tool's observable characteristics; its role in Grenoble's Doughnut uptake and its institutional embedding remain uncertain.",
+  "city": "Grenoble",
+  "institutional_depth": {
+    "confidence": 0.62,
+    "evidence": [
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "ENVIRONMENTAL AND SOCIAL ASSESSMENT TOOL"
+      },
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Temporality: PROJECT DURATION"
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The window documents a project assessment tool, supporting a provisional project-level classification. It does not establish formal adoption, routine application, an accountable implementation mechanism, or a connection to Doughnut Economics.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The assessment tool's explicit relationship to Doughnut Economics, actual application, and formal governance status are not established in this window. Strategic use and government entry are therefore provisional. The local assessment perimeters coexist with a supply-and-traceability criterion whose external reach is unspecified.",
+  "rq1_framework_use": {
+    "confidence": 0.58,
+    "evidence": [
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Axis of Analysis\n6 axis of analysis\n18 sub-axis of analysis"
+      },
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Impact: ENVIRONMENTAL IMPACTS OF THE IMPLEMENTATION AND OPERATION OF THE PROJECT"
+      },
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Impact: SOCIAL IMPACTS OF THE PROJECT ON THE POPULATION"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The structured assessment of project and territorial impacts supports interpreting the tool as a potential aid to project decisions. This classification is provisional because the window does not demonstrate its use in decisions or explicitly identify it as a Doughnut application. No indicators, repeated reporting, or progress tracking establish Monitoring.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Provided by: City of Grenoble"
+      },
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "PROJECT IMPACT Outputs - On, by and for the city estate"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal provision and assessment of impacts on the city estate support government-led entry for this tool. They do not establish who originally introduced Doughnut Economics into Grenoble.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "🟢 ENVIRONMENTAL IMPACTS\n(Applies to: Climate Change, Biodiversity & Ecosystems, Resources Management)"
+      },
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "🔵 SOCIAL IMPACTS\n(Applies to: Human Health, Social Cohesion, Social Justice)"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The assessment explicitly combines three environmental axes and three social axes within a common project and territorial impact structure.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Perimeter: PROJECT AREA AND LOCATION"
+      },
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Perimeter: TERRITORY, GEOGRAPHICAL AREA CONCERNED"
+      },
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Perimeter: POPULATION, USERS, BENEFICIARIES"
+      },
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "• Supply and traceability"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Explicit assessment boundaries centre on project locations, the territory, and affected populations. Supply and traceability adds a limited supply-chain tendency, although its geographical reach and treatment of external impacts are unspecified. Global responsibility is not established by this window.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "ENVIRONMENTAL AND SOCIAL ASSESSMENT TOOL"
+      },
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "PROJECT IMPACT Outputs - On, by and for the city estate"
+      },
+      {
+        "document_title": "Environmental and Social Assessment Tool",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "TERRITORIAL IMPACT Outcomes - On and for the territory"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The municipal project assessment structure most closely matches a governance decision tool. Its practical use and connection to Doughnut Economics remain unverified. Social justice criteria alone do not establish a distinct equity-reform programme.",
+    "secondary": null
+  }
+}

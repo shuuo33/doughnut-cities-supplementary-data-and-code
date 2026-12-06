@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 1/9; document character range [0, 4990).\nDocument ID: C06D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Bannau Brycheiniog (Brecon Beacons) National Park\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C06D01 | Executive Summary | B | Other | False | False | low |\n| C06D02 | Understanding the Plan | A | Plan | False | True | high |\n| C06D03 | Measuring, Monitoring, Evaluating and Reportin | A | Monitoring/Progress | False | True | high |\n| C06D04 | Monitoring | A | Monitoring/Progress | False | True | high |\n| C06D05 | Monitoring and reporting actions by all partners | A | Monitoring/Progress | False | True | high |\n| C06D06 | Mission Led Approach | B | Other | False | False | low |\n| C06D07 | The Management Plan | A | Plan | False | True | high |\n| C06D08 | Brecon Beacons National Park Draft Management Plan 2021 | A | Plan | False | True | high |\n\nPolicy-text evidence:\nBannau Brycheiniog (Brecon Beacons) National Park\nExecutive Summary\nTime: April 17, 2023\nProvided by: Bannau Brycheiniog National Park Authority\nOriginal title: Y Bannau yw’r Cynllun Rheoli ar gyfer Parc Cenedlaethol Bannau Brycheiniog.\nOriginal language: Cymraeg\nAvailable at: https://dyfodol.bannau.cymru/executive-summary/\n\nIts publication fulfills the National Park Authority's obligation under section 66(1) of the Environment Act 1995 to prepare and continue to review a Management Plan for the area.\nHowever, this scheme aims to be so much more than just meeting a statutory requirement. It is a Plan that seeks to express clearly and shamelessly the need for widespread and urgent change if we are to survive as a resource for future generations. It is a plan that aims to inspire action and build a coalition of those who are ready to achieve our ambition for this wonderful place we call home, Parc y Bannau.\nOur last Together Change Management Plan was published in 2010, and the first review which puts well-being at the heart of the National Park, was completed and published in 2015. Since that time, there have been several changes in the policy context within which the Plan operates; most notably, the recognition by world leaders that we are facing a Climate Crisis and a Biodiversity Crisis. These factors signaled the need for a radical change in terms of the way policies are drawn up and implemented, compared to what was foreseen by plans just five years ago. This Plan is being published at a time when the world has suffered an international pandemic and has emerged from it with new priorities for the future. In the dark, tragic and terrible days of the lockdown, we learned to reconnect with nature. Spring has never been so lively, the song of the birds has never been so clear, and we found solace in nature. This is a theme that underpins the whole message of the Plan. The changing policy context and the complexity of the pandemic and its consequences mean that this Plan is very different from previous Management Plans.\nPart of the Plan's radical change is the focus placed on the National Park as a holistic system under enormous stress. Our inspiration comes from an economic model called 'The Donut\" invented by Kate Raworth, so that we can draw a clear picture of the extent to which the Park goes beyond the limits of socio-economic and environmental sustainability.\nWe are too dependent on carbon; our biodiversity is declining; the water quality of some of our most beautiful rivers has been seriously compromised; visitor levels were higher than ever leading to traffic chaos in our communities; there is an unprecedented housing affordability crisis driven by the market for desirable second homes, not to mention a health and social care crisis. Most of our young people will leave the towns and villages of this Park and some will never return despite their desire to do so - and their human and social capital will disappear with them. The demographic is getting older and older as the years go by. The Donut model helps us to show exactly how far the needle has to move if our purposes and duties are to succeed against these complex problems.\nThis picture of the current state of the Park gives us the means to identify where joint action is needed across a range of stakeholders in order for us to move from the old routine towards a sustainable future.\nWe need to see:\nChanges in land management: moving from extractive methods with high external costs towards regenerative methods that capture and store carbon and coexist with nature restoration and resilient ecosystems.\nChanges in transport systems: moving from fossil fuels to renewable energy with a need to create viable and sustainable public transport together with options for active travel.\nEnergy transitions: moving from fossil fuels to renewable products focusing on community and local heat and power networks.\nChanges in housing provision to create more affordable options with higher sustainability standards in terms of design and operation.\nChanges in our economy: moving from extractive methods to circular and regenerative ones, with an emphasis on digital developments, new rural skills and growth in the green economy.\nChanges in the way we manage the health and well-being of citizens from a medical model to a social model. Providing deep-rooted preventative interventions to connect people to the outdoors and nature.\nThis Plan describes five ambitious missions with the intention of stimulating operations across the National Park.\nThis method is inspired by the Missionary Economy of the economist Mariana Mazzucato. The missions focus on climate, water, nature, people and place. Each mission is accompanied by objectives that define success.\nThe missions, set out above, and the objectives have been developed on the basis of extensive research and collaboration with a wide range of stakeholders. Action plans will now be developed to achieve the missions.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

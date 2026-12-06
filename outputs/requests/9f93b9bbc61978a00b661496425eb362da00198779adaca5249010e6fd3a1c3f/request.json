@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 5/7; document character range [88608, 103217).\nDocument ID: C17D03. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Grenoble\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C17D01 | Transversality for Circularity and Sufficiency in Grenoble (Follow-up Report) | B | Monitoring/Progress | False | False | low |\n| C17D02 | The Circular Economy Donut | B | Other | False | False | high |\n| C17D03 | Doughnut Economics: A New Compass for Thinking the Future of Grenoble? | B | Other | False | False | high |\n| C17D04 | Sustainable Development Progress Report of the City of Grenoble 2022 | A | Monitoring/Progress | False | True | medium |\n| C17D05 | Environmental and Social Assessment Tool | B | City Portrait/Report | False | False | low |\n\nPolicy-text evidence:\nSME's proportionate standards\n\nFigure 16: ESRS-CSRD-reporting-standards\nESRS are a set of standards which are fully integrated into the CSRD (Corporate Sustainability Reporting Directive), and are designed to improve and standardise sustainability reporting in the European Union. These standards are essential in that they ensure more transparent, comparable data. ESRS also contribute to achieving the objectives set out in the Green Deal by promoting sustainable business practices and the transition to a sustainable, low-car-bon economy.\nThe European Commission mandated EFRAG - the European Financial Reporting Advisory Group - to draw up these standards. Following a public consul-tation in spring 2022, EFRAG submitted 12 universal standards to the European Commission in November 2022, covering all ESG issues:\nThe ESRS standards mark a major change in sustain-able development reporting with the application of the principle of double materiality. Double materiality analysis reveals the impact of sustainable devel-opment issues on financial performance (financial materiality), but also the impact of the business on society and the environment (impact materiality). This approach enables a company's overall sustaina-bility to be measured.\nGrenoble City Council is also basing its approach on the principle of \"double materiality\" by studying the local authority's environmental and social responsi-bilities, both in its internal operations and in the area as a whole.\n\nCARE ACCOUNTING\nIn parallel with the environmental and social anal-ysis framework, the local authority has decided to experiment with CARE accounting (Comprehensive Accounting in Respect of Ecology) with the help of a CIFRE PhD student.\nFinancial accounting is defined as \"a set of subjective, politically negotiated information systems whose purpose is to measure the value of a company's resources and results\". Accounting therefore makes it possible to: account for, be accountable for, take into account, and counts. Ecology as understood in the CARE approach concerns \"the study of living things and their interrelations with their environ-ment, including their conditions of existence\".\nCARE is therefore:\nA philosophical and conceptual framework\nA socio-economic theory with a comprehensive view of ecology (relational, Latourian, a-modern)\nA political ecology project designed to be imple-mented in a very concrete and operational way through organisations and their language: that of accounting\nA research programme bringing together a wide range of academics, practitioners, policymakers, and associations, both locally and internationally\nA comprehensive ecological accounting method, i.e. one that brings extra-financial factors to bear on the analysis of the organisation's activity.\nIn the long term, ecological accounting should make it possible to create accounting information systems that include environmental (water, soil, biodiversity, climate) and human factors. Human and environ-mental capital would be included as a liability on the balance sheet in the form of debt. This approach would make it possible to protect them in the same way as we do financial capital.\n\nTo date, two case studies have been carried out by a CIFRE doctoral student (one looking at the water capital used in a development project, the other at all of the elements affected by the renovation of a children's centre) and several experiments have been carried out where the various phases of CARE were implemented (review of management dialogues and analysis of PPI projects).\nOnce the CARE methodology has been deployed, the local authority will see informational, quantitative, and qualitative improvements. CARE accounting thus constitutes a management system designed to restructure the business in order to ensure the solvency of its capital.\nTo facilitate the implementation of CARE accounting within the company, systems must be put in place for collecting, scheduling, and connecting information. The environmental and social analysis framework is an interesting source of data in this respect.\nTHE 14CE METHOD\nThe environmental and social analysis framework is based on ecological classification methods developed nationally, such as the method produced by the 14CE\nThe green budget enables local authorities to assess whether their expenditure has a positive or negative impact on the climate. The method developed by the 14CE works on two levels:\nMitigation: combating climate change by reducing greenhouse gas emissions and increasing carbon capture\nAdaptation: anticipating the negative impacts of climate change and putting in place appropriate measures to prevent or minimise the negative effects\nFor the mitigation method, the idea is to identify the expenditure which has an impact on the climate and that which is considered to be \"neutral\". The rating system includes 6 categories:\nVery beneficial: very positive impact\nBeneficial on condition: positive impact but insufficient to meet objectives\nNeutral: no impact\nUnfavourable: negative impact\nTo be studied in greater depth/undefined methodology: dexpenditure with\nan impact, but which cannot be categorised due to lack of information or knowledge\nFor the adaptation methodology, a 3-step protocol can be followed to classify expenditure:\nStep 1: identify the expenditure to be analysed in the light of climate change adaptation objectives and set aside any items deemed to be neutral\nStep 2: establish whether the expenditure is covered by public policy measures taken by the local authority to support adaptation\nStep 3: establish whether the adaptation measure associated with the expenditure has actually been complied with (e.g. whether or not a recommenda-tion to plant vegetation in a development project has been complied with).\nThe analysis framework takes into account the chal-lenges of mitigating and adapting to climate change as developed by this method. However, the analysis can be expanded by incorporating other ecological issues (pollution control, preservation of natural resources, supply and traceability, etc.).\nTHE GREEN BUDGET (IGF CGEDD)\nThe local authority has also paid close attention to the green budget approach developed by the French government, and has decided that this analysis framework will include the areas of analysis used in the government model, along with others, and will adopt the rating method used.\nFollowing the commitments made during the Paris Agreements in 2015, France produced a \"Report on the environmental impact of the central government budget\" to ensure that its climate commitments are reflected in budgetary decisions.\nIn 2019, the General Inspectorate of Finance (IGF) and the General Council for the Environment and Sustainable Development (CGEDD) were tasked with a joint mission to develop a method for this tool. The State's first green budget was produced in September 2020 as an appendix to the 2021 Finance Bill (Projet de Loi Finances - PLF).\nItems in the Green Budget are classified according to the State budget's intended outcomes. The environ-mental impact of each item in the budget is broken down into six environmental objectives:\nthe fight against climate change,\nadapting to climate change and natural risk prevention,\nwater source management,\nthe transition to a circular economy, waste man-agement, and technological risk prevention,\ncombating pollution,\npreserving biodiversity and protecting natural, agricultural, and forestry areas.\nEach item then receives an overall score:\nIf all the areas are rated as beneficial, or some are beneficial and others neutral, the item is rated \"mostly beneficial\".\nIf all the areas are rated neutral, the item is rated \"mostly neutral\".\nIf all the areas are rated unfavourable, or some unfavourable and others neutral, the\nitem is rated \"mostly unfavourable\".\nIf some areas are rated beneficial and others unfavourable, the item is rated \"mostly mixed\".\nSome items may not be rated due to a lack of information on the intended outcome of the expenditure or when there is a lack of scientific consensus on its environmental impact.\nThis method is an interesting source of inspiration, but it focuses solely on the environmental impact generated by the activity, neglecting other important aspects of public policy such as the social impact. It is crucial for the City Council to maintain a bal-anced approach that takes all ecological aspects into account, hence the inclusion of social aspects (human health, social cohesion, social justice).\nTHE BALANCED SCORECARD (BSC)\nGrenoble City Council wishes to clarify its budgetary choices by adding indicators focused on users, processes and growth dynamics to its financial indicators.\nThis approach echoes the Balanced Scorecard (BSC) approach developed by Robert Kaplan and David Norton in the early 1990s. The BSC does not focus solely on financial indicators, but also includes non-financial performance indicators that enable the organisation's performance to be assessed from several angles. As such, the BSC should be seen as a management tool enabling a strategy to be implemented and adjusted according to internal or external factors.\n\nThe BSC includes 4 perspectives:\nFinancial perspective: Indicators may include return on investment (ROI), revenue growth, economic value added, etc.\nUser (customer) perspective: Typical measures include user satisfaction and loyalty, use of services, etc.\nInternal process perspective: Indicators relating to operational efficiency, service quality, etc.\nOrganisational learning perspective: Indicators relate to staff training and development, a culture of innovation, knowledge management, etc\nHowever, the BSC can lead to an overload of infor-mation generated by these multiple quantitative indicators. To ensure that priority issues are not overlooked, Grenoble's administrative bodies have developed internal management tools that provide a qualitative analysis of aspects of performance that cannot be quantified (organisational culture, user satisfaction, etc.).\nAs part of its management dialogues, the City Council has developed its own balanced scorecard. The aim is to communicate strategic objectives within the organisation and to enable individual and departmen-tal activities to be aligned with the overall strategy.\nThese annual discussions help to improve resource allocation in light of the challenges posed by changes in the local authority's activities and the public policy implementation strategy, while complying with the environmental and social objectives set.\nCONCLUSION\nAfter two years of experimenting with various applica-tions of Doughnut Economics, Grenoble City Council is continuing to develop the projects presented in this report. The overall aim is to further embed high standards of sustainability in terms of both environ-mental issues and social justice, in order to share this common, cross-cutting frame of reference within the local authority and with the general public.\nA new area Doughnut Portrait will be produced in 2025, and will benefit from the various methodologi-cal tools made available by the Doughnut Economics Action Lab (DEAL) think-tank, co-founded by Kate Raworth in 2019, which supports areas putting this theory into practice. This new version of the area survey will make use of the shared data observatory which is to be set up within the local authority. This will enable the preliminary version presented in this report to be updated and expanded by incorporating elements relating to the public policies put in place to address local issues. Particular attention will also be paid to the impact of our lifestyles at a global level.\nExperimenting with the environmental and social analysis framework has proved to be a very useful exercise, and with the lessons we have learned, in particular regarding the limitations of the tool, we are keen to continue its deployment. The fact that the analysis framework has been well received and adopted by the local authority's technical departments confirms the interest and relevance of this approach to project management. Introduced at a project's design stage to help draw up the specifications, but also applied at various key stages in its implementation, it should enable environmental and social issues to be taken into account to a greater extent in local authority initiatives. Finally, it can be used to evaluate projects once they have been completed and are in operation, thereby helping to create a wider culture of monitoring and evaluation within the local authority. An inter-disciplinary committee was recently set up, bringing together expert staff from all departments with the aim of improving the process for harmonising project ratings in order to reduce the subjective bias inherent in the analysis carried out this year. Issues related to resilience should also be integrated to a greater extent, in particular through criteria linked to symbolic risks.\nThis environmental and social analysis grid was ini-tially designed as a decision-making tool. However, the timeframe (the end of the term of office) and the financial and budgetary constraints revealed the tool's limitations, and it played only a limited role in political prioritisation and decision-making. The challenge here will therefore be to integrate this analysis framework more effectively into the usual allocation criteria in order to improve the political decision-making process.\nThe initial ambition of setting up redirection pro-tocols for projects with a low score in the analysis framework has not been achieved. This will require further reflection and the development of scenarios by area of activity or type of project, which has not yet been carried out. These protocols also need to be developed jointly with the elected officials, residents, and departments concerned, in order to take into account the issues specific to each group. Work will therefore be carried out in parallel with all local authority departments.\nFinally, following on from the public events held around Doughnut Economics, 2025 will be devoted to strengthening the citizen-centred forecasting approach. One of the specific challenges will be to support the local authority's resilience strategy in order to strengthen our individual and collective capacity to take action within a context marked by increasing numbers of multi-factorial crises. It is crucial that our analysis includes not only the local authority's perspective, but also the vision of the people who are primarily concerned: the citizens of Grenoble who live and work in the area every day.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

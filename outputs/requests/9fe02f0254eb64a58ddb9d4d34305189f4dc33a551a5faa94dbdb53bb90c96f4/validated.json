@@ -1,0 +1,120 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The window explicitly adopts Doughnut as a municipal sustainability framework and connects its components to municipal programs. Its substantive content is mainly explanatory and normative, leaving the depth of operational integration uncertain.",
+  "city": "Berg",
+  "institutional_depth": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have chosen to work based on the so-called Doughnut model, which illustrates the importance of organizing social systems in a way that maintains an acceptable social basis without exceeding the ecological framework."
+      },
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut's inner circle illustrates the social foundation that guarantees all people sufficient basic resources and a good quality of life, which the social sustainability program is about. The Doughnut's outer circle represents the ecological limits, which are defined in the ecological sustainability program."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The program text explicitly adopts Doughnut and locates its social and ecological components within municipal programs, supporting formal program-level embedding. This window does not establish implementation mechanisms, budgets, monitoring, or accountable delivery.",
+    "secondary": "Narrative/advocacy"
+  },
+  "researcher_review_reason": "Formal program-level adoption is supported, but the boundary between an overarching vision and operational strategic governance remains uncertain. RQ5 is provisional because this window provides no concrete decision tools, coordination procedures, or implementation mechanisms. These limits apply only to the supplied window.",
+  "rq1_framework_use": {
+    "confidence": 0.89,
+    "evidence": [
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Unlike other sustainability models, it does not present social, ecological and economic aspects as equivalent, but emphasizes that social and ecological sustainability must always be overarching goals."
+      },
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut's inner circle illustrates the social foundation that guarantees all people sufficient basic resources and a good quality of life, which the social sustainability program is about. The Doughnut's outer circle represents the ecological limits, which are defined in the ecological sustainability program."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "Doughnut primarily supplies an overarching account of municipal prosperity and the relationship between social, ecological, and economic goals. Its explicit connection to municipal sustainability programs adds a meaningful strategic tendency, although operational use is not demonstrated.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have chosen to work based on the so-called Doughnut model, which illustrates the importance of organizing social systems in a way that maintains an acceptable social basis without exceeding the ecological framework."
+      },
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "For Berg Municipality, it is also of particular importance to have a positive and balanced population development in terms of age and gender distribution."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The municipal program presents Doughnut adoption as an institutional choice and frames priorities for Berg Municipality. References to citizen involvement describe general sustainability aspirations and do not establish joint development or collaborative entry.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The economy is not an end in itself, but should be seen as a tool to achieve the goal: prosperous societies within the limits of the planet."
+      },
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut model is therefore based on not consuming more than the planet can handle, but at the same time creating socially sustainable and safe societies."
+      },
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A socially sustainable municipality offers people a good life with good health, without unjust differences."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly combines social wellbeing with ecological limits and subordinates the economy to both. The program's focus on health and unjust differences adds a meaningful social-foundation emphasis without displacing the integrated framing.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In an ecologically sustainable municipality, the municipality and citizens work actively to reduce the use of non-renewable natural resources and prevent pollution, continuously reduce energy use and increase the share of renewable energy, preserve biological diversity and preserve the long-term production capacity of ecosystems."
+      },
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Economically sustainable growth is needed to create the financial resources required to create a quality of life for citizens, which the economic sustainability program deals with."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The substantive responsibilities concern municipal and citizen wellbeing, resource use, energy, and ecosystems. Planetary limits provide a general normative frame, but this window does not explicitly connect municipal activities to external footprints, supply chains, or global justice.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "We have chosen to work based on the so-called Doughnut model, which illustrates the importance of organizing social systems in a way that maintains an acceptable social basis without exceeding the ecological framework."
+      },
+      {
+        "document_title": "Social Sustainability Program (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Doughnut's inner circle illustrates the social foundation that guarantees all people sufficient basic resources and a good quality of life, which the social sustainability program is about. The Doughnut's outer circle represents the ecological limits, which are defined in the ecological sustainability program."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The closest supported prototype is strategic governance: Doughnut supplies a common direction for municipal sustainability programs. This classification is provisional because concrete strategic instruments and coordination mechanisms are not shown. General equity aspirations alone do not establish an equity-reform prototype.",
+    "secondary": null
+  }
+}

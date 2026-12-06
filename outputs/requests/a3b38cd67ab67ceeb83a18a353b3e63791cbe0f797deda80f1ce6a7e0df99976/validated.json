@@ -1,0 +1,77 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window provides substantial analysis of the WMCA everyday economy, but its explicit reference to Doughnut Economics concerns Amsterdam's influence on a Greater Manchester initiative. That reference cannot establish WMCA framework use or institutionalisation. Codes for normative orientation and outward responsibility describe the WMCA-focused material in this window only.",
+  "city": "West Midlands Combined Authority",
+  "institutional_depth": {
+    "confidence": 0.95,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window does not establish the institutional depth of Doughnut Economics in WMCA. An analytical report and descriptions of other authorities' programmes do not demonstrate a WMCA Doughnut pilot, formal adoption, implementation mechanism, or monitoring framework.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review other corpus windows for a substantive connection between Doughnut Economics and WMCA activities. Here, the explicit Doughnut reference belongs to an external case study. The social and local orientation of the everyday-economy analysis is clear, but cannot independently establish WMCA's Doughnut governance model.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The design of the fund-which includes support for businesses to create innovative services, improve workforce conditions, and contribute to localising supply chains-and the choice of sectoral focus was shaped by a review of literature and extensive engagement with stakeholders, including insights from the Welsh Government's FE Challenge Fund and efforts in Amsterdam to implement Kate Raworth's Doughnut Economics model."
+      }
+    ],
+    "primary": "Insufficient evidence",
+    "rationale": "The report conducts diagnostic analysis, but the window does not show that WMCA uses Doughnut Economics for that analysis. The explicit framework reference concerns the design of Greater Manchester's fund and cannot support a WMCA Diagnostic or Strategic classification.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.95,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "No excerpt establishes how Doughnut Economics entered WMCA governance. Neither the report's policy audience nor stakeholder engagement in the Greater Manchester example establishes a WMCA entry pathway.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The withdrawal of the state and the private sector from funding adult education has left workers to fend for themselves. Against the backdrop of a decade of stagnant real incomes, and particularly low pay in EE sectors, workers have insufficient resources to 'invest in themselves' at the same time as meeting the high cost-of-living. These issues are at their most acute in the EE, and particularly so in the WMCA."
+      },
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "People in low-paid work have more trouble competing for scarce private-rented homes, having to settle for worse quality housing, while insecure shifts and pay can contribute to problems with rent arrears and prevent them getting a mortgage to own their own home."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "The WMCA-focused analysis strongly emphasises low pay, job quality, education access, housing insecurity, transport affordability, and inequalities. This supports a social-foundation orientation for this window's substantive material; its connection to WMCA Doughnut use remains unestablished.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It is possible that issues of housing and employment quality are being compounded by a lack of transport options for people in these occupations."
+      },
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The nexus of employment, transport and housing for people working in low-paid EE occupations is a potential avenue for further research, to\n67 The Everyday Economy in the WMCA\nbetter understand the issues and policy options for these groups of WMCA residents."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The WMCA analysis centres on residents' employment, housing, skills, and transport conditions. Supply-chain localisation appears in the Greater Manchester case study, without establishing WMCA responsibility for external impacts. This classification applies to the window and does not imply an absence of outward responsibility elsewhere in the corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.9,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The material has a strong equity-policy emphasis, but it does not establish that Doughnut Economics advances social-policy reform or another governance prototype in WMCA. Assigning Equity reform would conflate the report's subject matter with demonstrated framework use.",
+    "secondary": null
+  }
+}

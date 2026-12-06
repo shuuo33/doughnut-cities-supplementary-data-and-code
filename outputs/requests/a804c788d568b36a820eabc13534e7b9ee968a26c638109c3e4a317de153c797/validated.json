@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Glasgow combines participatory portrait development with strategic ambitions. Community experimental is the closest prototype, although university–council leadership and prospective policy applications complicate that classification.",
+  "city": "Glasgow",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Thriving Glasgow Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Cities with supportive policy regimes, like Glasgow, may have the opportunity to embed these principles at their highest levels of governance"
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The Portrait, workshops and GALLANT partnership establish project activity. Governance embedding, procurement applications and monitoring remain prospective; narrative advocacy is also substantial.",
+    "secondary": "Narrative/advocacy"
+  },
+  "researcher_review_reason": "Review the prototype balance between participatory experimentation and strategic governance, and verify subsequent institutional embedding. Explicit global commitments resolve the locally focused window’s narrower outward-responsibility assessment.",
+  "rq1_framework_use": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "Thriving Glasgow Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "It is not prescriptive, and not intended to work as a ‘map’, but rather as a ‘compass’."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "The Portrait provides an aspirational compass. Workshops establish substantial participatory use; diagnostic comparisons and proposed strategic applications remain additional tendencies. Operational monitoring is unestablished.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Thriving Glasgow Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "in close partnership with Glasgow City Council, including Sustainable Glasgow."
+      }
+    ],
+    "primary": "Collaborative",
+    "rationale": "University–council production, civic participation and councillor workshops establish collaboration. C40’s initiative and C40/DEAL methodology support external introduction secondarily, without establishing external dominance.",
+    "secondary": "Externally introduced"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Thriving Glasgow Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The City Portrait provides a framework for acting on social and ecological priorities in tandem, as well as a consistent focus on reducing inequalities."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Both documents explicitly integrate social wellbeing, equity and ecological limits, considering co-benefits and tensions rather than prioritising either foundation or ceiling.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Thriving Glasgow Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Glasgow takes responsibility as a Global North city to raise living standards worldwide, and reduce global inequalities."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Explicit global inequality and labour commitments outweigh one window’s local emphasis. Supply-chain and consumption footprints reinforce outward responsibility; these aspirations do not establish implementation.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "Thriving Glasgow Portrait",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Glasgow is now part of a network of innovators that are experimenting with how to apply and embody the principles of Doughnut Economics."
+      }
+    ],
+    "primary": "Community experimental",
+    "rationale": "Workshops, co-creation and living-lab experimentation dominate demonstrated practice. Strategic coordination remains substantial but mainly prospective; university–council leadership limits the community prototype’s fit.",
+    "secondary": "Strategic governance"
+  }
+}

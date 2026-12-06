@@ -1,0 +1,85 @@
+{
+  "audit_flag": "confirmed",
+  "boundary_case": true,
+  "boundary_case_note": "Institutional commitments are explicit, but reporting implementation remains unverified. Global social responsibility is recognised, while its portrait quadrant remains unquantified.",
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Pleinement engagée dans ce processus, la Municipalité constitue l’autorité politique de suivi du PTES."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Authoritative implementation responsibilities, financing procedures and reporting commitments establish institutional embedding beyond the diagnostic project; execution of every mechanism remains unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": null,
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C13D12] Plan de transition écologique et sociale — Cohérence avec Cité de l’Énergie",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Le plan repose sur la théorie du donut de Kate Raworth"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The Doughnut grounds an operational municipal strategy. Indicators and reporting support monitoring; diagnostic portraits and consultation contribute additional functions without displacing strategic use.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Elles sont issues d’une réflexion des services communaux, de la Municipalité ainsi que des propositions de la population récoltées lors de la démarche participative en ligne."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal leadership and accountability dominate. Population proposals inform measures, supporting a collaborative tendency without establishing shared authority; the original introduction pathway remains incompletely documented.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Parce que la transition sociale est indissociable de la transition écologique"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Explicit integration of social rights and ecological limits is substantiated through inclusion, housing and wellbeing alongside emissions reduction and resource protection.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C13D11] Portrait Donut de la commune — Méthodologie",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Cela se traduit principalement par l’analyse des chaînes d’approvisionnement des produits importés (risques de travail forcé ou de conditions indécentes)"
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Explicit overseas human-rights responsibilities exceed footprint accounting. Indirect-emissions targets substantiate supply-chain extension; local implementation remains prominent, and the global social quadrant remains unquantified.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C13D10] Plan de transition écologique et sociale d’Épalinges — Rapport technique",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Le plan d’action s’organise autour de huit thématiques et dix-huit axes spécifiques qui structurent les domaines d’action."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal coordination, implementation and monitoring dominate. Concrete housing measures support equity reform; global responsibility remains an additional methodological tendency with limited demonstrated implementation.",
+    "secondary": "Equity reform"
+  }
+}

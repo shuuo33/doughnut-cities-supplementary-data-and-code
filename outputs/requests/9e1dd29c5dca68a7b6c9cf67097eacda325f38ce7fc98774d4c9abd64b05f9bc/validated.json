@@ -1,0 +1,130 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The case concerns a National Park and its statutory management authority, rather than a city government. Coding is limited to this executive-summary window.",
+  "city": "Bannau Brycheiniog (Brecon Beacons) National Park",
+  "institutional_depth": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Its publication fulfills the National Park Authority's obligation under section 66(1) of the Environment Act 1995 to prepare and continue to review a Management Plan for the area."
+      },
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Part of the Plan's radical change is the focus placed on the National Park as a holistic system under enormous stress. Our inspiration comes from an economic model called 'The Donut\" invented by Kate Raworth, so that we can draw a clear picture of the extent to which the Park goes beyond the limits of socio-economic and environmental sustainability."
+      },
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Action plans will now be developed to achieve the missions."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text explicitly places Doughnut-informed diagnosis within a statutory Management Plan, supporting formal strategic embedding. Implementation remains prospective in this window; operational decision rules, budgets, monitoring mechanisms, and completed actions are not established.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window supports Doughnut-informed diagnosis within a statutory plan, but evidence comes from an executive summary. Review is needed to establish the extent of operational embedding and the relative importance of governmental leadership and stakeholder collaboration. These limits concern this window only.",
+  "rq1_framework_use": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The Donut model helps us to show exactly how far the needle has to move if our purposes and duties are to succeed against these complex problems."
+      },
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This picture of the current state of the Park gives us the means to identify where joint action is needed across a range of stakeholders in order for us to move from the old routine towards a sustainable future."
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The clearest stated function is to reveal the Park's sustainability deficits and the scale of necessary change. A meaningful strategic tendency follows from using that diagnosis to identify priorities for joint action within the Management Plan. The mission method is separately attributed to Mariana Mazzucato, so it is not treated as independently demonstrating Doughnut implementation.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Its publication fulfills the National Park Authority's obligation under section 66(1) of the Environment Act 1995 to prepare and continue to review a Management Plan for the area."
+      },
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The missions, set out above, and the objectives have been developed on the basis of extensive research and collaboration with a wide range of stakeholders."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The identifiable institutional entry is the National Park Authority's statutory planning process. Reported stakeholder collaboration in developing missions and objectives supports a secondary collaborative tendency, although participants and their influence over Doughnut adoption are unspecified.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Part of the Plan's radical change is the focus placed on the National Park as a holistic system under enormous stress. Our inspiration comes from an economic model called 'The Donut\" invented by Kate Raworth, so that we can draw a clear picture of the extent to which the Park goes beyond the limits of socio-economic and environmental sustainability."
+      },
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We are too dependent on carbon; our biodiversity is declining; the water quality of some of our most beautiful rivers has been seriously compromised; visitor levels were higher than ever leading to traffic chaos in our communities; there is an unprecedented housing affordability crisis driven by the market for desirable second homes, not to mention a health and social care crisis."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The Doughnut is explicitly used to connect socio-economic and environmental sustainability. The diagnosis jointly addresses carbon, biodiversity, and water alongside housing affordability, health, and community pressures.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Energy transitions: moving from fossil fuels to renewable products focusing on community and local heat and power networks."
+      },
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Changes in housing provision to create more affordable options with higher sustainability standards in terms of design and operation."
+      },
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Changes in land management: moving from extractive methods with high external costs towards regenerative methods that capture and store carbon and coexist with nature restoration and resilient ecosystems."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The substantive priorities focus on the Park's communities, infrastructure, land, and ecosystems. The reference to external costs does not specify supply chains, impacts outside the Park, or global justice obligations, so it does not establish an outward-responsibility code. This describes the window's emphasis, not the complete corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This picture of the current state of the Park gives us the means to identify where joint action is needed across a range of stakeholders in order for us to move from the old routine towards a sustainable future."
+      },
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This Plan describes five ambitious missions with the intention of stimulating operations across the National Park."
+      },
+      {
+        "document_title": "Executive Summary",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The missions focus on climate, water, nature, people and place. Each mission is accompanied by objectives that define success."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Doughnut diagnosis supports the direction and coordination of a statutory management strategy covering several policy domains. Social reform and coalition building are meaningful elements, but neither is sufficiently dominant or operationally specified here to warrant a secondary prototype.",
+    "secondary": null
+  }
+}

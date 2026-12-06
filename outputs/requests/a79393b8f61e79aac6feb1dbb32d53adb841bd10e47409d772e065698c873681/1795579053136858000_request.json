@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Épalinges.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C13D01 | Réponse à la motion « Pour un plan climat à Épalinges » — Demande d’un crédit d’études pour l’élaboration d’un plan de transition écologique et sociale | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D02 | Plan de transition écologique et sociale — Consultation des sociétés locales — Synthèse | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D03 | Plan de transition écologique et sociale — Sondage à la population — Synthèse publique | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D04 | Rapport de gestion 2024 de la Municipalité d’Épalinges | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D05 | Le Palinzard — N° 225 — Juin 2025 | C | Type: Journal communal | False |  | Doughnut-related source in revised SI |\n| C13D06 | Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D07 | Budget 2026 | A | Type: Budget report | False |  | Doughnut-related source in revised SI |\n| C13D08 | Plan de transition écologique et sociale — Acteurs économiques | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D09 | Plan de transition écologique et sociale — Synthèse du rapport technique — Épalinges, agissons ensemble pour demain ! | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D10 | Plan de transition écologique et sociale d’Épalinges — Rapport technique | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D11 | Portrait Donut de la commune — Méthodologie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D12 | Plan de transition écologique et sociale — Cohérence avec Cité de l’Énergie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D13 | Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs | B | Type: Indicator definitions, methods, sources and threshold explanations (Bio-Éco and Municipality of Épalinges); original-language text extracts; PDF pp. 3–21 | False |  | Doughnut-related source in revised SI |\n| C13D14 | Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges | B | not specified | False |  | Doughnut-related source in revised SI |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"This window documents a developed diagnostic portrait with indicators, thresholds and some intended repeat measurement. It does not establish formal adoption, recurring reporting or accountable implementation. Global social responsibility is explicit but remains unquantified.\", \"city\": \"Épalinges\", \"institutional_depth\": {\"confidence\": 0.85, \"evidence\": [{\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Cet indicateur est issu d’un sondage mené auprès de la population dans le cadre de l’élaboration du Plan de transition écologique et sociale.\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Cet indicateur est tout de même proposé car il est de niveau local et invite à adresser à nouveau cette question à la population afin de comparer les résultats dans le temps.\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Ce quadrant reste à ce jour non quantifié en raison d'une absence de données et d'une méthodologie encore en cours de consolidation au niveau international (notamment via le DEAL).\"}], \"primary\": \"Project/pilot\", \"rationale\": \"The substantive evidence establishes a portrait developed within a transition-planning process, including proposed indicators and unfinished measurement components. It supports project-level operationalisation. Formal adoption and a recurring monitoring or implementation mechanism are not established in this window.\", \"secondary\": null}, \"researcher_review_reason\": \"Governance entry is inferred from the municipal planning context rather than a documented account of initiation or actor responsibilities. The distinction between diagnostic indicators and an established monitoring framework also requires review. These are limits of this window, not findings of absence across the complete corpus.\", \"rq1_framework_use\": {\"confidence\": 0.93, \"evidence\": [{\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Il comptabilise l’ensemble des émissions de gaz à effet de serre induites par la consommation du territoire, permettant de visualiser la contribution locale au réchauffement planétaire.\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Cet indicateur permet d'identifier les segments de la population dépourvus de ressources relationnelles en cas de difficultés personnelles ou de nécessité d'aide immédiate dans le voisinage.\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Cet indicateur est tout de même proposé car il est de niveau local et invite à adresser à nouveau cette question à la population afin de comparer les résultats dans le temps.\"}], \"primary\": \"Diagnostic\", \"rationale\": \"The dominant use is to identify ecological pressures and social shortfalls through a portrait comparing present conditions with thresholds. Indicator definitions and an explicit proposal for comparison over time support a secondary Monitoring tendency, without establishing routine progress reporting.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.61, \"evidence\": [{\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Cet indicateur est issu d’un sondage mené auprès de la population dans le cadre de l’élaboration du Plan de transition écologique et sociale.\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"L’indicateur est extrapolé selon la donnée communale de la participation aux votations et élections.\"}], \"primary\": \"Top-down\", \"rationale\": \"A municipal transition-planning process and use of communal administrative data make Top-down the best-supported provisional classification. The window does not describe who initiated Doughnut uptake or allocate decision-making responsibilities. A population survey establishes consultation, but does not by itself establish collaborative governance entry or external introduction.\", \"secondary\": null}, \"rq3_normative_orientation\": {\"confidence\": 0.98, \"evidence\": [{\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Une desserte de qualité garantit le droit au déplacement pour tous (plancher social) tout en offrant une alternative compétitive à la voiture individuelle, indispensable pour respecter les limites planétaires (plafond environnemental).\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Le plancher social n'est respecté que si 100 % de la population dispose des ressources nécessaires pour sa dignité et son autonomie.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"The portrait explicitly connects universal social access with planetary limits and develops both ecological and social indicators. The greater number of local social indicators does not override this explicit integrative orientation.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.98, \"evidence\": [{\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Le quadrant social-global examine la responsabilité d'un territoire vis-à-vis du reste du monde. Il vise à déterminer si nos modes de vie, de consommation et nos politiques locales impactent négativement les droits humains et les besoins fondamentaux des populations à l'étranger.\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Cela se traduit principalement par l'analyse des chaînes d'approvisionnement des produits importés (risques de travail forcé ou de conditions indécentes), mais aussi des politiques publiques ayant des incidences à l’étranger, y compris les politiques de coopération internationale.\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Le calcul intègre l'ensemble de la chaîne d'approvisionnement mondiale pour refléter la dépendance réelle aux ressources hydriques extérieures.\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Malgré ce manque d'indicateurs chiffrés, cette dimension est volontairement maintenue dans le portrait donut, l'objectif étant de rendre visible cet angle mort et de signifier que l'absence de mesure ne signifie pas l'absence d'impact, incitant ainsi à une vigilance notamment dans les politiques d'achat et de solidarité internationale.\"}], \"primary\": \"Global responsibility\", \"rationale\": \"Responsibility for foreign populations' human rights, forced labour risks and international solidarity is explicit. Supply-chain extension is also operationalised through ecological footprint methods. The global social dimension remains a stated responsibility and diagnostic blind spot, rather than a quantified or implemented accountability mechanism.\", \"secondary\": \"Supply-chain extension\"}, \"rq5_governance_prototype\": {\"confidence\": 0.73, \"evidence\": [{\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Il permet de cibler les domaines prioritaires en matière de prévention.\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Cet indicateur est tout de même proposé car il est de niveau local et invite à adresser à nouveau cette question à la population afin de comparer les résultats dans le temps.\"}, {\"document_title\": \"[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Le quadrant social-global examine la responsabilité d'un territoire vis-à-vis du reste du monde.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"The portrait principally supplies a municipal planning and assessment tool: indicators identify priorities and enable prospective comparison over time. Global responsibility is a meaningful additional tendency because the framework explicitly retains transboundary social obligations alongside external ecological footprints. This prototype classification does not imply institutional embedding or implemented global-responsibility policies.\", \"secondary\": \"Global responsibility\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"This window describes a published municipal transition plan and a Doughnut-guided process extending to measures, but does not establish formal adoption, implementation responsibilities, budgets, or recurring accountability. Institutional depth remains provisional.\", \"city\": \"Épalinges\", \"institutional_depth\": {\"confidence\": 0.64, \"evidence\": [{\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Bio-Éco présente la publication du PTES d’Épalinges et son recours au modèle de Kate Raworth.\"}, {\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Le bureau indique avoir accompagné la commune dans l’adaptation de la méthode de DEAL, le diagnostic environnemental et social, la définition des thèmes et indicateurs du portrait, l’élaboration des mesures et la participation citoyenne en ligne.\"}], \"primary\": \"Project/pilot\", \"rationale\": \"The window establishes a substantive planning and portrait project with measures and participation. Its connection to a published municipal plan suggests possible institutional embedding, but the provider's announcement does not establish the formal status or accountable implementation mechanisms needed for a confident Institutional/governance classification.\", \"secondary\": null}, \"researcher_review_reason\": \"The substantive evidence consists of a French synopsis of a provider announcement. It supports framework use and joint work, but leaves formal institutional embedding and the relative importance of diagnostic versus strategic uses uncertain. Outward responsibility is coded only for the local emphasis visible here; other corpus windows may support additional classifications.\", \"rq1_framework_use\": {\"confidence\": 0.84, \"evidence\": [{\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"L’annonce décrit le Donut comme le fil conducteur de la démarche, depuis les principes jusqu’aux actions territoriales.\"}, {\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Le bureau indique avoir accompagné la commune dans l’adaptation de la méthode de DEAL, le diagnostic environnemental et social, la définition des thèmes et indicateurs du portrait, l’élaboration des mesures et la participation citoyenne en ligne.\"}], \"primary\": \"Strategic\", \"rationale\": \"Doughnut guides the transition-planning process through to territorial actions and measure development. Diagnostic use is a substantial additional tendency, explicitly supported by the environmental and social diagnosis and portrait indicators. Online participation is also mentioned, but receives less emphasis. Indicators alone do not establish monitoring.\", \"secondary\": \"Diagnostic\"}, \"rq2_governance_entry\": {\"confidence\": 0.8, \"evidence\": [{\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Le bureau indique avoir accompagné la commune dans l’adaptation de la méthode de DEAL, le diagnostic environnemental et social, la définition des thèmes et indicateurs du portrait, l’élaboration des mesures et la participation citoyenne en ligne.\"}, {\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Elle évoque notamment la biodiversité, la cohésion sociale, la mobilité et le logement, et remercie les autorités, les services communaux et les personnes participantes.\"}], \"primary\": \"Collaborative\", \"rationale\": \"The account describes substantive joint work between the municipality and an expert bureau, alongside citizen participation. External methodological support is clear, but the window does not establish that the bureau or DEAL initiated the municipality's uptake, so Externally introduced is not assigned.\", \"secondary\": null}, \"rq3_normative_orientation\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"L’objectif associe satisfaction des besoins essentiels et respect des limites écologiques.\"}, {\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Elle évoque notamment la biodiversité, la cohésion sociale, la mobilité et le logement, et remercie les autorités, les services communaux et les personnes participantes.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"The objective explicitly joins essential needs and ecological limits, and the listed themes span both social and ecological concerns.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.7, \"evidence\": [{\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"L’annonce décrit le Donut comme le fil conducteur de la démarche, depuis les principes jusqu’aux actions territoriales.\"}, {\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Elle évoque notamment la biodiversité, la cohésion sociale, la mobilité et le logement, et remercie les autorités, les services communaux et les personnes participantes.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"The visible emphasis is on territorial actions and municipal social and ecological concerns. This is a window-specific classification: the excerpt provides no explicit basis for supply-chain extension or global responsibility, and does not establish their absence elsewhere in the corpus.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.83, \"evidence\": [{\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Bio-Éco présente la publication du PTES d’Épalinges et son recours au modèle de Kate Raworth.\"}, {\"document_title\": \"[C13D14] Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"L’annonce décrit le Donut comme le fil conducteur de la démarche, depuis les principes jusqu’aux actions territoriales.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Doughnut primarily serves as the organising framework for municipal transition planning and action development. Participation and social themes are present, but the window does not establish community experimentation or equity reform as a distinct dominant or secondary governance prototype.\", \"secondary\": null}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

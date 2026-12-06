@@ -1,0 +1,79 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Published transition planning supports strategic use, but formal embedding remains unverified. Global social responsibility is explicit yet unquantified; repeat measurement is proposed rather than established.",
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Cet indicateur est issu d’un sondage mené auprès de la population dans le cadre de l’élaboration du Plan de transition écologique et sociale."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "Both reports establish substantive portrait and planning work. Publication and measure development suggest institutional potential, but neither establishes formal adoption or accountable implementation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify formal adoption, recurring monitoring, and governance initiation. C13D14 provides a provider synopsis rather than verifiable source quotations; registry entries alone cannot establish institutional embedding.",
+  "rq1_framework_use": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Cet indicateur permet d'identifier les segments de la population dépourvus de ressources relationnelles en cas de difficultés personnelles ou de nécessité d'aide immédiate dans le voisinage."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "C13D14 reports Doughnut guiding planning through measure development; C13D13 substantiates diagnostic use. Participation and prospective monitoring remain additional tendencies without established recurring reporting.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.78,
+    "evidence": [],
+    "primary": "Collaborative",
+    "rationale": "Reported municipality–expert joint work supports Collaborative entry, with municipal leadership a Top-down tendency. Consultation alone proves neither shared authority nor external initiation.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Une desserte de qualité garantit le droit au déplacement pour tous (plancher social)"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Both reports explicitly join essential social needs and ecological limits; the portrait connects universal access with planetary boundaries across social and environmental indicators.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Le quadrant social-global examine la responsabilité d'un territoire vis-à-vis du reste du monde."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "Explicit foreign human-rights and labour responsibilities outweigh C13D14’s locally focused synopsis. Supply-chain footprints are operationalised; global social impacts remain unquantified.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "[C13D13] Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Il permet de cibler les domaines prioritaires en matière de prévention."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal planning, prioritisation and measure development dominate. Explicit transboundary obligations support secondary Global responsibility, without demonstrating implemented accountability; participation does not establish community experimentation.",
+    "secondary": "Global responsibility"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 1/5; document character range [0, 17855).\nDocument ID: C41D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Vienna\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C41D01 | Circular Vienna — The Strategy to Save Resources in our City | A | not specified | False |  | Doughnut-related source in revised SI |\n| C41D02 | Donut-Ökonomie in Wien — Ein Donut-Portrait auf Grundlage des Wiener Klimafahrplans | B | not specified | False |  | Doughnut-related source in revised SI |\n| C41D03 | Wien im Donut-Check: Wie Wiens Klimapolitik Chancen schafft | C | not specified | False |  | Doughnut-related source in revised SI |\n| C41D04 | Bringing Vienna’s Climate Strategy into the Doughnut | A | not specified | False |  | Doughnut-related source in revised SI |\n\nPolicy-text evidence:\nVienna\nCircular Vienna — The Strategy to Save Resources in our City\nTime: October 22, 2025 (City Council adoption); supplied English PDF created in February 2026\nProvided by: City of Vienna, Director’s Office for Climate Affairs\nAvailable at: https://www.wien.gv.at/spezial/kreislaufwirtschaft-strategie-en/\n\nThe global material footprint - that is, the total amount of raw materials required to produce products and services - has more than tripled, rising from 30 billion tonnes in 1970 to 107 billion tonnes in 2024.2 Without coordinated measures, global consumption of resources such as biomass, fossil fuels, metals and minerals is expected to grow to around 190 billion tonnes by 2060. This is accompanied by negative climate and environmental impacts (loss of biodiversity, high water consumption, greenhouse gas emissions, etc.)\nEarth Overshoot Day serves as a benchmark for the transgression of planetary boundaries. In\n2025, all natural resources available to us globally for that year were already exhausted by 24\nJuly. Earth Overshoot Day varies considerably between countries of the Global North and the\nGlobal South: Austria reached its Earth Overshoot Day as early as 29 March 2025.4 Like all\nindustrialised countries, we live almost entirely at the expense of others by consuming more\nfinite resources than we return to ecological and technical cycles. Within our own society, too,\nresource consumption is closely linked to income.\nUp to 50 per cent of greenhouse gas emissions and more than 90 per cent of biodiversity loss and water stress are attributable to the extraction and processing of resources. The production of steel, cement, plastics, paper and aluminium alone accounts for 36 per cent of all global greenhouse gas emissions. Resource consumption is therefore one of the main drivers of the climate and biodiversity crises.\n\nFrom linear to circular\nTo achieve climate and environmental goals and ensure sustainable development, our current\nlinear economic model must undergo fundamental change. The dramatic transgression of\nalmost all planetary boundaries clearly shows that the consumption-oriented throwaway\neconomy is failing. Compliance with planetary boundaries requires systemic changes in\neconomic processes and objectives. In addition, the necessary framework conditions must be\ncreated and social behaviour must be adapted.\nThe current linear economic system is geared towards consumption rather than use. Resource\nconsumption plays only a secondary role in company performance indicators and prices. Even\nwith a massive increase in resource efficiency, (quantitative) economic growth and (primary) resource consumption cannot be completely decoupled.6 The consequential costs of high raw-material consumption and the resulting ecological and social damage are scarcely internalised in prices (e.g. costs for the health system resulting from environmental pollution, the restorationof essential ecosystems or risks in global supply chains).\nThe objective of the circular economy is to design and use products and materials in such a way that waste does not occur in the first place. From the manufacturing stage onwards, attention is paid to durability, repairability, reusability and recyclability. At the end of their service life, the raw materials and components they contain should be returned to technical or biological cycles as fully as possible. Shared use (“sharing”) and associated services also contribute to these objectives. What was once regarded as waste thus becomes a valuable resource in the cycle - and a key lever for a resourcesaving approach, climate protection and security of supply.\nValue creation in the circular economy - unlike in the linear economy - arises from product\nmaintenance and repair as well as from new opportunities for extending product lifetimes and\nreusing products. Opening up new markets for sustainable consumer goods and services can\nsignificantly increase value creation and avoid substantial costs of inaction, for example those resulting from environmental impacts.7\nMinimising resource consumption as far as possible while at the same time safeguarding competitiveness through a circular economy will be crucial for achieving climate and environmental goals and ensuring our security of supply.8 The geopolitical developments of recent years have shown that there are major uncertainties in the supply of resources and energy. The circular economy offers a major opportunity to increase independence and make supply chains more robust. This applies in particular to critical raw materials that are of high economic importance and entail a high supply risk (see also Chapter 3).\nCircular economy and social justice\nAligning the economy with circular principles means not exceeding ecological limits. This ensures long-term quality of life; social minimum standards are equally important in achieving this. Providing public transport and affordable housing, as well as ensuring access to water, education and health services, is fundamental - and constitutes a core responsibility of the City of Vienna. The Sustainable Development Goals (SDGs), which are pursued at all levels in Vienna, offer an already established framework for this.9\nHigh quality of life for all through maximum resource saving\nBy combining the goals of quality of life and resource saving, Vienna pursues the approach of the doughnut economy, which describes economic development within a safe and just operating space. The doughnut model visualises two boundaries. The social foundation: no one should fall below a certain level of basic provision (education, health, income) - everyone should enjoy a good life. The ecological ceiling: economic activity must be designed in such a way that planetary boundaries (climate crisis, biodiversity loss, etc.) are not exceeded.10\nThis reorientation requires the establishment of new business models and promotes local value creation, regional economic cycles and future-ready and fair forms of work. In the spirit of the doughnut economy, the circular economy influences social foundations through saving resources and becomes a strategic issue for security of supply, economic location policy and the social and societal resilience of the City.\nVienna has many opportunities to stimulate the transformation towards a circular economy and to harness its benefits and potential. The public procurement volume of the City and its companies, amounting to several billion euros per year, is a central lever for supporting and advancing circular investments, products and services on the market.\nAs a national innovation centre with companies and innovators of different organisational forms, sectors and sizes, Vienna is ideally positioned to advance the design and testing of the circular economy within society and to make economic use of it.\n\n1.2. Vienna’s resource consumption and emissions\nTypically, only those greenhouse gas emissions are recorded that actually occur within a city’s territorial boundaries - for example through transport or space heating. These are known as production-based emissions. Many of the environmental impacts associated with our lifestyles, however, do not occur within the city but along entire production and supply chains - for example during raw-material extraction, manufacturing or the transport of goods.\nThe consumption-based perspective therefore complements the production-based view and takes into account the total resource use and the greenhouse gas emissions triggered by consumption within the city - regardless of where they arise. Only by considering productionand consumption-based perspectives together can we obtain a realistic picture of the actual environmental impacts of our lifestyles and economic activity. Otherwise, there is a risk of socalled displacement effects: environmental and climate impacts that arise outside the city boundaries but are caused by consumption within the city boundaries.\nDetermining consumption-based indicators (such as greenhouse gas emissions or the material footprint) at the regional level - for federal provinces and cities - poses a major challenge, as a robust regional data basis is often lacking (for example, imports and exports of goods across city boundaries are not recorded). However, Vienna requires a solid data basis in order to derive well-founded and equitable environmental policy measures. To this end, the City records its material footprint and its consumption-based greenhouse gas emissions.\nVienna’s material footprint\nVienna’s material footprint is an indicator of the global material consumption triggered by consumption in the city. The construction of infrastructure as well as the goods, products, food and services consumed require material resources that are often extracted from global supply chains. All materials consumed to meet Vienna’s demand are captured in the material footprint.\nAs early as 2022, the City of Vienna set itself the target of reducing the per-capita material footprint by 50 per cent by 2050 (Smart Climate City Strategy Vienna).11 In 2019, Vienna’s absolute material footprint ranged between 20 and 32 million tonnes; this corresponds to 10 to 17 tonnes per capita per year.12 This is roughly half the Austrian average (23.6 tonnes per capita per year)13 and broadly in line with the European average (15 tonnes per capita per year).14\nThe significantly lower per-capita resource consumption in Vienna compared with the rest of the country is due in part to the fact that cities use resources far more efficiently owing to their high population density. This applies in particular to land, material-intensive infrastructure, housing and means of transport.\n\nVienna’s consumption-based greenhouse gas emissions\nThe extraction of raw materials as well as the manufacture and transport of goods generate greenhouse gas emissions. Most of these emissions do not occur in Vienna but in the countries where materials are produced and processed. Transport to Vienna likewise generates emissions. Further emissions arise during use, maintenance and repair, and during dismantling and disposal. These are referred to as consumption-based emissions.\nIn 2019, Vienna’s consumption-based greenhouse gas emissions amounted to around 24.2 million tonnes of CO2 equivalents, or 12.7 tonnes of CO2 equivalents per capita. By comparison, production-based greenhouse gas emissions within the city area amounted to 8.75 million tonnes of CO2 equivalents, or 4.6 tonnes of CO2 equivalents per capita in 2019. Owing to the demand for products and services - most of which arise in production and industrial processes outside the city area - Vienna therefore causes roughly three times as many greenhouse gas emissions as are emitted within the city area (Figure 4).\n\n2. Vienna’s Approach to Save Resources and to the Circular\nEconomy\n2.1 National and international frameworks for the circular city\nWhich requirements and objectives we take into account in Vienna’s\napproach to save resources and to the circular economy\nA general overview of (inter)national requirements and objectives is provided below. These are explored in greater detail in the respective chapters of the strategy “Circular Vienna – the Strategy to Save Resources in Our City” (see Chapter 3 for the circular economy, Chapter 4 for everyday consumption and Chapter 5 for the built environment).\nThe United Nations 2030 Agenda\nIn February 2025, Mayor Michael Ludwig reaffirmed the City’s commitment to the UN 2030 Agenda for Sustainable Development, with its 17 Sustainable Development Goals.16 The Smart Climate City Strategy Vienna17 has since reflected the Sustainable Development Goals (SDGs) across all municipal areas and provides the basis for implementation at the local level. “Circular Vienna – the Strategy to Save Resources in Our City” takes the SDGs of the 2030 Agenda into account in the selection and design of measures, in particular “sustainable cities” (SDG 11), “sustainable consumption and production patterns” (SDG 12) and “climate action” (SDG 13). In considering the social boundaries in line with doughnut economics, several of the SDGs 1–12 are particularly relevant.\nFramework conditions of the European Union\nIn 2019, the European Commission presented an ambitious roadmap for achieving a climate-neutral circular economy in Europe with the European Green Deal (COM/2019/640) and has pursued this course in the years since. To this end, strategies have been developed and numerous regulations and directives - as well as amendments to them - have been put forward and adopted by the Council and the Parliament.\n3.1 Opportunities for security of supply, resilience and strengthening\nthe region\nWhy adopting a circular economy helps secure our quality of life\nTo ensure high urban quality of life and economic stability in the future, Vienna, as an economic and innovation location, must develop solutions to central challenges such as safeguarding our natural foundations of life, population growth and geopolitical uncertainties.\nKey actors in Vienna’s economy include not only the manufacturing sector, the service sector, retail, small and medium-sized enterprises, industry and start-ups, but also employees, the social economy, research institutions, public administration at all levels of government, the social partners and civil society. The economy - that is all of us.\nSeveral companies based in Vienna are already working with circular-economy business models. An overview is provided by the Vienna Business Agency in an online report: https://viennabusinessagency.at/report-circular-economy/\nVienna’s economy is predominantly characterised by services (tertiary sector, around 85 per cent). Only around 15 per cent of gross value added is generated through urban manufacturing (secondary sector), and the primary extraction of resources within the city boundaries is negligible. As a result, Vienna depends to a large extent on raw material imports from the rest of the country, the EU and the global market (see Figure 8).\n\nResilience through the circular economy\nCircular economic practices offer opportunities on several levels. On the one hand, companies are positioned to be resilient in the face of uncertainties along global supply chains, as the circular economy is more strongly oriented towards the reconditioning, reuse and further use of resources that have already\nbeen utilised. This results in reduced demand for primary raw materials and products from abroad and decreases the environmental impacts that arise from extraction, production and transport. On the other hand, a well-functioning circular economy strengthens domestic production and service sectors. The increased use of secondary resources generated within the region boosts regional value creation.\nThese advantages are currently offset by higher costs and by organisational and regulatory hurdles. However, these hurdles apply only to the immediate transition to a circular economy: once the environmental consequences of linear economic practices are factored in, circular alternatives are not more expensive. Organisational hurdles to circular solutions currently arise because processes are still geared towards the linear economy. In the long term, the circular economy is the more meaningful approach, but in the short term it is structurally disadvantaged. The entrepreneurial transformation towards the circular economy can be regarded as successful when economic success and the achievement of social and environmental objectives are mutually reinforcing.27\nRooted in the region yet internationally connected, Vienna positions itself as a pioneer and European role model for sustainable, resource-saving, and circular economic practices.28 As numerous studies on Austria’s labour and economic policies show, none of this is an end in itself. Investments in climate protection, climate adaptation and the circular economy create and secure jobs, ease the pressure on public budgets in the medium term and reduce the cost of living in private households.29 Technological change offers enormous opportunities in the transition to a circular economy, but it must be actively shaped: for a just and sustainable transformation, technological innovations must go hand in hand with social and organisational innovations.\nCooperation within the metropolitan region\nThe Vienna metropolitan region, with its diverse business locations and suitable areas, is becoming increasingly important for the provision of products and services compared with Vienna alone. Together, the metropolitan region can strengthen its independence in international competition.\nEstablishing the circular economy requires a shared understanding of regional economic development that extends beyond Vienna’s provincial borders. This calls for close coordination between political decision-makers, organisations and associations, an attractive range of sites and locations, and good infrastructure within the city.\nTo expand regional production and market segments in a targeted manner, companies and territorial authorities must work together. The spaces for cooperation differ across the various market segments and supply chains (for example in the food, construction and energy sectors). They range from small-scale cooperation in the immediate urban fringe to the wider metropolitan region (see Figure 9).\n27 cf. Raworth, Kate: Doughnut Economics. New York 2017. 28cf. City of Vienna: Modern. Handlungsfähig und transparent. Koalitionsprogramm; https://www.wien.gv.at/spezial/regierungsabkommen2025/ (accessed on 21 July 2025). 29 cf. Steininger, Karl et al.: Klimaneutralität und Kreislaufwirtschaft: ein integrierter Ansatz. INTEGRATE Project Brief. Graz 2024; https://www.wegcwp.uni-graz.at/integrate/results-2/ (accessed on 5 May 2025).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}
