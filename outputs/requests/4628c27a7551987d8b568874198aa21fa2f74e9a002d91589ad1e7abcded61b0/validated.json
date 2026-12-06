@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Adopted-plan evidence establishes institutional uptake alongside civic and university experimentation; dedicated Doughnut indicators, binding decision tests and implementation effects remain unverified.",
+  "city": "Dublin",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C11D01] Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Dublin City LECP 2024-2029 was formally adopted by Dublin City Council on 7th October 2024."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The adopted plan establishes institutional incorporation. Repeated university workshops retain project activity; general plan monitoring does not establish Doughnut-specific accountability.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify Doughnut-specific implementation, indicators and accountability. Formal uptake is established; national events and generic explainers cannot establish Dublin-specific governance or outward obligations.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C11D01] Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Dublin City Council voted to adopt a motion to embed the Doughnut Economic Principles within the Local Economic and Community Plan"
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Formal plan incorporation establishes strategic use. Consultation and university workshops support participation; lectures add vision. Completed diagnosis and Doughnut-specific monitoring remain unverified.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C11D02] Doughnut Economics: What Is It and How Can It Shape Dublin’s Next Local Economic and Community Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "I’m glad to say that my motion was agreed by the majority of councillors"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Councillor-led adoption establishes governmental entry; stakeholder planning supports collaboration. Civic and university initiatives demonstrate a parallel bottom-up tendency without establishing the municipal entry pathway.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "[C11D01] Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In essence, the Doughnut Economic model is about ensuring a balance that allows both humanity and the environment to flourish."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The plan and educational practice explicitly integrate social wellbeing and ecological limits. Circular-economy objectives add ecological emphasis; continuing growth language leaves transformation depth uncertain.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C11D01] Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Objective 1.2 Reduce traffic emissions and enhance biodiversity throughout the City"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Documented applications prioritise local communities and ecology. Procurement, planetary framing and generic global-justice references do not establish Dublin-specific supply-chain accountability or external obligations.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C11D02] Doughnut Economics: What Is It and How Can It Shape Dublin’s Next Local Economic and Community Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "examining the LECP’s High Level Goals through the lens of Doughnut Economics"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Adopted-plan incorporation establishes strategic governance. Civic networks and university workshops support community experimentation; equity commitments do not establish a distinct Doughnut-led reform programme.",
+    "secondary": "Community experimental"
+  }
+}

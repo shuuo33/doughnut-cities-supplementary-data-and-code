@@ -1,0 +1,109 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents formal development-plan financing and evaluation but contains no explicit reference to Doughnut Economics. The substantive codes describe the planning context visible here; they do not establish that these arrangements implement the Doughnut framework.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Adopt the following Multi-year Financial Planning Plan for the execution of the 2020-2023 Development Plan \"Cali, United for Life\"."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The efficacy of the 2020-2023 Development Plan \"Cali, United for Life\" will be evaluated based on the 2020-2023 Indicative Plan, which is a matrix that annualizes or programs the goals appearing in the Development Plan."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The development plan has formally adopted financing arrangements and a specified evaluation mechanism. This establishes institutional depth for the plan itself; the window does not establish institutionalisation of Doughnut Economics.",
+    "secondary": null
+  },
+  "researcher_review_reason": "An explicit connection between Doughnut Economics and the financing, governance, or evaluation arrangements is absent from this window. RQ1 cannot be assigned, and the other substantive codes require review before being interpreted as characteristics of Doughnut uptake. No conclusion about the remainder of the corpus follows from this gap.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window provides evidence of strategy, budgeting, and monitoring within the development plan, but does not identify Doughnut Economics as the framework used for these activities. Assigning Strategic or Monitoring as a mode of Doughnut use would require an unsupported inference.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "For this objective, the central administration proposes primarily to continue with good fiscal practices and guidelines, continue prioritizing expenses, continue leveraging provisions for pension liabilities, provide timely attention to contingencies, and increase the financing capacity of the Annual Operational Investment Plan."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible planning and financing arrangements are led by the central administration. References to cooperation and public-private financing do not establish meaningful joint introduction of the framework. This is a provisional classification of the governance context, since the entry route of Doughnut Economics is not documented.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The goal is to continue improving fiscal performance and programming a financial scenario that favors social investment."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The management of these revenues allows the Territorial Entity $477 billion pesos, which primarily finance care for the vulnerable population: Senior Citizens, Victims, Afro-descendant population, early childhood, equity, and gender."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "One of the most important sources for leveraging environmental investments is the environmental surcharge."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "it must be allocated to executing programs and projects for environmental and renewable natural resource protection or restoration, aligned with municipal development plans."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "Social investment, vulnerable populations, service coverage, and quality of life dominate the substantive justification for fiscal management. Environmental protection has an explicit financing mechanism and constitutes a meaningful additional tendency. Their inclusion in the same plan does not by itself demonstrate explicit integration of social foundations with ecological ceilings.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Therefore, updating the Financial Plan requires constant monitoring of external dynamics to evaluate situations that might impact it, determining contingency plans and strategies to resolve them and mitigate effects on employment, payment capacity, and the population's possibilities for improving their quality of life."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Given that Santiago de Cali is an urban environmental authority and that 50% of the environmental surcharge in territorial entities with over 1 million inhabitants must be executed in their urban area, this investment is coordinated between both environmental authorities."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The visible responsibilities concern local welfare, fiscal resilience, and environmental investment within the territory. International economic conditions and cooperation appear as influences on local finances or funding opportunities, rather than responsibilities for external social or ecological impacts. This classification is limited to the window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.62,
+    "evidence": [
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "To achieve these objectives, synchrony is necessary among all actors involved in the budget cycle, with constant process reviews ensuring the operation flow guarantees resource financing for executing the programs articulated in each of the strategic lines and dimensions that make up the Multi-year Investment Plan of the \"United for Life 2020-2023\" Development Plan."
+      },
+      {
+        "document_title": "Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This measurement is carried out through Monitoring of the Development Plan's indicators and goals."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant governance pattern in this window is administrative coordination through budgeting, implementation programming, indicators, and evaluation. Social investment is a strong normative priority, but this excerpt does not establish a distinct equity-reform mechanism. The prototype remains provisional because these governance arrangements are not explicitly connected to Doughnut Economics.",
+    "secondary": null
+  }
+}

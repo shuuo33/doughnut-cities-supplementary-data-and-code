@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Dublin.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C11D01 | Dublin City Local Economic and Community Plan 2024 - 2029 | A | Plan | False | True | high |\n| C11D02 | Doughnut Economics: What Is It and How Can It Shape Dublin’s Next Local Economic and Community Plan | A | Plan | False | True | high |\n| C11D03 | Creating a Flourishing Irish Society: Wellbeing, Sustainability & Doughnut Economics | D | Other | False | False | high |\n| C11D04 | Stepping into the Doughnut with Kate Raworth and IDEN | B | Other | False | False | high |\n| C11D05 | Raworth Lecture: 'Doughnut Economics - From Concept to Practice' | C | Speech/Event/Workshop | False | False | high |\n| C11D06 | An Appetite for a Sustainability Mindset During Global Donut Days | C | Other | False | False | high |\n| C11D07 | Understanding Doughnut Economics: A Framework for Sustainable Development | D | Other | False | False | high |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Formal strategic incorporation is established; dedicated Doughnut indicators, binding decision tests and implementation effects remain unverified. Workshop evidence complements rather than contradicts institutional uptake.\", \"city\": \"Dublin\", \"institutional_depth\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C11D01] Dublin City Local Economic and Community Plan 2024 - 2029\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The Dublin City LECP 2024-2029 was formally adopted by Dublin City Council on 7th October 2024.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Council endorsement, adopted strategy and an explicitly aligned objective establish institutional incorporation. Workshops retain project-level activity; general plan monitoring does not establish Doughnut-specific measurement.\", \"secondary\": \"Project/pilot\"}, \"researcher_review_reason\": \"Verify how Doughnut principles shape implementation and indicators. Adopted-plan evidence resolves earlier uncertainty about formal uptake, but does not establish operational effects or dedicated accountability.\", \"rq1_framework_use\": {\"confidence\": 0.95, \"evidence\": [{\"document_title\": \"[C11D01] Dublin City Local Economic and Community Plan 2024 - 2029\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Dublin City Council voted to adopt a motion to embed the Doughnut Economic Principles within the Local Economic and Community Plan\"}], \"primary\": \"Strategic\", \"rationale\": \"Formal incorporation and an aligned circular-economy objective establish strategic use. Dedicated consultation workshops support participation; vision remains evident, while Doughnut-specific monitoring and completed diagnosis remain unverified.\", \"secondary\": \"Participatory\"}, \"rq2_governance_entry\": {\"confidence\": 0.96, \"evidence\": [{\"document_title\": \"[C11D02] Doughnut Economics: What Is It and How Can It Shape Dublin’s Next Local Economic and Community Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"I’m glad to say that my motion was agreed by the majority of councillors\"}], \"primary\": \"Top-down\", \"rationale\": \"A councillor-led motion establishes formal governmental entry, corroborated by the adopted plan. Stakeholder contributions and Doughnut workshops establish meaningful collaboration during plan development.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C11D01] Dublin City Local Economic and Community Plan 2024 - 2029\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"In essence, the Doughnut Economic model is about ensuring a balance that allows both humanity and the environment to flourish.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit integration of social foundations and ecological ceilings governs interpretation. The circular-economy objective adds ecological emphasis; wellbeing and equity remain central alongside continuing growth language.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.89, \"evidence\": [{\"document_title\": \"[C11D01] Dublin City Local Economic and Community Plan 2024 - 2029\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Objective 1.2 Reduce traffic emissions and enhance biodiversity throughout the City (SCO)\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Documented applications prioritise Dublin’s communities and environment. Responsible consumption, procurement and planetary references do not explicitly establish external footprints, supply-chain accountability or global justice obligations.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.93, \"evidence\": [{\"document_title\": \"[C11D02] Doughnut Economics: What Is It and How Can It Shape Dublin’s Next Local Economic and Community Plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"examining the LECP’s High Level Goals through the lens of Doughnut Economics\"}], \"primary\": \"Strategic governance\", \"rationale\": \"Adopted-plan incorporation outweighs consultation-only interpretations. Workshops and community-planning ambitions support secondary community experimentation; equity commitments do not establish a distinct Doughnut-led reform programme.\", \"secondary\": \"Community experimental\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Evidence establishes Dublin university and civic activities; national events and a generic explainer have limited city attribution. Municipal uptake remains unresolved.\", \"city\": \"Dublin\", \"institutional_depth\": {\"confidence\": 0.76, \"evidence\": [{\"document_title\": \"[C11D04] Stepping into the Doughnut with Kate Raworth and IDEN\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Within the Sustainability Education Team, we have facilitated the ‘Stepping into the Doughnut’ activity many times\"}], \"primary\": \"Project/pilot\", \"rationale\": \"Repeated university workshops establish project activity. Lectures and civic events add advocacy; university strategy references do not establish municipal institutional embedding.\", \"secondary\": \"Narrative/advocacy\"}, \"researcher_review_reason\": \"Registry-listed A-weight plans C11D01–02 lack substantive reports here. Review their evidence before determining municipal strategy, institutional embedding, entry pathways, or outward responsibility.\", \"rq1_framework_use\": {\"confidence\": 0.8, \"evidence\": [{\"document_title\": \"[C11D06] An Appetite for a Sustainability Mindset During Global Donut Days\", \"evidentiary_weight\": \"C\", \"quote_or_paraphrase\": \"The two activities engaged a total of 65 participants with students, staff, and members of the wider community in attendance.\"}], \"primary\": \"Participatory\", \"rationale\": \"Workshops dominate documented Dublin activity; lectures and the generic explainer add vision. Formal municipal strategy cannot be assessed without substantive plan evidence.\", \"secondary\": \"Vision\"}, \"rq2_governance_entry\": {\"confidence\": 0.65, \"evidence\": [{\"document_title\": \"[C11D03] Creating a Flourishing Irish Society: Wellbeing, Sustainability & Doughnut Economics\", \"evidentiary_weight\": \"D\", \"quote_or_paraphrase\": \"An Taisce and An Taisce’s Green Campus Programme co-hosted this World Café-style interactive afternoon\"}], \"primary\": \"Bottom-up\", \"rationale\": \"Civic convening and university outreach support provisional bottom-up entry. Government attendance does not establish collaboration; academic leadership and national scope limit city-level attribution.\", \"secondary\": null}, \"rq3_normative_orientation\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C11D04] Stepping into the Doughnut with Kate Raworth and IDEN\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"ensuring our actions remain within planetary boundaries while promoting social equity.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Dublin educational practice explicitly combines planetary boundaries and social equity. National discussions, the lecture, and the generic explainer reinforce this framing without establishing municipal commitments.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.67, \"evidence\": [{\"document_title\": \"[C11D06] An Appetite for a Sustainability Mindset During Global Donut Days\", \"evidentiary_weight\": \"C\", \"quote_or_paraphrase\": \"it creates a space to discuss local sustainability actions with like minded people;\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Documented action centres locally. Global inequality, citizenship, and generic ethical supply-chain references do not establish Dublin-specific external obligations; municipal plans remain unassessed.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.79, \"evidence\": [{\"document_title\": \"[C11D04] Stepping into the Doughnut with Kate Raworth and IDEN\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"participants explore the planetary boundaries, social foundations, and plan individual and collective actions.\"}], \"primary\": \"Community experimental\", \"rationale\": \"Civic networks and university workshops demonstrate participation, experiential learning, and collective action. Available reports do not establish strategic governance, equity reform, or global responsibility mechanisms.\", \"secondary\": null}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

@@ -1,0 +1,129 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains detailed urban planning policies but no explicit reference to Doughnut Economics, social foundations, or ecological ceilings as a framework. The policy characteristics can be coded provisionally, but their attribution to Doughnut use remains unverified. This limitation applies only to this window.",
+  "city": "Thimphu-Paro Region",
+  "institutional_depth": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Policies to inform decision making on future development proposals and investment."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "New development proposals are required to comply with the management plan and design guide and prepare a Heritage Impact Assessment for approval by the Thromde and Department of Culture."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Initial areas and amounts - under ongoing review"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The text establishes planning policies, development requirements, and public approval mechanisms, supporting institutional depth for the planning approach. However, draft labels, ongoing review, and provisions for instruments still to be developed leave adoption and implementation uncertain. Institutionalisation of Doughnut Economics specifically is not established.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review subsequent windows for explicit links between these policies and Doughnut Economics, evidence of the framework's introduction and participating actors, and confirmation of plan adoption or implementation. This window supports substantive policy coding but cannot establish that the observed governance characteristics represent Doughnut uptake.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "No excerpt in this window explicitly identifies Doughnut Economics or connects its framework to strategy, diagnosis, participation, monitoring, or vision. Strategic planning and deficit assessment are present, but attributing them to Doughnut use would exceed the evidence.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.56,
+    "evidence": [
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The planning policies take into account the development promotion and protection role that Thimphu Thromde will need to play."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Works to the heritage asset and proposed development within the setting/ buffer zone will be required to prepare a heritage impact assessment for approval by the Thimphu Dzongkhag/ Thimphu Thromde/ Department of Culture."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The planning approach assigns regulatory and approval roles to public authorities, making government-led governance the strongest observable tendency. This is a provisional classification of the plan's governance arrangement; the route through which Doughnut Economics entered is not documented. Consultant attribution alone does not establish externally introduced uptake.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A new green infrastructure that brings people closer to nature and integrates well-being, bio-diversity and resilience."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The definition and form of affordable housing should correspond with local need, but affordable rental housing should not cost more than 30% of gross monthly income."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Green Corridors should be managed in an integrated way to achieve multiple benefits including stormwater drainage, climate change mitigation and adaption, biodiversity improvements, public amenity and connecting people with nature."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The policies explicitly combine wellbeing, affordable housing, equitable services, biodiversity, climate resilience, and environmental protection. Integration is substantive, although the text does not frame these commitments explicitly as Doughnut social foundations and ecological ceilings.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Safe, equitable and reliable drinking water will be available to all residents within the TSP study extents."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The Thimphu Green Belt will halt urban sprawl by restricting urban growth and protecting the unique setting of Thimphu."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Establish a clear freight route that does not have detrimental impact on space for sustainable modes of transport. The freight route need to support an efficient movement of goods and accommodate the needs of the City."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The observed policies concentrate on residents, services, environmental conditions, and development within Thimphu and its planning area. Freight is addressed through local movement and spatial impacts. References to carbon markets and international standards do not establish responsibility for external footprints or global justice. No broader conclusion about the complete corpus is warranted.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Thimphu Structure Plan establishes an overarching spatial structure, to guide:\nThe allocation of future growth.\nThe protection of sensitive heritage and natural areas"
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A City-wide Open Space Needs Assessment should be undertaken to set provision standards in terms of accessibility, quality, value and quantity, and identify deficiencies in provision. This should inform the development of policy options within Local Area Plans."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A clear and transparent procedure to allocate affordable homes should be established based on need."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Deliver community facilities in a planned and equitable way to ensure a high quality of life for local communities across Thimphu."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Spatial strategy, development controls, assessment tools, and coordinated service provision dominate the governance approach. Affordable housing allocation and equitable community facilities provide a meaningful equity-reform tendency. Both codes describe the policy approach provisionally; their relationship to Doughnut Economics requires further evidence.",
+    "secondary": "Equity reform"
+  }
+}

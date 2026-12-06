@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains a detailed circular economy implementation and indicator programme, but no explicit reference to Doughnut Economics or evidence linking these measures to that framework. The codes describe the programme visible in this window; their attribution to Doughnut governance remains unverified.",
+  "city": "Mexico City",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Update the General Guidelines for the Acquisition of Goods and Services with Characteristics and Specifications of a Lower Degree of Environmental Impact in order to include a section for goods and services that have the Circularity Seal."
+      },
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Number of mandatory management plans implemented for priority waste.\nSum of the number of mandatory management plans implemented.\nNumber\nAnnual\n0 management plans\n6 management plans\n1 management plan\nAscending\nMexico City\nSEDEMA\nPublic Information System for Circular Economy"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The programme specifies administrative responsibilities, annual indicators, targets, procurement changes, and regulatory instruments. This supports institutional depth for circular economy governance. Proposed updates and targets establish an implementation agenda, but do not establish that all measures have been implemented or that Doughnut Economics is institutionally embedded.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify the connection between this circular economy programme and Doughnut Economics using other corpus windows. This window supports coding the programme's governance characteristics, but does not independently establish framework uptake. It also distinguishes planned actions and indicator targets from demonstrated implementation.",
+  "rq1_framework_use": {
+    "confidence": 0.52,
+    "evidence": [
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Number of people trained in the installation of photovoltaic systems and solar heaters.\nSum of people trained.\nNumber\nAnnual\n643 people\n793 people\n25 people\nAscending\nMexico City\nSEDECO\nPublic Information System for Circular Economy"
+      },
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Prepare standardized annexes to guide the procurement of goods and services, prioritizing austerity and environmental care criteria."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "The dominant format is an indicator schedule with calculation methods, frequencies, numerical targets, responsible agencies, and an information system. Procurement and regulatory actions also support a strategic tendency. These are provisional framework-use classifications because the window explicitly operationalises circular economy rather than identifying Doughnut Economics as its framework.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Update the system called \"Bulletin of Slow and No-Rotation Goods DAI-3\" aimed at the use of goods within the public administration, implementing the necessary improvements to make it 100% functional for administrators and users."
+      },
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Establish collaboration agreements with priority sectors to ensure the recovery of waste and its reincorporation as secondary raw material in production systems."
+      },
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Carry out \"Reciclatrón\" program days in alliance with municipalities and other government and social sector entities."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Public administration instruments and assigned government responsibilities dominate the visible programme. Formal sectoral agreements and joint delivery with social entities provide a meaningful collaborative tendency. This describes the programme's governance organisation; the historical route by which Doughnut Economics entered the city is not established here.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Promote the minimization of waste generation, the zero waste approach, and shared responsibility in its management."
+      },
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Promote energy efficiency in MSMEs, encouraging the efficient use of energy and renewable energy sources."
+      },
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Create a program for the recovery of good-condition food in hotels and restaurants for its channeling to food banks."
+      },
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Have a regulatory framework that guarantees the right to repair in Mexico City."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Resource efficiency, waste prevention, material recovery, water conservation, and renewable energy dominate. Food redistribution and the right to repair provide an additional social orientation, but the window does not explicitly integrate social foundations and ecological ceilings into a balanced framework.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.79,
+    "evidence": [
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Promote the production and acquisition of local products grown and processed in the Conservation Soil of Mexico City."
+      },
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Promote the sustainable procurement of goods and services that have the Circularity Seal within the Public Administration of Mexico City."
+      },
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Implement strategies in collaboration with the private sector to establish return points for post-consumer materials, under the circular economy approach."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The programme primarily addresses city services, local production, businesses, and resource management. Procurement criteria and post-consumer material responsibilities support a secondary supply-chain tendency under the codebook. They do not establish explicit responsibility for impacts outside the city, global inequalities, or outsourced ecological and labour harms.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Prepare standardized annexes to guide the procurement of goods and services, prioritizing austerity and environmental care criteria."
+      },
+      {
+        "document_title": "C26D02 — Mexico City circular economy program 2024-2030 (Translated)",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Number of businesses that register in the digital directory for its updating.\nSum of incorporated businesses.\nNumber\nAnnual\n0 incorporated businesses\n400 incorporated businesses\n65 incorporated businesses\nAscending\nMexico City\nSEDEMA, SEDECO, STYFE\nPublic Information System for Circular Economy"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Administrative decision instruments, interagency responsibilities, implementation targets, and systematic indicators dominate. Community activities and social benefits are present, but do not establish a separate dominant prototype. Attribution of this strategic governance pattern to Doughnut Economics requires evidence beyond this window.",
+    "secondary": null
+  }
+}

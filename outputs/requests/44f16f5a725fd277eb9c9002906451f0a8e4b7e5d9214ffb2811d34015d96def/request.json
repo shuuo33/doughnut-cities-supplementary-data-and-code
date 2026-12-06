@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 8/8; document character range [0, 19080).\nDocument ID: C43D04. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: West Midlands Combined Authority\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C43D01 | Inclusive Growth Framework Fundamentals | A | Other | False | True | low |\n| C43D02 | Using Doughnuts to Deliver Shared Prosperity | B | Other | False | False | high |\n| C43D03 | The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority | B | City Portrait/Report | False | False | low |\n| C43D04 | Net Zero & Environment: Community Participation Principles | B | Other | False | False | low |\n\nPolicy-text evidence:\nNet Zero & Environment: Community Participation Principles\nTime: 2024\nProvided by: WMCA\nAvailable at: https://www.wmca.org.uk/media/b0glmlk4/appendix-7-nzn-community-engagement-charter.docx \n\nNet Zero & Environment: Community Participation Principles\nPurpose of the Document\nThis document is intended to set out best practice when organising, engaging or speaking with communities and neighbourhoods around Net Zero, sustainability and low-carbon technologies, including key considerations for each stage of the engagement process.\nHow to Use This Document\nContained are key considerations to navigate a community engagement programme. From the initial stages of planning, through to the delivery and analysis of engagement efforts, this document provides a core set of considerations for each stage. This is not intended to be prescriptive. Rather than offering rigid instructions, it outlines underlying principles that drive inclusive and effective community engagement. As such, it should serve as a guide, encouraging adaptability and creativity in tailoring engagement approaches to the unique contexts and needs of each community. A version of this document should also be shared as guidance with Local Authority partners actively delivering Net Zero & Environment projects that involve community participation (e.g Net Zero Neighbourhoods, delivery of Heat Networks, community owned low carbon generation, etc.)\nUnderstanding the Principles\nAt its core, this document emphasizes principles that underpin inclusive community engagement. It encourages openness, transparency, and collaboration, recognizing the value of diverse perspectives and lived experiences. By embodying these principles, we create space for meaningful dialogue, co-creation, and empowerment within our communities. By emphasizing principles such as those outlined in Arnstein's ladder of participation, we aim to promote genuine collaboration, where communities are not spectators, but active partners in the decision-making processes around their place. It underscores the critical need to move beyond tokenistic engagement efforts, recognizing that poorly designed or implemented engagement can have detrimental effects, perpetuating disempowerment, and distrust within communities.\nInclusive Growth\nInclusive Growth is defined as: ‘A more deliberate and socially purposeful model of economic growth, measured not only by how fast or aggressive it is; but also, by how well it is created and shared across the whole population and place, and by the social and environmental outcomes it realises for our people.’\nIn essence, this gives our work the overarching goal of ensuring that everything we do contributes to creating opportunities for all our citizens to live fulfilling lives and thrive, while also respecting the boundaries of our living planet. Inclusive growth is often understood in doughnut form, with the WMCA’s inclusive growth doughnut having eight themes: Climate resilience, affordable and safe places, education and learning, connected communities, health and wellbeing, power and participation, inclusive economy and equality.\nIt was with the Inclusive Growth Framework that these guidelines were created. The Framework seeks to translate inclusive growth from an intellectual concept into a reality, and it is this approach that was the basis for this work.\nEngagement Stages\n1. Planning (before)\nAim: To understand the people we will engage with, so that the engagement can be tailored to the people.\nDeliverables:\nSetting out objectives and targets (be very clear on why the engagement is happening, what the benefits of engaging are and what impact the decisions may have on the place).\nGather relevant pre-engagement data to build a baseline picture of the place (can use the Inclusive Growth doughnut to help frame this).\nGather local insights and sentiments - engage with Local Authority (if LA not leading) and connect with community groups to understand existing activities, key local issues, concerns any potential hooks for the specific community.\nIdentifying the demographics of the population/s we are engaging and how best to reach them.\nMapping out key stakeholders within the community and keeping informed from the planning stage to ensure they are aware of how they can influence delivery and impact.\nAgreeing a budget, ensuring there’s sufficient funds and resource to deliver inclusive and accessible engagement. This should be reflected in procurement specifications and contracting where relevant.\nReview previous consultations/ engagements in the area that have sought similar information, to ensure we’re not duplicating effort or over-consulting.\nDefining appropriate approach to engagement and associated timeline.\n2. Delivery (during)\nAim: Put co-creation at the heart of engagement to collaborate with communities and give them ownership.\nDeliverables:\nEnable local people to design or influence a policy, service, or infrastructure project.\nBe carried out as early as possible in the development of a policy, service, or project.\nEnsure planned activities are inclusive and accessible.\nRespond to feedback by making changes to proposed interventions.\nWork with WMCA to identify ongoing activities that may support engagement work. For example, Race Equalities Task Force, TfWM online community, Greener Together Citizens Panel.\nWork WMCA Engagement team.\nWMCA Engagement team can support with outreach, engagement, and consultation activity.\nCommunicate regularly with WMCA on progress.\nContinually review and update engagement methods and approach to increase response rate.\n3. Analysis (after)\nAim: Evaluate the success of the co-creation and analyse the responses.\nDeliverables:\nProduce report summarising responses and reviewing engagement tactics.\nLessons learned will be shared with the WMCA.\nMust have a dedicated communications and engagement plan to keep in touch with our stakeholders if there will be a significant gap between the engagement ending and a project or intervention being implemented.\nGlossary\nNet Zero - the total greenhouse gas (GHG) emissions of an organisation (or city, or state) are equal to or less than the emissions it removes from the environment. The WMCA has committed the region to achieve net zero by 2041.\nSustainability - the practice of using natural resources responsibly today, so they are available for future generations tomorrow (National Geographic).\nHeat networks - Heat networks (also known as district heating) supply heat from a central source to consumers, via a network of underground pipes carrying hot water. Heat networks can cover a large area or even an entire city, or be fairly local supplying a small cluster of buildings (DESNZ).\nNeighbourhood - an ultra-local community of place.\nCommunity participation - achieved through co-production, where the community work together and directly participate in projects: from design to delivery, to the sharing of strategic decision-making about policies as well as decisions about the best way to deliver services (thinklocalactpersonal).\nCommunity owned - where local people have control over the buildings and spaces that have significance to them, so that these spaces are used in ways that meet the priorities and needs of the local community (MyCommunity).\nArnstein’s Ladder - Arnstein's ladder, proposed by Sherry Arnstein in 1969, is a conceptual framework that describes levels of citizen participation in decision-making processes. It consists of eight rungs, ranging from non-participation to citizen control, illustrating the varying degrees of power and influence that individuals or groups may have in shaping policies or projects. This ladder serves as a tool for analysing the effectiveness and inclusivity of participatory practices in governance and planning.\nCase Studies\n1. Zero Carbon Rugeley (pure co-design)\nLead partner: EQUANS\nCommunity engagement partner: Keele University\nObjective: Co-designing a Net Zero plan for the Rugeley area, including democratisation of decision making through a hyper-local governance system.\nApproach to engagement: Over the three-year duration of the project the activity was iterative, with learning from the community and reflection on the process leading to refinement in the approach. The overarching structure of the approach comprised three (often overlapping) phases:\nExploratory: In this phase activities were designed to develop a broad understanding of: the community; the local context and perceptions of the local area and its challenges both generally and in relation to different energy vectors and services; opportunities and areas of pride or concern; and the community’s willingness to engage in the community-centric design process. This phase also provided understanding of the community’s perceptions of the project, its aims and the concept of a smart local energy system.\nSpecific: This phase focused of activities exploring specific elements of the SLES with the local community, in terms of acceptance of technologies and different business models, the willingness to adopt different technologies, levels of understanding of the proposed solutions, and envisioned implications of embedding these technologies within the community. Activities in this phase ranged from workshops for in-depth exploration of issues with engaged community members, to short, ‘drop-in’ engagements through ‘pop-up’ events. Project consortium members were encouraged to consider how community input might be useful to refining the specific design components.\nLegacy: This phase reflects activities and resourcing of the community to support a legacy of activity for the community to be able to continue work supporting place-based decarbonisation beyond the funded scope of the project.\nHow NZN guidelines were applied: This is the gold-standard. Some pieces of the NZN guidance do not carry over, as this work was purely theoretical, with no interventions being delivered.\nOutcomes, findings and lessons learnt:\nEnsure dedicated, significant resource for a community-centric design team throughout the duration of the project from a partner organisation trusted by the community.\nEnsure the principle of community-centric design is embedded in project design and governance from the start.\nDevelop trusted relationships and communication channels with key community stakeholders who can act on community insights.\nProvide opportunities for the technical teams to engage directly with the community.\nIdentify community gatekeepers and maintain relationships throughout, identifying win-wins where possible.\nPrioritise your audience and try to include small, local businesses.\nDevelop a network of community ambassadors – and support them to achieve their own community goals.\nUse a range of approaches for engagement – online, in-person, deep and shallow and of different time intensity.\nUse social media for two-way interaction.\nConsider and build project legacy from the start.\n2. Community BEES (co-design leading to delivery of interventions)\nLead partner: Dudley MBC\nCommunity engagement partner: Keele University\nObjective: To test the hypothesis that a retrofit programme built on a foundation of community engagement, supported with active travel and green infrastructure interventions achieves higher sign-up rates, and lower dropout rates.\nApproach to engagement: The engagement approach in Brockmoor has been adapted from that deployed for ZCR. Keele University have developed a community engagement plan and are the responsible party for delivery, acting to coordinate activities between all project partners and the Brockmoor community. Early stages of the engagement have focused on understanding the Neighbourhoods attitudes and understanding of Net Zero, as well as identifying key anchor issues in the community. This has helped frame the engagement materials, focusing on issues that resonate with residents.\nHow NZN guidelines were applied: Many good examples including:\nThorough analysis of engagement activities undertaken in the neighbourhood to date conducted while developing the engagement plan.\nIdentification and engagement with key community pillars, Brockmoor Primary School and Friends of Brockmoor Park.\nAccessible engagement events, being present during evenings and weekends, at easily accessible venues.\nProject governance processes established to ensure oversight of engagement work.\nLearnings from engagement events have been actioned to improve accessibility and increase uptake.\nOutcomes, findings and lessons learnt:\nCommunity engagement at this level costs more than initially anticipated, and has required available, and flexible resourcing. For example, DMBC officers have been door knocking on weekends to ensure residents are more likely to be in.\nEngagement activities have been planned by the Keele team, but staffed with representatives across the project partners. This has helped build specific skill sets and has helped with capacity within the LA.\n3. Link Road (co-design leading to delivery of interventions)\nLead partner: Civic Square\nCommunity engagement partner: Civic Square/ Ladywood residents\nObjective: Visioning, building and investing in social and civic infrastructure for neighbourhoods of the future using Kate Raworths doughnut principles as a compass for action. The team is based in Ladywood, Birmingham with a physical site at Port Loop and a neighbourhood demonstrator at Link Road.\nApproach to engagement: The Civic Square team recognised that true co-creation is a long term journey. They prioritised building relationships and trust with their Ladywood and Link Road neighbours, by providing a consistent, accessible and long-standing presence in the area. Through co-creation initiatives such as their ‘virtual living room’, the Regenerative Neighbourhoods Festival, the Link Road Supper Club, funded Peer-To-Peer learning journeys and the Neighbourhood Trade School they have developed a huge amount of buy-in to neighbourhood regeneration, and upskilled the community to lead delivery on a wide range of different projects. This ties into the underlying ethos of Civic Square’s engagement approach – which rather than parachuting in, attempting to lead a project with the community, empowers and provides the space and infrastructure required for residents to design, lead, and deliver projects that work best for the neighbourhood. In Civic Square’s own words, their approach to engagement can be summarised through the following ‘crafts’:\nGrounding – A humble, supportive, critical space to return to, to (re)discover, (re)design and (re)establish value, and ground back in to the mission.\nStarting Where We Are – Getting our own home in order, centring the neighbourhood, the existing expertise and ideas of its histories, wisdom and assets.\nResearch, Reframe – A space to keep interrogating and shaping the scope of the work, and continually reframe the challenge from deficit to opportunity.\nMaking Visible, Reimagining – Collectively making visible the... [For more information on the approach to community engagement undertaken by Civic Square, see their Notion pages, which holds all of their work to date. This is published under the Collective Commons and is freely available.]\nHow NZN guidelines were applied:\nFraming engagement around a central theme to ensure consistent messaging.\nDevelop an understanding of the place, both quantitatively through data, and qualitatively by listening to peoples lived experiences.\nEnsuring events are accessible to all.\nDeliver on the things that matter most to residents, and empower them to make informed decisions by sharing knowledge about potential outcomes, both positive and negative.\nContinually reviewing engagement approaches to find what works best for the neighbourhood, and adapting as appropriate.\nOutcomes, findings and lessons learnt:\nAccess to events, physical access, as well as time and cost acted as a barrier for some residents. As such, lots of activities were held on Link Road itself, with a travel bursary available for events held further away.\nAs this programme is intended to be a long-term journey, the team provided micro-grants as part of the ‘Dream Fund’ equivalent to ~£1000 per household for residents to access. Interestingly some residents pooled these grants to deliver higher-impact, shared resources. As such, these small grants delivered both small wins to keep momentum and provided space for hyper-local governance to develop.\nThe team also notes that this approach to engagement is resource intensive. However, developing a great level of trust, supporting a space for democratic ownership of projects, and appropriate sharing of knowledge, has supported the development of a huge amount of buy-in to retrofit and decarbonisation in the street.\n4. Retrofit Balsall Heath (co-design leading to delivery of interventions)\nLead partner: John Christophers – Zero Carbon House\nCommunity engagement partner: Balsall Heath Residents\nObjective: To deliver neighbourhood regeneration measures across Balsall Heath, impacting homes, transport, and community spaces, that critically, leaves nobody behind.\nApproach to engagement: A Strong focus on the ‘hard graft’ around engagement and generating buy-in, by being active and visible in the neighbourhood. This involves lots of door-knocking, gaining an understanding of the best ways to reach different people and different groups. Crucially, this is delivered by empowered Balsall Heath residents. Key local stakeholders have been brought into the vision for Retrofit Balsall Heath, providing strong outreach into their communities. Rather than setting up Retrofit Balsall Heath to operate in isolation, the team have worked closely with existing organisations to coordinate messaging and supported upskilling to help advise on energy advice and retrofit pathways.\nHow NZN guidelines were applied:\nGather a deep understanding of the existing community infrastructure in Balsall Heath.\nInvestigate prior engagement activities/ communications around retrofit that have occurred in the neighbourhood.\nWorking in the open – Retrofit Balsall Heath have been very open in sharing their approach to engagement.\nOutcomes, findings and lessons learnt:\n‘Open houses’ during and after measures are installed to show residents what a retrofit journey looks like.\nSuccessfully onboarded ~1500 homes in the neighbourhood, with upwards of 95% coverage in some streets.\nSupported residents in accessing retrofit funding for ~700 homes.\nNegotiated better terms for funding, that are more aligned with the needs of residents. Stemming from the great understanding of local needs, developed through engagement.\nGenerated sufficient buy-in for engagement to continue organically (Peer-to-peer engagement).\nSuccessful delivery has provided lots of positive stories. Strong communications around these stories has created greater visibility of the programme.\nProactively raised offers to the local council to expedite engagement activities to ensure funding is delivered effectively in the neighbourhood.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

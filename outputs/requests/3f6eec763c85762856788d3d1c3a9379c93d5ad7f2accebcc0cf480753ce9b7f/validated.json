@@ -1,0 +1,92 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains substantive development-plan provisions, but no explicit reference to Doughnut Economics or an identifiable application of its framework. Governance entry, normative orientation, and outward focus can be described provisionally from the plan text; framework use, Doughnut-specific institutional depth, and governance prototype remain unclassified. This limitation applies only to this window.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window documents formal policy proposals, indicators, assigned agencies, and coordination mechanisms, but does not connect these arrangements to Doughnut Economics. Their presence cannot establish institutionalisation of that framework.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review other corpus windows for an explicit connection between Doughnut Economics and the development plan. The contextual classifications below describe provisions visible in C34D01, not demonstrated uptake of Doughnut Economics. International solidarity language and references to supply chains are retained, but do not establish responsibility for external footprints, global inequality, or outsourced impacts.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "No excerpt in this window identifies Doughnut Economics as a vision, diagnostic framework, participation method, strategic instrument, or monitoring framework. Generic planning and indicator systems do not establish a mode of Doughnut use.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "C34D01 — Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "For the implementation of Smart Cali, an inter-institutional committee will be formed, a body that will fulfill the function of an articulating entity throughout the implementation process of the Development Plan, considering that, in other dimensions of the plan, there are programs closely related to it."
+      },
+      {
+        "document_title": "C34D01 — Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "For this, a large ecosystem for entrepreneurship is proposed, articulating public and private actors, as well as universities."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Provisionally, the visible governance arrangements are led by municipal planning and administrative coordination. Proposed cooperation with private actors and universities is a meaningful collaborative tendency. These excerpts establish the plan's governance approach, but not the route through which Doughnut Economics entered city governance.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "C34D01 — Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In general, this economy seeks the common good through the cooperation, mutual help, and solidarity of people; the goal is not the accumulation of individual profit, but the well-being of the human being and the fulfillment of their rights."
+      },
+      {
+        "document_title": "C34D01 — Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The differential and gender approach seeks to guarantee access to employment, eliminating barriers associated with sociocultural exclusions (sex, gender, sexual orientation, ethnicity, race, life cycle, and people with disabilities). Priority will be given to people with the highest vulnerability index."
+      },
+      {
+        "document_title": "C34D01 — Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This program seeks to develop the guidelines of the Public Policy of Food and Nutritional Security and Sovereignty of Santiago de Cali (Agreement 0470 of 2019), responding to the food needs of the population to guarantee access to healthy and sufficient food, articulating strategies of agricultural production and food distribution that are economically and environmentally sustainable."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "The substantive emphasis in this window is employment, income, inclusion, rights, solidarity, and food security. The food-security programme also explicitly combines meeting social needs with environmentally sustainable production and distribution, supporting a secondary integrative tendency. This is a contextual normative classification; the window does not explicitly frame these commitments as Doughnut foundations and ceilings.",
+    "secondary": "Balanced-integrative"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.76,
+    "evidence": [
+      {
+        "document_title": "C34D01 — Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Contribute to the protection of existing jobs, the generation of new jobs, as well as income from people's entrepreneurship and self-employment."
+      },
+      {
+        "document_title": "C34D01 — Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Encourage and strengthen structures for the articulation of the supply chain from production, commercialization, distribution, and consumption of food."
+      },
+      {
+        "document_title": "C34D01 — Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The positioning of Santiago de Cali as a city in solidarity with its citizens, with peoples and cities of the world, internationalizing the District as an example of environmental and social responsibility, a destination for fair and environmentally responsible businesses, placing us among the most attractive territories for national and international investment."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The dominant focus is improving local livelihoods, services, businesses, and food provision. Food supply-chain coordination is explicit, but is presented as a means of supporting food security and producers rather than addressing external social or ecological impacts. International solidarity and fair-business language complicate a wholly inward reading, but remain tied to city positioning and investment attraction; they do not substantiate a global-responsibility classification.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window contains both strategic administrative measures and substantial equity-oriented programmes. Without evidence linking them to Doughnut Economics, assigning either a strategic-governance or equity-reform prototype would conflate general municipal policy with the framework's demonstrated governance role.",
+    "secondary": null
+  }
+}

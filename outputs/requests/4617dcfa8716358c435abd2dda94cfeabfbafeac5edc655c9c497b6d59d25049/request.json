@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 11/22; document character range [0, 14603).\nDocument ID: C27D03. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Nanaimo\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C27D01 | The Nanaimo City Doughnut | B | Other | False | False | high |\n| C27D02 | A Doughnut-Shaped Recovery for Greater Victoria | B | Other | False | False | high |\n| C27D03 | City Plan Monitoring | A | Plan | False | True | high |\n| C27D04 | Integrated Action Plan | A | Plan | False | True | high |\n| C27D05 | Integrated Action Plan: Council Priority Actions Progress Report-2025 | A | Plan | False | True | high |\n| C27D06 | Integrated Action Plan: Council Priority Actions Progress Report-2024 | A | Plan | False | True | high |\n| C27D07 | Integrated Action Plan | A | Plan | False | True | high |\n| C27D08 | Update on Doughnut Economics Framework | B | Other | False | False | high |\n\nPolicy-text evidence:\nCity Plan Monitoring\nTime: January 21, 2025\nProvided by: City of Nanaimo\nAvailable at: https://www.nanaimo.ca/property-development/sustainability/the-monitoring-strategy/city-plan-monitoring?goalArea=all&indicatorType=all&period=bar-2022 \n\nUsing the data\nExploring the data\nExplore both Key Indicators and Supportive Indicators in a variety of ways:\n1. Gain an impression of the status of the Key Indicators through the Nanaimo Monitoring Bar - our annual data portrait.\n2. Look up individual indicators' detailed information by clicking on each indicator tile and find the ones you are most interested in by year and type under Indicators.\n3. Review Indicator data tables that can be filtered by year.\n4. Review Indicator Summary Tables by opening the documents below.\nKey Indicator Summary Tables updated 2025.11.03\nSupportive Indicator Summary Tables updated 2025.11.03Key Indicators will tell us how the City is doing at a high-level and how close or how far we are to our end goals. It is intentional to limit the number of key indicators so that it is easier for us to see the big picture. When viewed together, they help us recognize the interconnections among areas of impact. The Key Indicators are always shown as a percentage score where ≥ (greater than or equal to) 100% shows sustainable, and < (less than) 100% shows unsustainable.\nSupportive indicators will tell us how the City is doing in a specific area and can show us over time if we are moving in the right direction. The selection of supportive indicators will depend on their relevance and remain adaptable. They are tracked with actual data and could be numbers or percentages.\nThe Nanaimo Monitoring Bar figure provides an 'at a glance' annual data portrait of Nanaimo in a chosen year using only Key Indicators based on the Nanaimo Framework in the City Plan: Nanaimo ReImagined. The framework is meant to guide the City to create a place where the Nanaimo residents and the planet can thrive in balance. The aim is to stay in the centre of the 'sweet spot' where we are meeting our social needs while living within our ecological ceiling. \nIf a key indicator's bar extends from the centre and is red, it means we are transgressing into environmental overshoot or social shortfall. The Nanaimo Monitoring Bar illustrates the challenge of moving inside those boundaries from both top and bottom simultaneously. It also helps recognize the areas we are doing well and find areas of improvement as well as track our progress over time so that our actions propel us towards our ultimate aim.\nThe image is meant to reflect at a high level where we are at on that journey.\nThe City is sharing performance indicators and data that could provide meaningful, holistic insights on progress towards achieving City Plan goals. If you are looking for City's priority actions and projects, you can find them on the Integrated Action Plan project site here.\nIndicators\nThe Key Indicator score is always a percentage. If the actual performance meets or exceeds a sustainability end goal, the score will be equal or greater than 100%. If the actual performance does not meet the sustainability end goal, the score will be less than 100%. The higher the percentage, the closer we are to our end goal. The Supportive Indicators show actual data and could be numbers or percentages.\nGoal Area: Green\nKey Indicators\nScore\n≥ 100% = Meeting or exceeding our goal\n< 100% = Not meeting our goal\nClimate Change Community Greenhouse Gas (GHG) Emissions 8% 2024\nLand Use & Land Health Tree Canopy Coverage - Areas with Sufficient Tree Canopy 42% 2024\nWaterway Health Fresh Water Quality 73% 2024\nWater Resources Sufficiency of Reservoir Supply 100% 2024\nWater Resources Environmental Flow 95% 2024\nWaste Municipal Residential Waste Diversion 78% 2024\nSupportive Indicators\nClimate Change Community GHG emissions (tCO2e) 544,287 2024\nClimate Change GHG emissions from buildings and infrastructure (tCO2e) 135,971 2024\nClimate Change GHG emissions from transportation (tCO2e) 325,113 2024\nClimate Change GHG Emissions per capita (tCO2e/person) 4.9 2024\nClimate Change Corporate GHG emissions (tCO2e) 5,165 2024\nLand Use & Land Health City-wide tree canopy coverage (percentage of land area including Saysutshun) 34% 2024\nLand Use & Land Health Surface Permeability (total percentage of pervious surface in the City) 66% 2025\nWater Resources The number of days water level at Jump Lake is between 31% and 35% 0 2024\nWater Resources Annual total water consumption (cubic meters) 13,178,785 2024\nWater Resources Average water consumption per person per day (liters/person/day) 325 2024\nWater Resources Residential water consumption per person (liters/person/day) 179 2024\nWaste Annual household waste sent to landfill (kg/household) 229 2024\nGoal Area: Connected\nKey Indicators\nScore\n≥ 100% = Meeting or exceeding our goal\n< 100% = Not meeting our goal\nCar-Free Daily Needs Access to Basic Daily Needs by Walking 5% 2024\nRoad Safety Traffic Related Fatalities 60% 2023\nRoad Safety Traffic Related Injuries 0% 2023\nSupportive Indicators\nCar-Free Daily Needs Transportation by mode - commuting by car 86.8% 2021\nCar-Free Daily Needs Transportation by mode - commuting by transit 4% 2021\nCar-Free Daily Needs Transportation by mode - commuting by walk 5.2% 2021\nCar-Free Daily Needs Transportation by mode - commuting by bike 1.4% 2021\nCar-Free Daily Needs Distance driven (km/person/day) 14 2011\nCar-Free Daily Needs Vehicle ownership 58,595 2024\nRoad Safety Number of traffic-related fatalities 4 2023\nRoad Safety Number of traffic-related injuries 710 2023\nGoal Area: Healthy\nKey Indicators\nScore\n≥ 100% = Meeting or exceeding our goal\n< 100% = Not meeting our goal\nCommunity Safety Real Crime 56% 2024\nHousing Housing Affordability 76% 2021\nHousing Vacancy Rate 97% 2024\nHomelessness Homelessness – Temporary Relief 32% 2024\nSupportive Indicators\nCommunity Safety Non-domestic Assaults 716 2024\nCommunity Safety Break & Enter - Business 202 2024\nCommunity Safety Break & Enter - Residential 123 2024\nHousing Total new residential units (Building permits issued based on calendar year) 431 2024\nHousing Total net new non-market units including supportive units (BC Housing unit count) 28 2024\nHousing Number of new residential units - studio (Building permits issued) 60 2024\nHousing Number of new residential units - 1 br (Building permits issued) 127 2024\nHousing Number of new residential units - 2 br (Building permits issued) 151 2024\nHousing Number of new residential units - 3 br (Building permits issued) 93 2024\nHousing Average units per hectare (UPH) by land use designation - primary urban centre 55 2021\nHomelessness Homelessness - Point-in-Time count 621 2024\nHomelessness Number of year-round shelter beds 83 2024\nHomelessness Number of temporary supportive housing units 116 2024\nRecreation, Culture and Wellness Support Number of individual households participating in Park, Recreation and Culture programs 9,284 2024\nGoal Area: Empowered\nSupportive IndicatorsIndicator is operating sustainably and meeting the end goal\nIndicator is operating unsustainably/improvement needed. The further the red bar extends from the centre, the further we are from our end goal.\nIndicator development to be completed or data unavailable for this ye\n* NOTE: Ocean Health and Air Quality are not areas of impact currently managed at the City-level and do not currently have key indicators. Their monitoring could be activated in the future if they become significant issues that the City has tools to manage.\nIndicator Data Tables\nYou can select a year and view three years of data at a time (i.e., the chosen year and two previous years) in the tables below.\nList of Key Indicators\n1 Community Greenhouse Gas Emissions 2 Tree Canopy Coverage - Areas with Sufficient Tree Canopy 3 Fresh Water Quality 4 Chemical Pollution 5 Biodiversity 6 Sufficiency of Reservoir Supply 7 Environmental Flow 8 Municipal Residential Waste Diversion\nOcean Health\nAir Quality 9 Access to Basic Daily Needs by Active Transportation 10 Traffic-Related Fatalities 11 Traffic-Related Injuries 12 Real Crime 13 Perception of Safety 14 Housing Affordability 15 Vacancy Rate 16 Homelessness - Temporary Relief 17 Food Security 18 Rec, Culture & Wellness Support 19 Equity 20 Civic Engagement 21 Access To Public Spaces & Events 22 Workforce Sufficiency 23 Labour Market Performance\nGreen ≥ 100% = Meeting or exceeding our goal < 100% = Not meeting our goal\nAreas of Impact\nKey Indicators\n2023\n2024\n2025\nC1.1 Climate Change\nCommunity Greenhouse Gas (GHG) Emissions\n8%\n8%\nØ\nC1.2 Land Use & Land Health\nTree Canopy Coverage - Areas with Sufficient Tree Canopy\nØ\n42%\nØ\nC1.3 Waterway Health\nFresh Water Quality\n70%\n73%\nØ\nC1.4 Chemical Pollution\nRecommend using the fresh water quality indicator as a proxy\nØ\nØ\nØ\nC1.5 Biodiversity\nUnder development\nØ\nØ\nØ\nC1.6 Water Resources\nSufficiency of Reservoir Supply\n100%\n100%\nØ\nC1.6 Water Resources\nEnvironmental Flow\n87%\n95%\nØ\nC1.7 Waste\nMunicipal Residential Waste Diversion\n68%\n78%\nØ\nGreen Data\nAreas of Impact\nSupportive Indicators\n2023\n2024\n2025\nC1.1 Climate Change\nCommunity GHG emissions (tCO2e)\n524,251\n544,287\nØ\nC1.1 Climate Change\nGHG emissions from buildings and infrastructure (tCO2e)\n123,865\n135,971\nØ\nC1.1 Climate Change\nGHG emissions from transportation (tCO2e)\n320,730\n325,113\nØ\nC1.1 Climate Change\nGHG Emissions per capita (tCO2e/person)\n4.8\n4.9\nØ\nC1.1 Climate Change\nCorporate GHG emissions (tCO2e)\n5,287\n5,165\nØ\nC1.2 Land Use & Land Health\nCity-wide tree canopy coverage (percentage of land area including Saysutshun)\nØ\n34%\nØ\nC1.2 Land Use & Land Health\nArea of lands dedicated for natural area protection\nØ\nØ\nØ\nC1.2 Land Use & Land Health\nSurface permeability\nØ\nØ\nØ\nC1.2 Land Use & Land Health\nSurface Permeability (total percentage of pervious surface in the City)\nØ\nØ\n66%\nC1.6 Water Resources\nAnnual total water consumption (cubic meters)\n13,656,315\n13,178,785\nØ\nC1.6 Water Resources\nAverage water consumption per person per day (liters/person/day)\n346\n325\nØ\nC1.6 Water Resources\nResidential water consumption per person (liters/person/day)\n190\n179\nØ\nC1.6 Water Resources\nThe number of days water level at Jump Lake is between 31% and 35%\n0\n0\nØ\nC1.7 Waste\nAnnual household waste sent to landfill (kg/household)\n233\n229\nØ\nConnected ≥ 100% = Meeting or exceeding our goal < 100% = Not meeting our goal\nAreas of Impact\nKey Indicators\n2023\n2024\n2025\nC2.1 Car-Free Daily Needs\nAccess to Basic Daily Needs by Walking\nØ\n5%\nØ\nC2.1 Car Free Daily Needs\nCar-Free Daily Needs\nØ\nØ\nØ\nC2.2 Road Safety\nTraffic Related Fatalities\n60%\nØ\nØ\nC2.2 Road Safety\nTraffic Related Injuries\n0%\nØ\nØ\nConnected Data\nAreas of Impact\nSupportive Indicators\n2023\n2024\n2025\nC2.1 Car-Free Daily Needs\nTransportation by mode - commuting by car\nØ\nØ\nØ\nC2.1 Car-Free Daily Needs\nTransportation by mode - commuting by transit\nØ\nØ\nØ\nC2.1 Car-Free Daily Needs\nTransportation by mode - commuting by walk\nØ\nØ\nØ\nC2.1 Car-Free Daily Needs\nTransportation by mode - commuting by bike\nØ\nØ\nØ\nC2.1 Car-Free Daily Needs\nDistance driven (km/person/day)\nØ\nØ\nØ\nC2.1 Car-Free Daily Needs\nVehicle ownership\n57,261\n58,595\nØ\nC2.2 Road Safety\nNumber of traffic-related fatalities\n4\nØ\nØ\nC2.2 Road Safety\nNumber of traffic-related injuries\n710\nØ\nØ\nHealthy ≥ 100% = Meeting or exceeding our goal < 100% = Not meeting our goal\nAreas of Impact\nKey Indicators\n2023\n2024\n2025\nC3.1 Community Safety\nReal Crime\n60%\n56%\nØ\nC3.1 Community Safety\nPerception of Safety\nØ\nØ\nØ\nC3.2 Housing\nHousing Affordability\nØ\nØ\nØ\nC3.2 Housing\nVacancy Rate\n90%\n97%\nØ\nC3.3 Homelessness\nHomelessness – Temporary Relief\n44%\n32%\nØ\nC3.4 Food Security\nUnder Development\nØ\nØ\nØ\nC3.5 Recreation, Culture & Wellness Support\nUnder Development\nØ\nØ\nØ\nHealthy Data\nAreas of Impact\nSupportive Indicators\n2023\n2024\n2025\nC3.1 Community Safety\nNon-domestic Assaults\n677\n716\nØ\nC3.1 Community Safety\nBreak & Enter - Business\n183\n202\nØ\nC3.1 Community Safety\nBreak & Enter - Residential\n144\n123\nØ\nC3.2 Housing\nPercentage of new residential units by housing type\nØ\nØ\nØ\nC3.2 Housing\nPercentage of new residential units per land use designation\nØ\nØ\nØ\nC3.2 Housing\nAverage units per hectare (UPH) by land use designation - primary urban centre\nØ\nØ\nØ\nC3.2 Housing\nNew units per hectare by land use designation\nØ\nØ\nØ\nC3.2 Housing\nTotal new residential units (occupancy permits issued between July 1 and June 30)\nØ\nØ\nØ\nC3.2 Housing\nTotal new residential units (Building permits issued based on calendar year)\n1170\n431\nØ\nC3.2 Housing\nTotal new rental units (building permits issued)\nØ\nØ\nØ\nC3.2 Housing\nTotal net new non-market units including supportive units (BC Housing unit count)\n74\n28\nØ\nC3.2 Housing\nNumber of new residential units - studio (Building permits issued)\n109\n60\nØ\nC3.2 Housing\nNumber of new residential units - 1 br (Building permits issued)\n494\n127\nØ\nC3.2 Housing\nNumber of new residential units - 2 br (Building permits issued)\n355\n151\nØ\nC3.2 Housing\nNumber of new residential units - 3 br (Building permits issued)\n212\n93\nØ\nC3.3 Homelessness\nHomelessness - Point-in-Time count\n515\n621\nØ\nC3.3 Homelessness\nNumber of year-round shelter beds\n84\n83\nØ\nC3.3 Homelessness\nNumber of temporary supportive housing units\n144\n116\nØ\nC3.5 Recreation, Culture and Wellness Support\nNumber of individual households participating in Park, Recreation and Culture programs\n8,257\n9,284\nØ\nEmpowered ≥ 100% = Meeting or exceeding our goal < 100% = Not meeting our goal\nAreas of Impact\nKey Indicators\n2023\n2024\n2025\nC4.1 Equity\nUnder Development\nØ\nØ\nØ\nC4.2 Civic Engagement\nUnder Development\nØ\nØ\nØ\nC4.3 Access to Public Spaces & Events\nUnder Development\nØ\nØ\nØ\nEmpowered Data\nAreas of Impact\nSupportive Indicators\n2023\n2024\n2025\nC4.1 Equity\nNumber of Leisure Economic Access Pass (LEAP) Clients\n2,222\n2,587\nØ\nC4.2 Civic Engagement\nVoter Turnout\nØ\nØ\nØ\nC4.3 Access to Public Spaces and Events\nNumber of Attendees of Free Recreational Events\n12,498\n14,235\nØ\nC4.3 Access to Public Spaces and Events\nNumber of Free Admissions at Nanaimo Art Gallery\n5,905\n4,972\nØ\nC4.3 Access to Public Spaces and Events\nTotal Audience Served at Nanaimo Art Gallery\n25,620\n23,064\nØ\nC4.3 Access to Public Spaces and Events\nTotal Audience Served at The Port Theatre\n85,189\n99,865\nØ\nProsperous ≥ 100% = Meeting or exceeding our goal < 100% = Not meeting our goal\nAreas of Impact\nKey Indicators\n2023\n2024\n2025\nC5.1 Workforce\nWorkforce Sufficiency\n94%\n94%\nØ\nC5.2 Employment\nLabour Market Performance\n94%\n96%\nØ\nProsperous Data\nAreas of Impact\nSupportive Indicators\n2023\n2024\n2025\nC5.1 Workforce\nNanaimo Workforce Percentage\n62%\n63%\nØ\nC5.2 Employment\nUnemployment Rate\n4.8%\n4.7%\nØ\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 3/16; document character range [0, 8248).\nDocument ID: C13D03. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Épalinges\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C13D01 | Réponse à la motion « Pour un plan climat à Épalinges » — Demande d’un crédit d’études pour l’élaboration d’un plan de transition écologique et sociale | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D02 | Plan de transition écologique et sociale — Consultation des sociétés locales — Synthèse | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D03 | Plan de transition écologique et sociale — Sondage à la population — Synthèse publique | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D04 | Rapport de gestion 2024 de la Municipalité d’Épalinges | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D05 | Le Palinzard — N° 225 — Juin 2025 | C | Type: Journal communal | False |  | Doughnut-related source in revised SI |\n| C13D06 | Plan de transition écologique et sociale — Consultation de la jeunesse — Synthèse | B | Type: Report | False |  | Doughnut-related source in revised SI |\n| C13D07 | Budget 2026 | A | Type: Budget report | False |  | Doughnut-related source in revised SI |\n| C13D08 | Plan de transition écologique et sociale — Acteurs économiques | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D09 | Plan de transition écologique et sociale — Synthèse du rapport technique — Épalinges, agissons ensemble pour demain ! | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D10 | Plan de transition écologique et sociale d’Épalinges — Rapport technique | A | not specified | False |  | Doughnut-related source in revised SI |\n| C13D11 | Portrait Donut de la commune — Méthodologie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D12 | Plan de transition écologique et sociale — Cohérence avec Cité de l’Énergie | B | not specified | False |  | Doughnut-related source in revised SI |\n| C13D13 | Plan de transition écologique et sociale — Portrait Donut — Explications des indicateurs | B | Type: Indicator definitions, methods, sources and threshold explanations (Bio-Éco and Municipality of Épalinges); original-language text extracts; PDF pp. 3–21 | False |  | Doughnut-related source in revised SI |\n| C13D14 | Publication du Plan de transition écologique et sociale (PTES) de la commune d’Épalinges | B | not specified | False |  | Doughnut-related source in revised SI |\n\nPolicy-text evidence:\nPlan de transition écologique et sociale — Sondage à la population — Synthèse publique\nTime: February 2025\nProvided by: Municipality of Épalinges; Bio-Éco\nAvailable at: https://www.epalinges.ch/administration/energie-et-durabilite/plan-de-transition-ptes/\nType: Report\n\nPlan de transition écologique et sociale\nSondage à la population\nSynthèse publique\nFévrier 2025\nDans le cadre de l’élaboration de son Plan de transition écologique et sociale (PTES), la Commune d’Épalinges a consulté sa population sur différents aspects de son quotidien afin de récolter ses avis, besoins et priorités en lien avec les enjeux écologiques et sociétaux d’aujourd’hui et de demain. Cette synthèse a pour objectif de présenter les retours récoltés lors de cette consultation publique.\nLa Commune remercie chaleureusement les habitantes et habitants d’Épalinges qui ont participé à cette consultation. Vous étiez environ 200 personnes. Elle espère que vous serez plus nombreux à vous mobiliser pour la deuxième consultation publique. Vos retours sont précieux car ils alimentent le travail et l’élaboration du PTES:\nLa synthèse détaillée des résultats du sondage est disponible sur la plateforme dédiée au PTES d’Épalinges accessible par le QR code ci-contre.\nLa qualité de vie dans la Commune a été évaluée à 8/10. Les éléments qui contribuent le plus à cette qualité de vie sont :\n1. L’accès aux commerces et services\n2. L’offre en transports publics\n3. La qualité des espaces naturels\nLes + de la Commune\nAccessibilité, mobilité ; calme, tranquillité ; cadre naturel et proximité à la nature.\nLes − de la Commune : morcelée, séparée, sans centre ; dense, bétonnée ; circulation, trafic.\nLes lieux les plus appréciés dans la commune\nLes forêts et espaces verts. On aime : le calme, la tranquillité ; la nature et la biodiversité ; la proximité aux commerces.\nL’église des Croisettes et sa colline ; le secteur de la Croix-Blanche.\nLes lieux les moins appréciés dans la commune :\nLe secteur des Croisettes (le carrefour, les aménagements et itinéraires piétonniers et cyclables).\nLe secteur de la Croix-Blanche (la place, le centre commercial, les aménagements de la route).\nLa route de Berne (ses abords, la fracture qu’elle crée dans le territoire, la sécurité). On n’aime pas : le trafic, la circulation, l’urbanisation et la bétonnisation, l’esthétique et l’architecture, le manque d’espaces publics et de convivialité.\nLes lieux évités lors de fortes chaleurs\nLes trottoirs et routes, tous les espaces fortement bétonnés.\n⎼ Le secteur de la Croix-Blanche\nLes Croisettes. Quelques propositions faites pour améliorer la situation : préserver les arbres et en planter davantage.\n⎼ Réaménager certains espaces publics avec plus de verdure\n⎼ Arboriser les trottoirs\n⎼ Ombrager les places de jeux, intégrer des jeux d’eau\n⎼ Remplacer le béton par des matériaux perméables\nLa promotion de la biodiversité est importante pour les habitant·e·s d’Épalinges. Ils ont un intérêt particulier pour les thématiques suivantes :\nRenforcer la présence de l’eau en milieu bâti ; réduire la pollution lumineuse ; diminuer l’imperméabilisation des sols ; communiquer et sensibiliser sur l’importance de la biodiversité.\nEn ce qui concerne la façon d’habiter dans le futur, les enjeux les plus importants pour la population sont :\nAvoir recours à des énergies renouvelables ; avoir une faible consommation énergétique.\nConcevoir des logements permettant d’accueillir les changements de modes de vie et l’évolution des ménages ; avoir accès à des espaces extérieurs privés ou partagés.\nUtiliser des matériaux recyclés pour la construction\nLe sentiment d’attachement à la Commune est en moyenne de 7,7/10. 47 % des personnes ayant répondu au sondage habitent depuis plus de 15 ans sur la Commune ; 29 % depuis plus de 6 ans ; 24 % depuis 5 ans ou moins.\nCe qui participe au sentiment d’attachement :\nLe cadre naturel ; les relations avec le voisinage ; la distance avec le lieu de travail.\nCe qui permettrait de le renforcer :\n⎼ Une vie de quartier agréable\n⎼ Des moments de rencontre avec la population palinzarde\n⎼ Une plus grande diversité d’offres d’activités pour les enfants\nOffres et services\nLe niveau de satisfaction générale pour les différentes offres en services et commerces de la Commune est «satisfaisant».\nSatisfaction\nOffres et services\nPlutôt satisfaisant\nAnimations et évènements organisés par la Commune ; lieux/évènements liés à la culture ; commerces et services (poste, banque).\nSatisfaisant\nEspaces intérieurs polyvalents pour organiser des évènements par les associations locales ou les habitant·e·s ; accueil pré et parascolaire ; infrastructures sportives et de loisirs.\nPlutôt insatisfaisant\nEspaces extérieurs dédiés à la détente et à la rencontre ; offre en atelier/services de réparation (vélo, café réparation, etc.) ; lieux de rencontre (cafés, restaurants, maison de quartier, etc.).\n\nCe qui manque particulièrement selon les retours de la population : boulangerie ; épicerie, un marché donnant accès à des produits locaux et de saison ; atelier/magasin de vélo ; terrains/espaces de jeux extérieurs ; piscine publique.\nBars, cafés, restaurants ; crèches et UAPE.\n⎼ Lieux sociaux, des espaces publics extérieurs et intérieurs\nEn ce qui concerne l’alimentation, les trois priorités des habitantes et habitants sont :\n1. Manger local et de saison\n2. Connaître la provenance et les conditions de production des aliments\n3. Privilégier les produits BIO ou labellisés\nPour réduire l’impact environnemental de la consommation, les habitantes et les habitants ont proposé différentes pistes :\nÉpicerie donnant accès à des produits locaux et de saison ; des jardins familiaux ; une bibliothèque d’objets.\nUn marché ; un atelier/magasin de vélos.\n⎼ Renforcer la pratique de la mobilité douce\nPour aider chacun et chacune à mener une vie décente, plusieurs propositions ont été faites par la population pour améliorer les soutiens, offres et services existants, en voici quelques unes :\n⎼ Soutenir plus fortement les familles\n⎼ Disposer de plus de logements LUP, à loyer modéré ou en coopérative\n⎼ Diminuer le taux d’imposition\n⎼ Gratuité des transports publics\n⎼ Augmenter l’offre en magasin discount\n⎼ Promouvoir et soutenir l’accès à une alimentation bio et locale\n⎼ Plus d’offres en jardins communaux\n⎼ Mettre en place un marché de produits régionaux\n⎼ Promouvoir et faciliter les bourses d’études\n⎼ Proposer des cours de gestion budgétaire\nAfin que la Commune continue à contribuer à la solidarité internationale, les moyens à privilégier pour la population sont les suivants :\n1. Mener une politique d’achats responsables\n2. Sensibiliser les actrices et acteurs du territoire aux enjeux écologiques et sociaux à l’échelle globale\n3. Financer des projets d’aide publique au développement à l’étranger\n4. Soutenir les producteurs locaux\nPour effectuer leurs déplacements, les palinzardes et palinzards utilisent principalement :\nLes transports publics pour se rendre au travail ; les transports publics, la voiture et la marche pour les loisirs ; la voiture pour faire les achats.\nLa qualité des déplacements au travers du territoire est évaluée comme plutôt bonne. Les principaux points d’amélioration évoqués par la population sont :\nRenforcer le réseau de pistes cyclables ; aménager le réseau de mobilité douce (banc, stationnement, ombre, largeur des trottoirs, etc.).\nAméliorer la signalisation.\nAméliorer la sécurité ; développer un réseau dense avec des itinéraires alternatifs évitant le grand trafic.\nPour la population, dans le futur la mobilité sera :\nPlus piétonne et cyclable ; avec plus de végétalisation et d’aménagements ; avec plus de transports publics.\nSelon les retours de la population, les trois enjeux prioritaires pour l’avenir du territoire : mobilité ; biodiversité et espaces verts ; qualité de vie.\n• Réduire les nuisances dues à la circulation routière\n• Améliorer les transports publics\n• Prioriser la mobilité douce\n• Préserver la biodiversité et les espaces propices à son développement (forêts, prairies, etc.)\n• Préserver et renforcer les espaces verts\n• Augmenter la végétalisation en milieu urbain\n• Limiter l’imperméabilisation des sols\n• Limiter les constructions\n• Maintenir la qualité des espaces publics\n\n\n\n\n\n\n\n\n\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

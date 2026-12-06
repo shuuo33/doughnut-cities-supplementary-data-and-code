@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 3/3; document character range [0, 13518).\nDocument ID: C39D02. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Valence Romans Agglo\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C39D01 | The Territorial Project 2020–2030 (Translated) | B | Other | True | False | low |\n| C39D02 | The Territorialized Donut (Translated) | B | Other | True | False | high |\n\nPolicy-text evidence:\nThe Territorialized Donut (Translated)\nTime: Later than September 2021\nOriginal title: Le Donut Territorialisé\nOriginal language: French\nProvided by: CA Valence Romans Agglo\nAvailable at: https://incubateur.anct.gouv.fr/investigations/80 \nType: Government post (ANCT, EPL fab.t)\n\nLocalization: CA Valence Romans Agglo Mission: Objectify the environmental impacts and social externalities of political decisions concerning the Territorial Project\nProblem sheet Initial Application: The EPL fab.t proposes to Valence Romans Agglo to install an innovative evaluation method inspired by the Doughnut theory to measure the overall impact of the VRA territory project. The incubation proposal consists of implementing an experiment on the theme of food.\nBackground and intent: Valence-Romans Agglo has mobilized around the desire to experiment with the systemic representation of Kate Raworth's Donut in order to change the way we look at public projects and policies and to provide a systemic and shareable evaluative vision, as presented below.\nImplementation of a run-of-the-river evaluation of the territorial project with the DONUT approach \n1/ Context\nThe aim is to set up a systemic evaluation tool for the Valence Romans Agglo territorial project taking into account the challenges of sustainable development and social solidarity arising from the 2030 Agenda (national commitments on the 17 Sustainable Development Goals (SDGs) set by the UN, in particular in connection with the Paris agreements). These commitments are now a condition for numerous State aids (Recovery Plan, CRTE, PIA4, etc.) and Europe, which include their public policies within this framework. It is also a tool for dialogue with civil society as part of CSR (Corporate Social Responsibility) actions.\n2/ Objective: Mobilization of the \"Donut\" model\nThe economist Kate Raworth has developed a theory entitled \"The Concept of the Donut\" which is based on the UN SDGs and which proposes an original and intuitive evaluation model. While this model is an interesting guide to visualise a policy at a national level, it needs to be adapted to the territory, the competences of the Agglo and the action of its partners in order to become a concrete tool that can be appropriated by all.\n3/ Proposals: Territorial application of the Donut model\nThe year 2021 will thus be used to \"territorialize\" the reasoning of the Donut, and to make it a tool for monitoring the Agglo's territorial project with a measure of its progress from one year to the next. This approach will involve elected officials and will be carried out in association with all the departments of the Agglo.\nApproach to investigation: In order to test the relevance of the model and to experiment with its implementation, the team endeavoured to limit the scope of the investigation to a specific public policy and, more precisely, to an object or project that is representative of it, by meeting the following criteria:\nEstablish a field of action of the agglomeration / be \"operated\" by the agglomeration\nbe the subject of clearly defined issues in the territorial project\nhave a significant impact on the territory\nbe the subject of short- and medium-term evolution/transformation projects.\nIn this context, the team has chosen the field of food, which is particularly invested and symbolic of local dynamism, and which is the subject of a \"Territorial Food Project\" (PAT).\nProblem hypothesis: I) What is the problem you have identified? Public collective catering is an accelerator of the territorial food project. Mainly made as management decisions, the choices (of model and operators) are not made in full knowledge of their impact on the territory. The impact of local actors' decisions is not always informed by the impact of their decisions in terms of:\nemployment in the territory\nEconomic development\nagricultural development\nconsequences for the agri-food industry\nattractiveness of the territory\nthe quality of resources (water, etc.)\netc.\nBeyond informing their decisions, political decision-makers do not have a tool available to objectify the impacts and externalities, to share them with agents and to the citizens.\nIn terms of food, the Central Kitchen is a major operator in the region, which is a good illustration of the approach of the Territorial Food Plan. As a common service between municipalities and inter-municipalities, it is confronted with new and legitimate problems of methodology and explanation of its choices (investments, purchases, pricing policy, etc.) to its funders and users.\nII) Who is affected by this problem? The \"customer system\" of the agglomeration is made up of the municipalities and users:\ncurrently 15 member municipalities benefit from the services of the Central Kitchen, out of the 54 in the agglomeration, representing 25% of the \"2–10-year-olds\" schooled in the agglomeration territory\n5,310 meals are served every day in 56 school canteens, i.e. a total of 776,000 meals prepared per year. On the menu: fresh, organic, and local products.\nthe non-member municipalities are currently using other forms of organisation (public authority, association or, more often, private service providers).\nIII) What is the harm (consequences) of the problem for users? Damage to:\nelected officials: the objectives of the central kitchen are evaluated, but there is no tool for systemic evaluation of the impact of its operation and projects on the other axes of the Territorial Project\nthe business department that operates on a daily basis: a fragmented vision of its actions and projects inherent to the management mode in a common service\nthe user: a lack of clarity in fine for the inhabitants of the member municipalities and a possible lack of use of the services offered by the agglomeration for the residents of other municipalities.\nIV) What are the main causes of the problem? In its territorial project, the agglomeration is betting on expanding the number of members on its territory. The objective of this expansion is to offer economies of scale and to comply with the guidelines, in particular set by the Egalim law, to offer a quality offer by moderating the increase in final costs, within a framework governed by the fundamental principles of public service (balance, social equity, secularism, etc.).\nThe problem is representative of the issue of added value induced by inter-municipal pooling for the benefit of municipalities.\nV) Why do you think the problem is actionable? The problem can be addressed in its entirety and the community has the means of action to act on the problem since food is one of the areas of competence of the agglomeration.\nRaising it allows a necessary awareness for all stakeholders:\nthe agglomeration could thus secure its risk related to the extension of the central kitchen,\nthe municipalities would measure the benefit of the common service,\nthe user, in his or her capacity as both a final consumer and a taxpayer and resident of the territory, would measure the direct impacts of this public action, of which he or she is not currently aware.\nVI) How will you test your problem hypotheses Interviews with the 3 operators: the central kitchen, the customer, the user.\nVII) What would be the purpose of your solution? The donut will be a decision-making aid for elected officials and a tool for legibility and communication for users.\nIt must make it possible to:\nto explain the selling price of meals (considered potentially too high by the end consumer) by taking into account the territorial objectives (economic, environmental and social).\nmake users aware of their consumption\nmunicipalities and end users to measure the commitments of the central kitchen and to identify the cost components\nto put the municipalities that are members of the central kitchen in the position of actors of the other ambitions of the territorial project (agriculture, territorial food project, etc.)\nto make a common service facility a lever for local economic development.\nConduct of the investigation: The investigation took place over 12 weeks, from May to September 2021.\nIt was structured around four phases:\nIdentify, evaluate and document issues related to the central kitchen\nValidate the problem hypothesis through 25 interviews with the actors concerned (agents, service users, elected officials, etc.)\nResearch and study examples of practical application of the Doughnut theory in communities.\nexperiment with a method of establishing the \"Donut of the Central Kitchen\"\nConclusion The problem investigated\nThe investigation does not lead precisely to a \"problem\" in the sense of an irritant perceived by citizens, but all the actors confirm the need for an evaluative vision of public actions and policies, global and shared.\nThe agents in charge of the central kitchen and the territory's food policy, as well as the elected officials responsible for these areas of public action, confirm a need to share:\nthe challenges and objectives of projects and equipment such as the central kitchen\na systemic conception of their evaluation\na representation offering a global vision of the impacts and externalities on the different axes (social, environmental, etc.)\nthe plural elements allowing to arbitrate projects / actions\nand to be able to report to the citizens.\nThe Donut \nThe research carried out has made it possible to identify two major local authorities (Donut Brussels and Amsterdam) that have implemented Kate Raworth's theory as well as a private initiative to represent the Donut of Greater Paris.\nIn addition, the work of Kate Raworth's team and her lab, as well as that of the University of Leeds, provides access to Donuts from the States\nThe study of the application of the Doughnut theory to the cities of Brussels and Amsterdam seems to have focused on the dissemination of Kate Raworth's vision of a \"safe and fair\" development zone between the \"social floor\" and the \"environmental ceiling\" and her mobilization to lead citizen participation processes.\nOn the other hand, the team was not able to identify any concrete application of the Donut theory at the scale of territories, nor was it possible to identify a methodology that would allow you to \"draw your Donut\".\nIdeation: establishing the specific Donut for the central kitchen of Valence-Romans Agglo \nThe team therefore focused on the experimental implementation of the Donut applied to the central kitchen, which could then be extended to the Territorial Food Project (PAT), and then potentially to the entire Territorial Project.\nThis work has made it possible to identify the need to go through a preliminary phase of technical and objective notation of the different axes, before being able to arrive at a more graphic and \"meaningful\" \"Donut\" representation for all the actors.\nRadar and Donut\nThe team then made progress on the identification of the axes to be evaluated in the context of the central kitchen and began to list indicators, existing or to be developed, and to build a reference system to position the measurement of each indicator, so as to situate them on the Donut.\nThe team has drawn up \"models\" of what could be the radar and then the Donut of the central kitchen and listed the axes and indicators.\nConclusions of the investigation The reaction of the \"users\" These models were submitted to the users (agents of the central kitchen and the agglomeration, elected officials in charge of the PAT).\nThey aroused great interest, because of the possibility thus opened up to:\nset shared objectives on each of the axes and follow them\nevaluate the positioning of the equipment with regard to these different axes\nObjectively assess the impacts of any new project, whether one-off or long-term\nTo offer a global and systemic vision of the impacts and possible externalities on the other policies of the agglomeration.\nThis interest was confirmed during the end-of-investigation committee, chaired by the Director General of Services of Valence Romans Agglo.\nThe impossibility of identifying impact indicators\nThe team was unable to identify clear and simply measurable impact indicators, particularly when it comes to improving an irritant experienced by citizens.\nAs the Donut is, in itself, a management and evaluation tool, the team has forged the conviction of a long-term impact on improving the management of public policies and their readability by citizens, while acknowledging that it would be very complex to measure this impact in the short term.\nOpening: one day, the \"donut machine\"?\nThe application of the Doughnut theory to the evaluation of public policies is above all an invitation to change the way we look at things, measure the impact and the method of representing the actions undertaken by local authorities and public bodies.\nIn order to move from the \"Excel graph\" to the Donut to steer public policies, it will undoubtedly be necessary to equip all the actors with a digital tool that allows them to establish the desired radars and donuts in a simple and automated way.\nHowever, before considering the automation phase via a digital tool, the experimental realization of the Donut of the central kitchen of Valence Romans Agglo remains to be finalized and then the adaptability of the method to other public policies and local authorities to be tested.\nThe framework and methods of implementation of this work remain to be defined, in which the Agglo and the Fab.t have shown a strong interest and have affirmed their ability to remain mobilized on the project.\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

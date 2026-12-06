@@ -1,0 +1,83 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window explicitly presents Doughnut Economics as an economic vision, but most substantive material concerns SDG reporting and social policies without an explicit Doughnut connection. These adjacent policies cannot establish Doughnut-specific implementation, monitoring, or a governance prototype.",
+  "city": "Amsterdam",
+  "institutional_depth": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The city's use of the framework of Doughnut Economics indicates that there is a broader view toward the economy"
+      },
+      {
+        "document_title": "City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The aim is thus 'to thrive rather than to grow. Don't let growth become a goal in itself'."
+      }
+    ],
+    "primary": "Narrative/advocacy",
+    "rationale": "The explicit Doughnut passage establishes a stated economic purpose and public narrative. Although the surrounding text describes established policies, budgets, and monitoring, it does not link those mechanisms to Doughnut Economics. This classification describes the depth evidenced in this window, not the city's full institutional trajectory.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window supports Vision and Balanced-integrative coding directly. Governmental entry is suggested by the attribution of framework use to the city, but the uptake process is not described. Outward responsibility and the governance prototype cannot be reliably established from the explicit Doughnut evidence. Review alongside other corpus windows before making case-level classifications.",
+  "rq1_framework_use": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The city's use of the framework of Doughnut Economics indicates that there is a broader view toward the economy, in which the goal is to move to a space where in which 'it is possible to meet the needs of all people within the means of the living planet - an ecologically safe and socially just space in which humanity can thrive'."
+      },
+      {
+        "document_title": "City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The aim is thus 'to thrive rather than to grow. Don't let growth become a goal in itself'."
+      }
+    ],
+    "primary": "Vision",
+    "rationale": "Doughnut Economics supplies a broad economic compass that prioritises thriving and qualifies growth as an end. The window does not explicitly establish its use as a diagnostic, participatory, strategic, or monitoring instrument. The surrounding SDG indicators do not independently demonstrate Doughnut monitoring.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "document_title": "City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The city's use of the framework of Doughnut Economics indicates that there is a broader view toward the economy"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The passage attributes framework use to the city, supporting governmental uptake. It does not explain the original entry pathway or identify actors jointly introducing the framework. Partnerships described for other programmes are not sufficient to assign Collaborative as a Doughnut entry mode.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "City of Amsterdam Voluntary Local Review 2022",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "'it is possible to meet the needs of all people within the means of the living planet - an ecologically safe and socially just space in which humanity can thrive'"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The explicit account of Doughnut Economics holds social needs and planetary limits together. The substantial social-policy coverage elsewhere in the window does not override this directly stated integrative orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.3,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "The Doughnut passage invokes all people and the living planet, but does not specify the city's responsibilities for external impacts, supply chains, consumption outsourcing, or global justice. The surrounding local policy discussion is insufficient to establish the outward orientation of Doughnut use. No absence of outward responsibility in the complete corpus is inferred.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.25,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "The explicit Doughnut evidence establishes an economic vision without showing which governance mechanisms it mainly advances. Social-policy reforms and partnerships appear in the window, but their connection to Doughnut Economics is not established. Assigning Equity reform or Strategic governance would therefore exceed the available evidence.",
+    "secondary": null
+  }
+}

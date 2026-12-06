@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The formal plan reports a Doughnut diagram, safe and just space, and ecological-ceiling measurement; explicit attribution and framework-specific implementation remain unverified.",
+  "city": "Santiago de Cali",
+  "institutional_depth": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The present Development Plan places its action framework in a safe and just space"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Formal plan embedding supports institutional depth. Financing, annual evaluation and reporting reinforce governance context, but framework-specific implementation and outcomes remain unverified.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Verify attribution, diagram, ecological-ceiling indicators and programme links in C34D01. C34D02 supplies contextual evidence only. Retain unresolved food-security indicator variants pending source review.",
+  "rq1_framework_use": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "These aim to measure both progress in quality of life and the impact on or recovery of the Ecological ceiling."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Plan-level action framing establishes Strategic primacy; explicit ecological-ceiling measurement supports Monitoring. Vision remains relevant; generic diagnostics, participation and indicators cannot independently establish framework use.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.81,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "with active citizen participation, and with the close collaboration of guilds and organizations, as collaborative agendas to consolidate comprehensive development."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal adoption establishes governmental uptake. Collective plan construction supports a collaborative secondary tendency, although the framework's original introduction route remains undocumented.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "the minimums necessary for the guarantee of social rights, as well as by the maximum ecosystem capacities of the territory."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "Authoritative framing explicitly integrates social rights and ecosystem limits. Equity programmes support social emphasis; C34D02 religious-freedom activities provide contextual corroboration without proving framework linkage.",
+    "secondary": "Social-foundation oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.86,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This promotes cost savings and environmental improvement by avoiding the extraction and transport of new aggregates."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Territorial welfare and ecosystems predominate. Lifecycle benefits, food networks and international solidarity suggest wider connections, but establish neither external-footprint accountability nor global justice responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "[C34D01] Cali: United for life. 2020–2023 development plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "through this Development Plan we want to propose a new framework of action for the city"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Formal strategic framing and measurement support Strategic governance. Affirmative-action, housing and rights programmes retain provisional Equity reform significance; framework-specific causation remains unverified.",
+    "secondary": "Equity reform"
+  }
+}

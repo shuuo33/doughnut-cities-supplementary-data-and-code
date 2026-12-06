@@ -1,0 +1,110 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window describes PTES implementation and an initial municipal–business exchange, but contains no explicit reference to Doughnut Economics. The codes therefore characterise the activities documented here; their specific connection to Doughnut governance requires evidence from other windows.",
+  "city": "Épalinges",
+  "institutional_depth": {
+    "confidence": 0.72,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Afin de lutter contre le gaspillage des ressources, la Commune vient de renforcer la prime à la réparation."
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Lorsque la réparation est réalisée par un-e commerçant-e d’Épalinges, la subvention s’élève à 50% de la facture avec un montant plafond de CHF 200.-."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "An operating municipal subsidy with explicit eligibility and payment rules demonstrates an implementation mechanism beyond advocacy or exploratory discussion. This supports institutional depth for the activity described, but does not establish formal institutionalisation of Doughnut Economics itself.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The substantive text supports municipal sustainability implementation, ecological priorities and an emerging business collaboration. It does not explicitly identify Doughnut as the framework guiding these activities. Framework-use and governance-prototype classifications are therefore provisional; the registry alone cannot establish that connection.",
+  "rq1_framework_use": {
+    "confidence": 0.52,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Ce premier échange avait pour objectif de présenter le PTES et de poser les premières pierres d’une collaboration."
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Au cours de cette séance, Mme Dürst a exposé les mesures déjà en vigueur pour soutenir les commerçantes et commerçants palinzard-e-s, notamment l’encouragement à la réparation et la communication au public en matière de durabilité."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "The dominant activity is communicating and implementing municipal transition measures through the PTES. An initial stakeholder exchange adds a participatory tendency, although co-creation or deliberative influence is not demonstrated. Neither use is explicitly attributed to Doughnut in this window.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.83,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Dans cet esprit, une rencontre a eu lieu le 20 janvier 2026 entre M. Diserens, président de l’Association des commerçants et artisans d’Épalinges (ACAE) et Mme la Municipale Marisa Dürst en charge de la durabilité."
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "La Commune d’Épalinges souhaite en effet soutenir les commerçantes et commerçants dans leurs projets en faveur de la durabilité."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal leadership, presentation of an existing plan and municipal support instruments dominate. Direct engagement with the traders’ association supports a secondary collaborative tendency, limited to an initial exchange rather than established joint governance.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Afin d’atteindre la neutralité carbone en 2050, il est indispensable que tous les acteurs du territoire communal agissent en faveur de la durabilité qui, rappelons-le, touchent les dimensions environnementale, sociétale et économique."
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Afin de lutter contre le gaspillage des ressources, la Commune vient de renforcer la prime à la réparation."
+      }
+    ],
+    "primary": "Ecological-ceiling oriented",
+    "rationale": "Carbon neutrality, resource conservation, repair and circular consumption dominate the substantive measures. The general reference to societal and economic dimensions is retained, but does not establish an explicit integration of social foundations with ecological ceilings.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "La carte Circuits-courts alimentaires permet de trouver des domaines agricoles, viticoles, des boucheries et autres producteurs locaux afin de pouvoir s’approvisionner en produits de proximité à Épalinges et dans un rayon de moins de 25 km."
+      },
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Les premiers jalons étant posés, la Commune d’Épalinges entend soutenir les acteurs économiques présent sur son territoire dans leurs efforts notamment pour réduire les émissions de CO2."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The documented responsibilities concern municipal businesses, residents and nearby regional provisioning. Repair and short food circuits are not explicitly connected to external footprints, outsourced impacts or global justice, so they do not independently support an outward-responsibility code. This judgement applies only to this window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "Plan de transition écologique et sociale — Acteurs économiques",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Au cours de cette séance, Mme Dürst a exposé les mesures déjà en vigueur pour soutenir les commerçantes et commerçants palinzard-e-s, notamment l’encouragement à la réparation et la communication au public en matière de durabilité."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Municipal transition policy, an established subsidy and public information tools dominate the documented governance approach. The initial business exchange does not yet demonstrate sufficient civic experimentation for a secondary community-experimental prototype. Attribution of this prototype specifically to Doughnut remains provisional.",
+    "secondary": null
+  }
+}

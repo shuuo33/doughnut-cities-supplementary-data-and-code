@@ -1,0 +1,130 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "The window supports formally funded annual reporting linked to budget preparation, while explicitly describing implementation as a trial and developmental pilot. The January 2023 briefing specifies a three-year trial, whereas the appended budget note includes proposed agreement text for two years and additional project-testing expenditure. These provisions should not all be treated as adopted commitments. The earlier report also identifies unresolved barriers to using Doughnut as a comprehensive management tool.",
+  "city": "Copenhagen",
+  "institutional_depth": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With the 2023 budget, it was decided to implement the doughnut model in the City of Copenhagen as a trial for three years. The doughnut model is implemented in the form of an annual status report, which also outlines the need for solutions."
+      },
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "DKK 1.0 million has been allocated to service each year in the period 2023-2025 for the implementation of the doughnut model."
+      },
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The doughnut model for 2023 should therefore be seen as a pilot project in the development work, from which experience and knowledge can be gathered for the further development of the model, provisionally up to and including the negotiations for the 2026 budget."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The budget decision, allocated implementation funding, annual reporting arrangement, and specified committee and budget processes support institutional embedding. This is bounded institutionalisation of a reporting and budget-input mechanism; comprehensive management-tool implementation remains developmental.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Review the distinction between the January 2023 implementation decision and the appended historical proposals before aggregating this window into the full case. The appendix contains a two-year proposed trial, three-year cost tables, and project-testing proposals, while the main briefing confirms a three-year reporting-based trial with DKK 1.0 million annually. This window does not establish adoption or delivery of all appended proposals.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "An annual status report for Copenhagen based on the doughnut model will give politicians insight into how Copenhagen performs on selected indicators, including in which areas Copenhagen particularly exceeds the so-called planetary boundaries or fails to secure the so-called social foundation for its citizens."
+      },
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The annual status report based on the doughnut model will be presented to the Finance Committee (ØU) at the end of the second quarter. This allows time to translate concrete identified solution needs into budget notes before the budget negotiations begin in September."
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "Annual indicator-based status reporting is the central implementation mechanism. Strategic use is a meaningful additional tendency because the reporting timetable explicitly feeds identified solution needs into budget preparation and political decisions. Diagnostic gap identification is part of this reporting mechanism.",
+    "secondary": "Strategic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "With the 2023 budget agreement, the parties agreed to implement the doughnut model in the City of Copenhagen in the form of two elements:\nAnnual status report\nSolution proposals based on the status report."
+      },
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In addition to the internal working group, the Finance Administration has held a series of stakeholder meetings with civil society and interest organizations and researchers."
+      },
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In January 2023, work will begin on developing indicators in collaboration with other administrations and relevant experts."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Council and budget decisions initiate uptake, and the Finance Administration coordinates implementation. Actual stakeholder meetings and planned expert collaboration provide a secondary collaborative tendency, although the evidence does not establish shared decision authority or grassroots-led entry.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Based on the status report, it must be possible to prepare solution proposals for use in the budget negotiations, which can support the City of Copenhagen in meeting citizens' social needs without exceeding the planetary boundaries."
+      },
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This requires, on the one hand, the selection and operationalization of indicators that reflect the parameters of the doughnut model in a Danish municipal context, and on the other hand, the establishment of concrete municipal boundary values for each parameter within the social foundation and planetary boundaries."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The implementation purpose explicitly combines social needs and planetary limits, and the indicator-development requirements cover both dimensions. Neither dimension clearly dominates the stated governance purpose.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.92,
+    "evidence": [
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The indexing thus indicates that the consumption-based phosphorus emissions for the average Dane are 2.5 times higher than the limit value."
+      },
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The planetary indicators take their starting point in the planetary footprint for the average Dane - and thus not the average Copenhagen citizen. The reason is that the data basis for making municipal consumption-based inventories still does not have a quality that allows for an accurate picture."
+      },
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The planetary indicators are subject to great uncertainty, and a number of reservations must be made for the figures, which will continue to need consolidation."
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Consumption-based planetary footprints explicitly extend assessment beyond territorial impacts. The evidence uses national-average proxies and acknowledges substantial uncertainty, so it supports recognition of external footprints rather than a mature Copenhagen-specific accounting system. It does not establish an explicit city commitment to global social justice or responsibility for global inequality.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The plan accommodates that the identified solution needs can be brought into the political process and translated into concrete budget notes."
+      },
+      {
+        "document_title": "Process for Implementing the Doughnut Model (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The line administrations are involved in both the selection of indicators and the assessment of solution needs in their areas. The solution needs are presented as part of the status report for the Finance Committee. Following this, concrete solution proposals can be ordered in the form of budget notes in the relevant administrations."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant prototype combines municipal monitoring, coordination across administrations, committee consideration, and budget preparation. Participation, social objectives, and external footprints are present, but this window does not show them displacing the government-led strategic mechanism as the central governance prototype.",
+    "secondary": null
+  }
+}
