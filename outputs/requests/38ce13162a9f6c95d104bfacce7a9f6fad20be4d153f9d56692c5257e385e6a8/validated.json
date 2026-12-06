@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Cornwall is a territorial boundary case for a city comparison: the supplied reports concern a peninsula-wide, non-metropolitan governance area.",
+  "city": "Cornwall",
+  "institutional_depth": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Institutional/governance",
+    "rationale": "Across both supplied reports, covering C10D01–C10D07, institutional embedding is supported by Cabinet decision assessments, officer and project-manager responsibilities, senior approval, integration with impact assessment, and formal planning and reporting arrangements. The weight-A Cornwall Plan and Annual Review provide the strongest support through an outcomes framework, a Doughnut dashboard, strategic convenors and corrective-action responsibilities. C10D07 supplies evidence of an annual review beyond the earlier report's prospective reporting arrangements, resolving that earlier evidence gap. It does not establish a sustained reporting series or demonstrated policy effectiveness. Reports that the wheel sometimes entered project planning too late, and that refreshed dashboard measures included baselines, qualify implementation consistency and maturity without overturning institutional embedding.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Both supplied integrated reports were used, together covering C10D01–C10D07. Weight-A C10D03 and C10D07 were prioritised for formal strategy, outcomes, monitoring and delivery arrangements; weight-B accounts support operational decision-tool use, while speech-based claims remain subordinate to corroborating sources. Original source texts were not supplied, so no quotation could be checked for verbatim, contiguous occurrence. All evidence arrays are therefore empty, and the classifications remain grounded in the supplied report summaries pending source verification. Review should particularly verify outward geographical responsibility, the historical entry pathway, and the consistency and maturity of implementation. Earlier statements about unavailable documents or unverified annual reporting are evidence limitations of the earlier report, not city-wide findings, and are updated using the later report.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [],
+    "primary": "Strategic",
+    "rationale": "The Development and Decision Wheel is consistently described as a tool for project design, policy appraisal, Cabinet decisions, mitigation and coordination across departments. The formal plan and its annual review establish substantial Monitoring use through indicators, outcome mapping, a dashboard and reporting linked to responsible convenors and corrective action. These higher-authority monitoring arrangements complement the operational strategic application. Diagnostic assessment of impacts, gaps and trade-offs is also present within appraisal and monitoring. Consultation and partnership activity do not establish Doughnut-organised participation as the dominant use. The 2023 review strengthens evidence of reporting, while baseline measures and prospective carbon-accounting claims do not establish long-running progress series.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.9,
+    "evidence": [],
+    "primary": "Top-down",
+    "rationale": "Accounts of administrative uptake locate the wheel within council climate priorities, senior leadership, Cabinet processes, staff training and assigned officer responsibilities. Collaborative is a substantive secondary tendency: the weight-A plan and annual review describe partnership leadership, joint revision of aims and metrics, and shared delivery, while other reports describe methodological and university collaboration. These sources address different stages and institutional settings. Their higher authority establishes collaborative planning and delivery without demonstrating that partners originally introduced the framework. The complete historical introduction pathway remains incompletely documented; grassroots-led or primarily external introduction is not established.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.97,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "The formal plan, annual review and operational accounts explicitly combine social foundations with ecological ceilings. Housing, inclusion, fairness, health and wellbeing sit alongside climate, resources and environmental protection, with equality assessment incorporated into decision processes. An Ecological-ceiling oriented secondary tendency is supported by the climate-emergency impetus and efforts to give environmental concerns a formal place in decisions. This is a qualified emphasis within an integrated framework; the higher-authority plan and review do not support replacing the balanced primary classification with a single-sided orientation.",
+    "secondary": "Ecological-ceiling oriented"
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.81,
+    "evidence": [],
+    "primary": "Local inward focus",
+    "rationale": "The substantive assessment and outcome arrangements described across the reports focus predominantly on Cornwall's residents, services, workforce, economy, environment and territorial emissions. The weight-A plan and annual review provide affirmative support for that territorial emphasis. References to planetary boundaries, a thriving planet, electricity consumption or local purchasing do not by themselves establish assessment of external footprints, supply-chain harms or global justice obligations. C10D06's undetermined geographical reach is not evidence of absence. No secondary outward-responsibility category is sufficiently supported by the supplied summaries, and the primary classification remains provisional pending verification of the original sources.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [],
+    "primary": "Strategic governance",
+    "rationale": "The principal governance contribution is formal decision appraisal, policy coordination, strategic planning, monitoring and accountable corrective action. Equity reform is a meaningful secondary tendency supported by the formal plan's objectives concerning life chances, housing, health, education and inclusion, and by the annual review's reported cost-of-living coordination, housing security, income support and living-wage commitments. These activities support the secondary orientation without establishing that Doughnut adoption caused the reforms. Partnership working contributes to strategic delivery but does not establish community experimentation as the dominant prototype.",
+    "secondary": "Equity reform"
+  }
+}

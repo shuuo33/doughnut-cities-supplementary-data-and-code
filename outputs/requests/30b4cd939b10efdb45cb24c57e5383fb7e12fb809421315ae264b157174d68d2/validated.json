@@ -1,0 +1,49 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Barcelona combines a completed participatory city diagnosis with municipal coordination, a driving core, and a monitoring committee. Integration into the renewed Citizen Commitment, municipal strategy, procurement, and recurring progress reporting is described largely as intended or recommended. This places the case near the boundary between Project/pilot and Institutional/governance. Community experimental is the strongest demonstrated governance prototype, with Strategic governance and Global responsibility as substantial additional tendencies.",
+  "city": "Barcelona",
+  "institutional_depth": {
+    "confidence": 0.88,
+    "evidence": [],
+    "primary": "Project/pilot",
+    "rationale": "Across all four reports, the demonstrated activities include the completed four-lens portrait, indicator development, public debate, participatory workshops, and collaborative project selection. The reported driving core and monitoring committee provide organisational depth, but their continuing mandate, implementation authority, and accountability are not established. Policy approval is reported as in process, project responsibilities require further specification, and recurring reporting remains prospective. These findings support Project/pilot while preserving uncertainty about subsequent institutional embedding. The registry identifies a formal A-weight climate plan, but no substantive excerpts from that plan are supplied; its authority cannot establish Doughnut incorporation without relevant content.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Original source texts were not supplied, so the excerpts reproduced in the coding reports cannot be checked character by character against their sources. All evidence lists are therefore empty rather than presenting unverified quotations. The integrated classifications use the findings of all four supplied reports, which draw on the same B-weight Barcelona City Doughnut document; overlapping windows are not treated as independent corroboration. Review should establish whether the monitoring committee became an accountable recurring mechanism and whether the formal climate plan or renewed Citizen Commitment adopted Doughnut measures. The reports also reproduce inconsistent global-to-local emissions ratios of approximately 4:1 and 3:1; no numerical ratio is adopted here. The ranking of diagnostic versus participatory use, and community experimentation versus strategic governance, remains interpretive.",
+  "rq1_framework_use": {
+    "confidence": 0.93,
+    "evidence": [],
+    "primary": "Diagnostic",
+    "rationale": "The four-lens city portrait provides the central demonstrated use: quantitative indicators and community perceptions assess social shortfalls, ecological pressures, and local and global impacts, then identify shared city challenges. Participatory use is substantial throughout indicator validation, community portrait construction, public debate, and collaborative project design. Strategic use is an emerging additional direction through renewal of the Citizen Commitment and proposed municipal measures. Indicator calculation and current-to-target comparison do not establish recurring Monitoring, which remains prospective in the supplied reports. Differences between eight and ten challenges are described as an expansion during the process rather than evidence of distinct policy priorities.",
+    "secondary": "Participatory"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.95,
+    "evidence": [],
+    "primary": "Collaborative",
+    "rationale": "The more detailed process accounts identify substantive joint work among the City Council, university researchers, DEAL, businesses, unions, social organisations, sustainability networks, and residents. A predominantly municipal driving core and council-defined objectives establish a meaningful Top-down tendency within this collaboration. These explicit accounts resolve leadership uncertainty in windows that contain less institutional detail. External support does not establish externally led uptake, and calls for future bottom-up involvement do not demonstrate grassroots initiation. Reported low participation and limited reach beyond sustainability-engaged actors qualify the breadth of collaboration.",
+    "secondary": "Top-down"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.99,
+    "evidence": [],
+    "primary": "Balanced-integrative",
+    "rationale": "All supplied reports describe explicit integration of social justice, wellbeing, redistribution, and social rights with ecological regeneration and planetary limits. This integration informs the portrait, community exercises, and proposed action pathways at local and global scales. Ecological emphasis in several projects coexists with substantive attention to housing, inequality, and energy poverty; it does not displace the integrative orientation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Global responsibility",
+    "rationale": "The combined reports describe a quantified global social lens connecting Barcelona's consumption and material origins to living conditions in producer countries, unequal exchange, labour exploitation, colonial appropriation, and economic dependency. This supports Global responsibility beyond environmental footprint recognition. Consumption-based accounting, imported materials, and production and transport impacts also establish Supply-chain extension. A window lacking specific supply-chain mechanisms does not negate their explicit treatment elsewhere. These are demonstrated analytical and normative commitments; implemented global-justice obligations are not established. The inconsistent emissions ratios do not undermine the qualitative evidence of outsourced impacts.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.84,
+    "evidence": [],
+    "primary": "Community experimental",
+    "rationale": "The strongest demonstrated governance pathway consists of participatory diagnosis, public debate, civic-network mobilisation, collaborative learning, and selection of joint projects connected to existing initiatives. Strategic governance is a substantial secondary tendency through municipal coordination, renewal of the Citizen Commitment, and recommendations concerning municipal plans, procurement, and progress reporting. The report favouring Strategic governance concentrates on these recommendations; their prospective status gives them less weight for the dominant demonstrated prototype than completed collaborative activities. Global responsibility is also a substantial tendency, supported by the global social methodology and decolonial analysis, but corresponding action mechanisms are less developed than the local collaborative programme. Limited participation and unresolved project assignments qualify the reach and maturity of community experimentation.",
+    "secondary": "Strategic governance"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "audit_flag": "insufficient evidence",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains an Everyday Economy diagnostic analysis, with no explicit reference to Doughnut Economics. Diagnostic, normative, spatial and institutional-depth codes describe the material visible here; they do not establish how Doughnut Economics is used across the city case.",
+  "city": "West Midlands Combined Authority",
+  "institutional_depth": {
+    "confidence": 0.64,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Data from Census 2021 covering demographics and occupation can illustrate who is more likely to form part of the EE workforce in the WMCA."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The visible material supports a report-level exploratory diagnostic exercise. It does not establish a Doughnut pilot or formal embedding in strategy, budgets, implementation or accountable reporting. This is a provisional classification of the analytical output.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window provides substantial evidence about Everyday Economy employment, deprivation and workforce inequalities, but does not explicitly connect that analysis to Doughnut Economics. Governance entry and a governance prototype cannot be established. Other windows are needed to assess that connection and any institutional uptake; their absence here does not imply absence across the corpus.",
+  "rq1_framework_use": {
+    "confidence": 0.62,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "There is a high correlation between the level of deprivation in an MSOA area in 2019 and its share of resident jobs in the EE in 2021."
+      },
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "On the other hand, there are a few major EE occupations where there is little or no correlation between residents' job share and deprivation."
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The window identifies spatial and demographic inequalities and qualifies them by occupation. Diagnostic is the dominant visible mode, but its attribution to Doughnut framework use remains unverified. Statistical analysis and historical business counts alone do not establish a governance monitoring framework.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window does not describe how Doughnut Economics entered governance. Attribution of analysis to NEF does not establish externally introduced uptake or meaningful collaborative governance.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The EE workforce was more likely to be disabled (9.9%) than those working in non-EE occupations (8.6%)."
+      },
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "EE workers are more likely than non-EE workers to provide long hours of unpaid care each week."
+      },
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The cost of care was a greater constraint for workers from Asian / British-Asian (20% cited this constraint), Black (19%) and mixed (20%) backgrounds than for white workers (11%)."
+      }
+    ],
+    "primary": "Social-foundation oriented",
+    "rationale": "The analysis centres on deprivation, employment inequalities, disability, demographic differences and care constraints. This supports a social-foundation orientation within the window, although the connection to Doughnut Economics is not explicit.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "document_title": "The Everyday Economy in the WMCA-A Report for West Midlands Combined Authority",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "There are five MSOAs in the WMCA that are in the 100 highest-deprivation places in England, all of them in Birmingham, and in all of these areas a high share of the residents who are employed work in the EE."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The substantive focus is on residents, workplaces and inequalities within the WMCA. National comparisons contextualise local deprivation. References to migration, logistics and commuting do not themselves establish supply-chain responsibility or global justice commitments. This finding is limited to the window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "A socially focused diagnostic report does not by itself demonstrate equity reform or another governance prototype. The window does not show how its findings advance policy reform, strategic decision-making, civic experimentation or global responsibility through Doughnut Economics.",
+    "secondary": null
+  }
+}

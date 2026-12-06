@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 9/16; document character range [0, 14538).\nDocument ID: C01D05. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Amsterdam\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C01D01 | The Amsterdam City Doughnut a Tool for Transformative Action | B | City Portrait/Report | False | False | high |\n| C01D02 | Implementation Agenda for a Circular Amsterdam 2023-2026 | A | Plan | False | True | low |\n| C01D03 | Here’s why the world’s recovery from COVID-19 could be doughnut shaped | B | Other | False | False | high |\n| C01D04 | Amsterdam Circular 2020-2025 Strategy | A | Strategy | False | True | high |\n| C01D05 | Doughnut Economics within urban climate action: a comparative study between Amsterdam, Copenhagen and Stockholm | D | Other | False | False | high |\n| C01D06 | Circular Economy Programme: Lessons and Recommendations 2020-2021 | A | Plan | False | True | high |\n| C01D07 | Policy: Urban development | A | Policy/Guidance | False | True | medium |\n| C01D08 | City of Amsterdam Voluntary Local Review 2022 | B | Other | False | False | low |\n\nPolicy-text evidence:\nDoughnut Economics within urban climate action: a comparative study between Amsterdam, Copenhagen and Stockholm\nTime: June 02, 2024\nProvided by: Simon Van Espen (DEAL)\nAvailable at: https://munin.uit.no/handle/10037/33857 \nType: Dissertation (UiT Munin, UiT Norges arktiske universitet)\n\n5.2.1. Amsterdam\nThe municipality of Amsterdam has one main vision and two main strategic documents related to urban visions and climate planning: the ‘Omgevingsvisie Amsterdam 2050’, ‘Onze stad van morgen – Duurzame toekomst stad Amsterdam’ and ‘Nieuw Amsterdams Klimaat – Routekaart Amsterdam Klimaatneutraal 2050’.\nThe first is a legally binding document describing the future vision of the municipality (Gemeente Amsterdam, 2021a).\nThe second describes the sustainability principles the city wants to follow (Gemeente Amsterdam, 2022).\nThe third contains the main lines in which this can lead to climate neutrality (Gemeente Amsterdam, 2020b).\nConsidering their age there is less potential to review results, but nevertheless does the municipality of Amsterdam upload a yearly update on the CO2 reduction measures. Whilst there is some overlap between the different documents will we try to summarise their content.\n\nA.1) Omgevingsvisie Amsterdam 2050\nThe Omgevingsvisie focuses on Amsterdam’s different targets up to 2050. These contain different topics from housing over neighbourhood development to sustainability, but are based on “five strategical choices” (Gemeente Amsterdam, 2021a p.49).\nThe city is expected to have a similar population and housing growth rate as in the 2010s: namely 150,000 units for 250,000 inhabitants. On top of that are 200,000 jobs expected to be created. The idea is that this growth can only happen within the current city borders, whilst strengthening the social fundamentals and not exceeding natural limits (Gemeente Amsterdam, 2021a p.17-18).\nThis requires specific measures such as:\ndensification to free up space for other utilities\nimproving public transport\ndetermining the optimal place for each service following the 15-minute city principle, where in this case all necessities are supposed to be within walking or biking distance (Gemeente Amsterdam, 2021a).\nThis strategy also includes an increase of public transport availability and limited car access. Lastly does the plan require the connection of the different goals whilst including all relevant stakeholders in the goal-reaching process.\nIn order to become a climate neutral city has the municipality adopted the principles of the doughnut economy, which they have used to shape their sustainability vision as well as control mechanisms (Gemeente Amsterdam, 2021a p.166 & 247). The municipality has defined three value chains where it can have a direct positive influence: food and organic waste, consumption goods and the built environment (Gemeente Amsterdam, 2021a p.177).\nWhen relating the Omgevingsvisie to the definition of urban visions can we see that there is a separate is a subchapter dedicated to the vision of Amsterdam. This is an example of an integrated vision within a wider city plan, related to the new Dutch Omgevingswet, which was explained earlier in this paper.\n\nA.2) Duurzame toekomst stad Amsterdam\nThe sustainability vision document of the municipality of Amsterdam describes the importance climate action, as “it is showing future generations that we have undertaken action” and that “a better climate starts at the government” (Gemeente Amsterdam, 2022 p.7). The city should be prepared for the physical consequences of climate change, mainly extreme weather effects, as well as the social consequences created by both climate change and its preventive measures.\nThe vision describes an action plan for the climate which entails following main strategies:\nco-creation with different stakeholders\nintegration of extreme weather risks within climate adaptation plans\na trial-and-error approach where circular choices are the standard instead of the exception (Gemeente Amsterdam, 2022 p.15).\nThese approaches are expected to be strengthened by three transitions:\na sustainable energy transition, including emission zones and green energy production\na green transition, where higher biodiversity and health levels are connected\na transition towards a circular economy, which the municipality describes as “van circulaire dingen doen naar dingen circulair doen” (from organising circular practices to being a circular practice) (Gemeente Amsterdam, 2022 p.28-35).\n\nA.3) Routekaart Amsterdam Klimaatneutraal 2050\n“The Routekaart Amsterdam Klimaatneutraal is an ambition document with a long term vision on the Amsterdam energy transition and short term actions”. It describes the “most important ingredients” to ensure a change from fossil to renewable energy. Besides this document there is also a strategic document ‘Amsterdam Circulair’. ‘Amsterdam circulair focuses on the creation of a circular economy and the reduction of primary resources used, whilst the ‘Routekaart Amsterdam Klimaatneutraal’ focuses on CO2-reduction (Gemeente Amsterdam, 2020 p.4).\nThe plan is supposed to contain the effects of increased heatwaves and cloudbursts and to manage the increased energy demand, whilst keeping the energy production climate friendly. It is split up in four different sections:\nbuilt environment\nmobility\nelectricity\nport and industry\nThese are together responsible for 100 percent of the cities pollution, which is set on 5000 kton CO2-equivalents in 2020 (Gemeente Amsterdam, 2020 p.10).\nThe measures with the biggest singular impact on the emission reduction are:\nthe decoupling of (private) housing from gas heating and replacing it by a communal heat district\nthe goal of pollution free transport by 2030\nthe phasing out of fossil fuels in the industrial area of the Port of Amsterdam (Gemeente Amsterdam, 2020 p.14; p.26; p.34).\nIn order to achieve these goals there is a need for engagement on all societal levels and increased innovation in CO2 reduction solutions. For supporting the first has the city set up an online climate platform to help and inform locals. The latter is dependent on more factor such as European cooperative projects and cross-partner knowledge exchange (Gemeente Amsterdam, 2020 p.40; p.42).\n\n\nIn contrast does the Omgevingsvisie Amsterdam have a different approach towards these themes. It wants to use the capabilities of the municipality to shape the city into an active broker for the creation and distribution of welfare and equity without putting extra burden on the open space surrounding the city. Therefore, whilst acknowledging the importance of the role of the city centre, it wants to actively work together with other municipalities and regions in order to limit the negative externalities of (excessive) growth on both inhabitants as well as nature. Instead of seeing investments as a support towards economic growth, it sees investments as an opportunity to experiment and improve living conditions for all organisms within the area.\n\nAll three cities’ climate plans ultimately rely on CCS(U)7 and focus on two categories: energy production and consumption and transport. Furthermore, the city of Amsterdam focuses on ‘built environment’ and ‘harbour & industry,’ aiming for a 55%/95% emission reduction compared to 1990 levels by 2030/2050 respectively, compared to Copenhagen’s and Stockholm’s goals to become carbon neutral (no net greenhouse gas emissions) by 20258 and 2040 respectively. On top of that, Stockholm’s city council aims to become fossil-free by 2030 (Gemeente Amsterdam, 2020a p.10; Københavns kommune, 2012 p.6-8; Stockholms stad, 2020a p.5; 9-10). The reduction categories overlap with the IPCC reference scenario for mitigation potential for urban areas (Lwasa, S. et al., 2022 p.890), giving us a base for generalizing our discussion section.\nHowever, there are some major differences between the approach towards these goals. Amsterdam wants to link the emission reduction to a greener, more biodiverse, healthier and climate-adaptive city through an approach of 100 percent renewable energy, sustainable housing, clean transport and an eye for the emission print of materials. 81 percent of its emissions are related to material consumption located outside of the city, meaning the city’s choices have a direct impact (Gemeente Amsterdam, 2020a p.6; 15; 18-19; 30, 2021b p.5). Copenhagen, on the other hand, wants to link energy consumption to an energy production transition, aiming to become a net exporter of renewable energy, which accounts for 3/4 of the city’s total reduction. The plan even accounts for a reduction deficit of 70,000 tonnes, which will turn into a surplus as the national Danish energy mix will turn greener and therefore requires new action post-2025 (Københavns kommune, 2012 p.8-9; 14). Lastly, Stockholm focuses on becoming fossil-free on their geographical territory, while also taking into account that the measures taken cannot lead to a transfer of emissions elsewhere, as well as the realization that 40 percent of their emissions are related to consumption and investments (Stockholms stad, 2020a p.5; 9, 2020b p.14).\n\nTransformative Capacity  \nUnder this category, we once again find Amsterdam’s self-prescribed role as a leader-by-example: by supporting sustainable alternatives, it increases the chance of reaching its emission reduction targets. Furthermore, it wants to introduce an emission-free zone in the city center and stimulate sustainable modes of transport, decoupling of the gas infrastructure, and support for hydrogen infrastructure. Stockholm wants to function as a test case for climate-smart solutions and introduce artificial intelligence developments. Copenhagen focuses on architectural guidelines for rooftop solar cells and supporting initiatives for a market with new transport fuels and energy optimization. This category is very similar to the previous one and should be analyzed together (Gemeente Amsterdam, 2021b p.6; 15-16; 19; 25; 35, 2022 p.7; 32; Københavns kommune, 2012 p.33; 42; Stockholms stad, 2020a p.49-50, 2020b p.10; 21).\n\nDistributive Justice / Recognition and Restorative Justice\nThe city of Amsterdam was the only city to be mentioned within these categories. They emphasize the need for an equitable distribution of the efforts and benefits in the (energy) transition, where those who can afford it contribute more. This way, the city wants to prevent the increase of social inequality and even introduce a social transition. Organizing this is seen as an important task for the municipality, as unequal climate situations can lead to socially discriminating situations. An example is the prevalence of learning disorders within neighborhoods that are less equipped against heat waves. Furthermore, Amsterdam specifically emphasizes that if citizens have to make an effort, an even bigger effort is to be expected from so-called big polluters. Lastly, the battle against climate change is seen as a responsibility towards future generations (Gemeente Amsterdam, 2020a p.7; 17; 41, 2022 p.6-7; 9; 13-15; 17; 35).\n\nThere are some recurring themes within the climate action plans of the cities of Amsterdam, Stockholm, and Copenhagen. At the level of emission reduction, they focus on similar topics, all aiming to become fossil-free and depending on CCS(U) techniques. Furthermore, they see climate action as a matter of international competition where they aim to be among the leaders. However, the way they present a fossil-free future differs. In its climate action plans, the city of Amsterdam sees the sustainable transition as an urgent matter and an absolute requirement and responsibility. It also wants to use this transition as an opportunity for not just climate but also social change, aiming to improve the entirety of the city in all its facets. This comprehensive approach links emission reduction to increased biodiversity, a climate-adapted city, and a more socially equitable society. The latter it wants to achieve through a mixture of unequal but equitably spread efforts (especially by major polluters), citizen participation, and a learning-by-doing approach, where the urgency of the situation calls for action techniques that are likely not yet fully developed. Lastly, the city expects this sustainable transition to lead to a new and changed functioning of daily life, with a central role for circularity and eventually consumption-based emissions originating from outside the city. They use the Doughnut model as a guideline while accompanying and supporting their citizens during this voyage.\n\nThe concept of Doughnut Economics requires a comprehensive approach to organizing our society, ensuring that minimal social needs are met without crossing ecological limits. This is evident in the climate approach of the city of Amsterdam. By combining the urgency of climate change with social measures, the city demonstrates that it understands and follows the principles of the approach it has officially adopted.\nAmsterdam wants to play an active and leading role in the energy transition, a transition it expects to have significant social consequences. To prevent these, the city not only aims to prevent new inequalities from emerging but also actively seeks to diminish existing social inequalities and injustices to reach the middle of the Doughnut (see p.55). This means they are honoring the contract they signed with DEAL, which is an important criterion to check before continuing our analysis.\n\nWhilst concepts such as system complexity, cooperation, welfare distribution, and an active broker role for the city are present in the climate action process of a city that has been following the Doughnut principles, this is not the case for the cities of Stockholm and Copenhagen. Here, an increasingly rational method is being followed, with a city that is only responsible for the basic requirements for a sustainable future—a future that is to be shaped by all other partners without influence or steering from the governance level. This reflects a belief in a type of invisible hand on the ‘market’ of sustainability and justice. This notion of market forces can be further witnessed within the approaches of these Scandinavian cities, where synergy projects to reach climate and/or urban targets are limited to related fields (such as energy consumption and production) and where the importance of the impact of international reputation, fundability, and especially economic growth is omnipresent (see p.45-46; 48; 56).\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

@@ -1,0 +1,103 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window documents a formal LECP implementation and monitoring programme but contains no explicit reference to Doughnut Economics. It supports coding the plan's substantive orientation and geographic focus, while leaving Doughnut-specific use, entry, institutional depth and governance prototype unresolved. This limitation applies only to this window.",
+  "city": "Dublin",
+  "institutional_depth": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Dublin City Council will be responsible for the overall monitoring and evaluation of the plan and will liaise regularly with the various stakeholders and agencies involved in its implementation (the enabling agencies)."
+      },
+      {
+        "document_title": "Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The overall actions and KPIs of the implementation plan will be monitored and evaluated for progress with updates sought from the relevant enabling agencies on a quarterly basis."
+      }
+    ],
+    "primary": "Undetermined",
+    "rationale": "The LECP itself has institutional/governance characteristics: assigned responsibility, implementation actions and recurring monitoring requirements. However, this window does not establish that Doughnut Economics is embedded in those mechanisms. Institutional depth of Doughnut uptake therefore remains undetermined; confidence refers to this evidentiary limitation.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review other corpus windows for an explicit connection between Doughnut Economics and the LECP's goals, implementation arrangements or monitoring system. The present window establishes substantive plan characteristics but cannot independently establish a Doughnut governance application. Undetermined is an uncertainty marker rather than an additional substantive code.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "No excerpt in this window explicitly identifies how Doughnut Economics is used. The LECP's strategy, participation and KPI arrangements alone do not establish Strategic, Participatory or Monitoring use of the framework. Confidence refers to the inability to determine framework use from this window.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Dublin City Council, as the overarching implementing agency, is committed to the regular and accurate monitoring of the performance and progress of the new plan."
+      },
+      {
+        "document_title": "Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "However, as the LECP is a shared plan, accurate monitoring and evaluation can only be achieved through a coordinated effort with key stakeholders who are involved in the delivery and implementation of the plan's actions."
+      }
+    ],
+    "primary": "Undetermined",
+    "rationale": "The plan combines council leadership with shared implementation by stakeholders. These arrangements provide context consistent with formal governmental and collaborative governance, but they do not identify the route through which Doughnut Economics entered urban governance. Neither entry code can be assigned reliably from this window.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Goal 1 Respond to the climate and biodiversity crises supporting targeted initiatives to reduce emissions, encourage renewable energy and restore the City’s biodiversity."
+      },
+      {
+        "document_title": "Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Goal 3 Enhance health and wellbeing, addressing health inequalities, including social, mental and physical, throughout all of the City's communities."
+      },
+      {
+        "document_title": "Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Acknowledge the risk to public health from climate change, work with relevant partners to promote the use of the Climate Readiness Toolkit to assist communities to better understand the potential social and environmental impacts that a project aimed at mitigating climate risk and adapting to climate impacts may or may not have on health and wellbeing."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The plan explicitly addresses both ecological concerns and social foundations, including a concrete connection between climate interventions and health and wellbeing. This supports an integrative orientation in the policy text, although its attribution to Doughnut Economics remains unverified.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Objective 1.2 Reduce traffic emissions and enhance biodiversity throughout the City (SCO)"
+      },
+      {
+        "document_title": "Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Support Community Wealth Building (CWB) initiatives and Community Gain Clauses, including in the procurement and tendering of services, that contribute towards greater inclusion and integration among Dublin's residents at the city and neighbourhood level"
+      },
+      {
+        "document_title": "Dublin City Local Economic and Community Plan 2024 - 2029",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Continue to work in collaboration with international partners to explore opportunities to further economic development in Dublin City"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The dominant focus is on Dublin's residents, neighbourhoods, services and local environment. Procurement is framed around local inclusion, while international collaboration is framed around economic development in Dublin. Neither establishes external footprint accountability or global justice responsibility. This classification describes the window, not the complete corpus.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.95,
+    "evidence": [],
+    "primary": "Undetermined",
+    "rationale": "The window shows strategic administration, social inclusion measures and community initiatives within the LECP, but does not link any of these to Doughnut Economics. Assigning a dominant Doughnut governance prototype would require evidence from another window. Confidence refers to this limitation.",
+    "secondary": null
+  }
+}

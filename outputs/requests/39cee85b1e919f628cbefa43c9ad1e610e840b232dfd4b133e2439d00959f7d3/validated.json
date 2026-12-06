@@ -1,0 +1,85 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "Vevey combines an active pilot with emerging administrative integration. Strategy publication, recurring monitoring, and citizen oversight remain prospective; completed formal adoption is unverified.",
+  "city": "Vevey",
+  "institutional_depth": {
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "document_title": "[C40D03] Response to the interpellation by Mr. Hervé Queyranne (da.) and co-signatories, entitled “The Vevey Doughnut, to Be Savored Together Before Moving to Action!”",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "Co-construction between September 2024 and November 2025 with an interdepartmental working group"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "Documented interdepartmental strategy development supports emerging institutional integration beyond pilot participation. Completed adoption and operational accountability remain unverified; the programme’s formal-policy designation alone proves neither.",
+    "secondary": "Project/pilot"
+  },
+  "researcher_review_reason": "Verify action-plan adoption and implementation. The municipal response clarifies programme ambitions and interpellation requests, but monitoring and citizen oversight remain prospective; supply-chain integration is uncertain.",
+  "rq1_framework_use": {
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "document_title": "[C40D03] Response to the interpellation by Mr. Hervé Queyranne (da.) and co-signatories, entitled “The Vevey Doughnut, to Be Savored Together Before Moving to Action!”",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "In this sense, it forms the basis of an action plan designed to operationalize sustainability policy."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Programme ambitions and municipal strategy development establish strategic primacy; the territorial profile supplies substantial diagnostic use. Vision remains relevant, while participation and recurring monitoring are prospective.",
+    "secondary": "Diagnostic"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.93,
+    "evidence": [
+      {
+        "document_title": "[C40D03] Response to the interpellation by Mr. Hervé Queyranne (da.) and co-signatories, entitled “The Vevey Doughnut, to Be Savored Together Before Moving to Action!”",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "the Municipality of Vevey sought the expertise of the Sustainability Competence Center of the University of Lausanne."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The municipal response specifies government initiation and framework selection, resolving the interpellation’s collaborative emphasis. Substantive UNIL co-development warrants a collaborative secondary code.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "[C40D01] Programme Vevey",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "systematically evaluating public policies, investments, and projects while taking into account ecological limits and social standards"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "All sources explicitly integrate social foundations and ecological limits; the municipal response extends this balance into overarching sustainability planning.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.81,
+    "evidence": [
+      {
+        "document_title": "[C40D01] Programme Vevey",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "support local producers at the municipal level, develop short supply chains, transform institutional catering"
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "Municipal levers and territorial needs dominate. Programme commitments retain a supply-chain tendency, although Doughnut integration is uncertain. Planetary-boundary references alone establish no global-justice responsibility.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "[C40D03] Response to the interpellation by Mr. Hervé Queyranne (da.) and co-signatories, entitled “The Vevey Doughnut, to Be Savored Together Before Moving to Action!”",
+        "evidentiary_weight": "C",
+        "quote_or_paraphrase": "The Sustainability Action Plan is the strategic reference document for all areas of communal public action."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Strategy, prioritization, and departmental coordination dominate. Community experimentation remains an aspirational secondary tendency: programme mutual aid and proposed citizen oversight qualify it; the assembly was rejected.",
+    "secondary": "Community experimental"
+  }
+}

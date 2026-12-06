@@ -1,0 +1,145 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Nanaimo",
+  "institutional_depth": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This Bylaw may be cited as the \"City Plan Bylaw 2022 No. 6600\" and is adopted as the official community plan of the City of Nanaimo."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "City Plan Nanaimo Relmagined adopts the Doughnut Economics model as a framework for achieving its vision and articulates its focus through five goals."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "While a Council is not obligated to undertake specific actions or projects in City Plan, all bylaws enacted or works undertaken by Council must be consistent with the plan."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The supplied plan text establishes formal adoption by bylaw and explicitly embeds Doughnut Economics in the official community plan. This supports institutional depth independently of the registry. The plan also limits the inference: adoption does not oblige Council to undertake every project, and the companion monitoring and action documents are described prospectively.",
+    "secondary": null
+  },
+  "researcher_review_reason": "The window is identified as C27D02, an event summary, but also contains substantial text headed City Plan: Nanaimo ReImagined, including an adopted bylaw. The substantive coding uses that supplied text, but its document attribution should be checked. Greater Victoria discussions are not treated as evidence of Nanaimo policy. Operational monitoring and implementation outcomes cannot be established from this window.",
+  "rq1_framework_use": {
+    "confidence": 0.97,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "City Plan's integrated approach prepares us to tackle complexity and evaluate choices through the framework of the Nanaimo Doughnut (see Section B1.1)."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "These Five City Goals provide the organizing structure for policies and will guide the measurement and monitoring of progress in achieving the city's vision over the coming 25 years."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A separate, companion Monitoring Strategy will be developed that recommends metrics, targets, and reporting periods to track the city's progress annually, with a review and update of the plan every five years."
+      }
+    ],
+    "primary": "Strategic",
+    "rationale": "Doughnut Economics structures policy integration, strategic direction, and evaluation of choices. Monitoring is a meaningful additional use explicitly designed into the framework, but the window describes its companion strategy as forthcoming rather than demonstrating an operating reporting system.",
+    "secondary": "Monitoring"
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Ben Geselbracht presented on how Vancouver Island’s own Nanaimo has begun implementing the Doughnut into municipal policy."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This document reflects the ideas and opinions of thousands of people who contributed their time and energy over two years, despite the effects and restrictions of a global pandemic."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Future City Councils will have the option to amend City Plan - Nanaimo Relmagined as circumstances change, recognizing the overarching vision, goals, and policies developed through community collaboration and Council approval."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal policy uptake and Council adoption provide the clearest entry mechanism. Extensive public contributions and explicit community collaboration support a collaborative secondary tendency, although the window does not establish shared decision authority or a civic origin for Nanaimo's initial adoption.",
+    "secondary": "Collaborative"
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "How can our city be home to thriving people, in a thriving community, while respecting the wellbeing of all people and the health of the planet?"
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "This model describes a \"sweet spot\" when planning for a community where people can meet their needs within the limits of social foundations and environmental capacity."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Redeveloping brownfields is a promising way to promote environmental, economic, and social health in Nanaimo and aligns with the Nanaimo Doughnut."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The plan explicitly connects meeting social needs with environmental capacity and applies that integration to policy. The concentration of ecological policies in the supplied excerpt does not negate its explicit integrative orientation or establish ecological dominance across the wider case.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.84,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "City Plan - Nanaimo Relmagined applies to all lands within the boundaries and jurisdiction of the City of Nanaimo."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Progress towards zero waste throughout the full life cycle of production, consumption, recycling, and disposal to achieve local and regional waste management goals."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "C1.6.11 Incorporate circular economy principles in the City's corporate policies and procurement practices."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The concrete policies predominantly address Nanaimo and regional environmental services, infrastructure, and community wellbeing. Life-cycle materials policy and corporate procurement provide a meaningful supply-chain extension. General concern for the planet and international circular-economy cooperation do not establish explicit responsibility for global inequality, external labour conditions, or systematic outsourcing.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.96,
+    "evidence": [
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "How it fits: Adopted as a bylaw, City Plan Nanaimo Relmagined will be the overarching guide for our decisions, including our future city structure and form, and how we address social and environmental issues."
+      },
+      {
+        "document_title": "City Plan: Nanaimo ReImagined",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "By providing integrated direction, City Plan serves to unify traditionally separate policy documents and serves as our:"
+      },
+      {
+        "document_title": "A Doughnut-Shaped Recovery for Greater Victoria",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "These targets and indicators must be allowed and used across all city and community plans for the policies to work with each other instead of against each other."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The dominant Nanaimo application is a formal framework for coordinated municipal planning, decision-making, and intended monitoring. Participation and social equity inform that framework, but this window does not establish a separate dominant programme of civic experimentation or equity reform.",
+    "secondary": null
+  }
+}

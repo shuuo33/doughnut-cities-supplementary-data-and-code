@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "This is one window of a longer city corpus, not the entire case.\nUse only evidence present in this window. Missing evidence here is not evidence\nof absence in the complete corpus. Retain contradictory evidence and uncertainty.\nDo not treat the document registry alone as substantive policy evidence.\n\nWindow 1/3; document character range [0, 9689).\nDocument ID: C44D01. Evidence must be verbatim excerpts from this window; use an empty evidence list when absent.\nCode the following city case using the predefined framework.\n\nCity: Yerevan\n\nDocument registry for this city:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C44D01 | Doughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia | B | Other | False | False | high |\n| C44D02 | Yerevan 2.0: Towards More Inclusive and Greener Recovery | B | Other | False | False | low |\n\nPolicy-text evidence:\nYerevan\nDoughnut Economics Model for City Recovery and DRR Integration in the Context of Urban Resilience in Armenia\nTime: December 3, 2022\nProvided by: The United Nations Development Programme\nAvailable at:\nhttps://innovation.eurasia.undp.org/wp-content/uploads/2022/12/3.-Urban-talks_UNDP-Armenia_30-Nov-2022.pdf \nType: Report (UNDP)\n\nHumanity's 21st century challenge is to meet the needs of all within the means of the planet. In other words, to ensure that no one falls short on life's essentials (from food and housing to healthcare and political voice), while ensuring that collectively we do not overshoot our pressure on Earth's life-supporting systems”— Kate Raworth\n12 Social Foundations\nTo ensure that no one is left falling short on life’s essentials\n9 Ecological Ceilings\nTo ensure that humanity does not collectively overshoot the planetary boundaries that protect Earth's life-supporting systems\nBetween these two sets of boundaries lies a doughnut-shaped space that is both ecologically safe and socially just: a space in which humanity can thrive.\nOvercoming Compound Crises Through Transformative Change: Case Yerevan\nStep 1. Yerevan City Selfie\nBuilding on Municipality’s 5-year strategic development plan\nCitizen engagement: “Where would you like to see Yerevan in 5-10 years?”\nHEALTHY:\nHealth\nHousing\nWater & Food\nCONNECTED:\nConnectivity\nCommunity\nMobility\nCulture\nENABLED:\nJobs & Income\nEducation\nGreen City\nEMPOWERED:\nPeace & Justice\nSocial equity\nPolitical voice\nEquality in diversity\nA CITY THAT DOES NOT CONTRIBUTE TO HEALTH PROBLEMS AND IS READY TO COMBAT CHALLENGES:\nHealth deterioration prospect\nStressful noise\nTense socio-psychological atmosphere\nDirty city\nHealthy environment\nPrevention of health-related problems\nA city that promotes a healthy lifestyle\nImproved healthcare system\nHealth deterioration prospect\nINFORMED CITIZEN AND CITY RICH IN IT SOLUTIONS\nInformation availability\nIT solutions\nCITIZENS ARE THE KEY TO A PROSPEROUS CITY\nFirst we should change\nPolite\nAbiding\nSolidarity\nPeople are the key factor\nThe attractiveness for the city are the citizens\nCitizens enliven the city\nFrom individual to public interest\nLack of trust in each other\nValuing individual interest\nFeeling of insecurity\nMOBILITY\nFree\nNo traffic\nAccessibility of parking lots\nGoals\nSafe\nIncreased coverage\nEasily accessible\nModern public transportation\nRebranding\nImproved quality\nNEW CULTURAL AGENDA\nCulture everywhere\nDiverse\nMass events that are interesting\nCo-existence of old and new\nModernize by preserving the old and good\nUnique and commercial\nGREEN CITY\nCleanliness\nLandscaping\nRecycling\nInclusive City for Everyone\nConvenient for the elderly\nChild-friendly\nAccessible for people with physical and mental disabilities\nTourist-friendly\nMechanisms for Being Heard\nNeed for opinion assessment\nNeed for participatory initiatives\nInaccessibility of platforms and means\nEqual Opportunities for All\nDaily challenges\nNon-leisure\nUnequal opportunities\nInfrastructure challenges\nHuman capital development difficulties\nDifficulties for those living in the suburbs\nEstablishment and Maintenance of Universal Standards for a Safe and Equitable Environment\nSafe and aesthetically pleasing as defined by the standards\nSafety issues\nLegislative changes\nSpacious Housing Complexes\nDecentralized and expanding city\nDensely populated\nNot-common expression of housing issues\n\nDownscaling the Doughnut on Yerevan: City Portrait\nStep 2. Yerevan City Portrait \nCo-designing with key stakeholders, defining city targets & highlighting success measurement indicators \nDigital transformation of core municipal services \nConstruction of a multifunctional public space in Yerevan \n \nStep 3. Anchoring Yerevan’s development on Yerevan City Portrait \nCapacity building for Municipality staff \nYerevan City Portrait becomes mandatory reference point for all municipal strategies \n\nLens 2: Local Ecological What would it mean for Yerevan to thrive within its natural habitat?\nLocal-ecological (Water provisioning)\nHow nature does it: Water is purified as it infiltrates through surface rocks.\nCity target: Water supply: Yerevan has a Hrazdan river free of sewage.\nTo work like nature: Yerevan will assist the green infrastructures in collecting underground water and/or wastewater to ensure it is back to the local ecosystem clean and pollution-free.\nCity snapshot: According to 2020 data, 500,000 m3 (Veolia, Ministry of Environment Monitoring, Survey) of sewage is discharged into Hrazdan (the number does not include Getar). A request has been sent to \"Veolia Jur\" PISC.\nAir quality regulation\nHow nature does it: Plant and tree leaves can capture airborne pollutant particles and are also able to absorb gaseous pollutants.\nTo work like nature: Yerevan takes preventive actions - alternative energy, alternative transport. It can also think of some measures to purify the polluted air by planting specific types of trees.\nCity target: The air in Yerevan is clean, does not exceed pollution limit level.\nCity snapshot: It is measured in 2021, 4 indicators in 5 stations. \"Hydrometeorology and Monitoring Center\" of the Ministry of Environment of the Republic of Armenia.\nTemperature regulation\nHow nature does it: Trees and plants provide shade and can reduce air temperature locally.\nTo work like nature: Yerevan can evenly increase tree coverage proportions across the whole city.\nCity target: Yerevan will have a forest zone with a protection of 25 ha.\nCity snapshot: As of 2020, there are 3 garden zone projects with a total of 25 ha.\nEnergy harvesting\nHow nature does it: Through photosynthesis, trees turn sunlight into energy.\nTo work like nature: Yerevan uses solar energy to transform it into alternative energy.\nCity target: Yerevan is developing in the context of the \"smart city\" concept.\nBiodiversity support\nHow nature does it: Forests provide protective locations for plant life, as well as structure to support plant growth.\nTo work like nature: In order to preserve biodiversity, Yerevan can install green infrastructures and plant trees across the city to increase the surface of endemic green spaces.\nCity target: Biodiversity is preserved and biodiversity is ensured in Yerevan.\nCity snapshot: As of 2017, the situation of green spaces in Yerevan is represented by the typical ratio per inhabitant, which is currently 7.6 m2 and is lower than the minimum value recommended by the World Health Organization, which is 9 m2.\nErosion protection\nHow nature does it: Vegetation plays an important role in maintaining soil integrity and reduction of soil erosion.\nTo work like nature: Yerevan can install green infrastructures and plant vegetation across the city of Yerevan to prevent soil erosion and act as green barriers.\nCity target: Yerevan's land fund is fully exploited according to its purpose. The surface of abandoned and unused areas is close to zero.\nCity snapshot: As of 2017, there are 1-10 contaminated areas per 1,000 inhabitants of Yerevan, Yerevan's soil pollution has been assessed at the \"yellow\" level, that is, it does not have an urgent priority, but needs improvement.\nEmission recycling\nHow nature does it: Recycling and composting the way nature does food chain.\nTo work like nature: Yerevan can provide collection and management of secondary materials, which absorb the nutrients from the local materials and bring them back to industrial use or local ecosystem.\nCity target: Yerevan's land fund is a circular economy model, sustainable production and sustainable consumption practices are developed.\nCity snapshot: In 2021, Yerevan Municipality installed 400 waste sorting containers for paper, plastic and glass (for recycling) in Yerevan. This is the first phase of the pilot project, and it is planned to add hazardous waste containers in the near future. Collected garbage is processed in garbage processing plants (sorting?).\nMAINSTREAMING DRR INTO THE DEVELOPMENT OF YEREVAN \nMain activities\nUNDP initiated a dialogue with the Yerevan municipality and relevant city stakeholders and Urban Risk Management and Resilience Strategy was presented and the directions for its localization and mainstreaming agreed.\nThe strategy was presented also during a workshop organized within the UNDP “Mayors for Economic Development” project and DRM main principles were integrated into the Yerevan community development cycle and relevant plans. \nUNDP supported the municipality with development of technical specifications both for hard and soft components of EWS, which were endorsed by the municipality and the Ministry of Emergency Situations, as a model/standard for further utilization in EWS procurement and installation. \nGIS concept for Yerevan was developed with the support of UNDP and the detailed ToR for GIS in Housing Sector has been developed as a part of the overall concept.\n\nLooking ahead\nDevelopment of joint project with the Yerevan Municipality on urban resilience.\nThe concept has been already endorsed by the municipality and it stands ready to co-finance such a project for up to USD 400-500K, supporting:\nStrengthening of GIS capacities with obtaining necessary GIS technologies, professional capacity building, digitalization, remote sensing, etc.\nImprovement of legislation for multi-hazard Early Warning Systems (EWS).\nEstablishment of a unified command center, which would systematize and analyze the existing available information systems and report to Municipality and inform officials on the emergency situations and scenarios.\nSupport with the conducting a science-based multi-risk assessment for earthquakes, landslides and flashfloods, and provide the relevant information to the municipality and relevant decision-makers.\n\n\n\nReturn a structured coding object. Use primary codes for dominant characteristics and secondary codes only when a meaningful additional tendency is present. Do not overclaim institutionalisation or global responsibility without evidence. If evidence is weak, set audit_flag to needs researcher review or insufficient evidence.\n"
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

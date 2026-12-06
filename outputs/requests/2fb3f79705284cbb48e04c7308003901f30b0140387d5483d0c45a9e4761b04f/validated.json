@@ -1,0 +1,119 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window contains substantive urban planning policies and development proposals, but no explicit reference to Doughnut Economics or identifiable application of its framework. Codes other than RQ1 describe the planning content provisionally; they do not establish Doughnut uptake. Missing evidence in this window does not establish absence elsewhere in the corpus.",
+  "city": "Thimphu-Paro Region",
+  "institutional_depth": {
+    "confidence": 0.78,
+    "evidence": [
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "POLICY US9"
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The approach to stormwater will involve the principles of Water Sensitive Urban Design (WSUD). These will need to be considered on a variety of scales from individual properties through to regional catchments, and ensure they're integrated with the planning process and development policy."
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "A numbered policy explicitly directs integration into planning and development policy, supporting institutional depth for the planning approach presented. This does not establish institutionalisation of Doughnut Economics. The regeneration case studies and implementation options also include proposals whose adoption or delivery is not demonstrated.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Review other corpus windows for an explicit connection between these planning policies and Doughnut Economics before treating the provisional contextual classifications as framework-specific findings. This window does not establish the framework's mode of use or entry pathway, and proposed collaboration and implementation mechanisms should not be treated as completed arrangements.",
+  "rq1_framework_use": {
+    "confidence": 0.0,
+    "evidence": [],
+    "primary": "Not determinable from this window",
+    "rationale": "The window contains strategic planning, diagnostic analysis and development options, but no evidence linking these activities to Doughnut Economics. A framework-use code cannot be established from generic planning practices alone.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.54,
+    "evidence": [
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The approach to stormwater will involve the principles of Water Sensitive Urban Design (WSUD). These will need to be considered on a variety of scales from individual properties through to regional catchments, and ensure they're integrated with the planning process and development policy."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "There are a number of models for land ownership which could be considered."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Public sector land acquisition\nCompulsory purchase\nDefine public benefit"
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "The visible governance approach centres on planning policy, development regulation and public acquisition powers. This is a provisional classification of the planning approach, not evidence of how Doughnut Economics entered governance. Landowner collaboration is presented as a possible model, so meaningful joint uptake is not established.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.91,
+    "evidence": [
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Through this policy, the quality of stormwater runoff will be improved, degraded waterways will return to their natural condition and water will add to the well-being, amenity and biodiversity of Thimphu."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A new Green Infrastructure that brings people closer to nature and integrates well-being, bio-diversity and resilience."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "New local centre, school and green/social infrastructure supporting new population of about 4,000 - 5,000 people"
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The text explicitly integrates wellbeing, social infrastructure and amenity with biodiversity, waterway restoration and resilience. This supports an integrative normative orientation in the planning content, although explicit Doughnut social foundations and ecological ceilings are not identified.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Management of stormwater in Thimphu will focus on the water quality of stormwater runoff, while also supporting the requirements for conveyance and flood protection."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "A new, continuous and accessible street network that connects communities and integrates neighbourhoods with their city and its setting."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "In Kabesa, there is a greater concentration of wet paddy fields east of the river, which is an opportunity for creating riparian zones under conservation area."
+      }
+    ],
+    "primary": "Local inward focus",
+    "rationale": "The substantive concerns in this window are local waterways, neighbourhood access, housing, public space and landscape conservation. The isolated references to carbon sinks and impact investors do not establish supply-chain responsibility or global justice. This classification applies only to the visible window.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "Opportunities\nDCR Reform\nAn urban density that provides vibrancy and diversity: that forms streets and spaces well.\nStandards for daylight, privacy and amenities for higher performance and resilience of buildings."
+      },
+      {
+        "document_title": "Thimphu Structure Plan",
+        "evidentiary_weight": "A",
+        "quote_or_paraphrase": "The approach to stormwater will involve the principles of Water Sensitive Urban Design (WSUD). These will need to be considered on a variety of scales from individual properties through to regional catchments, and ensure they're integrated with the planning process and development policy."
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "Development-control reform, spatial development options and integration of environmental principles into planning dominate the visible governance approach. Housing and wellbeing are substantive objectives, but the window does not establish a distinct equity-reform programme or community-led experimentation. This prototype remains provisional because its connection to Doughnut Economics is unverified.",
+    "secondary": null
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Cornwall.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C10D01 | Cornwall Decision-Making Wheel | B | City Portrait/Report | False | False | high |\n| C10D02 | The Cornwall Development and Decision Wheel – A New Approach to Decision-Making | B | City Portrait/Report | False | False | high |\n| C10D03 | The Cornwall Plan 2020~2050 | A | Plan | False | True | high |\n| C10D04 | Cornwall Council: Doughnut Economics in Council Decision Making – Revisiting | B | Other | False | False | high |\n| C10D05 | Doughnut Economics Application: Speech by Councillor Julian German | C | Speech/Event/Workshop | False | False | high |\n| C10D06 | Cornwall Council Development and Decision Making Wheel | B | City Portrait/Report | False | False | high |\n| C10D07 | The Cornwall Plan Annual Review 2023 | A | Plan | False | True | high |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"Cornwall is a territorial boundary case for a city comparison: the supplied reports describe a peninsula-wide, non-metropolitan governance area.\", \"city\": \"Cornwall\", \"institutional_depth\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Institutional/governance\", \"rationale\": \"The integrated reports establish embedding through Cabinet decision assessments, officer review, senior-manager approval, expansion into scrutiny and policy development, and a formal plan with an outcomes framework and specified annual reporting. The weight-A Cornwall Plan supports institutionalisation independently of the weight-C speech. Earlier prospective expansion and later reported implementation are compatible stages of development. Actual delivery of recurring reporting, effectiveness, and comprehensive budget integration remain unverified. Evidence lists are empty because original source text was not supplied for character-by-character verification.\", \"secondary\": null}, \"researcher_review_reason\": \"All five supplied reports were integrated. They cover C10D01–C10D05; registry entries for C10D06 and C10D07 provide no substantive evidence and cannot establish implementation or completed annual reporting. Original source texts were not supplied, so excerpts reproduced within earlier coding reports cannot be independently checked character by character. Evidence lists are therefore empty pending source verification. The speech's core institutional claims are corroborated by higher-authority reports, resolving its original speech-only limitation, but prospective carbon-accounting claims remain qualified.\", \"rq1_framework_use\": {\"confidence\": 0.96, \"evidence\": [], \"primary\": \"Strategic\", \"rationale\": \"The dominant operational application is the Development and Decision Wheel as a tool for project design, policy appraisal, Cabinet decisions, mitigation and cross-departmental coordination. Monitoring is a substantial secondary function, supported most authoritatively by the weight-A Cornwall Plan's indicators, dashboard, outcome mapping and specified annual snapshots. That plan's monitoring emphasis complements the decision-tool reports rather than displacing their strategic function. Diagnostic assessment of impacts and trade-offs is also established, but is principally embedded within strategic appraisal. Participation around the plan does not establish Doughnut-organised participation as a separate dominant use. Reported plans for annual carbon accounting do not establish completed reporting.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.94, \"evidence\": [], \"primary\": \"Top-down\", \"rationale\": \"Evidence specifically concerning introduction and administrative uptake identifies a council-led pathway through climate-action priorities, senior leadership, officer responsibilities, training and formal decision processes. Collaborative work is substantive: the weight-A plan establishes partnership leadership and shared delivery commitments, while other reports describe joint methodology development and university data partnerships. The plan's collaborative governance therefore qualifies the council-led entry route. Its higher authority establishes partnership governance without demonstrating that partners originally introduced the framework. Neither grassroots-led uptake nor external introduction is established.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Balanced-integrative\", \"rationale\": \"The formal plan and operational accounts explicitly connect social foundations with ecological ceilings, combining fairness, housing, inclusion and wellbeing with climate, resources and environmental protection. Equality assessment is incorporated into the decision mechanism. An ecological secondary tendency is supported by the climate-emergency impetus and the effort to give environmental concerns a formal place in decisions, although the higher-authority plan maintains an explicitly integrated orientation.\", \"secondary\": \"Ecological-ceiling oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.9, \"evidence\": [], \"primary\": \"Local inward focus\", \"rationale\": \"The substantive assessment and outcome frameworks described across the supplied reports concentrate on Cornwall's residents, workforce, economy, environment and council impacts. The weight-A plan reinforces this territorial focus. General references to planetary boundaries, electricity consumption, local purchasing and a thriving planet do not establish external-footprint assessment, supply-chain harms or global justice obligations. This classification describes the available substantive evidence; it does not establish that outward responsibility is absent from unsupplied sources.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.97, \"evidence\": [], \"primary\": \"Strategic governance\", \"rationale\": \"Doughnut Economics chiefly advances formal decision appraisal, policy coordination, strategic planning and progress measurement. Equity reform is a meaningful secondary tendency grounded in the weight-A plan's commitment to reducing gaps in life chances and its housing, health, education and inclusion objectives. This secondary classification rests on substantive plan outcomes, alongside the integration of equality assessment into administrative processes. Partnership working and consultation support strategic governance without establishing a community-experimental prototype.\", \"secondary\": \"Equity reform\"}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": false, \"boundary_case_note\": null, \"city\": \"Cornwall\", \"institutional_depth\": {\"confidence\": 0.94, \"evidence\": [], \"primary\": \"Institutional/governance\", \"rationale\": \"Both supplied reports support institutional embedding through complementary mechanisms. The C10D06 report describes cabinet-level decision assessment, replacement of an existing impact-assessment system, and assigned project-manager responsibilities. The higher-authority C10D07 report describes formal plan reporting, a Doughnut dashboard, designated strategic convenors, and corrective-action responsibilities. Implementation remains qualified: the decision wheel was reportedly applied too late in some project planning, and the refreshed dashboard included baseline measures rather than established progress series. These qualifications limit claims about implementation consistency and demonstrated results, without overturning the institutional classification.\", \"secondary\": null}, \"researcher_review_reason\": \"Both supplied reports were integrated, with the formal annual review C10D07 given greater authority for the refreshed plan and monitoring arrangements. Original source texts were not supplied, so none of the reported quotations could be checked for verbatim, contiguous occurrence in those sources. All evidence entries have therefore been omitted under the requested quotation rule; rationales summarize the supplied reports provisionally. Registry entries C10D01–C10D05 provide document metadata but no substantive source text or coding reports from which additional findings can be established. Researcher review should verify quotations and check whether those documents alter the governance-entry or outward-responsibility classifications.\", \"rq1_framework_use\": {\"confidence\": 0.89, \"evidence\": [], \"primary\": \"Strategic\", \"rationale\": \"The C10D06 report presents the Doughnut as a council decision tool for project and policy design. The higher-authority C10D07 report establishes an additional monitoring application through headline indicators, a Power BI dashboard, and annual reporting linked to strategic convenors. Strategic use best captures the overarching connection between decision assessment, formal planning, coordination, and corrective action; Monitoring is a substantial secondary use. Diagnostic use is also reported through identifying impacts, evidence gaps, mitigation needs, and current outcome shortfalls. The 2023 monitoring application includes baseline-setting and should not be treated as proof of a long-running dashboard or demonstrated progress.\", \"secondary\": \"Monitoring\"}, \"rq2_governance_entry\": {\"confidence\": 0.84, \"evidence\": [], \"primary\": \"Top-down\", \"rationale\": \"The C10D06 report locates the decision wheel's uptake in council priorities, cabinet decisions, internal staff systems, and administrative responsibilities, supporting Top-down as the primary entry route. The higher-authority C10D07 report establishes meaningful collaboration in the later plan refresh and delivery arrangements, including public and civic partners jointly revising aims and metrics and delivering workstreams. Collaborative is therefore a substantive secondary tendency. These accounts concern different institutional settings and stages rather than directly contradictory origin claims; neither establishes the complete historical introduction process.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.96, \"evidence\": [], \"primary\": \"Balanced-integrative\", \"rationale\": \"The reports converge on explicit integration of social and ecological concerns. C10D06 describes climate change and social justice within the same decision process, while the higher-authority C10D07 report links social foundations and planetary boundaries through the plan's objectives and dashboard. The climate-emergency impetus and substantial social-policy commitments are compatible with this integrative orientation and do not justify replacing it with a single-sided primary code.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.73, \"evidence\": [], \"primary\": \"Local inward focus\", \"rationale\": \"The C10D07 report provides affirmative support for a predominantly Cornwall-focused assessment of residents, services, the economy, the environment, and territorial emissions. C10D06 leaves geographical reach undetermined; that silence is not evidence against outward responsibility. Across the supplied substantive reports, no verified basis establishes supply-chain extension or explicit global responsibility. Local inward focus is therefore provisional and describes the documented emphasis, without asserting that outward responsibility is absent from Cornwall's wider practice or from the registry documents whose substantive contents were not supplied.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.92, \"evidence\": [], \"primary\": \"Strategic governance\", \"rationale\": \"Both reports identify institutional decision tools, policy coordination, monitoring, and corrective action as the principal governance contribution. The higher-authority C10D07 report additionally describes cost-of-living coordination, housing security, income support, and living-wage commitments, supporting Equity reform as a secondary tendency within plan delivery. These social-policy activities do not establish that the Doughnut caused the reforms. Partnership participation supports collaborative delivery but does not establish community experimentation as the dominant prototype.\", \"secondary\": \"Equity reform\"}}]\n\nRecheck all evidence: every quote must occur verbatim and contiguously in the source text; omit any evidence that cannot be quoted exactly."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

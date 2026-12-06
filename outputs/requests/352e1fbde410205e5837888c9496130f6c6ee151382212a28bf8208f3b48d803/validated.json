@@ -1,0 +1,124 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": true,
+  "boundary_case_note": "This window strongly supports a diagnostic portrait with a global responsibility orientation. It does not establish who introduced Doughnut Economics into city governance or whether the portrait has been formally embedded in municipal decisions. The governance prototype therefore remains provisional.",
+  "city": "Riga",
+  "institutional_depth": {
+    "confidence": 0.87,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Due to limited data availability and a high margin of error in the calculations, our findings rely on many assumptions. This analysis offers an initial assessment and would benefit from future improvement."
+      }
+    ],
+    "primary": "Project/pilot",
+    "rationale": "The window documents an exploratory portrait assessment with indicators, thresholds, and acknowledged methodological limitations. References to existing municipal strategies provide policy context but do not demonstrate formal institutionalisation of Doughnut Economics.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Governance entry is unsupported in this window. The global responsibility prototype describes the portrait's dominant analytical orientation, but evidence of corresponding governance mechanisms is limited. Several global estimates use national proxies and explicit assumptions. Internal inconsistencies also require review: the housing narrative reports approximately 2,600 climate refugees while its figure reports 26000; the energy narrative specifies a zero threshold while its figure specifies deprivation over 10.",
+  "rq1_framework_use": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The soil quality in Riga is 36.1% of the reference, which is below the threshold and indicates significant degradation."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "This section examines the global social lens, outlining how the Riga economy contributes to human deprivations and exploitative trends."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The current vulnerability level towards extreme heat events (2022 – 2030) is deemed 'low' by the municipality's experts, based on the fact that significant losses (both material and immaterial) have either not occurred so far, or there is no information available to confirm this."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In Riga, two consecutive days with temperatures between 27°C and 32°C, which occurred 37 times, led to an approximate 10% increase in all-cause mortality compared to non-heatwave days."
+      }
+    ],
+    "primary": "Diagnostic",
+    "rationale": "The framework identifies ecological degradation and human deprivation through indicator comparisons and contextual interpretation. It also retains tensions between municipal vulnerability ratings and evidence of heat-related mortality. Indicator use alone does not establish a recurring Doughnut monitoring system.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.12,
+    "evidence": [],
+    "primary": "Insufficient evidence",
+    "rationale": "The window does not identify the actors or process through which Doughnut Economics entered Riga's governance. Municipal policy references and general citizen engagement commitments do not establish the portrait's governance entry.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Evidence consistently suggests that plant-based diets promote both human and planetary health."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Latvia, and by extension Riga, is indirectly contributing to the depletion and pollution of water resources in the countries from which it imports products. The country participates in a global trade system that harms people's access to water worldwide."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Child labor violates basic human rights and exploits populations abroad, and the numbers are alarming. This issue highlights a systemic problem that requires urgent action."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The assessment combines ecological limits with health, access to resources, labour rights, and other social foundations. It explicitly connects environmental pressures with human deprivation, although the global social lens occupies much of this window.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Additionally, food waste in wealthier countries while people in poorer regions go hungry highlights systemic inequities in the global food system."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Through imports from countries worldwide, Riga indirectly supports child labour and hinders children's education."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "A portion of the LNG provided to the Klaipeda terminal comes from fracked gas in the United States⁵⁴, which is linked to environmental and social degradation, as well as oppression of Native American people in their lands."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "The portrait explicitly attributes responsibility to Riga's consumption for exploitation, unequal resource access, displacement, and harms to Indigenous people abroad. This supports a global justice orientation beyond footprint recognition. Confidence concerns the explicit orientation, not the accuracy of its quantitative estimates or implementation of remedies.",
+    "secondary": "Supply-chain extension"
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.77,
+    "evidence": [
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "We then provide a broader overview of these deprivations in the “zooming out” sections, along with local actions to counter them and promote more ethical, responsible behaviours."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Riga's consumption should not be associated with premature deaths. This number should approach zero."
+      },
+      {
+        "document_title": "C33D01 — Riga’s Doughnut City Portrait The report 2025",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "To avoid contributing to this exploitation, we aim to limit our imports from Asian countries with weaker regulations and higher rates of women's abuse."
+      }
+    ],
+    "primary": "Global responsibility",
+    "rationale": "The dominant prototype in this window is responsibility for consumption-related ecological and social harms abroad, accompanied by calls for ethical consumption and reduced exploitative imports. This is a provisional classification of the portrait's direction; the window does not demonstrate an accountable municipal programme implementing these aims.",
+    "secondary": null
+  }
+}

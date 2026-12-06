@@ -1,0 +1,147 @@
+{
+  "model": "gpt-6.1-sol",
+  "input": [
+    {
+      "role": "system",
+      "content": "You are a theory-guided policy-text coding assistant for a comparative study of Doughnut Economics in urban governance.\n\nYour task is not to invent new themes. Apply the predefined codebook, ground every high-level judgement in document evidence, and flag uncertainty rather than forcing unsupported classifications.\n\nUse the following codebook:\n\nRQ1 mode of framework use:\n- Vision: Doughnut is mainly a value narrative, compass, or broad transformation vision.\n- Diagnostic: Doughnut is mainly used to identify gaps, deficits, tensions, portraits, or city problems.\n- Participatory: Doughnut is mainly used to organise workshops, public participation, co-creation, deliberation, or coalition building.\n- Strategic: Doughnut is incorporated into strategy, planning, policy direction, decision tools, or cross-departmental coordination.\n- Monitoring: Doughnut is used for indicators, progress tracking, dashboards, reporting, or performance assessment.\n\nRQ2 mode of governance entry:\n- Top-down: primarily government, council, mayoral, administrative, or formal institutional uptake.\n- Bottom-up: primarily community, civil society, local movement, or grassroots network uptake.\n- Collaborative: meaningful joint work between public authorities and social, academic, civic, or expert actors.\n- Externally introduced: mainly brought in through consultants, international networks, externally funded pilots, or partner projects.\n\nRQ3 normative orientation:\n- Social-foundation oriented: emphasis on housing, wellbeing, inclusion, equity, health, social needs, or local inequalities.\n- Ecological-ceiling oriented: emphasis on climate, energy, materials, circularity, resources, biodiversity, or ecological limits.\n- Balanced-integrative: explicit effort to hold social foundations and ecological ceilings together.\n\nRQ4 outward responsibility:\n- Local inward focus: primarily local social and ecological concerns inside the city or region.\n- Supply-chain extension: recognises consumption-based emissions, indirect impacts, procurement, materials, supply chains, or external footprints.\n- Global responsibility: explicitly links the city to global inequality, labour conditions, colonial/extractive relations, transboundary responsibility, global justice, or systematic outsourcing effects.\n\nInstitutional depth:\n- Narrative/advocacy: mainly discourse, speeches, visions, events, or campaign material.\n- Project/pilot: city portrait, pilot project, workshop programme, exploratory tool, or early project.\n- Institutional/governance: embedded in formal strategy, council decision, implementation agenda, monitoring framework, budget, procurement, recurring reporting, or accountable governance mechanism.\n\nRQ5 governance prototype:\n- Strategic governance: Doughnut mainly advances government strategy, decision tools, monitoring, or policy coordination.\n- Community experimental: Doughnut mainly advances community participation, local pilots, coalition building, or civic experimentation.\n- Equity reform: Doughnut mainly advances housing, wellbeing, inclusion, fairness, or social-policy reform.\n- Global responsibility: Doughnut mainly advances responsibility for supply chains, consumption outsourcing, global ecological impacts, or global social justice.\n"
+    },
+    {
+      "role": "user",
+      "content": "Integrate ALL supplied coding reports for city Santiago de Cali.\nThese reports cover consecutive source windows or groups of earlier reports.\nUse every report, reconcile contradictory evidence using source authority,\nand preserve uncertainty, secondary tendencies and relevant evidence.\nDo not use majority voting: adjacent windows can contain overlapping text, and\nwindow counts do not indicate policy importance. Do not interpret missing evidence\nin an individual window as city-wide absence. Return the city coding object.\n\nDocument registry:\n| subdoc_id | title | weight | type | translated | formal_policy | relevance |\n| --- | --- | --- | --- | --- | --- | --- |\n| C34D01 | Cali: United for life. 2020–2023 development plan | A | Plan | False | True | high |\n| C34D02 | Informe de Gestión 2021 | B | Other | False | False | low |\n\nReports (all included without truncation):\n[{\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"The adopted plan explicitly frames a safe and just space and includes a doughnut diagram; explicit Doughnut attribution and framework-specific operationalisation remain unverified.\", \"city\": \"Santiago de Cali\", \"institutional_depth\": {\"confidence\": 0.9, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The present Development Plan places its action framework in a safe and just space\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"The adopted development plan formally embeds the framework. Programme targets and assigned agencies support institutional context, but do not establish Doughnut-specific implementation, budgeting or monitoring.\", \"secondary\": null}, \"researcher_review_reason\": \"Verify Doughnut attribution and links to programmes, indicators and equity reforms. Retain reported food-security indicator variants pending source review; generic implementation provisions cannot establish framework-specific monitoring.\", \"rq1_framework_use\": {\"confidence\": 0.87, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"through this Development Plan we want to propose a new framework of action for the city\"}], \"primary\": \"Strategic\", \"rationale\": \"Explicit plan-level framing supports Strategic use, with a redistributive and regenerative Vision. Other windows' generic indicators, diagnostics and participation do not establish additional framework uses.\", \"secondary\": \"Vision\"}, \"rq2_governance_entry\": {\"confidence\": 0.88, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"ARTICLE 1: ADOPTION. Adoption of the 2020-2023 Development Plan\"}], \"primary\": \"Top-down\", \"rationale\": \"Formal municipal adoption and district-planning attribution establish governmental uptake. Public-private cooperation, universities and environmental collectives qualify implementation, but do not establish collaborative framework introduction.\", \"secondary\": null}, \"rq3_normative_orientation\": {\"confidence\": 0.97, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"the minimums necessary for the guarantee of social rights, as well as by the maximum ecosystem capacities of the territory.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit integration governs the overall classification. Extensive rights, housing and inclusion programmes support a social secondary tendency; ecological programmes substantiate the ceiling component.\", \"secondary\": \"Social-foundation oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.88, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Restore ecosystems in the urban and rural areas of Santiago de Cali\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Territorial welfare and ecosystems predominate. Food chains, fair prices, international solidarity and planetary language remain relevant, but do not establish external-impact responsibility or global justice.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.81, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Implement affirmative actions to close social and economic gaps.\"}], \"primary\": \"Strategic governance\", \"rationale\": \"The framework demonstrably orients formal strategy. Substantial affirmative-action, housing and rights programmes support provisional Equity reform; their specific dependence on Doughnut remains unverified.\", \"secondary\": \"Equity reform\"}}, {\"audit_flag\": \"insufficient evidence\", \"boundary_case\": true, \"boundary_case_note\": \"Formal planning integrates social and environmental objectives, but supplied reports establish no explicit Doughnut connection. Contextual classifications must remain distinct from verified framework uptake.\", \"city\": \"Santiago de Cali\", \"institutional_depth\": {\"confidence\": 0.94, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Adopt the following Multi-year Financial Planning Plan for the execution of the 2020-2023 Development Plan \\\"Cali, United for Life\\\".\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"Authoritative plan provisions establish formal financing, responsibilities and evaluation. This classification describes the development plan; Doughnut institutionalisation and implementation remain unverified.\", \"secondary\": null}, \"researcher_review_reason\": \"All supplied reports concern C34D01 without explicit Doughnut linkage. Verify framework attribution and examine registered C34D02, for which no evidence excerpts were supplied.\", \"rq1_framework_use\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Insufficient evidence\", \"rationale\": \"Across supplied reports, generic strategy, participation, budgeting and indicators lack explicit Doughnut attribution; none establishes a framework-use mode.\", \"secondary\": null}, \"rq2_governance_entry\": {\"confidence\": 0.65, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"with active citizen participation, and with the close collaboration of guilds and organizations, as collaborative agendas to consolidate comprehensive development.\"}], \"primary\": \"Top-down\", \"rationale\": \"District-led formal planning predominates; documented collective construction supports collaboration beyond proposed partnerships. These describe governance context; Doughnut's entry route remains unverified.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.84, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"with an agroecological approach, to strengthen food security and sovereignty with a differential and gender approach.\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"Explicit water, agroecology and resettlement linkages support integration; fiscal and pandemic provisions retain strong social emphasis. Doughnut-specific foundations and ceilings remain unverified.\", \"secondary\": \"Social-foundation oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.87, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"This promotes cost savings and environmental improvement by avoiding the extraction and transport of new aggregates.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Responsibilities centre on local and regional welfare and ecosystems. Material lifecycle benefits are acknowledged, but do not establish external-footprint accountability; international cooperation establishes no global-responsibility agenda.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.97, \"evidence\": [], \"primary\": \"Insufficient evidence\", \"rationale\": \"Strategic administration, equity priorities and civic participation describe contextual tendencies. Without Doughnut attribution, provisional Strategic governance assignments cannot establish a framework-specific prototype.\", \"secondary\": null}}, {\"audit_flag\": \"needs researcher review\", \"boundary_case\": true, \"boundary_case_note\": \"The formal plan connects ecological ceilings, basic needs, and governance mechanisms, but supplied excerpts never explicitly name Doughnut Economics. Framework attribution remains provisional.\", \"city\": \"Santiago de Cali\", \"institutional_depth\": {\"confidence\": 0.78, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"the Development Plan will be evaluated annually by the Administrative Department of Planning.\"}], \"primary\": \"Institutional/governance\", \"rationale\": \"The authoritative plan establishes budget-linked action plans, annual evaluation, and council reporting. These are mandated arrangements; Doughnut attribution and implementation outcomes remain unverified.\", \"secondary\": null}, \"researcher_review_reason\": \"Verify Doughnut attribution in the original plan. All reports were considered; generic municipal activities and missing references neither independently establish uptake nor negate framework-specific plan evidence.\", \"rq1_framework_use\": {\"confidence\": 0.77, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"These aim to measure both progress in quality of life and the impact on or recovery of the Ecological ceiling.\"}], \"primary\": \"Monitoring\", \"rationale\": \"Explicit ecological-ceiling and quality-of-life measurement supports Monitoring, with Strategic use through departmental plans and investment alignment. Generic indicators elsewhere add context without establishing framework attribution.\", \"secondary\": \"Strategic\"}, \"rq2_governance_entry\": {\"confidence\": 0.69, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The Municipal Planning Council and citizen oversight committees will be guaranteed the provision of necessary information\"}], \"primary\": \"Top-down\", \"rationale\": \"Formal uptake rests with municipal authorities; incorporated citizen pacts and oversight support a collaborative tendency. The original introduction route remains undocumented; management reports provide contextual participation evidence.\", \"secondary\": \"Collaborative\"}, \"rq3_normative_orientation\": {\"confidence\": 0.9, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"a balance between the satisfaction of the basic needs of the inhabitants and the preservation of the ecosystem's carrying capacity\"}], \"primary\": \"Balanced-integrative\", \"rationale\": \"The authoritative plan explicitly integrates needs and ecological capacity. Social-policy commitments and the lower-weight management report preserve a substantial social-foundation tendency without overriding that integration.\", \"secondary\": \"Social-foundation oriented\"}, \"rq4_outward_responsibility\": {\"confidence\": 0.8, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"Usable waste incorporated into the recycling chain of Santiago de Cali\"}], \"primary\": \"Local inward focus\", \"rationale\": \"Evidence concerns residents, territorial ecosystems, and regional services. Recycling, food networks, procurement mentions, and international contacts establish no external-impact responsibility; this does not establish city-wide absence.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.74, \"evidence\": [{\"document_title\": \"[C34D01] Cali: United for life. 2020–2023 development plan\", \"evidentiary_weight\": \"A\", \"quote_or_paraphrase\": \"The Mayor, through the members of his cabinet, will submit an annual report to the District Council\"}], \"primary\": \"Strategic governance\", \"rationale\": \"The plan's linked goals, investments, indicators, and accountability support Strategic governance provisionally. Generic equity and participation programmes do not establish additional Doughnut governance prototypes.\", \"secondary\": null}}, {\"audit_flag\": \"insufficient evidence\", \"boundary_case\": false, \"boundary_case_note\": null, \"city\": \"Santiago de Cali\", \"institutional_depth\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Insufficient evidence\", \"rationale\": \"This window describes the formulation of a religious-freedom policy, including technical documentation, financial planning, and council feedback. It does not connect those activities to Doughnut Economics, so they cannot establish the institutional depth of Doughnut uptake. This finding applies only to this window.\", \"secondary\": null}, \"researcher_review_reason\": \"The window contains substantive evidence about religious-freedom policy but no explicit connection to Doughnut Economics. Framework-specific classifications require evidence from other corpus windows. The absence of that connection here does not establish its absence in the complete city case.\", \"rq1_framework_use\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Insufficient evidence\", \"rationale\": \"Workshops, diagnosis, strategic planning, and indicator reporting concern religious-freedom policy. No excerpt establishes that the Doughnut framework performs any of these functions.\", \"secondary\": null}, \"rq2_governance_entry\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Insufficient evidence\", \"rationale\": \"Government bodies, a university, and religious-sector representatives participate in the policy activities described, but the window does not identify a route through which Doughnut Economics entered city governance.\", \"secondary\": null}, \"rq3_normative_orientation\": {\"confidence\": 0.68, \"evidence\": [{\"document_title\": \"[C34D02] Informe de Gestión 2021\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"Product Goals:\\nPromote space to make visible the contributions of the religious sector in the social transformation of the territories.\\nFormulate the comprehensive public policy on religious freedom.\"}], \"primary\": \"Social-foundation oriented\", \"rationale\": \"The substantive policy content in this window focuses on religious freedom, rights, and social participation, supporting a social-foundation orientation at the excerpt level. Its relationship to the city's Doughnut approach is unestablished, so this is a provisional contextual classification rather than a conclusion about the full case.\", \"secondary\": null}, \"rq4_outward_responsibility\": {\"confidence\": 0.65, \"evidence\": [{\"document_title\": \"[C34D02] Informe de Gestión 2021\", \"evidentiary_weight\": \"B\", \"quote_or_paraphrase\": \"A space was generated with the members of the religious freedom committee of Santiago de Cali, in order to apply the 'Weaving Knowledge' (Tejiendo Saberes) Workshop of the Public Policy on religious freedom, which provided inputs for the development of the religious freedom policy in Santiago de Cali.\"}], \"primary\": \"Local inward focus\", \"rationale\": \"The policy activity described addresses religious freedom and participation within Santiago de Cali. This supports a local focus for this excerpt only. It does not establish the outward orientation of the city's Doughnut approach or rule out supply-chain or global responsibilities elsewhere in the corpus.\", \"secondary\": null}, \"rq5_governance_prototype\": {\"confidence\": 0.98, \"evidence\": [], \"primary\": \"Insufficient evidence\", \"rationale\": \"Although the window documents social-rights policy formulation and participatory activities, it does not establish that Doughnut Economics advances these activities. Assigning a Doughnut governance prototype would therefore exceed the available evidence.\", \"secondary\": null}}]\n\nKeep the final response concise: each rationale at most 30 words, at most ONE evidence excerpt per dimension, each excerpt at most 25 words. Keep review reasons and boundary notes at most 30 words each. Preserve all six primary and secondary judgements. Consider ALL reports above; return JSON only."
+    }
+  ],
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "name": "city_doughnut_coding",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "city",
+          "rq1_framework_use",
+          "rq2_governance_entry",
+          "rq3_normative_orientation",
+          "rq4_outward_responsibility",
+          "institutional_depth",
+          "rq5_governance_prototype",
+          "audit_flag",
+          "researcher_review_reason",
+          "boundary_case",
+          "boundary_case_note"
+        ],
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "rq1_framework_use": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq2_governance_entry": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq3_normative_orientation": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq4_outward_responsibility": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "institutional_depth": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "rq5_governance_prototype": {
+            "$ref": "#/$defs/dimension_code"
+          },
+          "audit_flag": {
+            "type": "string",
+            "enum": [
+              "confirmed",
+              "needs researcher review",
+              "insufficient evidence"
+            ]
+          },
+          "researcher_review_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "boundary_case": {
+            "type": "boolean"
+          },
+          "boundary_case_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "$defs": {
+          "dimension_code": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "primary",
+              "secondary",
+              "rationale",
+              "confidence",
+              "evidence"
+            ],
+            "properties": {
+              "primary": {
+                "type": "string"
+              },
+              "secondary": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "document_title",
+                    "quote_or_paraphrase",
+                    "evidentiary_weight"
+                  ],
+                  "properties": {
+                    "document_title": {
+                      "type": "string"
+                    },
+                    "quote_or_paraphrase": {
+                      "type": "string"
+                    },
+                    "evidentiary_weight": {
+                      "type": "string",
+                      "enum": [
+                        "A",
+                        "B",
+                        "C",
+                        "D",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 6000
+}

@@ -1,0 +1,135 @@
+{
+  "audit_flag": "needs researcher review",
+  "boundary_case": false,
+  "boundary_case_note": null,
+  "city": "Tomelilla",
+  "institutional_depth": {
+    "confidence": 0.88,
+    "evidence": [
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In order to evaluate how we are doing in our sustainability work, we roll out the donut and for each heading a number of key figures are evaluated on a scale between -5 and +5."
+      },
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Evaluation set based on milestone 2, Tomelilla municipal organization has net zero emissions by 2030, Tomelilla Climate Program 2024-2045"
+      },
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Unchanged evaluation because only life expectancy has been updated. Evaluation -3 (→)"
+      }
+    ],
+    "primary": "Institutional/governance",
+    "rationale": "The annex demonstrates an operational municipal monitoring framework with defined scoring rules, links to municipal programme targets, and explicit continuity with previous evaluations. This supports institutional depth through monitoring and recurring assessment. This window does not establish council adoption, budget integration, or binding accountability arrangements.",
+    "secondary": null
+  },
+  "researcher_review_reason": "Municipal administration of the framework is evident, but the original governance entry pathway is not documented. Top-down therefore describes the institutional locus visible in this window and requires verification against evidence of how uptake began.",
+  "rq1_framework_use": {
+    "confidence": 0.99,
+    "evidence": [
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Each evaluation gives a score between 1 and 11 so that we can calculate an average for each heading which is then converted back to the evaluation between -5 and +5."
+      },
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The evaluation is made based on the municipality's goals or the global goals, but also sometimes compared with the country's other municipalities."
+      },
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Evaluation -5 (should actually be -4 but since the carbon budget shows such a large increase in emissions, last year's evaluation is retained)"
+      }
+    ],
+    "primary": "Monitoring",
+    "rationale": "The dominant use is indicator scoring and progress assessment across ecological and social dimensions. The discretionary retention of a previous climate rating qualifies the apparent precision of the numerical method but does not change its monitoring function. Identifying deficits is part of this assessment; a separate diagnostic exercise is not sufficiently distinct to warrant a secondary code.",
+    "secondary": null
+  },
+  "rq2_governance_entry": {
+    "confidence": 0.74,
+    "evidence": [
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Basis based on the administration's consumption and the calculation to carbon dioxide equivalents was done in an inventory template developed together with Helsingborg, Höör, Eslöv and Kristianstad municipalities."
+      },
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Statistics from health survey prior to Health visit in grades 4 and 7. Developed by Operations Manager HSL, Student Health."
+      },
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "In order to evaluate the Gini coefficient, we consulted DEAL which pointed to research which led us to an evaluation where 0.2 gives +5 and 0.7 gives -5."
+      }
+    ],
+    "primary": "Top-down",
+    "rationale": "Municipal administrative work, departmental statistics, and intermunicipal technical development indicate government-led operational uptake. Consultation with DEAL provides evidence of external methodological advice, but does not establish external introduction or a jointly governed adoption process. The historical entry pathway remains uncertain.",
+    "secondary": null
+  },
+  "rq3_normative_orientation": {
+    "confidence": 0.98,
+    "evidence": [
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "What we choose to consume, how much we consume and how much waste we need to process affects many different factors regarding both the social foundation and the ecological ceiling."
+      },
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "The cost of water affects personal finances and it is a balance between everyone having access but at the same time encouraging a reduction in consumption where the cost can be an incentive."
+      }
+    ],
+    "primary": "Balanced-integrative",
+    "rationale": "The document explicitly connects social foundations and ecological ceilings and evaluates both across a common scoring framework. Its discussion of water directly addresses a tension between affordability and resource conservation.",
+    "secondary": null
+  },
+  "rq4_outward_responsibility": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "L3 Greenhouse gas emissions for Tomelilla municipal organization within scope 1, 2, 3 according to Greenhouse Gas Protocol, tons CO₂e"
+      },
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "M1. Consumption compass"
+      },
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "If we want to slow down climate change and take climate responsibility, we therefore need to limit the carbon dioxide we emit to a maximum amount - a global carbon dioxide budget."
+      }
+    ],
+    "primary": "Supply-chain extension",
+    "rationale": "Scope 3 accounting and consumption-footprint measurement extend responsibility beyond direct territorial emissions. Reference to a global carbon budget provides planetary context, but this window does not explicitly address global inequality, labour conditions, extractive relations, or systematic outsourcing sufficient for Global responsibility.",
+    "secondary": null
+  },
+  "rq5_governance_prototype": {
+    "confidence": 0.94,
+    "evidence": [
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "For each heading, the selected key figures are presented with a link to the statistics and how we have evaluated the result."
+      },
+      {
+        "document_title": "Annexes to the Municipal Portrait 2024 (Translated)",
+        "evidentiary_weight": "B",
+        "quote_or_paraphrase": "Evaluation set based on milestone 1, greenhouse gas emissions in Tomelilla municipality shall decrease by at least 63 percent by 2030, Tomelilla Climate Program 2024-2045"
+      }
+    ],
+    "primary": "Strategic governance",
+    "rationale": "The Doughnut functions primarily as a municipal performance-assessment framework connected to policy goals. Social equality and consumption footprints are substantive monitoring domains, but this window does not demonstrate a distinct equity-reform programme or a dominant global-responsibility governance agenda.",
+    "secondary": null
+  }
+}
